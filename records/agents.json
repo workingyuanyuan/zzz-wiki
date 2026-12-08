@@ -1,0 +1,6241 @@
+[
+ {
+  "id": 1011,
+  "slug": "anby",
+  "rarity": "A",
+  "specialty": "Stun",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Anby",
+   "zh-tw": "安比",
+   "zh-cn": "安比",
+   "ja": "アンビー",
+   "ko": "엔비"
+  },
+  "full_name": {
+   "en": "Anby Demara",
+   "zh-tw": "安比·德瑪拉",
+   "ja": "アンビー・デマラ",
+   "ko": "엔비 데마라",
+   "zh-cn": "安比·德玛拉"
+  },
+  "faction": {
+   "en": "Cunning Hares AKA Gentle House",
+   "zh-tw": "狡兔屋",
+   "ja": "邪兎屋",
+   "ko": "교활한 토끼굴"
+  },
+  "faction_channel": "298",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Sam Slade"
+    },
+    {
+     "lang": "JP",
+     "name": "Atsumi Tanezaki"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "宴宁"
+    },
+    {
+     "lang": "日",
+     "name": "种崎敦美"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "種﨑敦美"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김보나"
+    }
+   ]
+  },
+  "signature_w_engine": 13101,
+  "stats": {
+   "lv1": {
+    "hp": 603,
+    "atk": 95,
+    "def": 49,
+    "impact": 118,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7500,
+    "atk": 658,
+    "def": 612,
+    "impact": 136,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125645
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102103/1cf1ab68f06c0d2115ce382e6804e714_3383703376437037229.png",
+   "official_id": 102103
+  }
+ },
+ {
+  "id": 1031,
+  "slug": "nicole",
+  "rarity": "A",
+  "specialty": "Support",
+  "attribute": "Ether",
+  "attribute_form": null,
+  "name": {
+   "en": "Nicole",
+   "zh-tw": "妮可",
+   "zh-cn": "妮可",
+   "ja": "ニコ",
+   "ko": "니콜"
+  },
+  "full_name": {
+   "en": "Nicole Demara",
+   "zh-tw": "妮可·德瑪拉",
+   "ja": "ニコ・デマラ",
+   "ko": "니콜 데마라",
+   "zh-cn": "妮可·德玛拉"
+  },
+  "faction": {
+   "en": "Cunning Hares AKA Gentle House",
+   "zh-tw": "狡兔屋",
+   "ja": "邪兎屋",
+   "ko": "교활한 토끼굴"
+  },
+  "faction_channel": "298",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Nadia Marshall"
+    },
+    {
+     "lang": "JP",
+     "name": "Yu Serizawa"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "陈婷婷"
+    },
+    {
+     "lang": "日",
+     "name": "芹澤優"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "芹澤優"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "신나리"
+    }
+   ]
+  },
+  "signature_w_engine": 13103,
+  "stats": {
+   "lv1": {
+    "hp": 655,
+    "atk": 93,
+    "def": 50,
+    "impact": 88,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 90,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8145,
+    "atk": 649,
+    "def": 622,
+    "impact": 88,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 90,
+    "anomaly_proficiency": 93,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126371
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102183/346659f4fb213f3075aee813997b9b31_990728217161469939.png",
+   "official_id": 102183
+  }
+ },
+ {
+  "id": 1061,
+  "slug": "corin",
+  "rarity": "A",
+  "specialty": "Attack",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Corin",
+   "zh-tw": "可琳",
+   "zh-cn": "可琳",
+   "ja": "カリン",
+   "ko": "코린"
+  },
+  "full_name": {
+   "en": "Corin Wickes",
+   "zh-tw": "可琳·威克斯",
+   "ja": "カリン・ウィクス",
+   "ko": "코린 위크스",
+   "zh-cn": "可琳·威克斯"
+  },
+  "faction": {
+   "en": "Victoria Housekeeping Co.",
+   "zh-tw": "維多利亞居家服務",
+   "ja": "ヴィクトリア家政",
+   "ko": "빅토리아 하우스키핑"
+  },
+  "faction_channel": "310",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Chloe Eves"
+    },
+    {
+     "lang": "JP",
+     "name": "Igarashi Hiromi"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "沐霏"
+    },
+    {
+     "lang": "日",
+     "name": "五十嵐裕美"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "五十嵐裕美"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "조경이"
+    }
+   ]
+  },
+  "signature_w_engine": 13106,
+  "stats": {
+   "lv1": {
+    "hp": 561,
+    "atk": 116,
+    "def": 49,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 6976,
+    "atk": 807,
+    "def": 604,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 7880,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125222
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102477/b2fb8efc534c5eaa2206ccfee19971f9_587151823061469836.png",
+   "official_id": 102477
+  }
+ },
+ {
+  "id": 1081,
+  "slug": "billy",
+  "rarity": "A",
+  "specialty": "Attack",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Billy",
+   "zh-tw": "比利",
+   "zh-cn": "比利",
+   "ja": "ビリー",
+   "ko": "빌리"
+  },
+  "full_name": {
+   "en": "Billy Kid",
+   "zh-tw": "比利·奇德",
+   "ja": "ビリー・キッド",
+   "ko": "빌리 키드",
+   "zh-cn": "比利·奇德"
+  },
+  "faction": {
+   "en": "Cunning Hares AKA Gentle House",
+   "zh-tw": "狡兔屋",
+   "ja": "邪兎屋",
+   "ko": "교활한 토끼굴"
+  },
+  "faction_channel": "298",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Clifford Chapin"
+    },
+    {
+     "lang": "JP",
+     "name": "Yuu Hayashi"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "陈润秋"
+    },
+    {
+     "lang": "日",
+     "name": "林勇"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "林勇"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이주승"
+    }
+   ]
+  },
+  "signature_w_engine": 13108,
+  "stats": {
+   "lv1": {
+    "hp": 555,
+    "atk": 113,
+    "def": 49,
+    "impact": 91,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 91,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 6907,
+    "atk": 787,
+    "def": 606,
+    "impact": 91,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 91,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125222
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102184/96e7d507f3aa3a6ccd9de17b97b1c062_6037497242185281511.png",
+   "official_id": 102184
+  }
+ },
+ {
+  "id": 1121,
+  "slug": "ben",
+  "rarity": "A",
+  "specialty": "Defense",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Ben",
+   "zh-tw": "本",
+   "zh-cn": "本",
+   "ja": "ベン",
+   "ko": "벤"
+  },
+  "full_name": {
+   "en": "Ben Bigger",
+   "zh-tw": "本·比格",
+   "ja": "ベン・ビガー",
+   "ko": "벤 비거",
+   "zh-cn": "本·比格"
+  },
+  "faction": {
+   "en": "Belobog Heavy Industries",
+   "zh-tw": "白祇重工",
+   "ja": "白祇重工",
+   "ko": "벨로보그 중공업"
+  },
+  "faction_channel": "311",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Henry Schrader"
+    },
+    {
+     "lang": "JP",
+     "name": "Hamada Kenji"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "孟祥龍"
+    },
+    {
+     "lang": "日",
+     "name": "濱田賢二"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "浜田賢二"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "한복현"
+    }
+   ]
+  },
+  "signature_w_engine": 13112,
+  "stats": {
+   "lv1": {
+    "hp": 690,
+    "atk": 94,
+    "def": 58,
+    "impact": 95,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 86,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8577,
+    "atk": 653,
+    "def": 724,
+    "impact": 95,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 86,
+    "anomaly_proficiency": 90,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 127095
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102852/e81f1c2978debb5b7f6a33187572cc26_641108854745438561.png",
+   "official_id": 102852
+  }
+ },
+ {
+  "id": 1151,
+  "slug": "lucy",
+  "rarity": "A",
+  "specialty": "Support",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Lucy",
+   "zh-tw": "露西",
+   "zh-cn": "露西",
+   "ja": "ルーシー",
+   "ko": "루시"
+  },
+  "full_name": {
+   "en": "Lucy",
+   "zh-tw": "露西",
+   "ja": "ルーシー",
+   "ko": "루시",
+   "zh-cn": "露西"
+  },
+  "faction": {
+   "en": "Sons of Calydon",
+   "zh-tw": "卡呂冬之子",
+   "ja": "カリュドーンの子",
+   "ko": "칼리돈의 자손"
+  },
+  "faction_channel": "889",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Elsie Lovelock"
+    },
+    {
+     "lang": "JP",
+     "name": "Ayaka Asai"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "闲踏梧桐"
+    },
+    {
+     "lang": "日",
+     "name": "朝井彩加"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "朝井彩加"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김미소"
+    }
+   ]
+  },
+  "signature_w_engine": 13115,
+  "stats": {
+   "lv1": {
+    "hp": 645,
+    "atk": 95,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8025,
+    "atk": 658,
+    "def": 612,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126371
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/124308/dfc4ba20f7d676267870771b3a075b86_7390214467576052477.png",
+   "official_id": 124308
+  }
+ },
+ {
+  "id": 1241,
+  "slug": "zhu-yuan",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Ether",
+  "attribute_form": null,
+  "name": {
+   "en": "Zhu Yuan",
+   "zh-tw": "朱鳶",
+   "zh-cn": "朱鸢",
+   "ja": "朱鳶",
+   "ko": "주연"
+  },
+  "full_name": {
+   "en": "Zhu Yuan",
+   "zh-tw": "朱鳶",
+   "ja": "朱鳶",
+   "ko": "주연",
+   "zh-cn": "朱鸢"
+  },
+  "faction": {
+   "en": "Criminal Investigation Special Response Team",
+   "zh-tw": "刑偵特勤組",
+   "ja": "特務捜査班",
+   "ko": "형사특수팀"
+  },
+  "faction_channel": "782",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Alaina Wis"
+    },
+    {
+     "lang": "JP",
+     "name": "Inoue Marina"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "Mace"
+    },
+    {
+     "lang": "日",
+     "name": "井上麻里奈"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "井上麻里奈"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이주은"
+    }
+   ]
+  },
+  "signature_w_engine": 14124,
+  "stats": {
+   "lv1": {
+    "hp": 602,
+    "atk": 132,
+    "def": 48,
+    "impact": 90,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 92,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7482,
+    "atk": 919,
+    "def": 600,
+    "impact": 90,
+    "crit_rate": 500,
+    "crit_dmg": 7880,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 92,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 155216
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/122782/429d3e32cd49a1fb11cf4a2e802e0fef_7560478538216099357.png",
+   "official_id": 122782
+  }
+ },
+ {
+  "id": 1281,
+  "slug": "piper",
+  "rarity": "A",
+  "specialty": "Anomaly",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Piper",
+   "zh-tw": "派派",
+   "zh-cn": "派派",
+   "ja": "パイパー",
+   "ko": "파이퍼"
+  },
+  "full_name": {
+   "en": "Piper Wheel",
+   "zh-tw": "派派·韋爾",
+   "ja": "パイパー・ウィール",
+   "ko": "파이퍼 휠",
+   "zh-cn": "派派·韦尔"
+  },
+  "faction": {
+   "en": "Sons of Calydon",
+   "zh-tw": "卡呂冬之子",
+   "ja": "カリュドーンの子",
+   "ko": "칼리돈의 자손"
+  },
+  "faction_channel": "889",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Suzie Yeung"
+    },
+    {
+     "lang": "JP",
+     "name": "Iwami Manaka"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "吴哲茹"
+    },
+    {
+     "lang": "日",
+     "name": "石見舞菜香"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "石見舞菜香"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "손정민"
+    }
+   ]
+  },
+  "signature_w_engine": 13128,
+  "stats": {
+   "lv1": {
+    "hp": 561,
+    "atk": 109,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 116,
+    "anomaly_proficiency": 118,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 6976,
+    "atk": 758,
+    "def": 612,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 116,
+    "anomaly_proficiency": 118,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126046
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/124310/a74a0121ab4ef5f83fe73abe72726593_6795023243569401643.png",
+   "official_id": 124310
+  }
+ },
+ {
+  "id": 1021,
+  "slug": "nekomata",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Nekomata",
+   "zh-tw": "貓又",
+   "zh-cn": "猫又",
+   "ja": "猫又",
+   "ko": "네코마타"
+  },
+  "full_name": {
+   "en": "Nekomiya Mana",
+   "zh-tw": "貓宮又奈",
+   "ja": "猫宮又奈",
+   "ko": "네코미야 마나",
+   "zh-cn": "猫宫又奈"
+  },
+  "faction": {
+   "en": "Cunning Hares AKA Gentle House",
+   "zh-tw": "狡兔屋",
+   "ja": "邪兎屋",
+   "ko": "교활한 토끼굴"
+  },
+  "faction_channel": "298",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Alice Himora"
+    },
+    {
+     "lang": "JP",
+     "name": "Hara Sayuri"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "花玲"
+    },
+    {
+     "lang": "日",
+     "name": "原紗友里"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "原紗友里"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이보희"
+    }
+   ]
+  },
+  "signature_w_engine": 14102,
+  "stats": {
+   "lv1": {
+    "hp": 608,
+    "atk": 131,
+    "def": 47,
+    "impact": 92,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 97,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7560,
+    "atk": 910,
+    "def": 587,
+    "impact": 92,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 97,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102427/2aaff92fc1ef7183af44bfaf83c436af_4830154317591375669.png",
+   "official_id": 102427
+  }
+ },
+ {
+  "id": 1041,
+  "slug": "soldier-11",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Soldier 11",
+   "zh-tw": "「11號」",
+   "zh-cn": "「11号」",
+   "ja": "「11号」",
+   "ko": "「11호」"
+  },
+  "full_name": {
+   "en": "Soldier 11",
+   "zh-tw": "11號",
+   "ja": "「11号」",
+   "ko": "11호",
+   "zh-cn": "11号"
+  },
+  "faction": {
+   "en": "Obol Squad",
+   "zh-tw": "奧波勒斯小隊",
+   "ja": "オボルス小隊",
+   "ko": "오볼로스 소대"
+  },
+  "faction_channel": "299",
+  "voice": {
+   "en": [
+    {
+     "lang": "JP",
+     "name": "Fujii Yukiyo"
+    },
+    {
+     "lang": "CN",
+     "name": "陈雨"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "陳雨"
+    },
+    {
+     "lang": "日",
+     "name": "藤井雪代"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "藤井ゆきよ"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "문유정"
+    }
+   ]
+  },
+  "signature_w_engine": 14104,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 128,
+    "def": 49,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 888,
+    "def": 612,
+    "impact": 93,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102292/62ce86e1b3fd01dec5f855f68a59e34c_2287457318617214984.png",
+   "official_id": 102292
+  }
+ },
+ {
+  "id": 1101,
+  "slug": "koleda",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Koleda",
+   "zh-tw": "珂蕾妲",
+   "zh-cn": "珂蕾妲",
+   "ja": "クレタ",
+   "ko": "콜레다"
+  },
+  "full_name": {
+   "en": "Koleda Belobog",
+   "zh-tw": "珂蕾妲·貝洛伯格",
+   "ja": "クレタ・ベロボーグ",
+   "ko": "콜레다 벨로보그",
+   "zh-cn": "珂蕾妲·贝洛伯格"
+  },
+  "faction": {
+   "en": "Belobog Heavy Industries",
+   "zh-tw": "白祇重工",
+   "ja": "白祇重工",
+   "ko": "벨로보그 중공업"
+  },
+  "faction_channel": "311",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Emily Reams"
+    },
+    {
+     "lang": "JP",
+     "name": "Iguchi Yuka"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "穆雪婷"
+    },
+    {
+     "lang": "日",
+     "name": "井口裕香"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "井口裕香"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "정해은"
+    }
+   ]
+  },
+  "signature_w_engine": 14110,
+  "stats": {
+   "lv1": {
+    "hp": 653,
+    "atk": 106,
+    "def": 48,
+    "impact": 116,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 97,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8127,
+    "atk": 735,
+    "def": 594,
+    "impact": 134,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 97,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102708/6e4c67af60cd634ce18433ba42527422_353400758901684502.png",
+   "official_id": 102708
+  }
+ },
+ {
+  "id": 1111,
+  "slug": "anton",
+  "rarity": "A",
+  "specialty": "Attack",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Anton",
+   "zh-tw": "安東",
+   "zh-cn": "安东",
+   "ja": "アンドー",
+   "ko": "앤톤"
+  },
+  "full_name": {
+   "en": "Anton Ivanov",
+   "zh-tw": "安東·伊萬諾夫",
+   "ja": "アンドー·イワノフ",
+   "ko": "앤톤 이바노프",
+   "zh-cn": "安东·伊万诺夫"
+  },
+  "faction": {
+   "en": "Belobog Heavy Industries",
+   "zh-tw": "白祇重工",
+   "ja": "白祇重工",
+   "ko": "벨로보그 중공업"
+  },
+  "faction_channel": "311",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Alejandro Saab"
+    },
+    {
+     "lang": "JP",
+     "name": "Kamio Shinichiro"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "萧翟"
+    },
+    {
+     "lang": "日",
+     "name": "神尾晋一郎"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "神尾晋一郎"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "장서화"
+    }
+   ]
+  },
+  "signature_w_engine": 13111,
+  "stats": {
+   "lv1": {
+    "hp": 580,
+    "atk": 114,
+    "def": 50,
+    "impact": 95,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 86,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7219,
+    "atk": 791,
+    "def": 622,
+    "impact": 95,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 86,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124566
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102769/ccc445fe52e84610e3e9343d34276899_9055334861656440129.png",
+   "official_id": 102769
+  }
+ },
+ {
+  "id": 1131,
+  "slug": "soukaku",
+  "rarity": "A",
+  "specialty": "Support",
+  "attribute": "Ice",
+  "attribute_form": null,
+  "name": {
+   "en": "Soukaku",
+   "zh-tw": "蒼角",
+   "zh-cn": "苍角",
+   "ja": "蒼角",
+   "ko": "소우카쿠"
+  },
+  "full_name": {
+   "en": "Soukaku",
+   "zh-tw": "蒼角",
+   "ja": "蒼角",
+   "ko": "소우카쿠",
+   "zh-cn": "苍角"
+  },
+  "faction": {
+   "en": "Section 6",
+   "zh-tw": "對空六課",
+   "ja": "対ホロウ6課",
+   "ko": "대공동 6과"
+  },
+  "faction_channel": "312",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Rogin Rashidan"
+    },
+    {
+     "lang": "JP",
+     "name": "Machico"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "劉雯"
+    },
+    {
+     "lang": "日",
+     "name": "Machico"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "Machico"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이지현"
+    }
+   ]
+  },
+  "signature_w_engine": 13113,
+  "stats": {
+   "lv1": {
+    "hp": 645,
+    "atk": 96,
+    "def": 48,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8025,
+    "atk": 665,
+    "def": 597,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 96,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124566
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/103295/3216cf9232d277ceec1a8d0774496178_3552222678670728442.png",
+   "official_id": 103295
+  }
+ },
+ {
+  "id": 1141,
+  "slug": "lycaon",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Ice",
+  "attribute_form": null,
+  "name": {
+   "en": "Lycaon",
+   "zh-tw": "萊卡恩",
+   "zh-cn": "莱卡恩",
+   "ja": "ライカン",
+   "ko": "리카온"
+  },
+  "full_name": {
+   "en": "Von Lycaon",
+   "zh-tw": "馮·萊卡恩",
+   "ja": "フォン・ライカン",
+   "ko": "본 리카온",
+   "zh-cn": "冯·莱卡恩"
+  },
+  "faction": {
+   "en": "Victoria Housekeeping Co.",
+   "zh-tw": "維多利亞居家服務",
+   "ja": "ヴィクトリア家政",
+   "ko": "빅토리아 하우스키핑"
+  },
+  "faction_channel": "310",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Will de Renzy-Martin"
+    },
+    {
+     "lang": "JP",
+     "name": "Kobayashi Chikahiro"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "王宇航"
+    },
+    {
+     "lang": "日",
+     "name": "小林親弘"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "小林親弘"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "장민혁"
+    }
+   ]
+  },
+  "signature_w_engine": 14114,
+  "stats": {
+   "lv1": {
+    "hp": 677,
+    "atk": 105,
+    "def": 49,
+    "impact": 119,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 91,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8416,
+    "atk": 728,
+    "def": 606,
+    "impact": 137,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 91,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/102529/abe371aa7c6c63bfbeaff9317bf0e92d_4940194306692044383.png",
+   "official_id": 102529
+  }
+ },
+ {
+  "id": 1181,
+  "slug": "grace",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Grace",
+   "zh-tw": "格莉絲",
+   "zh-cn": "格莉丝",
+   "ja": "グレース",
+   "ko": "그레이스"
+  },
+  "full_name": {
+   "en": "Grace Howard",
+   "zh-tw": "格莉絲·霍華德",
+   "ja": "グレース・ハワード",
+   "ko": "그레이스 하워드",
+   "zh-cn": "格莉丝·霍华德"
+  },
+  "faction": {
+   "en": "Belobog Heavy Industries",
+   "zh-tw": "白祇重工",
+   "ja": "白祇重工",
+   "ko": "벨로보그 중공업"
+  },
+  "faction_channel": "311",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Megan Shipman"
+    },
+    {
+     "lang": "JP",
+     "name": "Shiraishi Haruka"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "小敢"
+    },
+    {
+     "lang": "日",
+     "name": "白石晴香"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "白石晴香"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김예림"
+    }
+   ]
+  },
+  "signature_w_engine": 14118,
+  "stats": {
+   "lv1": {
+    "hp": 602,
+    "atk": 119,
+    "def": 48,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 115,
+    "anomaly_proficiency": 116,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7482,
+    "atk": 825,
+    "def": 600,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 151,
+    "anomaly_proficiency": 116,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/113532/e30489408ee43cd0f2c089a9d0859143_7946847913858642631.png",
+   "official_id": 113532
+  }
+ },
+ {
+  "id": 1191,
+  "slug": "ellen",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Ice",
+  "attribute_form": null,
+  "name": {
+   "en": "Ellen",
+   "zh-tw": "艾蓮",
+   "zh-cn": "艾莲",
+   "ja": "エレン",
+   "ko": "엘렌"
+  },
+  "full_name": {
+   "en": "Ellen Joe",
+   "zh-tw": "艾蓮·喬",
+   "ja": "エレン・ジョー",
+   "ko": "엘렌 조",
+   "zh-cn": "艾莲·乔"
+  },
+  "faction": {
+   "en": "Victoria Housekeeping Co.",
+   "zh-tw": "維多利亞居家服務",
+   "ja": "ヴィクトリア家政",
+   "ko": "빅토리아 하우스키핑"
+  },
+  "faction_channel": "310",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Giselle Fernandez"
+    },
+    {
+     "lang": "JP",
+     "name": "Wakayama Shion"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "萧清源"
+    },
+    {
+     "lang": "日",
+     "name": "若山詩音"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "若山詩音"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이지나"
+    }
+   ]
+  },
+  "signature_w_engine": 14119,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 135,
+    "def": 49,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 938,
+    "def": 606,
+    "impact": 93,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124566
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/113671/59a98a82a886f49c3b1b89bdc77cbb36_21606237077173472.png",
+   "official_id": 113671
+  }
+ },
+ {
+  "id": 1211,
+  "slug": "rina",
+  "rarity": "S",
+  "specialty": "Support",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Rina",
+   "zh-tw": "麗娜",
+   "zh-cn": "丽娜",
+   "ja": "リナ",
+   "ko": "리나"
+  },
+  "full_name": {
+   "en": "Alexandrina",
+   "zh-tw": "亞歷山德麗娜",
+   "ja": "アレクサンドリナ",
+   "ko": "알렉산드리나",
+   "zh-cn": "亚历山德丽娜"
+  },
+  "faction": {
+   "en": "Victoria Housekeeping Co.",
+   "zh-tw": "維多利亞居家服務",
+   "ja": "ヴィクトリア家政",
+   "ko": "빅토리아 하우스키핑"
+  },
+  "faction_channel": "310",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Morgan Lauré"
+    },
+    {
+     "lang": "JP",
+     "name": "Arai Satomi"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "张若瑜"
+    },
+    {
+     "lang": "日",
+     "name": "新井里美"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "新井里美"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이은조"
+    }
+   ]
+  },
+  "signature_w_engine": 14121,
+  "stats": {
+   "lv1": {
+    "hp": 692,
+    "atk": 103,
+    "def": 48,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 92,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8609,
+    "atk": 717,
+    "def": 600,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 92,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/113612/24f2740a52110a0491ae5bc49ecb23ba_4790537105761997346.png",
+   "official_id": 113612
+  }
+ },
+ {
+  "id": 1251,
+  "slug": "qingyi",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Qingyi",
+   "zh-tw": "青衣",
+   "zh-cn": "青衣",
+   "ja": "青衣",
+   "ko": "청의"
+  },
+  "full_name": {
+   "en": "Qingyi",
+   "zh-tw": "青衣",
+   "ja": "青衣",
+   "ko": "청의",
+   "zh-cn": "青衣"
+  },
+  "faction": {
+   "en": "Criminal Investigation Special Response Team",
+   "zh-tw": "刑偵特勤組",
+   "ja": "特務捜査班",
+   "ko": "형사특수팀"
+  },
+  "faction_channel": "782",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Kira Buckland"
+    },
+    {
+     "lang": "JP",
+     "name": "Abo Maria"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "皛四白"
+    },
+    {
+     "lang": "日",
+     "name": "阿保麻莉亞"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "阿保まりあ"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김순미"
+    }
+   ]
+  },
+  "signature_w_engine": 14125,
+  "stats": {
+   "lv1": {
+    "hp": 663,
+    "atk": 109,
+    "def": 49,
+    "impact": 118,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8250,
+    "atk": 758,
+    "def": 612,
+    "impact": 136,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.1",
+   "date": "2024-08-14",
+   "clock": "UTC+8",
+   "notice": 125222
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/124660/a4a287ed2641a9ebdc8a139cf14c98a9_4627928460942222748.png",
+   "official_id": 124660
+  }
+ },
+ {
+  "id": 1261,
+  "slug": "jane",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Jane",
+   "zh-tw": "簡",
+   "zh-cn": "简",
+   "ja": "ジェーン",
+   "ko": "제인"
+  },
+  "full_name": {
+   "en": "Jane Doe",
+   "zh-tw": "簡·杜",
+   "ja": "ジェーン・ドゥ",
+   "ko": "제인 도",
+   "zh-cn": "简·杜"
+  },
+  "faction": {
+   "en": "Criminal Investigation Special Response Team",
+   "zh-tw": "刑偵特勤組",
+   "ja": "特務捜査班",
+   "ko": "형사특수팀"
+  },
+  "faction_channel": "782",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Kelsey Jaffer"
+    },
+    {
+     "lang": "JP",
+     "name": "Shimamura Yu"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "曾彤"
+    },
+    {
+     "lang": "日",
+     "name": "島村侑"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "嶋村侑"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "장예나"
+    }
+   ]
+  },
+  "signature_w_engine": 14126,
+  "stats": {
+   "lv1": {
+    "hp": 626,
+    "atk": 127,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 112,
+    "anomaly_proficiency": 114,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7788,
+    "atk": 880,
+    "def": 606,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 148,
+    "anomaly_proficiency": 114,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.1",
+   "date": "2024-09-04",
+   "clock": "server",
+   "notice": 125645
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/124675/be75dc37b5f356bdebc358fa21b7086a_5376265045261362106.png",
+   "official_id": 124675
+  }
+ },
+ {
+  "id": 1271,
+  "slug": "seth",
+  "rarity": "A",
+  "specialty": "Defense",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Seth",
+   "zh-tw": "賽斯",
+   "zh-cn": "赛斯",
+   "ja": "セス",
+   "ko": "세스"
+  },
+  "full_name": {
+   "en": "Seth Lowell",
+   "zh-tw": "賽斯·洛威爾",
+   "ja": "セス・ローウェル",
+   "ko": "세스 로웰",
+   "zh-cn": "赛斯·洛威尔"
+  },
+  "faction": {
+   "en": "Criminal Investigation Special Response Team",
+   "zh-tw": "刑偵特勤組",
+   "ja": "特務捜査班",
+   "ko": "형사특수팀"
+  },
+  "faction_channel": "782",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Nazeeh Tarsha"
+    },
+    {
+     "lang": "JP",
+     "name": "Takanashi Kengo"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "修缘"
+    },
+    {
+     "lang": "日",
+     "name": "高梨謙吾"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "高梨謙吾"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "임채빈"
+    }
+   ]
+  },
+  "signature_w_engine": 13127,
+  "stats": {
+   "lv1": {
+    "hp": 699,
+    "atk": 93,
+    "def": 60,
+    "impact": 94,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 86,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8701,
+    "atk": 643,
+    "def": 746,
+    "impact": 94,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 86,
+    "anomaly_proficiency": 90,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "1.1",
+   "date": "2024-09-04",
+   "clock": "server",
+   "notice": 125645
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/124700/7e53d9ab9b00cc4a90be3e09b2385b1e_7742588341815502128.png",
+   "official_id": 124700
+  }
+ },
+ {
+  "id": 1071,
+  "slug": "caesar",
+  "rarity": "S",
+  "specialty": "Defense",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Caesar",
+   "zh-tw": "凱撒",
+   "zh-cn": "凯撒",
+   "ja": "シーザー",
+   "ko": "카이사르"
+  },
+  "full_name": {
+   "en": "Caesar King",
+   "zh-tw": "凱撒·金",
+   "ja": "キング・シーザー",
+   "ko": "카이사르 킹",
+   "zh-cn": "凯撒·金"
+  },
+  "faction": {
+   "en": "Sons of Calydon",
+   "zh-tw": "卡呂冬之子",
+   "ja": "カリュドーンの子",
+   "ko": "칼리돈의 자손"
+  },
+  "faction_channel": "889",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Jennifer Sun Bell"
+    },
+    {
+     "lang": "JP",
+     "name": "Rina Satō"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "苏子芜"
+    },
+    {
+     "lang": "日",
+     "name": "佐藤利奈"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "佐藤利奈"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김보민"
+    }
+   ]
+  },
+  "signature_w_engine": 14107,
+  "stats": {
+   "lv1": {
+    "hp": 766,
+    "atk": 101,
+    "def": 61,
+    "impact": 105,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 87,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 9526,
+    "atk": 711,
+    "def": 753,
+    "impact": 123,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 87,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.2",
+   "date": "2024-09-25",
+   "clock": "UTC+8",
+   "notice": 126046
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/125210/17762e78d1316369f91bf2b94741ab9b_1106127992573250826.png",
+   "official_id": 125210
+  }
+ },
+ {
+  "id": 1171,
+  "slug": "burnice",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Burnice",
+   "zh-tw": "柏妮思",
+   "zh-cn": "柏妮思",
+   "ja": "バーニス",
+   "ko": "버니스"
+  },
+  "full_name": {
+   "en": "Burnice",
+   "zh-tw": "柏妮思",
+   "ja": "バーニス",
+   "ko": "버니스",
+   "zh-cn": "柏妮思"
+  },
+  "faction": {
+   "en": "Sons of Calydon",
+   "zh-tw": "卡呂冬之子",
+   "ja": "カリュドーンの子",
+   "ko": "칼리돈의 자손"
+  },
+  "faction_channel": "889",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Risa Mei"
+    },
+    {
+     "lang": "JP",
+     "name": "Takahashi Karin"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "葛子瑞"
+    },
+    {
+     "lang": "日",
+     "name": "高橋花林"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "高橋花林"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "배하경"
+    }
+   ]
+  },
+  "signature_w_engine": 14117,
+  "stats": {
+   "lv1": {
+    "hp": 592,
+    "atk": 124,
+    "def": 48,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 118,
+    "anomaly_proficiency": 120,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7368,
+    "atk": 863,
+    "def": 600,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 118,
+    "anomaly_proficiency": 120,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "1.2",
+   "date": "2024-10-16",
+   "clock": "server",
+   "notice": 126371
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/125214/9ccd4f5c1997318ec545a1f37bd23726_7904001525523783480.png",
+   "official_id": 125214
+  }
+ },
+ {
+  "id": 1221,
+  "slug": "yanagi",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Yanagi",
+   "zh-tw": "柳",
+   "zh-cn": "柳",
+   "ja": "月城柳",
+   "ko": "야나기"
+  },
+  "full_name": {
+   "en": "Tsukishiro Yanagi",
+   "zh-tw": "月城柳",
+   "ja": "月城柳",
+   "ko": "츠키시로 야나기",
+   "zh-cn": "月城柳"
+  },
+  "faction": {
+   "en": "Section 6",
+   "zh-tw": "對空六課",
+   "ja": "対ホロウ6課",
+   "ko": "대공동 6과"
+  },
+  "faction_channel": "312",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Corey Petit"
+    },
+    {
+     "lang": "JP",
+     "name": "Nazuka Kaori"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "菊花花"
+    },
+    {
+     "lang": "日",
+     "name": "名塚佳織"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "名塚佳織"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "권다예"
+    }
+   ]
+  },
+  "signature_w_engine": 14122,
+  "stats": {
+   "lv1": {
+    "hp": 626,
+    "atk": 126,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 112,
+    "anomaly_proficiency": 114,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7788,
+    "atk": 872,
+    "def": 612,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 148,
+    "anomaly_proficiency": 114,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.3",
+   "date": "2024-11-06",
+   "clock": "UTC+8",
+   "notice": 126713
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/126040/540d824077a048f0b73e22a068ef5276_6616923369095800098.png",
+   "official_id": 126040
+  }
+ },
+ {
+  "id": 1161,
+  "slug": "lighter",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Lighter",
+   "zh-tw": "萊特",
+   "zh-cn": "莱特",
+   "ja": "ライト",
+   "ko": "라이터"
+  },
+  "full_name": {
+   "en": "Lighter",
+   "zh-tw": "萊特",
+   "ja": "ライト",
+   "ko": "라이터",
+   "zh-cn": "莱特"
+  },
+  "faction": {
+   "en": "Sons of Calydon",
+   "zh-tw": "卡呂冬之子",
+   "ja": "カリュドーンの子",
+   "ko": "칼리돈의 자손"
+  },
+  "faction_channel": "889",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Aleks Le"
+    },
+    {
+     "lang": "JP",
+     "name": "Takahashi Hiroki"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "张沛"
+    },
+    {
+     "lang": "日",
+     "name": "高橋廣樹"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "高橋広樹"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "정의한"
+    }
+   ]
+  },
+  "signature_w_engine": 14116,
+  "stats": {
+   "lv1": {
+    "hp": 677,
+    "atk": 109,
+    "def": 49,
+    "impact": 119,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 91,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8253,
+    "atk": 797,
+    "def": 612,
+    "impact": 137,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 91,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.3",
+   "date": "2024-11-27",
+   "clock": "server",
+   "notice": 127095
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/126060/f47c1b283f33d8613af27ac949718128_6585648807276197340.png",
+   "official_id": 126060
+  }
+ },
+ {
+  "id": 1091,
+  "slug": "miyabi",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Ice",
+  "attribute_form": "FireFrost",
+  "name": {
+   "en": "Miyabi",
+   "zh-tw": "雅",
+   "zh-cn": "雅",
+   "ja": "星見雅",
+   "ko": "미야비"
+  },
+  "full_name": {
+   "en": "Hoshimi Miyabi",
+   "zh-tw": "星見雅",
+   "ja": "星見雅",
+   "ko": "호시미 미야비",
+   "zh-cn": "星见雅"
+  },
+  "faction": {
+   "en": "Section 6",
+   "zh-tw": "對空六課",
+   "ja": "対ホロウ6課",
+   "ko": "대공동 6과"
+  },
+  "faction_channel": "312",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Cristina Vee"
+    },
+    {
+     "lang": "JP",
+     "name": "Koshimizu Ami"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "阮从青"
+    },
+    {
+     "lang": "日",
+     "name": "小清水亞美"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "小清水亜美"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김도희"
+    }
+   ]
+  },
+  "signature_w_engine": 14109,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 127,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 116,
+    "anomaly_proficiency": 148,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 880,
+    "def": 606,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 116,
+    "anomaly_proficiency": 238,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127414
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/103379/a0b6a3fedf5b19a224dad6332f5c9404_8648655379164550438.png",
+   "official_id": 103379
+  }
+ },
+ {
+  "id": 1201,
+  "slug": "harumasa",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Harumasa",
+   "zh-tw": "悠真",
+   "zh-cn": "悠真",
+   "ja": "浅羽悠真",
+   "ko": "하루마사"
+  },
+  "full_name": {
+   "en": "Asaba Harumasa",
+   "zh-tw": "淺羽悠真",
+   "ja": "浅羽悠真",
+   "ko": "아사바 하루마사",
+   "zh-cn": "浅羽悠真"
+  },
+  "faction": {
+   "en": "Section 6",
+   "zh-tw": "對空六課",
+   "ja": "対ホロウ6課",
+   "ko": "대공동 6과"
+  },
+  "faction_channel": "312",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Micah Solusod"
+    },
+    {
+     "lang": "JP",
+     "name": "Kakihara Tetsuya"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "徐翔"
+    },
+    {
+     "lang": "日",
+     "name": "柿原徹也"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "柿原徹也"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "정의택"
+    }
+   ]
+  },
+  "signature_w_engine": 14120,
+  "stats": {
+   "lv1": {
+    "hp": 595,
+    "atk": 132,
+    "def": 48,
+    "impact": 90,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 80,
+    "anomaly_proficiency": 95,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7405,
+    "atk": 915,
+    "def": 600,
+    "impact": 90,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 80,
+    "anomaly_proficiency": 95,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127412
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/126693/e3b951480021844f724594411b317f10_3435695605970332945.png",
+   "official_id": 126693
+  }
+ },
+ {
+  "id": 1311,
+  "slug": "astra-yao",
+  "rarity": "S",
+  "specialty": "Support",
+  "attribute": "Ether",
+  "attribute_form": null,
+  "name": {
+   "en": "Astra Yao",
+   "zh-tw": "耀嘉音",
+   "zh-cn": "耀嘉音",
+   "ja": "アストラ",
+   "ko": "아스트라"
+  },
+  "full_name": {
+   "en": "Astra Yao",
+   "zh-tw": "耀嘉音",
+   "ja": "アストラ・ヤオ",
+   "ko": "아스트라",
+   "zh-cn": "耀嘉音"
+  },
+  "faction": {
+   "en": "Stars of Lyra",
+   "zh-tw": "天琴座",
+   "ja": "スターズ・オブ・リラ",
+   "ko": "스타즈 오브 리라"
+  },
+  "faction_channel": "998",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Molly Zhang"
+    },
+    {
+     "lang": "JP",
+     "name": "Endō Aya"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "小N"
+    },
+    {
+     "lang": "日",
+     "name": "遠藤綾"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "遠藤 綾"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "윤아영"
+    }
+   ]
+  },
+  "signature_w_engine": 14131,
+  "stats": {
+   "lv1": {
+    "hp": 692,
+    "atk": 103,
+    "def": 48,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 92,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8609,
+    "atk": 715,
+    "def": 600,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 92,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "1.5",
+   "date": "2025-01-22",
+   "clock": "UTC+8",
+   "notice": 129524
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/127387/6ab6842b1aa84556f176d87e0f41f8f3_4716046376600021245.png",
+   "official_id": 127387
+  }
+ },
+ {
+  "id": 1321,
+  "slug": "evelyn",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Evelyn",
+   "zh-tw": "伊芙琳",
+   "zh-cn": "伊芙琳",
+   "ja": "イヴリン",
+   "ko": "이블린"
+  },
+  "full_name": {
+   "en": "Evelyn Chevalier",
+   "zh-tw": "伊芙琳·舒瓦利耶",
+   "ja": "イヴリン・シェヴァリエ",
+   "ko": "이블린 슈발리에",
+   "zh-cn": "伊芙琳·舒瓦利耶"
+  },
+  "faction": {
+   "en": "Stars of Lyra",
+   "zh-tw": "天琴座",
+   "ja": "スターズ・オブ・リラ",
+   "ko": "스타즈 오브 리라"
+  },
+  "faction_channel": "998",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Elizabeth Maxwell"
+    },
+    {
+     "lang": "JP",
+     "name": "Hikasa Yoko"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "李婵妃"
+    },
+    {
+     "lang": "日",
+     "name": "日笠陽子"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "日笠陽子"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "장채연"
+    }
+   ]
+  },
+  "signature_w_engine": 14132,
+  "stats": {
+   "lv1": {
+    "hp": 626,
+    "atk": 134,
+    "def": 49,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7788,
+    "atk": 929,
+    "def": 612,
+    "impact": 93,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.5",
+   "date": "2025-02-12",
+   "clock": "server",
+   "notice": 129810
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/127403/e90f841040d1b7f1d703dffebe2edf64_3255851908411847312.png",
+   "official_id": 127403
+  }
+ },
+ {
+  "id": 1351,
+  "slug": "pulchra",
+  "rarity": "A",
+  "specialty": "Stun",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Pulchra",
+   "zh-tw": "波可娜",
+   "zh-cn": "波可娜",
+   "ja": "プルクラ",
+   "ko": "펄크라"
+  },
+  "full_name": {
+   "en": "Pulchra Fellini",
+   "zh-tw": "波可娜·費雷尼",
+   "ja": "プルクラ・フェリーニ",
+   "ko": "펄크라 페리니",
+   "zh-cn": "波可娜·费雷尼"
+  },
+  "faction": {
+   "en": "Sons of Calydon",
+   "zh-tw": "卡呂冬之子",
+   "ja": "カリュドーンの子",
+   "ko": "칼리돈의 자손"
+  },
+  "faction_channel": "889",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Marrisa Lenti"
+    },
+    {
+     "lang": "日",
+     "name": "Fujiwara Natsumi"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "潘丹妮"
+    },
+    {
+     "lang": "日",
+     "name": "藤原夏海"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "藤原夏海"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "손선영"
+    }
+   ]
+  },
+  "signature_w_engine": 13135,
+  "stats": {
+   "lv1": {
+    "hp": 612,
+    "atk": 96,
+    "def": 49,
+    "impact": 118,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7612,
+    "atk": 665,
+    "def": 606,
+    "impact": 136,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.6",
+   "date": "2025-03-12",
+   "clock": "UTC+8",
+   "notice": 154645
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/129637/b4c279b96ee9da7cd8d8cc1d4c953a23_6222622343947038758.png",
+   "official_id": 129637
+  }
+ },
+ {
+  "id": 1381,
+  "slug": "soldier-0-anby",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Soldier 0 - Anby",
+   "zh-tw": "零號·安比",
+   "zh-cn": "零号·安比",
+   "ja": "0号・アンビー",
+   "ko": "0호·엔비"
+  },
+  "full_name": {
+   "en": "Soldier 0 - Anby",
+   "zh-tw": "零號·安比",
+   "ja": "0号・アンビー",
+   "ko": "0호·엔비",
+   "zh-cn": "零号·安比"
+  },
+  "faction": {
+   "en": "Defense Force - Silver Squad",
+   "zh-tw": "防衛軍·白銀小隊",
+   "ja": "防衛軍・シルバー小隊",
+   "ko": "방위군·실버 소대"
+  },
+  "faction_channel": "1146",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Sam Slade"
+    },
+    {
+     "lang": "JP",
+     "name": "Tanezaki Atsumi"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "宴宁"
+    },
+    {
+     "lang": "日",
+     "name": "種﨑敦美"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "種﨑敦美"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김보나"
+    }
+   ]
+  },
+  "signature_w_engine": 14138,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 134,
+    "def": 49,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 929,
+    "def": 612,
+    "impact": 93,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.6",
+   "date": "2025-03-12",
+   "clock": "UTC+8",
+   "notice": 154645
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/129632/7cbb1cf6e5925d997777653c68b35981_1077773102639067869.png",
+   "official_id": 129632
+  }
+ },
+ {
+  "id": 1361,
+  "slug": "trigger",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Trigger",
+   "zh-tw": "「扳機」",
+   "zh-cn": "「扳机」",
+   "ja": "「トリガー」",
+   "ko": "「트리거」"
+  },
+  "full_name": {
+   "en": "Trigger",
+   "zh-tw": "「扳機」",
+   "ja": "「トリガー」",
+   "ko": "「트리거」",
+   "zh-cn": "「扳机」"
+  },
+  "faction": {
+   "en": "Obol Squad",
+   "zh-tw": "奧波勒斯小隊",
+   "ja": "オボルス小隊",
+   "ko": "오볼로스 소대"
+  },
+  "faction_channel": "299",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Trigger"
+    },
+    {
+     "lang": "JP",
+     "name": "Nanjo Yoshino"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "秦紫翼"
+    },
+    {
+     "lang": "日",
+     "name": "南條愛乃"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "南條愛乃"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "임은지"
+    }
+   ]
+  },
+  "signature_w_engine": 14136,
+  "stats": {
+   "lv1": {
+    "hp": 637,
+    "atk": 108,
+    "def": 48,
+    "impact": 113,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 96,
+    "anomaly_proficiency": 95,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7923,
+    "atk": 750,
+    "def": 600,
+    "impact": 131,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 96,
+    "anomaly_proficiency": 95,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.6",
+   "date": "2025-04-02",
+   "clock": "server",
+   "notice": 155217
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/129638/eb4fa741f6a0f0326fe38ae4e9251e2d_8201139830252731082.png",
+   "official_id": 129638
+  }
+ },
+ {
+  "id": 1331,
+  "slug": "vivian",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Ether",
+  "attribute_form": null,
+  "name": {
+   "en": "Vivian",
+   "zh-tw": "薇薇安",
+   "zh-cn": "薇薇安",
+   "ja": "ビビアン",
+   "ko": "비비안"
+  },
+  "full_name": {
+   "en": "Vivian",
+   "zh-tw": "薇薇安",
+   "ja": "ビビアン",
+   "ko": "비비안",
+   "zh-cn": "薇薇安"
+  },
+  "faction": {
+   "en": "Mockingbird",
+   "zh-tw": "反舌鳥",
+   "ja": "モッキンバード",
+   "ko": "모킹버드"
+  },
+  "faction_channel": "1149",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Sarah Wiedenheft"
+    },
+    {
+     "lang": "JP",
+     "name": "Mizuno Saku"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "CN",
+     "name": "陈阳"
+    },
+    {
+     "lang": "日",
+     "name": "水野朔"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "水野朔"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "장미"
+    }
+   ]
+  },
+  "signature_w_engine": 14133,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 127,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 108,
+    "anomaly_proficiency": 118,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 880,
+    "def": 606,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 144,
+    "anomaly_proficiency": 118,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.7",
+   "date": "2025-04-23",
+   "clock": "UTC+8",
+   "notice": 155563
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/154605/307b213b69532b3626dbb8a61623529b_7270360110938708640.png",
+   "official_id": 154605
+  }
+ },
+ {
+  "id": 1291,
+  "slug": "hugo",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Ice",
+  "attribute_form": null,
+  "name": {
+   "en": "Hugo",
+   "zh-tw": "雨果",
+   "zh-cn": "雨果",
+   "ja": "ヒューゴ",
+   "ko": "휴고"
+  },
+  "full_name": {
+   "en": "Hugo",
+   "zh-tw": "雨果",
+   "ja": "ヒューゴ",
+   "ko": "휴고",
+   "zh-cn": "雨果"
+  },
+  "faction": {
+   "en": "Mockingbird",
+   "zh-tw": "反舌鳥",
+   "ja": "モッキンバード",
+   "ko": "모킹버드"
+  },
+  "faction_channel": "1149",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Jimmie Yamaguchi"
+    },
+    {
+     "lang": "JP",
+     "name": "Fukuyama Jun"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "CN",
+     "name": "梁达伟"
+    },
+    {
+     "lang": "日",
+     "name": "福山潤"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "福山潤"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김혜성"
+    }
+   ]
+  },
+  "signature_w_engine": 14129,
+  "stats": {
+   "lv1": {
+    "hp": 638,
+    "atk": 132,
+    "def": 50,
+    "impact": 95,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 86,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7940,
+    "atk": 919,
+    "def": 616,
+    "impact": 95,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 86,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "1.7",
+   "date": "2025-05-14",
+   "clock": "server",
+   "notice": 155886
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/154609/615e0e4747ebb6850da580197afd808d_1117746455351627130.png",
+   "official_id": 154609
+  }
+ },
+ {
+  "id": 1371,
+  "slug": "yixuan",
+  "rarity": "S",
+  "specialty": "Rupture",
+  "attribute": "Ether",
+  "attribute_form": "AuricEther",
+  "name": {
+   "en": "Yixuan",
+   "zh-tw": "儀玄",
+   "zh-cn": "仪玄",
+   "ja": "儀玄",
+   "ko": "의현"
+  },
+  "full_name": {
+   "en": "Yixuan",
+   "zh-tw": "儀玄",
+   "ja": "儀玄",
+   "ko": "의현",
+   "zh-cn": "仪玄"
+  },
+  "faction": {
+   "en": "Yunkui Summit",
+   "zh-tw": "雲巋山",
+   "ja": "雲嶽山",
+   "ko": "운규산"
+  },
+  "faction_channel": "1185",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Felicia Valenti"
+    },
+    {
+     "lang": "JP",
+     "name": "Noto Mamiko"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "CN",
+     "name": "张昱"
+    },
+    {
+     "lang": "日",
+     "name": "能登麻美子"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "能登麻美子"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "수현"
+    }
+   ]
+  },
+  "signature_w_engine": 14137,
+  "stats": {
+   "lv1": {
+    "hp": 673,
+    "atk": 126,
+    "def": 35,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 0
+   },
+   "lv60": {
+    "hp": 8373,
+    "atk": 872,
+    "def": 441,
+    "impact": 93,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 0
+   }
+  },
+  "release": {
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156655
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/155654/527a49361dc4d54a77126e39b45aa8f2_9209841707526508747.png",
+   "official_id": 155654
+  }
+ },
+ {
+  "id": 1421,
+  "slug": "pan-yinhu",
+  "rarity": "A",
+  "specialty": "Defense",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Pan Yinhu",
+   "zh-tw": "潘引壺",
+   "zh-cn": "潘引壶",
+   "ja": "潘引壺",
+   "ko": "반인호"
+  },
+  "full_name": {
+   "en": "Pan Yinhu",
+   "zh-tw": "潘引壺",
+   "ja": "潘引壺",
+   "ko": "반인호",
+   "zh-cn": "潘引壶"
+  },
+  "faction": {
+   "en": "Yunkui Summit",
+   "zh-tw": "雲巋山",
+   "ja": "雲嶽山",
+   "ko": "운규산"
+  },
+  "faction_channel": "1185",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Phillip Sacremento"
+    },
+    {
+     "lang": "JP",
+     "name": "Takeuchi Ryota"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "CN",
+     "name": "王西瓜"
+    },
+    {
+     "lang": "日",
+     "name": "竹内良太"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "竹内良太"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "오건우"
+    }
+   ]
+  },
+  "signature_w_engine": 13142,
+  "stats": {
+   "lv1": {
+    "hp": 680,
+    "atk": 95,
+    "def": 57,
+    "impact": 94,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 91,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8453,
+    "atk": 661,
+    "def": 712,
+    "impact": 94,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 91,
+    "anomaly_proficiency": 90,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156655
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/155657/a85c9e2d346f14b2d6467217c6e5a5c8_4760102803573941038.png",
+   "official_id": 155657
+  }
+ },
+ {
+  "id": 1391,
+  "slug": "ju-fufu",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Ju Fufu",
+   "zh-tw": "橘福福",
+   "zh-cn": "橘福福",
+   "ja": "橘福福",
+   "ko": "귤복복"
+  },
+  "full_name": {
+   "en": "Ju Fufu",
+   "zh-tw": "橘福福",
+   "ja": "橘福福",
+   "ko": "귤복복",
+   "zh-cn": "橘福福"
+  },
+  "faction": {
+   "en": "Yunkui Summit",
+   "zh-tw": "雲巋山",
+   "ja": "雲嶽山",
+   "ko": "운규산"
+  },
+  "faction_channel": "1185",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Lindsay Shppard"
+    },
+    {
+     "lang": "JP",
+     "name": "Suwa Ayaka"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "CN",
+     "name": "谢莹"
+    },
+    {
+     "lang": "日",
+     "name": "諏訪彩花"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "諏訪彩花"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김예령"
+    }
+   ]
+  },
+  "signature_w_engine": 14139,
+  "stats": {
+   "lv1": {
+    "hp": 663,
+    "atk": 110,
+    "def": 48,
+    "impact": 118,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8250,
+    "atk": 765,
+    "def": 597,
+    "impact": 118,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.0",
+   "date": "2025-06-25",
+   "clock": "server",
+   "notice": 157218
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/155659/c47d1280baedc3e06d648835355697da_5057013715001391411.png",
+   "official_id": 155659
+  }
+ },
+ {
+  "id": 1411,
+  "slug": "yuzuha",
+  "rarity": "S",
+  "specialty": "Support",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Yuzuha",
+   "zh-tw": "柚葉",
+   "zh-cn": "柚叶",
+   "ja": "浮波柚葉",
+   "ko": "유즈하"
+  },
+  "full_name": {
+   "en": "Ukinami Yuzuha",
+   "zh-tw": "浮波柚葉",
+   "ja": "浮波柚葉",
+   "ko": "우키나미 유즈하",
+   "zh-cn": "浮波柚叶"
+  },
+  "faction": {
+   "en": "Spook Shack",
+   "zh-tw": "怪啖屋",
+   "ja": "怪啖屋",
+   "ko": "괴담방"
+  },
+  "faction_channel": "1191",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "anonymous"
+    },
+    {
+     "lang": "JP",
+     "name": "Hasegawa Ikumi"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "金娜"
+    },
+    {
+     "lang": "日",
+     "name": "長谷川育美"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "長谷川育美"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김선주"
+    }
+   ]
+  },
+  "signature_w_engine": 14141,
+  "stats": {
+   "lv1": {
+    "hp": 710,
+    "atk": 109,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 88,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8829,
+    "atk": 758,
+    "def": 612,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 124,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.1",
+   "date": "2025-07-16",
+   "clock": "UTC+8",
+   "notice": 157675
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/156729/becee89b80a25a3d89d3dda4e1994bcd_7088484842189623518.png",
+   "official_id": 156729
+  }
+ },
+ {
+  "id": 1401,
+  "slug": "alice",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Alice",
+   "zh-tw": "愛麗絲",
+   "zh-cn": "爱丽丝",
+   "ja": "アリス",
+   "ko": "앨리스"
+  },
+  "full_name": {
+   "en": "Alice Thymefield",
+   "zh-tw": "愛麗絲·泰姆菲爾德",
+   "ja": "アリス・タイムフィールド",
+   "ko": "앨리스 타임필드",
+   "zh-cn": "爱丽丝·泰姆菲尔德"
+  },
+  "faction": {
+   "en": "Spook Shack",
+   "zh-tw": "怪啖屋",
+   "ja": "怪啖屋",
+   "ko": "괴담방"
+  },
+  "faction_channel": "1191",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "anonymous"
+    },
+    {
+     "lang": "JP",
+     "name": "Minami Tanaka"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "多多"
+    },
+    {
+     "lang": "日",
+     "name": "田中美海"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "田中美海"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "박시윤"
+    }
+   ]
+  },
+  "signature_w_engine": 14140,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 127,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 106,
+    "anomaly_proficiency": 118,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 880,
+    "def": 606,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 142,
+    "anomaly_proficiency": 118,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.1",
+   "date": "2025-08-06",
+   "clock": "server",
+   "notice": 158277
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/156728/a8237a45141a924a7fba8d74a91ac261_3295946505674175020.png",
+   "official_id": 156728
+  }
+ },
+ {
+  "id": 1461,
+  "slug": "seed",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Seed",
+   "zh-tw": "「席德」",
+   "zh-cn": "「席德」",
+   "ja": "「シード」",
+   "ko": "「시드」"
+  },
+  "full_name": {
+   "en": "Seed",
+   "zh-tw": "「席德」",
+   "ja": "「シード」",
+   "ko": "「시드」",
+   "zh-cn": "「席德」"
+  },
+  "faction": {
+   "en": "Obol Squad",
+   "zh-tw": "奧波勒斯小隊",
+   "ja": "オボルス小隊",
+   "ko": "오볼로스 소대"
+  },
+  "faction_channel": "299",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Monica Rial/Justice Washingon"
+    },
+    {
+     "lang": "JP",
+     "name": "Yasuno Kiyono/Genda Tessyo"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "苏婉/赵梓涵"
+    },
+    {
+     "lang": "日",
+     "name": "安野希世乃/玄田哲章"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "安野希世乃/玄田哲章"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "유혜지/구원"
+    }
+   ]
+  },
+  "signature_w_engine": 14146,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 134,
+    "def": 49,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 929,
+    "def": 612,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 7880,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.2",
+   "date": "2025-09-04",
+   "clock": "UTC+8",
+   "notice": 159104
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/157829/786878e538b5fd6b6f9ef7243b8a6723_3026433832217459302.png",
+   "official_id": 157829
+  }
+ },
+ {
+  "id": 1301,
+  "slug": "orphie-and-magus",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Orphie & Magus",
+   "zh-tw": "奧菲絲&「鬼火」",
+   "zh-cn": "奥菲丝&「鬼火」",
+   "ja": "オルペウス&「鬼火」",
+   "ko": "오피&「도깨비불」"
+  },
+  "full_name": {
+   "en": "Orphie & Magus",
+   "zh-tw": "奧菲絲&「鬼火」",
+   "ja": "オルペウス＆「鬼火」",
+   "ko": "오피 & 「도깨비불」",
+   "zh-cn": "奥菲丝&「鬼火」"
+  },
+  "faction": {
+   "en": "Obol Squad",
+   "zh-tw": "奧波勒斯小隊",
+   "ja": "オボルス小隊",
+   "ko": "오볼로스 소대"
+  },
+  "faction_channel": "299",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "anonymous"
+    },
+    {
+     "lang": "JP",
+     "name": "Miyamoto Yume"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "刘十四"
+    },
+    {
+     "lang": "日",
+     "name": "宮本侑芽"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "宮本侑芽"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "류지아"
+    }
+   ]
+  },
+  "signature_w_engine": 14130,
+  "stats": {
+   "lv1": {
+    "hp": 626,
+    "atk": 134,
+    "def": 49,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7788,
+    "atk": 929,
+    "def": 612,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "2.2",
+   "date": "2025-09-24",
+   "clock": "server",
+   "notice": 159564
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/157833/96b8690cbc3c06a1787dbbc024235e92_393693254733149336.png",
+   "official_id": 157833
+  }
+ },
+ {
+  "id": 1441,
+  "slug": "manato",
+  "rarity": "A",
+  "specialty": "Rupture",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Manato",
+   "zh-tw": "真斗",
+   "zh-cn": "真斗",
+   "ja": "狛野真斗",
+   "ko": "마나토"
+  },
+  "full_name": {
+   "en": "Komano Manato",
+   "zh-tw": "狛野真斗",
+   "ja": "狛野真斗",
+   "ko": "코마노 마나토",
+   "zh-cn": "狛野真斗"
+  },
+  "faction": {
+   "en": "Spook Shack",
+   "zh-tw": "怪啖屋",
+   "ja": "怪啖屋",
+   "ko": "괴담방"
+  },
+  "faction_channel": "1191",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "anonymous"
+    },
+    {
+     "lang": "JP",
+     "name": "Okitsu Kazuyuki"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "李卓霆"
+    },
+    {
+     "lang": "日",
+     "name": "興津和幸"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "興津和幸"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "서정익"
+    }
+   ]
+  },
+  "signature_w_engine": 13144,
+  "stats": {
+   "lv1": {
+    "hp": 621,
+    "atk": 109,
+    "def": 36,
+    "impact": 95,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 87,
+    "anomaly_proficiency": 90,
+    "energy_regen": 0
+   },
+   "lv60": {
+    "hp": 7724,
+    "atk": 755,
+    "def": 443,
+    "impact": 95,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 87,
+    "anomaly_proficiency": 90,
+    "energy_regen": 0
+   }
+  },
+  "release": {
+   "version": "2.3",
+   "date": "2025-10-15",
+   "clock": "UTC+8",
+   "notice": 160175
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/158996/2679e3fcafde73e483927972cf7d2ae1_8136552018718167046.png",
+   "official_id": 158996
+  }
+ },
+ {
+  "id": 1451,
+  "slug": "lucia",
+  "rarity": "S",
+  "specialty": "Support",
+  "attribute": "Ether",
+  "attribute_form": null,
+  "name": {
+   "en": "Lucia",
+   "zh-tw": "盧西婭",
+   "zh-cn": "卢西娅",
+   "ja": "リュシア",
+   "ko": "루시아"
+  },
+  "full_name": {
+   "en": "Lucia",
+   "zh-tw": "盧西婭",
+   "ja": "リュシア",
+   "ko": "루시아",
+   "zh-cn": "卢西娅"
+  },
+  "faction": {
+   "en": "Spook Shack",
+   "zh-tw": "怪啖屋",
+   "ja": "怪啖屋",
+   "ko": "괴담방"
+  },
+  "faction_channel": "1191",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Nola Klop"
+    },
+    {
+     "lang": "JP",
+     "name": "Tsuchiya Rio"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "梁爽"
+    },
+    {
+     "lang": "日",
+     "name": "土屋李央"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "土屋李央"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "손정민"
+    }
+   ]
+  },
+  "signature_w_engine": 14145,
+  "stats": {
+   "lv1": {
+    "hp": 681,
+    "atk": 109,
+    "def": 48,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 96,
+    "anomaly_proficiency": 95,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8477,
+    "atk": 758,
+    "def": 594,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 96,
+    "anomaly_proficiency": 95,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "2.3",
+   "date": "2025-10-15",
+   "clock": "UTC+8",
+   "notice": 160175
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/158985/e90ee65a51825d15b050771b11266ed2_5406952935168116492.png",
+   "official_id": 158985
+  }
+ },
+ {
+  "id": 1051,
+  "slug": "yidhari",
+  "rarity": "S",
+  "specialty": "Rupture",
+  "attribute": "Ice",
+  "attribute_form": null,
+  "name": {
+   "en": "Yidhari",
+   "zh-tw": "伊德海莉",
+   "zh-cn": "伊德海莉",
+   "ja": "イドリー",
+   "ko": "이드하리"
+  },
+  "full_name": {
+   "en": "Yidhari",
+   "zh-tw": "伊德海莉",
+   "ja": "イドリー",
+   "ko": "이드하리",
+   "zh-cn": "伊德海莉"
+  },
+  "faction": {
+   "en": "Spook Shack",
+   "zh-tw": "怪啖屋",
+   "ja": "怪啖屋",
+   "ko": "괴담방"
+  },
+  "faction_channel": "1191",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "anonymous"
+    },
+    {
+     "lang": "JP",
+     "name": "Hara Yumi"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "张晔"
+    },
+    {
+     "lang": "日",
+     "name": "原由実"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "原由実"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김서현"
+    }
+   ]
+  },
+  "signature_w_engine": 14105,
+  "stats": {
+   "lv1": {
+    "hp": 683,
+    "atk": 124,
+    "def": 36,
+    "impact": 95,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 87,
+    "anomaly_proficiency": 90,
+    "energy_regen": 0
+   },
+   "lv60": {
+    "hp": 8497,
+    "atk": 859,
+    "def": 448,
+    "impact": 95,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 87,
+    "anomaly_proficiency": 90,
+    "energy_regen": 0
+   }
+  },
+  "release": {
+   "version": "2.3",
+   "date": "2025-11-05",
+   "clock": "server",
+   "notice": 160694
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/158997/312790c0e8e46c57b1017cb2dc1f4256_7313603203238124964.png",
+   "official_id": 158997
+  }
+ },
+ {
+  "id": 1481,
+  "slug": "dialyn",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Dialyn",
+   "zh-tw": "琉音",
+   "zh-cn": "琉音",
+   "ja": "ダイアリン",
+   "ko": "다이아린"
+  },
+  "full_name": {
+   "en": "Dialyn",
+   "zh-tw": "琉音",
+   "ja": "ダイアリン",
+   "ko": "다이아린",
+   "zh-cn": "琉音"
+  },
+  "faction": {
+   "en": "Krampus Compliance Authority",
+   "zh-tw": "坎卜斯黑枝",
+   "ja": "クランプスの黒枝",
+   "ko": "크람푸스의 검은 가지"
+  },
+  "faction_channel": "1290",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Jad Saxton"
+    },
+    {
+     "lang": "JP",
+     "name": "Taketatsu Ayana"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "蔡书瑾"
+    },
+    {
+     "lang": "日",
+     "name": "竹達彩奈"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "竹達彩奈"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "박이서"
+    }
+   ]
+  },
+  "signature_w_engine": 14148,
+  "stats": {
+   "lv1": {
+    "hp": 663,
+    "atk": 109,
+    "def": 49,
+    "impact": 110,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8250,
+    "atk": 758,
+    "def": 612,
+    "impact": 110,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.4",
+   "date": "2025-11-26",
+   "clock": "UTC+8",
+   "notice": 161024
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/160142/dc7b9329d1e95c990094ac368d07dcdf_1308477408469485834.png",
+   "official_id": 160142
+  }
+ },
+ {
+  "id": 1471,
+  "slug": "banyue",
+  "rarity": "S",
+  "specialty": "Rupture",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Banyue",
+   "zh-tw": "般岳",
+   "zh-cn": "般岳",
+   "ja": "盤岳",
+   "ko": "반악"
+  },
+  "full_name": {
+   "en": "Banyue",
+   "zh-tw": "般岳",
+   "ja": "盤岳",
+   "ko": "반악",
+   "zh-cn": "般岳"
+  },
+  "faction": {
+   "en": "Krampus Compliance Authority",
+   "zh-tw": "坎卜斯黑枝",
+   "ja": "クランプスの黒枝",
+   "ko": "크람푸스의 검은 가지"
+  },
+  "faction_channel": "1290",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "anonymous"
+    },
+    {
+     "lang": "JP",
+     "name": "Hayami Show"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "刘北辰"
+    },
+    {
+     "lang": "日",
+     "name": "速水奨"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "速水奨"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김상백"
+    }
+   ]
+  },
+  "signature_w_engine": 14147,
+  "stats": {
+   "lv1": {
+    "hp": 683,
+    "atk": 124,
+    "def": 36,
+    "impact": 95,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 90,
+    "anomaly_proficiency": 89,
+    "energy_regen": 0
+   },
+   "lv60": {
+    "hp": 8497,
+    "atk": 859,
+    "def": 445,
+    "impact": 95,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 90,
+    "anomaly_proficiency": 89,
+    "energy_regen": 0
+   }
+  },
+  "release": {
+   "version": "2.4",
+   "date": "2025-12-17",
+   "clock": "server",
+   "notice": 161417
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/160168/5ca3559a147248da4114afa504397dd1_3443450437018539200.png",
+   "official_id": 160168
+  }
+ },
+ {
+  "id": 1341,
+  "slug": "zhao",
+  "rarity": "S",
+  "specialty": "Defense",
+  "attribute": "Ice",
+  "attribute_form": null,
+  "name": {
+   "en": "Zhao",
+   "zh-tw": "照",
+   "zh-cn": "照",
+   "ja": "照",
+   "ko": "자오"
+  },
+  "full_name": {
+   "en": "Zhao",
+   "zh-tw": "照",
+   "ja": "照",
+   "ko": "자오",
+   "zh-cn": "照"
+  },
+  "faction": {
+   "en": "Krampus Compliance Authority",
+   "zh-tw": "坎卜斯黑枝",
+   "ja": "クランプスの黒枝",
+   "ko": "크람푸스의 검은 가지"
+  },
+  "faction_channel": "1290",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "anonymous"
+    },
+    {
+     "lang": "JP",
+     "name": "Ohzora Naomi"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "诺亚"
+    },
+    {
+     "lang": "日",
+     "name": "大空直美"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "大空直美"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "미소"
+    }
+   ]
+  },
+  "signature_w_engine": 14134,
+  "stats": {
+   "lv1": {
+    "hp": 733,
+    "atk": 110,
+    "def": 56,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 9117,
+    "atk": 765,
+    "def": 701,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 93,
+    "anomaly_proficiency": 96,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161695
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/160758/8b90f4ec335bba4b9322cc56acb0dd53_6349089187938925913.png",
+   "official_id": 160758
+  }
+ },
+ {
+  "id": 1431,
+  "slug": "ye-shunguang",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Physics",
+  "attribute_form": "ZhenZhenAssault",
+  "name": {
+   "en": "Ye Shunguang",
+   "zh-tw": "葉瞬光",
+   "zh-cn": "叶瞬光",
+   "ja": "葉瞬光",
+   "ko": "엽빛나"
+  },
+  "full_name": {
+   "en": "Ye Shunguang",
+   "zh-tw": "葉瞬光",
+   "ja": "葉瞬光",
+   "ko": "엽빛나",
+   "zh-cn": "叶瞬光"
+  },
+  "faction": {
+   "en": "Yunkui Summit",
+   "zh-tw": "雲巋山",
+   "ja": "雲嶽山",
+   "ko": "운규산"
+  },
+  "faction_channel": "1185",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Kristen Mcguire"
+    },
+    {
+     "lang": "JP",
+     "name": "M・A・O"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "陶典"
+    },
+    {
+     "lang": "日",
+     "name": "M・A・O"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "M・A・O"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김하루"
+    }
+   ]
+  },
+  "signature_w_engine": 14143,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 135,
+    "def": 49,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 938,
+    "def": 606,
+    "impact": 83,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161695
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/160762/173d01cbeacb3a3d5c9585fa6107918d_217473232024965946.png",
+   "official_id": 160762
+  }
+ },
+ {
+  "id": 1491,
+  "slug": "sunna",
+  "rarity": "S",
+  "specialty": "Support",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Sunna",
+   "zh-tw": "千夏",
+   "zh-cn": "千夏",
+   "ja": "千夏",
+   "ko": "수나"
+  },
+  "full_name": {
+   "en": "Sunna",
+   "zh-tw": "千夏",
+   "ja": "千夏",
+   "ko": "수나",
+   "zh-cn": "千夏"
+  },
+  "faction": {
+   "en": "Angels of Delusion",
+   "zh-tw": "妄想天使",
+   "ja": "妄想エンジェル",
+   "ko": "AOD"
+  },
+  "faction_channel": "1296",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Alexis Tipton"
+    },
+    {
+     "lang": "JP",
+     "name": "Morishima Yuuka"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "木雅瑞林"
+    },
+    {
+     "lang": "日",
+     "name": "森嶋优花"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "森嶋優花"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이슬"
+    }
+   ]
+  },
+  "signature_w_engine": 14149,
+  "stats": {
+   "lv1": {
+    "hp": 681,
+    "atk": 108,
+    "def": 48,
+    "impact": 98,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 96,
+    "anomaly_proficiency": 95,
+    "energy_regen": 100
+   },
+   "lv60": {
+    "hp": 8477,
+    "atk": 750,
+    "def": 600,
+    "impact": 98,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 96,
+    "anomaly_proficiency": 95,
+    "energy_regen": 100
+   }
+  },
+  "release": {
+   "version": "2.6",
+   "date": "2026-02-06",
+   "clock": "UTC+8",
+   "notice": 162496
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/161791/a434b4e933780b981ddb5f3921021f96_8036322301967591660.png",
+   "official_id": 161791
+  }
+ },
+ {
+  "id": 1501,
+  "slug": "aria",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Ether",
+  "attribute_form": null,
+  "name": {
+   "en": "Aria",
+   "zh-tw": "愛芮",
+   "zh-cn": "爱芮",
+   "ja": "アリア",
+   "ko": "아리아"
+  },
+  "full_name": {
+   "en": "Aria",
+   "zh-tw": "愛芮",
+   "ja": "アリア",
+   "ko": "아리아",
+   "zh-cn": "爱芮"
+  },
+  "faction": {
+   "en": "Angels of Delusion",
+   "zh-tw": "妄想天使",
+   "ja": "妄想エンジェル",
+   "ko": "AOD"
+  },
+  "faction_channel": "1296",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Rebecca Wang"
+    },
+    {
+     "lang": "JP",
+     "name": "Maeda Kaori"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "静宸"
+    },
+    {
+     "lang": "日",
+     "name": "前田佳織里"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "前田佳織里"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "차영희"
+    }
+   ]
+  },
+  "signature_w_engine": 14150,
+  "stats": {
+   "lv1": {
+    "hp": 623,
+    "atk": 124,
+    "def": 50,
+    "impact": 87,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 115,
+    "anomaly_proficiency": 116,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7749,
+    "atk": 863,
+    "def": 619,
+    "impact": 87,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 151,
+    "anomaly_proficiency": 116,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.6",
+   "date": "2026-03-04",
+   "clock": "server",
+   "notice": 162981
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/161792/e1e816946b90b6af17d2a6beee7de6bf_6851365167422486772.png",
+   "official_id": 161792
+  }
+ },
+ {
+  "id": 1511,
+  "slug": "nangong-yu",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Ether",
+  "attribute_form": null,
+  "name": {
+   "en": "Nangong Yu",
+   "zh-tw": "南宮羽",
+   "zh-cn": "南宫羽",
+   "ja": "南宮羽",
+   "ko": "남궁우"
+  },
+  "full_name": {
+   "en": "Nangong Yu",
+   "zh-tw": "南宮羽",
+   "ja": "南宮羽",
+   "ko": "남궁우",
+   "zh-cn": "南宫羽"
+  },
+  "faction": {
+   "en": "Angels of Delusion",
+   "zh-tw": "妄想天使",
+   "ja": "妄想エンジェル",
+   "ko": "AOD"
+  },
+  "faction_channel": "1296",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Michelle Marie"
+    },
+    {
+     "lang": "JP",
+     "name": "Takao Kanon"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "杜晴晴"
+    },
+    {
+     "lang": "日",
+     "name": "高尾奏音"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "高尾奏音"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "임지연"
+    }
+   ]
+  },
+  "signature_w_engine": 14151,
+  "stats": {
+   "lv1": {
+    "hp": 673,
+    "atk": 107,
+    "def": 50,
+    "impact": 120,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 90,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8373,
+    "atk": 746,
+    "def": 622,
+    "impact": 120,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 126,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.7",
+   "date": "2026-03-24",
+   "clock": "UTC+8",
+   "notice": 163213
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/162652/af24710d9e7d31f33c7a12589bd14ba2_604255830637894303.png",
+   "official_id": 162652
+  }
+ },
+ {
+  "id": 1521,
+  "slug": "cissia",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Cissia",
+   "zh-tw": "希希芙",
+   "zh-cn": "希希芙",
+   "ja": "シーシィア",
+   "ko": "시시아"
+  },
+  "full_name": {
+   "en": "Cissia",
+   "zh-tw": "希希芙",
+   "ja": "シーシィア",
+   "ko": "시시아",
+   "zh-cn": "希希芙"
+  },
+  "faction": {
+   "en": "Metropolitan Order Division",
+   "zh-tw": "都市秩序部",
+   "ja": "都市秩序部",
+   "ko": "도시 관리부"
+  },
+  "faction_channel": "1299",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Erin Yvette"
+    },
+    {
+     "lang": "JP",
+     "name": "Fairouz Ai"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "降温"
+    },
+    {
+     "lang": "日",
+     "name": "菲鲁兹·蓝"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "ファイルーズあい"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김이안"
+    }
+   ]
+  },
+  "signature_w_engine": 14152,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 135,
+    "def": 49,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 938,
+    "def": 606,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 156
+   }
+  },
+  "release": {
+   "version": "2.7",
+   "date": "2026-04-15",
+   "clock": "server",
+   "notice": 163500
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/162680/585f3ee1e8c2b94705a63f5a825884cc_4908432112529369481.png",
+   "official_id": 162680
+  }
+ },
+ {
+  "id": 1541,
+  "slug": "promeia",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Ice",
+  "attribute_form": null,
+  "name": {
+   "en": "Promeia",
+   "zh-tw": "普羅米婭",
+   "zh-cn": "普罗米娅",
+   "ja": "プロメイア",
+   "ko": "프로미아"
+  },
+  "full_name": {
+   "en": "Promeia",
+   "zh-tw": "普羅米婭",
+   "ja": "プロメイア",
+   "ko": "프로미아",
+   "zh-cn": "普罗米娅"
+  },
+  "faction": {
+   "en": "Krampus Compliance Authority",
+   "zh-tw": "坎卜斯黑枝",
+   "ja": "クランプスの黒枝",
+   "ko": "크람푸스의 검은 가지"
+  },
+  "faction_channel": "1290",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Natalie Van Sistine"
+    },
+    {
+     "lang": "JP",
+     "name": "Kito Akari"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "云鹤追"
+    },
+    {
+     "lang": "日",
+     "name": "鬼頭明里"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "鬼頭明里"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "전해리"
+    }
+   ]
+  },
+  "signature_w_engine": 14154,
+  "stats": {
+   "lv1": {
+    "hp": 626,
+    "atk": 126,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 112,
+    "anomaly_proficiency": 114,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7788,
+    "atk": 872,
+    "def": 612,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 148,
+    "anomaly_proficiency": 114,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "2.8",
+   "date": null,
+   "clock": null,
+   "notice": 166475
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/163316/d8b0bb6abf166120cd1ac42d7ff30dfe_1970899984572226888.png",
+   "official_id": 163316
+  }
+ },
+ {
+  "id": 1531,
+  "slug": "starlight-billy",
+  "rarity": "S",
+  "specialty": "Rupture",
+  "attribute": "Physics",
+  "attribute_form": null,
+  "name": {
+   "en": "Starlight - Billy",
+   "zh-tw": "星徽·比利",
+   "zh-cn": "星徽·比利",
+   "ja": "スターライト･ビリー",
+   "ko": "스타라이트·빌리"
+  },
+  "full_name": {
+   "en": "Starlight - Billy",
+   "zh-tw": "星徽·比利",
+   "ja": "スターライト・ビリー",
+   "ko": "스타라이트·빌리",
+   "zh-cn": "星徽·比利"
+  },
+  "faction": {
+   "en": "Cunning Hares AKA Gentle House",
+   "zh-tw": "狡兔屋",
+   "ja": "邪兎屋",
+   "ko": "교활한 토끼굴"
+  },
+  "faction_channel": "298",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Clifford Chapin"
+    },
+    {
+     "lang": "JP",
+     "name": "Hayashi Yuu"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "陈润秋"
+    },
+    {
+     "lang": "日",
+     "name": "林勇"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "林勇"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이주승"
+    }
+   ]
+  },
+  "signature_w_engine": 14153,
+  "stats": {
+   "lv1": {
+    "hp": 683,
+    "atk": 124,
+    "def": 36,
+    "impact": 95,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 90,
+    "anomaly_proficiency": 89,
+    "energy_regen": 0
+   },
+   "lv60": {
+    "hp": 8497,
+    "atk": 859,
+    "def": 445,
+    "impact": 95,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 90,
+    "anomaly_proficiency": 89,
+    "energy_regen": 0
+   }
+  },
+  "release": {
+   "version": "2.8",
+   "date": "2026-05-27",
+   "clock": "server",
+   "notice": 164330
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/163293/72203b341040aa1d5e41567bf776520f_1328464857447434543.png",
+   "official_id": 163293
+  }
+ },
+ {
+  "id": 1551,
+  "slug": "pyrois",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Ether",
+  "attribute_form": null,
+  "name": {
+   "en": "Pyrois",
+   "zh-tw": "佩洛伊斯",
+   "zh-cn": "佩洛伊斯",
+   "ja": "ピュロイス",
+   "ko": "피로이스"
+  },
+  "full_name": {
+   "en": "Pyrois",
+   "zh-tw": "佩洛伊斯",
+   "ja": "ピュロイス",
+   "ko": "피로이스",
+   "zh-cn": "佩洛伊斯"
+  },
+  "faction": {
+   "en": "Phaethon",
+   "zh-tw": "法厄同",
+   "ja": "パエトーン",
+   "ko": "파에톤"
+  },
+  "faction_channel": "1305",
+  "voice": {},
+  "signature_w_engine": 14155,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 133,
+    "def": 49,
+    "impact": 94,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 100
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 924,
+    "def": 612,
+    "impact": 94,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 94,
+    "anomaly_proficiency": 93,
+    "energy_regen": 100
+   }
+  },
+  "release": {
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164775
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/163768/c348d5d938a3d4b63cc16c8ccb1e294b_3881191356598004278.png",
+   "official_id": 163768
+  }
+ },
+ {
+  "id": 1561,
+  "slug": "velina",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Wind",
+  "attribute_form": null,
+  "name": {
+   "en": "Velina",
+   "zh-tw": "維琳娜",
+   "zh-cn": "维琳娜",
+   "ja": "ヴェリナ",
+   "ko": "벨리나"
+  },
+  "full_name": {
+   "en": "Velina Airgid",
+   "zh-tw": "維琳娜·艾嘉德",
+   "ja": "ヴェリナ・エガード",
+   "ko": "벨리나·에어기드",
+   "zh-cn": "维琳娜·艾嘉德"
+  },
+  "faction": {
+   "en": "External Strategy Department",
+   "zh-tw": "外務籌策局",
+   "ja": "外務計策局",
+   "ko": "외무전략국"
+  },
+  "faction_channel": "1306",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Rhiannon Moushall"
+    },
+    {
+     "lang": "JP",
+     "name": "Saito Chiwa"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "张安琪"
+    },
+    {
+     "lang": "日",
+     "name": "斋藤千和"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "斋藤千和"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "신온유"
+    }
+   ]
+  },
+  "signature_w_engine": 14156,
+  "stats": {
+   "lv1": {
+    "hp": 626,
+    "atk": 126,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 112,
+    "anomaly_proficiency": 111,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7788,
+    "atk": 872,
+    "def": 612,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 112,
+    "anomaly_proficiency": 165,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164735
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/163785/d5e2d9545a1490db7f6219c9d0787466_2876464395956313992.png",
+   "official_id": 163785
+  }
+ },
+ {
+  "id": 1571,
+  "slug": "norma",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Norma",
+   "zh-tw": "諾姆",
+   "zh-cn": "诺姆",
+   "ja": "ノルムー",
+   "ko": "노르마"
+  },
+  "full_name": {
+   "en": "Norma Hollowell",
+   "zh-tw": "諾姆·霍洛維爾",
+   "ja": "ノルムー・ホローウェル",
+   "ko": "노르마·할로웰",
+   "zh-cn": "诺姆·霍洛维尔"
+  },
+  "faction": {
+   "en": "External Strategy Department",
+   "zh-tw": "外務籌策局",
+   "ja": "外務計策局",
+   "ko": "외무전략국"
+  },
+  "faction_channel": "1306",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Madeline Dorroh"
+    },
+    {
+     "lang": "JP",
+     "name": "Izumi Fuka"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "王晓彤"
+    },
+    {
+     "lang": "日",
+     "name": "和泉風花"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "和泉風花"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김윤채"
+    }
+   ]
+  },
+  "signature_w_engine": 14157,
+  "stats": {
+   "lv1": {
+    "hp": 627,
+    "atk": 110,
+    "def": 47,
+    "impact": 106,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 99,
+    "anomaly_proficiency": 98,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7799,
+    "atk": 762,
+    "def": 582,
+    "impact": 106,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 99,
+    "anomaly_proficiency": 98,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "3.0",
+   "date": "2026-07-08",
+   "clock": "server",
+   "notice": 165144
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/163786/a29aae92640f03e7b757fe9d566e293a_7326536601431031510.png",
+   "official_id": 163786
+  }
+ },
+ {
+  "id": 1581,
+  "slug": "remielle",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Lumen",
+  "attribute_form": null,
+  "name": {
+   "en": "Remielle",
+   "zh-tw": "蕾米埃爾",
+   "zh-cn": "蕾米埃尔",
+   "ja": "レミエール",
+   "ko": "레미엘"
+  },
+  "full_name": {
+   "en": "Remielle Dan",
+   "zh-tw": "蕾米埃爾·丹",
+   "ja": "レミエール・ダン",
+   "ko": "레미엘 댄",
+   "zh-cn": "蕾米埃尔·丹"
+  },
+  "faction": {
+   "en": "Covenant of Dayat",
+   "zh-tw": "達識結社",
+   "ja": "ダアト結社",
+   "ko": "다야트 결사단"
+  },
+  "faction_channel": "1353",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Amber Lee Connors"
+    },
+    {
+     "lang": "JP",
+     "name": "Onishi Saori"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "醋醋"
+    },
+    {
+     "lang": "日",
+     "name": "大西沙織"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "大西沙織"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "채림"
+    }
+   ]
+  },
+  "signature_w_engine": 14158,
+  "stats": {
+   "lv1": {
+    "hp": 602,
+    "atk": 124,
+    "def": 48,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 115,
+    "anomaly_proficiency": 116,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7482,
+    "atk": 823,
+    "def": 600,
+    "impact": 83,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 115,
+    "anomaly_proficiency": 170,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "3.1",
+   "date": "2026-07-29",
+   "clock": "UTC+8",
+   "notice": 165363
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/164866/ff0a3fb55c9a7e537b5fefca516324f1_1527609451753286822.png",
+   "official_id": 164866
+  }
+ },
+ {
+  "id": 1591,
+  "slug": "sigrid",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Ice",
+  "attribute_form": null,
+  "name": {
+   "en": "Sigrid",
+   "zh-tw": "希格莉德",
+   "zh-cn": "希格莉德",
+   "ja": "シグリッド",
+   "ko": "시그리드"
+  },
+  "full_name": {
+   "en": "Sigrid de L'Azur",
+   "zh-tw": "希格莉德·德拉敘爾",
+   "ja": "シグリッド・ドゥ・ラズール",
+   "ko": "시그리드·드라주르",
+   "zh-cn": "希格莉德·德拉叙尔"
+  },
+  "faction": {
+   "en": "Airspace Patrol Department",
+   "zh-tw": "空域巡戍局",
+   "ja": "空域巡警局",
+   "ko": "공역순찰국"
+  },
+  "faction_channel": "1354",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Dani Chambers"
+    },
+    {
+     "lang": "JP",
+     "name": "Kaida Yuhko"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "贺若帆"
+    },
+    {
+     "lang": "日",
+     "name": "甲斐田裕子"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "甲斐田裕子"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "강해나"
+    }
+   ]
+  },
+  "signature_w_engine": 14159,
+  "stats": {
+   "lv1": {
+    "hp": 626,
+    "atk": 135,
+    "def": 49,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7788,
+    "atk": 938,
+    "def": 606,
+    "impact": 93,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 92,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "3.1",
+   "date": "2026-08-19",
+   "clock": "server",
+   "notice": 165737
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/164897/03af6d5e1087e6963e5ee5ad23fa1949_1543626917764425449.png",
+   "official_id": 164897
+  }
+ },
+ {
+  "id": 1611,
+  "slug": "claret",
+  "rarity": "S",
+  "specialty": "Armorer",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Claret",
+   "zh-tw": "克拉蕾",
+   "zh-cn": "克拉蕾",
+   "ja": "クラレッタ",
+   "ko": "클라렛"
+  },
+  "full_name": {
+   "en": "Claret Flint",
+   "zh-tw": "克拉蕾·弗林特",
+   "ja": "クラレッタ・フリンツ",
+   "ko": "클라렛·플린트",
+   "zh-cn": "克拉蕾·弗林特"
+  },
+  "faction": {
+   "en": "Flint Workshop",
+   "zh-tw": "弗林特工坊",
+   "ja": "フリンツ工房",
+   "ko": "플린트 공방"
+  },
+  "faction_channel": "1358",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Cassandra Lee Morris"
+    },
+    {
+     "lang": "JP",
+     "name": "Ueda Kana"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "柳知萧"
+    },
+    {
+     "lang": "日",
+     "name": "植田佳奈"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "植田佳奈"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이이로"
+    }
+   ]
+  },
+  "signature_w_engine": 14161,
+  "stats": {
+   "lv1": {
+    "hp": 454,
+    "atk": 101,
+    "def": 35,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 80,
+    "anomaly_proficiency": 79,
+    "energy_regen": 0
+   },
+   "lv60": {
+    "hp": 5651,
+    "atk": 626,
+    "def": 441,
+    "impact": 93,
+    "crit_rate": 3380,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 80,
+    "anomaly_proficiency": 79,
+    "energy_regen": 0
+   }
+  },
+  "release": {
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 165979
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/165587/cb362c936fca76f960df65c36e32771c_6168493696109617894.png",
+   "official_id": 165587
+  }
+ },
+ {
+  "id": 1621,
+  "slug": "roxy",
+  "rarity": "S",
+  "specialty": "Stun",
+  "attribute": "Wind",
+  "attribute_form": null,
+  "name": {
+   "en": "Roxy",
+   "zh-tw": "洛克茜",
+   "zh-cn": "洛克茜",
+   "ja": "ロクシー",
+   "ko": "록시"
+  },
+  "full_name": {
+   "en": "Roxy Ifrita Pryce",
+   "zh-tw": "洛克茜·伊芙莉塔·普萊斯",
+   "ja": "ロクシー・イフリータ・プライス",
+   "ko": "록시·이프리타·프라이스",
+   "zh-cn": "洛克茜·伊芙莉塔·普莱斯"
+  },
+  "faction": {
+   "en": "Flint Workshop",
+   "zh-tw": "弗林特工坊",
+   "ja": "フリンツ工房",
+   "ko": "플린트 공방"
+  },
+  "faction_channel": "1358",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Bryn Apprill"
+    },
+    {
+     "lang": "JP",
+     "name": "Akasaki Chinatsu"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "刘一蕾"
+    },
+    {
+     "lang": "日",
+     "name": "赤﨑千夏"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "赤﨑千夏"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "이보용"
+    }
+   ]
+  },
+  "signature_w_engine": 14162,
+  "stats": {
+   "lv1": {
+    "hp": 683,
+    "atk": 107,
+    "def": 51,
+    "impact": 100,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 110,
+    "anomaly_proficiency": 63,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8418,
+    "atk": 741,
+    "def": 641,
+    "impact": 100,
+    "crit_rate": 1940,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 110,
+    "anomaly_proficiency": 63,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "3.2",
+   "date": "2026-09-30",
+   "clock": "server",
+   "notice": 166475
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/165591/14e3c7e196fe78c935c27f0fb3fb7648_5236909604878433009.png",
+   "official_id": 165591
+  }
+ },
+ {
+  "id": 1641,
+  "slug": "phoenix",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Fire",
+  "attribute_form": null,
+  "name": {
+   "en": "Phoenix",
+   "zh-tw": "菲歐妮",
+   "zh-cn": "菲欧妮",
+   "ja": "フィオニー",
+   "ko": "피닉스"
+  },
+  "full_name": {
+   "en": "Phoenix Reffaella",
+   "zh-tw": "菲歐妮·蕾法愛菈",
+   "ja": "フィオニー・レファエラ",
+   "ko": "피닉스 레파엘라",
+   "zh-cn": "菲欧妮·蕾法爱菈"
+  },
+  "faction": {
+   "en": "Krampus Compliance Authority",
+   "zh-tw": "坎卜斯黑枝",
+   "ja": "クランプスの黒枝",
+   "ko": "크람푸스의 검은 가지"
+  },
+  "faction_channel": "1290",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Michaela Jill Murphy"
+    },
+    {
+     "lang": "JP",
+     "name": "Fujita Akane"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "宋媛媛"
+    },
+    {
+     "lang": "日",
+     "name": "藤田茜"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "藤田茜"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "송하림"
+    }
+   ]
+  },
+  "signature_w_engine": 14164,
+  "stats": {
+   "lv1": {
+    "hp": 617,
+    "atk": 126,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 116,
+    "anomaly_proficiency": 118,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7673,
+    "atk": 872,
+    "def": 612,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 152,
+    "anomaly_proficiency": 118,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "3.3",
+   "date": "2026-10-21",
+   "clock": "UTC+8",
+   "notice": 166926
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/166075/93913c7d1fa97b87c146ad1467ce1d16_8934185391506393783.png",
+   "official_id": 166075
+  }
+ },
+ {
+  "id": 1631,
+  "slug": "severian",
+  "rarity": "S",
+  "specialty": "Attack",
+  "attribute": "Wind",
+  "attribute_form": null,
+  "name": {
+   "en": "Severian",
+   "zh-tw": "賽維里安",
+   "zh-cn": "赛维里安",
+   "ja": "セヴェリアン",
+   "ko": "세베리안"
+  },
+  "full_name": {
+   "en": "Severian Lowell",
+   "zh-tw": "賽維里安·洛威爾",
+   "ja": "セヴェリアン・ローウェル",
+   "ko": "세베리안 로웰",
+   "zh-cn": "赛维里安·洛威尔"
+  },
+  "faction": {
+   "en": "Metropolitan Order Division",
+   "zh-tw": "都市秩序部",
+   "ja": "都市秩序部",
+   "ko": "도시 관리부"
+  },
+  "faction_channel": "1299",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Blythe Melin"
+    },
+    {
+     "lang": "JP",
+     "name": "Morikawa Toshiyuki"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "杨超然"
+    },
+    {
+     "lang": "日",
+     "name": "森川智之"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "森川智之"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "김민주"
+    }
+   ]
+  },
+  "signature_w_engine": 14163,
+  "stats": {
+   "lv1": {
+    "hp": 629,
+    "atk": 134,
+    "def": 49,
+    "impact": 94,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 91,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7826,
+    "atk": 933,
+    "def": 606,
+    "impact": 94,
+    "crit_rate": 500,
+    "crit_dmg": 7880,
+    "anomaly_mastery": 91,
+    "anomaly_proficiency": 90,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "3.3",
+   "date": "2026-11-11",
+   "clock": "server",
+   "notice": 167269
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/166076/451c194407465c0b3b8ed23155cdffe4_2820969451331990544.png",
+   "official_id": 166076
+  }
+ },
+ {
+  "id": 1601,
+  "slug": "sunbringer",
+  "rarity": "S",
+  "specialty": "Armorer",
+  "attribute": "Fire",
+  "attribute_form": "GenesisFlare",
+  "name": {
+   "en": "Sunbringer",
+   "zh-tw": "挽晝",
+   "zh-cn": "挽昼",
+   "ja": "サンブリンガー",
+   "ko": "태양을 가져온 자"
+  },
+  "full_name": {
+   "en": "Sunbringer",
+   "zh-tw": "挽晝",
+   "ja": "サンブリンガー",
+   "ko": "태양을 가져온 자",
+   "zh-cn": "挽昼"
+  },
+  "faction": {
+   "en": "Roscaelifer",
+   "zh-tw": "羅斯凱利法",
+   "ja": "ロスカリファ",
+   "ko": "로스캘리퍼"
+  },
+  "faction_channel": "1379",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Erica Lindbeck"
+    },
+    {
+     "lang": "JP",
+     "name": "Oohara Sayaka"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "张若瑜"
+    },
+    {
+     "lang": "日",
+     "name": "大原沙耶香"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "大原さやか"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "소연"
+    }
+   ]
+  },
+  "signature_w_engine": 14160,
+  "stats": {
+   "lv1": {
+    "hp": 461,
+    "atk": 101,
+    "def": 35,
+    "impact": 93,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 78,
+    "anomaly_proficiency": 77,
+    "energy_regen": 0
+   },
+   "lv60": {
+    "hp": 5736,
+    "atk": 626,
+    "def": 441,
+    "impact": 93,
+    "crit_rate": 3380,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 78,
+    "anomaly_proficiency": 77,
+    "energy_regen": 0
+   }
+  },
+  "release": {
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167503
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/167019/2610c60c1a72180954cd120384f2e65a_6094319729180406790.png",
+   "official_id": 167019
+  }
+ },
+ {
+  "id": 1661,
+  "slug": "robin",
+  "rarity": "S",
+  "specialty": "Defense",
+  "attribute": "Ether",
+  "attribute_form": null,
+  "name": {
+   "en": "Robin",
+   "zh-tw": "知更鳥",
+   "zh-cn": "知更鸟",
+   "ja": "ロビン",
+   "ko": "로빈"
+  },
+  "full_name": {
+   "en": "Robin",
+   "zh-tw": "知更鳥",
+   "ja": "ロビン",
+   "ko": "로빈",
+   "zh-cn": "知更鸟"
+  },
+  "faction": {
+   "en": "Unknown Realm",
+   "zh-tw": "未明界域",
+   "ja": "未知なる境域",
+   "ko": "미지의 영역"
+  },
+  "faction_channel": "1376",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Alice Himora / Song vocals: Chevy"
+    },
+    {
+     "lang": "JP",
+     "name": "Nazuka Kaori / Song vocals: Chevy"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "钱琛 / 歌：Chevy"
+    },
+    {
+     "lang": "日",
+     "name": "名冢佳织 / 歌：Chevy"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "名塚佳織 / 歌：Chevy"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "신온유/ 노래: Chevy"
+    }
+   ]
+  },
+  "signature_w_engine": 14166,
+  "stats": {
+   "lv1": {
+    "hp": 704,
+    "atk": 108,
+    "def": 57,
+    "impact": 90,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 96,
+    "anomaly_proficiency": 95,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 8754,
+    "atk": 750,
+    "def": 706,
+    "impact": 90,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 96,
+    "anomaly_proficiency": 95,
+    "energy_regen": 120
+   }
+  },
+  "release": {
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167503
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/166651/01c50fc6948b875b7852ad27612e8e03_8282951897168988080.png",
+   "official_id": 166651
+  }
+ }
+]

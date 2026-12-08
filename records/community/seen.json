@@ -1,0 +1,13 @@
+{
+ "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
+ "seen": [
+  {
+   "id": "BV1Cu1ezPE19",
+   "published": "2026-12-01",
+   "decided": "2026-12-08 14:39",
+   "creator": "毕加丶",
+   "title": "",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release, not on 3.4 live servers"
+  }
+ ]
+}

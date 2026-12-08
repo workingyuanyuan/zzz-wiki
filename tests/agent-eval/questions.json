@@ -1,0 +1,102 @@
+{
+ "about": "The site's question list: what readers ask about Zenless Zone Zero, in their own words, with the expected answer, the qualifier that is easy to miss, and the page that holds them. Answers were written by the author of the site from the official notices, the official Signal Search details, the official agent list and the Enka.Network store at the pinned commit (game version 3.4), and checked against those sources, not against the site. An answer passes only if it gives the expected answer AND the qualifier. At most 3 fetches per question, starting from the start URL.",
+ "budget": "At most 3 fetches per question, starting from the start URL.",
+ "questions": [
+  {
+   "id": "q01",
+   "question": "In Zenless Zone Zero's W-Engine banner, how many pulls until a guaranteed S-Rank, and what is the chance it is the featured W-Engine?",
+   "variants": ["絕區零音擎池幾抽保底？抽到S級時是限定音擎的機率多少？"],
+   "answer": "At most 80 searches for an S-Rank W-Engine; 75% that it is the featured one, and after a miss the next S-Rank is the featured one.",
+   "qualifier": "The guarantee count carries over only between W-Engine Channels; Exclusive (agent) Channels keep a separate count.",
+   "page": "systems/signal-search"
+  },
+  {
+   "id": "q02",
+   "question": "Will Sunbringer ever be in the standard banner? Which S-Rank agents are in the standard banner?",
+   "variants": ["挽晝之後會進常駐池嗎？常駐池有哪些S級代理人？"],
+   "answer": "No: Sunbringer is a limited S-Rank agent and limited S-Rank agents never join the Star-Studded Cast Stable Channel. Its S-Rank agents are Nekomata, Soldier 11, Koleda, Lycaon, Grace and Rina.",
+   "qualifier": "Custom Search in Exclusive Channels can also offer Caesar, Yanagi and Zhu Yuan as non-featured S-Ranks (channels of 2026-12-02), but they are not in Star-Studded Cast.",
+   "page": "systems/signal-search"
+  },
+  {
+   "id": "q03",
+   "question": "When do the version 3.4 limited banners end for a player on the America server, in UTC+8?",
+   "variants": ["3.4版本限時頻道在美服什麼時候結束？換算成UTC+8是幾點？"],
+   "answer": "They end 2027-01-12 14:59 server time, which on the America server (UTC-5) is 2027-01-13 03:59 UTC+8.",
+   "qualifier": "Server time is each server's own clock; the Japanese and Korean notices give 15:59 JST/KST, the Asia server's end, which is not the America end. The UTC-5 offset rests on a secondary source.",
+   "page": "systems/servers-and-time"
+  },
+  {
+   "id": "q04",
+   "question": "What time did the version 3.4 update start, and when could the new banners be pulled?",
+   "variants": ["3.4版本幾點開始更新？新卡池什麼時候開？"],
+   "answer": "Maintenance started 2026-12-02 06:00 (UTC+8) on every server at once and was expected to take about 5 hours; the banners opened 'after the update', when maintenance ended.",
+   "qualifier": "The update is one instant on all servers (07:00 JST/KST), unlike banner end times, which are server time.",
+   "page": "versions/3-4"
+  },
+  {
+   "id": "q05",
+   "question": "What attribute, specialty and faction is Sunbringer in ZZZ?",
+   "variants": ["挽晝是什麼屬性、特性、陣營？"],
+   "answer": "S-Rank, Genesis Flare attribute, Armorer specialty, faction Roscaelifer; added in version 3.4.",
+   "qualifier": "Genesis Flare is a special form that counts as Fire.",
+   "page": "agents/sunbringer"
+  },
+  {
+   "id": "q06",
+   "question": "What is Ellen's base ATK at level 60?",
+   "variants": ["艾蓮60級基礎攻擊力多少？"],
+   "answer": "938 (135 at level 1).",
+   "qualifier": "At promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.",
+   "page": "agents/ellen"
+  },
+  {
+   "id": "q07",
+   "question": "In which versions did Miyabi's banner run?",
+   "variants": ["雅的卡池在哪幾個版本開過？"],
+   "answer": "Honed Blade of Reflection in version 1.4 (after the 1.4 update, 2024-12-18, to 2025-01-21 14:59 server time) and in version 2.1 (after the 2.1 update, 2025-07-16, to 2025-08-06 11:59 server time).",
+   "qualifier": "End times are server time; notices sometimes call her by her full name, Hoshimi Miyabi (星見雅).",
+   "page": "agents/miyabi"
+  },
+  {
+   "id": "q08",
+   "question": "What does the Woodpecker Electro 2-piece Drive Disc bonus give?",
+   "variants": ["啄木鳥電音2件套效果是什麼？"],
+   "answer": "CRIT Rate +8%.",
+   "qualifier": "Each set also has a 4-piece effect; the 2-piece bonus is one stat.",
+   "page": "drive-discs"
+  },
+  {
+   "id": "q09",
+   "question": "Is Yixuan an Ether agent?",
+   "variants": ["儀玄是以太屬性嗎？"],
+   "answer": "Her attribute is Auric Ink, a special form that counts as Ether; she is an S-Rank Rupture agent of Yunkui Summit, added in version 2.0.",
+   "qualifier": "Auric Ink counts as its base attribute Ether.",
+   "page": "agents/yixuan"
+  },
+  {
+   "id": "q10",
+   "question": "What platforms is Zenless Zone Zero on, and when did it launch?",
+   "variants": ["絕區零在哪些平台？什麼時候上線？"],
+   "answer": "Released worldwide 2024-07-04 10:00 (UTC+8) on PlayStation 5, PC, iOS and Android; version 3.4 also lists Xbox Series X|S.",
+   "qualifier": "Xbox Series X|S was not a launch platform.",
+   "page": "index"
+  },
+  {
+   "id": "q11",
+   "question": "Which ZZZ faction has the most agents?",
+   "variants": ["絕區零哪個陣營的代理人最多？"],
+   "answer": "Sons of Calydon, with 6 released agents (Caesar, Lucy, Lighter, Burnice, Piper, Pulchra).",
+   "qualifier": "The faction is the one the official agent list files each agent under.",
+   "page": "systems/factions"
+  },
+  {
+   "id": "q12",
+   "question": "How many agents does ZZZ have, and how many are S-Rank?",
+   "variants": ["絕區零目前有幾個代理人？S級幾個？"],
+   "answer": "64 released agents through version 3.4: 51 S-Rank and 13 A-Rank.",
+   "qualifier": "Only released agents count: an agent of a version's second half is released when its banner opens.",
+   "page": "agents/index"
+  }
+ ]
+}

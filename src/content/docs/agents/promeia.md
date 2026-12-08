@@ -1,0 +1,75 @@
+---
+title: "Promeia"
+description: "Promeia is an S-Rank Ice Anomaly agent of Krampus Compliance Authority, added in version 2.8."
+appliesTo: "Zenless Zone Zero, global servers, version 3.4"
+caveat: "Promeia is a limited S-Rank agent: limited S-Rank agents are never added to the Star-Studded Cast stable channel."
+lastVerified: 2026-12-08
+aliases:
+  - "普羅米婭"
+  - "普罗米娅"
+  - "プロメイア"
+  - "프로미아"
+art:
+  - title: "Official site, Agents"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+sources:
+  - title: "Official site, Agents (HoYoverse)"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "V3.2 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "Version 2.8 \"New: Eridan Sunset\" Update Announcement"
+    url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
+    url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
+---
+
+![Promeia, official character art](/art/agents/promeia.webp)
+
+## Profile
+
+| Item | Value |
+| --- | --- |
+| Rank | S-Rank |
+| Attribute | Ice |
+| Specialty | Anomaly |
+| Faction | Krampus Compliance Authority |
+| Signature W-Engine | [Frostfall Sickle](/w-engines/) |
+| Added in | [Version 2.8](/versions/2-8/) |
+| English voice | Natalie Van Sistine |
+| Japanese voice | Kito Akari |
+| Chinese voice | 云鹤追 |
+| Korean voice | 전해리 |
+
+## Base stats
+
+Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+
+| Stat | Lv. 1 | Lv. 60 |
+| --- | --- | --- |
+| Base HP | 626 | 7788 |
+| Base ATK | 126 | 872 |
+| Base DEF | 49 | 612 |
+| Base Impact | 86 | 86 |
+| CRIT Rate | 5% | 5% |
+| CRIT DMG | 50% | 50% |
+| Anomaly Mastery | 112 | 148 |
+| Anomaly Proficiency | 114 | 114 |
+| Base Energy Regen | 1.2 | 1.2 |
+
+## Signal Search channels
+
+| Channel | Version | Featured | Start | End |
+| --- | --- | --- | --- | --- |
+| Cold Rain Wanes in the Night | [Version 3.2](/versions/3-2/) | S-Rank | 2026-09-30 12:00 server time | 2026-10-20 14:59 server time |
+
+## Names
+
+| Language | Name |
+| --- | --- |
+| English | Promeia |
+| Traditional Chinese | 普羅米婭 |
+| Simplified Chinese | 普罗米娅 |
+| Japanese | プロメイア |
+| Korean | 프로미아 |

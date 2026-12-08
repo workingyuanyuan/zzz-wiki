@@ -1,0 +1,102 @@
+---
+title: "Seth"
+description: "Seth is an A-Rank Electric Defense agent, added in version 1.1."
+appliesTo: "Zenless Zone Zero, global servers, version 3.4"
+caveat: "Lv. 60 base stats include the six core skill enhancements; with fewer, ATK and the core skill stat are lower."
+lastVerified: 2026-12-08
+aliases:
+  - "Seth Lowell"
+  - "賽斯"
+  - "賽斯·洛威爾"
+  - "赛斯"
+  - "赛斯·洛威尔"
+  - "セス"
+  - "セス・ローウェル"
+  - "세스"
+  - "세스 로웰"
+art:
+  - title: "Official site, Agents"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+sources:
+  - title: "Official site, Agents (HoYoverse)"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "\"No Match Found\" Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/125645
+  - title: "Version 1.1 \"Undercover R&B\" Update Details"
+    url: https://zenless.hoyoverse.com/en-us/news/125244
+  - title: "Per Aspera Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/127412
+  - title: "V1.7 Limited-Time Channels (Phase I)"
+    url: https://zenless.hoyoverse.com/en-us/news/155563
+  - title: "V2.1 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/158277
+  - title: "V2.4 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/161417
+  - title: "V2.6 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/162981
+  - title: "V3.1 Limited-Time Channels"
+    url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
+    url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+---
+
+![Seth, official character art](/art/agents/seth.webp)
+
+## Profile
+
+| Item | Value |
+| --- | --- |
+| Rank | A-Rank |
+| Attribute | Electric |
+| Specialty | Defense |
+| Faction | Criminal Investigation Special Response Team |
+| Full name | Seth Lowell |
+| Signature W-Engine | [Peacekeeper - Specialized](/w-engines/) |
+| Added in | [Version 1.1](/versions/1-1/) |
+| English voice | Nazeeh Tarsha |
+| Japanese voice | Takanashi Kengo |
+| Chinese voice | 修缘 |
+| Korean voice | 임채빈 |
+
+## Base stats
+
+Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+
+| Stat | Lv. 1 | Lv. 60 |
+| --- | --- | --- |
+| Base HP | 699 | 8701 |
+| Base ATK | 93 | 643 |
+| Base DEF | 60 | 746 |
+| Base Impact | 94 | 94 |
+| CRIT Rate | 5% | 5% |
+| CRIT DMG | 50% | 50% |
+| Anomaly Mastery | 86 | 86 |
+| Anomaly Proficiency | 90 | 90 |
+| Base Energy Regen | 1.2 | 1.56 |
+
+## Signal Search channels
+
+| Channel | Version | Featured | Start | End |
+| --- | --- | --- | --- | --- |
+| No Match Found | [Version 1.1](/versions/1-1/) | A-Rank | 2024-09-04 12:00 server time | 2024-09-24 14:59 server time |
+| Per Aspera | [Version 1.4](/versions/1-4/) | A-Rank | After the 1.4 update (2024-12-18) | 2025-01-21 14:59 server time |
+| Soar Into the Gentle Night | [Version 1.7](/versions/1-7/) | A-Rank | After the 1.7 update (2025-04-23) | 2025-05-14 11:59 server time |
+| No Match Found | [Version 1.7](/versions/1-7/) | A-Rank | After the 1.7 update (2025-04-23) | 2025-05-14 11:59 server time |
+| Sworn to Noble Courage | [Version 2.1](/versions/2-1/) | A-Rank | 2025-08-06 12:00 server time | 2025-09-03 14:59 server time |
+| Moonlit Serenity | [Version 2.1](/versions/2-1/) | A-Rank | 2025-08-06 12:00 server time | 2025-09-03 14:59 server time |
+| Through Night's Inferno | [Version 2.4](/versions/2-4/) | A-Rank | 2025-12-17 12:00 server time | 2025-12-29 14:59 server time |
+| Mellow Waveride | [Version 2.4](/versions/2-4/) | A-Rank | 2025-12-17 12:00 server time | 2025-12-29 14:59 server time |
+| Neon Angel | [Version 2.6](/versions/2-6/) | A-Rank | 2026-03-04 12:00 server time | 2026-03-23 14:59 server time |
+| Whispered Tales | [Version 2.6](/versions/2-6/) | A-Rank | 2026-03-04 12:00 server time | 2026-03-23 14:59 server time |
+| Paradise Regained | [Version 3.1](/versions/3-1/) | A-Rank | After the 3.1 update (2026-07-29) | 2026-09-08 14:59 server time |
+| Neon Angel | [Version 3.1](/versions/3-1/) | A-Rank | After the 3.1 update (2026-07-29) | 2026-08-19 11:59 server time |
+
+## Names
+
+| Language | Name |
+| --- | --- |
+| English | Seth |
+| Traditional Chinese | 賽斯 |
+| Simplified Chinese | 赛斯 |
+| Japanese | セス |
+| Korean | 세스 |

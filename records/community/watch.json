@@ -1,0 +1,56 @@
+{
+ "_about": "The places `pnpm scout watch` reads for new guides of the community section (../COMMUNITY.md): `match`, words of which a creator's upload, a feed entry or a thread must hold one in its title (creators post other games too); `days`, how far back it looks, and `min_age_days`, how old a candidate must be before it is listed; Bilibili creators (mid), search keywords in the players' own words, and `search_floor`, the views and length a searched video by a creator not watched needs before it is listed; YouTube channels (id); NGA boards (fid, the words a guide's subject holds, and the replies a thread needs before it is listed) and named threads that their author updates. A creator whose guide becomes a source is added here.",
+ "days": 45,
+ "min_age_days": 2,
+ "match": [
+  "绝区零",
+  "絕區零",
+  "Zenless Zone Zero",
+  "ゼンゼロ"
+ ],
+ "search_floor": {
+  "views": 20000,
+  "seconds": 240
+ },
+ "bilibili": {
+  "creators": [
+   {
+    "mid": 27500557,
+    "name": "梦轩dada"
+   },
+   {
+    "mid": 165366085,
+    "name": "老袜不是老袜"
+   }
+  ],
+  "keywords": [
+   "绝区零 强度榜",
+   "绝区零 配队",
+   "绝区零 一图流",
+   "绝区零 抽取建议",
+   "绝区零 驱动盘"
+  ]
+ },
+ "youtube": {
+  "channels": []
+ },
+ "nga": {
+  "boards": [
+   {
+    "fid": 510464,
+    "words": [
+     "攻略",
+     "配队",
+     "强度",
+     "养成",
+     "一图流",
+     "驱动盘",
+     "毕业",
+     "测算"
+    ],
+    "min_replies": 10
+   }
+  ],
+  "threads": []
+ }
+}

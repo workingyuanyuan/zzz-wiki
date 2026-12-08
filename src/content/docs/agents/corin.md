@@ -1,0 +1,104 @@
+---
+title: "Corin"
+description: "Corin is an A-Rank Physical Attack agent of Victoria Housekeeping Co., added in version 1.0."
+appliesTo: "Zenless Zone Zero, global servers, version 3.4"
+caveat: "Lv. 60 base stats include the six core skill enhancements; with fewer, ATK and the core skill stat are lower."
+lastVerified: 2026-12-08
+aliases:
+  - "Corin Wickes"
+  - "可琳"
+  - "可琳·威克斯"
+  - "カリン"
+  - "カリン・ウィクス"
+  - "코린"
+  - "코린 위크스"
+art:
+  - title: "Official site, Agents"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+sources:
+  - title: "Official site, Agents (HoYoverse)"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Untainted Jade Channel Details"
+    url: https://zenless.hoyoverse.com/en-us/news/125222
+  - title: "\"Champion of Embers\" Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/127095
+  - title: "Mellow Waveride Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/129523
+  - title: "Thousand Melodies Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/129524
+  - title: "V2.0 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/157218
+  - title: "V2.4 Limited-Time Channels (Phase I)"
+    url: https://zenless.hoyoverse.com/en-us/news/161024
+  - title: "V2.6 Limited-Time Channels (Phase I)"
+    url: https://zenless.hoyoverse.com/en-us/news/162496
+  - title: "V3.0 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/165144
+  - title: "V3.2 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
+    url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+---
+
+![Corin, official character art](/art/agents/corin.webp)
+
+## Profile
+
+| Item | Value |
+| --- | --- |
+| Rank | A-Rank |
+| Attribute | Physical |
+| Specialty | Attack |
+| Faction | Victoria Housekeeping Co. |
+| Full name | Corin Wickes |
+| Signature W-Engine | [Housekeeper](/w-engines/) |
+| Added in | [Version 1.0](/versions/1-0/) |
+| English voice | Chloe Eves |
+| Japanese voice | Igarashi Hiromi |
+| Chinese voice | 沐霏 |
+| Korean voice | 조경이 |
+
+## Base stats
+
+Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+
+| Stat | Lv. 1 | Lv. 60 |
+| --- | --- | --- |
+| Base HP | 561 | 6976 |
+| Base ATK | 116 | 807 |
+| Base DEF | 49 | 604 |
+| Base Impact | 93 | 93 |
+| CRIT Rate | 5% | 5% |
+| CRIT DMG | 50% | 78.8% |
+| Anomaly Mastery | 93 | 93 |
+| Anomaly Proficiency | 96 | 96 |
+| Base Energy Regen | 1.2 | 1.2 |
+
+## Signal Search channels
+
+| Channel | Version | Featured | Start | End |
+| --- | --- | --- | --- | --- |
+| Untainted Jade | [Version 1.1](/versions/1-1/) | A-Rank | After the 1.1 update (2024-08-14) | 2024-09-04 11:59 server time |
+| Champion of Embers | [Version 1.3](/versions/1-3/) | A-Rank | 2024-11-27 12:00 server time | 2024-12-17 14:59 server time |
+| Mellow Waveride | [Version 1.5](/versions/1-5/) | A-Rank | After the 1.5 update (2025-01-22) | 2025-02-12 11:59 server time |
+| Thousand Melodies | [Version 1.5](/versions/1-5/) | A-Rank | After the 1.5 update (2025-01-22) | 2025-02-12 11:59 server time |
+| Fu-rocious Feline | [Version 2.0](/versions/2-0/) | A-Rank | 2025-06-25 12:00 server time | 2025-07-15 14:59 server time |
+| Ember-Crowned Overlord | [Version 2.0](/versions/2-0/) | A-Rank | 2025-06-25 12:00 server time | 2025-07-15 14:59 server time |
+| Voice of the Once-Spoken | [Version 2.4](/versions/2-4/) | A-Rank | After the 2.4 update (2025-11-26) | 2025-12-17 11:59 server time |
+| As Yesterday Dies | [Version 2.4](/versions/2-4/) | A-Rank | After the 2.4 update (2025-11-26) | 2025-12-17 11:59 server time |
+| Whimsy in Triple Meter | [Version 2.6](/versions/2-6/) | A-Rank | After the 2.6 update (2026-02-06) | 2026-03-04 11:59 server time |
+| Lonely Wayfarer Beyond | [Version 2.6](/versions/2-6/) | A-Rank | After the 2.6 update (2026-02-06) | 2026-03-04 11:59 server time |
+| Outlier of Prodigies | [Version 3.0](/versions/3-0/) | A-Rank | 2026-07-08 12:00 server time | 2026-07-28 14:59 server time |
+| Whimsy in Triple Meter | [Version 3.0](/versions/3-0/) | A-Rank | 2026-07-08 12:00 server time | 2026-07-28 14:59 server time |
+| Cindernight Respite | [Version 3.2](/versions/3-2/) | A-Rank | 2026-09-30 12:00 server time | 2026-10-20 14:59 server time |
+| Cold Rain Wanes in the Night | [Version 3.2](/versions/3-2/) | A-Rank | 2026-09-30 12:00 server time | 2026-10-20 14:59 server time |
+
+## Names
+
+| Language | Name |
+| --- | --- |
+| English | Corin |
+| Traditional Chinese | 可琳 |
+| Simplified Chinese | 可琳 |
+| Japanese | カリン |
+| Korean | 코린 |

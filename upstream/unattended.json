@@ -1,0 +1,17 @@
+{
+  "_about": "What the daily watch (../site-watch.sh, ../WATCH.md) needs to know of this site. A kind matches a report line that starts with it. autoKinds: lines whose run may go live by itself when site-watch-classify.mjs passes the diff. versionKinds: lines of a new game version; their pull request is labelled version and the community stage waits until it is merged. noteFlush: how many notes that start with one of flushNotes make the watch run `pnpm upstream --write` without an agent. pins: files a new version edits, where only lines that match the pattern before and after may change; the pattern matches a whole line (^...$).",
+  "autoKinds": [
+    "cited notice gone",
+    "not in the manifest"
+  ],
+  "versionKinds": [
+    "new version notice",
+    "new game data",
+    "community section may be old"
+  ],
+  "noteFlush": 8,
+  "flushNotes": [
+    "note: new notice"
+  ],
+  "pins": {}
+}

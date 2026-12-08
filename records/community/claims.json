@@ -1,0 +1,1267 @@
+{
+ "_about": "One record per rating or piece of advice in a guide of records/community/sources.json: `source`, and `at` (the second of the video it rests on: the creator's speech or the text on screen) or `reply` (the id of the creator's comment under the video, the pinned comment included). Sentences are the site's own, one per claim, in en, zh-tw, ja and ko (zh-cn: scripts/to-zh-cn.py on the pages), saying no more than the creator said; a reason that states a mechanic is the creator's reason. Names inside a sentence are placeholders resolved by pipeline/build_community.py: {agent:X}, {weng:X}, {disc:X} (X the Simplified Chinese name of a record of agents.json, w-engines.json or drive-discs.json), {ms:n} (Mindscape Cinema n). Kinds: `tier` (`agent`, `role` the column of the creator's chart: damage, stun, support or defense, `value` on the source's scale; an agent the chart shows in two columns has one record per column); `pull` (whether and what to pull: `text`); `gain` (`item`: {mindscape: n} or {weng: X}; `value` the creator's figure or verdict as given; `cond` the creator's conditions, optional); `build` (`wengines` in the creator's order, `disc4` and `disc2` the Drive Disc sets, each a list of alternatives, `note`); `team` (`key` the creator's name for it, `label` that name in each language, `members` one list per slot, any one of those listed, the creator's own pick first; `note`); `rotation` (`team` its key, `text`); `reason` and `tip` (`text`, `topic`: gear for W-Engines and Drive Discs, teams, team:<key>, play for skills and play).",
+ "claims": [
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "pull",
+   "at": 190,
+   "text": {
+    "en": "Her play is the classic burst in the enemy's Stun window, but it is not hard, one pull gives three forms with many effects, and the strongest slot-3 support, {agent:知更鸟}, comes free: Void Hunter treatment, and Void Hunters remain must-pulls.",
+    "zh-tw": "她雖然仍是傳統的失衡爆發玩法，但操作不複雜，抽一個玩三個、特效多，最強 3 號位{agent:知更鸟}白送，確實是虛狩級待遇，「虛狩必抽」的邏輯依舊成立。",
+    "ja": "伝統的なブレイク中に火力を集中する遊び方だが操作は難しくなく、1人引けば3つの姿を使え、エフェクトも多く、最強の3枠目{agent:知更鸟}が無料でもらえる。まさに虚狩りの待遇で、「虚狩りは必ず引く」という原則は今も変わらない。",
+    "ko": "여전히 전통적인 그로기 폭딜 방식이지만 조작이 어렵지 않고, 하나를 뽑으면 세 형태를 쓰며 이펙트도 많고, 최강 3번 자리 {agent:知更鸟}를 무료로 준다. 공허 사냥꾼다운 대우이며 '공허 사냥꾼은 반드시 뽑는다'는 원칙은 그대로다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "pull",
+   "reply": 321942240721,
+   "text": {
+    "en": "With {agent:知更鸟} free, one more Stun agent is all her team needs, so she costs little; even setting strength aside, the creator finds the effects and the two extra agents in one worth a pull.",
+    "zh-tw": "{agent:知更鸟}免費送，再找一個擊破手就能玩，成本很低；即使不考慮強度，創作者也認為「買一送二」的體驗和華麗特效值得抽一隻。",
+    "ja": "{agent:知更鸟}が無料なので撃破役を1人加えるだけで組め、コストが低い。強さを抜きにしても、1人で3人分の体験と派手なエフェクトは引く価値があるとしている。",
+    "ko": "{agent:知更鸟}가 무료라 격파 요원 한 명만 더하면 되어 비용이 낮다. 강함을 제쳐 두더라도 하나 사서 둘을 더 얻는 체험과 화려한 이펙트는 뽑을 만하다고 본다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "pull",
+   "at": 650,
+   "text": {
+    "en": "Her signature W-Engine comes before {ms:1}: pull 0+1 first (her signature W-Engine at {ms:0}), then 2+1, then 6+1.",
+    "zh-tw": "專屬音擎的優先級高於{ms:1}：推薦優先抽 0+1，其次是 2+1、6+1。",
+    "ja": "モチーフ音動機は{ms:1}より優先：まず0+1（{ms:0}とモチーフ音動機）、次に2+1、6+1を勧める。",
+    "ko": "전용 W-엔진이 {ms:1}보다 우선이다. 먼저 0+1({ms:0}과 전용 W-엔진), 그다음 2+1, 6+1을 권한다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "reason",
+   "at": 638,
+   "topic": "gear",
+   "text": {
+    "en": "Her Mindscape Cinema gains are on the high side, yet her signature W-Engine gives a large base DEF, an effect that is easy to trigger and lasts all fight, and its own multiplier for Laceration damage, so it ranks higher.",
+    "zh-tw": "儘管她的意象影畫提升幅度算較高一檔，但專屬音擎提供大量基礎防禦力，特效觸發簡單、持續時間長、全覆蓋，還有獨立的銳化傷害乘區，所以優先級更高。",
+    "ja": "心象映画の伸びは高い部類だが、モチーフ音動機は基礎防御力が大きく、効果の発動が簡単で長く続き、暴傷系ダメージの独立した乗算枠もあるため優先度が上。",
+    "ko": "형상 시네마 상승 폭이 높은 편이지만, 전용 W-엔진은 기본 방어력이 크고 효과 발동이 쉬우며 오래 유지되고, 절상 계열 피해의 독립 곱연산 구간도 있어 우선순위가 더 높다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "gain",
+   "at": 676,
+   "item": {
+    "mindscape": 1
+   },
+   "value": {
+    "en": "about 15%, a fairly good one",
+    "zh-tw": "約 15%，屬於比較不錯的影畫",
+    "ja": "約15%、比較的良い心象映画",
+    "ko": "약 15%, 꽤 괜찮은 형상 시네마"
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "gain",
+   "at": 680,
+   "item": {
+    "mindscape": 2
+   },
+   "value": {
+    "en": "about 29%, her biggest step; it also improves her resource loop",
+    "zh-tw": "約 29%，提升幅度最高的一檔，還優化了資源循環",
+    "ja": "約29%、最も伸びる段階で、リソース循環も良くなる",
+    "ko": "약 29%, 가장 크게 오르는 단계이며 자원 순환도 좋아진다"
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "gain",
+   "at": 717,
+   "item": {
+    "mindscape": 4
+   },
+   "value": {
+    "en": "about 14%",
+    "zh-tw": "約 14%",
+    "ja": "約14%",
+    "ko": "약 14%"
+   },
+   "cond": {
+    "en": "works together with {ms:2}",
+    "zh-tw": "與{ms:2}聯動",
+    "ja": "{ms:2}と連動する",
+    "ko": "{ms:2}와 연동된다"
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "gain",
+   "at": 754,
+   "item": {
+    "mindscape": 6
+   },
+   "value": {
+    "en": "about 35%, a big one for a {ms:6}",
+    "zh-tw": "約 35%，算是提升較高的{ms:6}",
+    "ja": "約35%、{ms:6}としては伸びが大きい",
+    "ko": "약 35%, {ms:6}로서는 상승 폭이 큰 편"
+   },
+   "cond": {
+    "en": "read it as one extra multiplier plus 15% more DEF ignored",
+    "zh-tw": "可理解成多一段額外倍率，再多無視 15% 防禦",
+    "ja": "追加の倍率1回分と防御無視15%と考えればよい",
+    "ko": "추가 배율 한 번과 방어 무시 15%로 이해하면 된다"
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "build",
+   "at": 513,
+   "wengines": [
+    "蜃炎梦火",
+    "血髓秘匣",
+    "喵运当头",
+    "猩红渴望",
+    "烛光诡计"
+   ],
+   "disc4": [
+    "星之碑",
+    "荆棘玫瑰"
+   ],
+   "disc2": [
+    "啄木鸟电音",
+    "河豚电音",
+    "荆棘玫瑰"
+   ],
+   "note": {
+    "en": "W-Engines in the creator's order; the 4-piece {disc:荆棘玫瑰} if you already have a fully built set, or with {agent:丽娜} in slot 3; the 2-piece {disc:荆棘玫瑰} only with many CRIT sub-stats",
+    "zh-tw": "音擎依創作者的順序；4 件{disc:荆棘玫瑰}適用於已有一套大畢業的，或 3 號位帶{agent:丽娜}時；2 件{disc:荆棘玫瑰}限暴擊副屬性多時",
+    "ja": "音動機は投稿者の順。4セットの{disc:荆棘玫瑰}は完成済みのものがある場合か3枠目が{agent:丽娜}の場合、2セットの{disc:荆棘玫瑰}は会心のサブステータスが多い場合",
+    "ko": "W-엔진은 제작자의 순서. 4세트 {disc:荆棘玫瑰}는 이미 완성된 세트가 있거나 3번 자리가 {agent:丽娜}일 때, 2세트 {disc:荆棘玫瑰}는 치명타 보조 옵션이 많을 때"
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "gain",
+   "at": 462,
+   "item": {
+    "weng": "蜃炎梦火"
+   },
+   "value": {
+    "en": "about 13% at full refinement, a modest gain; going all in on Mindscape Cinema pays more",
+    "zh-tw": "滿階約 13%，提升幅度一般，不如梭哈影畫",
+    "ja": "完凸で約13%、伸びは平凡で、心象映画に全振りする方が良い",
+    "ko": "풀재련 시 약 13%로 평범하며, 형상 시네마에 몰아주는 편이 낫다"
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 466,
+   "topic": "gear",
+   "text": {
+    "en": "The next choice is {weng:血髓秘匣} from the paid battle pass, at about 78% of her signature W-Engine; the toy shop's {weng:喵运当头} reaches 76% but has no CRIT Rate, which would need far more CRIT from Drive Disc sub-stats than is realistic.",
+    "zh-tw": "下位推薦大月卡的{weng:血髓秘匣}，約有專武的 78%；玩具店的{weng:喵运当头}也有 76%，但沒有暴擊率，要吃滿雙暴轉模就得靠驅動光碟副屬性堆非常多暴擊與爆傷，不太可能，所以{weng:血髓秘匣}更實際。",
+    "ja": "代わりは有料パスの{weng:血髓秘匣}で、モチーフの約78%。おもちゃ屋の{weng:喵运当头}も76%に届くが会心率がなく、その分をドライバディスクのサブステータスで大量に積むのは現実的でないため、{weng:血髓秘匣}の方が実用的。",
+    "ko": "대체품은 유료 패스의 {weng:血髓秘匣}로 전용 무기의 약 78%다. 장난감 가게의 {weng:喵运当头}도 76%지만 치명타 확률이 없어, 디스크 보조 옵션으로 치명타를 대량으로 쌓아야 하므로 현실적이지 않다. {weng:血髓秘匣}가 더 실용적이다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 482,
+   "topic": "gear",
+   "text": {
+    "en": "{agent:克拉蕾}'s signature {weng:猩红渴望} also works, about as well as those two A-Rank W-Engines.",
+    "zh-tw": "{agent:克拉蕾}的專屬{weng:猩红渴望}也可以用，但和上面兩把 A 級音擎差不多。",
+    "ja": "{agent:克拉蕾}のモチーフ{weng:猩红渴望}も使えるが、上の2本のA級音動機と同程度。",
+    "ko": "{agent:克拉蕾}의 전용 {weng:猩红渴望}도 쓸 수 있지만, 위의 A급 W-엔진 두 개와 비슷한 수준이다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "reason",
+   "at": 488,
+   "topic": "gear",
+   "text": {
+    "en": "The event W-Engine {weng:烛光诡计} is the weakest fallback: it only adds damage against enemies under 50% HP, which does little in either Deadly Assault or Shiyu Defense.",
+    "zh-tw": "活動音擎{weng:烛光诡计}是最弱的下位選擇，聊勝於無：它只在敵人生命值低於 50% 時增傷，無論危局強襲戰還是式輿防衛戰，這個效果作用都很低。",
+    "ja": "イベント音動機{weng:烛光诡计}は最も弱い代替：HP50%未満の敵にしかダメージが上がらず、危局強襲戦でも式輿防衛戦でもその効果はほとんど役に立たない。",
+    "ko": "이벤트 W-엔진 {weng:烛光诡计}는 가장 약한 대체품이다. HP 50% 미만의 적에게만 피해가 오르는데, 위험한 강습전에서도 시유 방어전에서도 이 효과는 거의 쓸모가 없다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 513,
+   "topic": "gear",
+   "text": {
+    "en": "4-piece: simply take her new set {disc:星之碑}; a fully built 4-piece {disc:荆棘玫瑰} is only slightly weaker, about two to three sub-stats, which matters only when chasing the top score.",
+    "zh-tw": "4 件套無腦選新出的專屬套裝{disc:星之碑}；已有一套大畢業的 4 件{disc:荆棘玫瑰}也可以直接用，只弱一點點，差距約 2～3 個詞條，不是極限凹分區別不大。",
+    "ja": "4セットは迷わず新しい専用セット{disc:星之碑}。完成済みの{disc:荆棘玫瑰}4セットがあればそのままでもよく、差はサブステータス2〜3個分ほどで、最高スコアを狙わない限り大差ない。",
+    "ko": "4세트는 고민 없이 새 전용 세트 {disc:星之碑}. 이미 완성된 {disc:荆棘玫瑰} 4세트가 있으면 그대로 써도 되며, 차이는 보조 옵션 2~3개 정도로 최고 점수를 노리지 않으면 크지 않다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 534,
+   "topic": "gear",
+   "text": {
+    "en": "Main stats: CRIT Rate on slot 4; Fire DMG Bonus, DEF or PEN Ratio on slot 5; DEF on slot 6. Sub-stats in the order CRIT Rate, CRIT DMG, DEF.",
+    "zh-tw": "主屬性：4 號位暴擊率；5 號位火屬性傷害加成、防禦力、穿透率三選一；6 號位防禦力。副屬性依暴擊率、暴擊傷害、防禦力的順序選。",
+    "ja": "メインステータス：4番は会心率、5番は炎属性ダメージボーナス・防御力・貫通率から一つ、6番は防御力。サブステータスは会心率、会心ダメージ、防御力の順。",
+    "ko": "주 옵션: 4번 치명타 확률, 5번 불 속성 피해 보너스·방어력·관통률 중 하나, 6번 방어력. 보조 옵션은 치명타 확률, 치명타 피해, 방어력 순."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 540,
+   "topic": "gear",
+   "text": {
+    "en": "With {agent:丽娜} in slot 3 instead of {agent:知更鸟}: 4-piece {disc:荆棘玫瑰}, 2-piece {disc:河豚电音}, and PEN Ratio on slot 5.",
+    "zh-tw": "3 號位不帶{agent:知更鸟}而選{agent:丽娜}的話，4 件套最好換為{disc:荆棘玫瑰}，2 件套選{disc:河豚电音}，5 號位換穿透率更佳。",
+    "ja": "3枠目を{agent:知更鸟}でなく{agent:丽娜}にするなら、4セットは{disc:荆棘玫瑰}、2セットは{disc:河豚电音}、5番は貫通率が良い。",
+    "ko": "3번 자리에 {agent:知更鸟} 대신 {agent:丽娜}를 쓴다면 4세트는 {disc:荆棘玫瑰}, 2세트는 {disc:河豚电音}, 5번은 관통률이 좋다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "reason",
+   "at": 394,
+   "topic": "gear",
+   "text": {
+    "en": "Her Laceration mechanic rolls another critical check on the part of CRIT Rate above 100%, so she stacks CRIT Rate first.",
+    "zh-tw": "她的銳爆機制會以超過 100% 暴擊率的部分再做一次暴擊判定，因此養成上優先堆暴擊率。",
+    "ja": "会心率のうち100%を超えた分で追加の会心判定を行う仕組みのため、育成では会心率を優先して積む。",
+    "ko": "치명타 확률 중 100%를 넘는 부분으로 한 번 더 치명타 판정을 하는 구조라, 육성에서는 치명타 확률을 우선 쌓는다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "reason",
+   "at": 79,
+   "topic": "teams",
+   "text": {
+    "en": "Her numbers sit more in her own multipliers than in self-buffs, so teammates' buffs are diluted less: she gets more out of buffers, and her team is cheap to build.",
+    "zh-tw": "她把更多數值放在自身倍率上、自拐少，隊友的增益更不容易被稀釋，吃拐性價比更高，配隊成本也低。",
+    "ja": "数値が自己バフより自身の倍率に多く割かれているため、味方のバフが薄まりにくく、バフ役から得るものが大きい。編成コストも低い。",
+    "ko": "수치가 자기 버프보다 자신의 배율에 더 많이 배분되어 있어 아군 버프가 희석되지 않고 버퍼의 효율이 높다. 파티 비용도 낮다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 99,
+   "topic": "teams",
+   "text": {
+    "en": "Only {agent:知更鸟} and {agent:丽娜} give Armorer-type buffs; {agent:知更鸟}, free at login, is built for Armorer teams, as {agent:卢西娅} is for Rupture, and is the first choice for slot 3 in version 3.4; with resources to spare, her signature W-Engine raises the ceiling further.",
+    "zh-tw": "鋒御只吃防禦倍率，能提供相關拐力的只有{agent:知更鸟}和{agent:丽娜}；登入就送的{agent:知更鸟}是為鋒御量身打造的專拐，地位相當於命破隊的{agent:卢西娅}，是 3.4 版鋒御首選 3 號位；資源充沛也可以投資她的專屬音擎，進一步提升上限。",
+    "ja": "鋭御向けのバフを出せるのは{agent:知更鸟}と{agent:丽娜}だけ。ログインでもらえる{agent:知更鸟}は鋭御専用のサポートで、命破チームの{agent:卢西娅}に当たり、Ver.3.4では3枠目の第一候補。余裕があれば彼女のモチーフ音動機でさらに上限が上がる。",
+    "ko": "단조용 버프를 줄 수 있는 것은 {agent:知更鸟}와 {agent:丽娜}뿐이다. 로그인으로 받는 {agent:知更鸟}는 단조 전용 서포터로 명파 파티의 {agent:卢西娅}에 해당하며, 3.4 버전에서 3번 자리 1순위다. 여유가 있으면 그녀의 전용 W-엔진으로 상한이 더 오른다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 134,
+   "topic": "teams",
+   "text": {
+    "en": "Stun slot: {agent:洛克茜} or {agent:诺姆}, from the two versions before, is the greatest investment; without them, the buffed {agent:橘福福}, {agent:扳机} or {agent:珂蕾妲} give about 80% of the output.",
+    "zh-tw": "擊破位：前兩個版本入坑、手上有{agent:洛克茜}或{agent:诺姆}的話，可稱為歷史上最偉大的投資；沒有這兩位，用加強後的{agent:橘福福}、{agent:扳机}、{agent:珂蕾妲}也有等效 80% 的輸出表現。",
+    "ja": "撃破枠：前の2バージョンで{agent:洛克茜}か{agent:诺姆}を手に入れていれば最高の投資。いなければ、強化された{agent:橘福福}、{agent:扳机}、{agent:珂蕾妲}でも約80%の火力が出る。",
+    "ko": "격파 자리: 이전 두 버전에서 {agent:洛克茜}나 {agent:诺姆}를 얻었다면 최고의 투자다. 없다면 강화된 {agent:橘福福}, {agent:扳机}, {agent:珂蕾妲}로도 약 80%의 딜이 나온다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 149,
+   "topic": "teams",
+   "text": {
+    "en": "Her chart of team output by Stun teammate, {agent:洛克茜} = 100%: {agent:诺姆} 91%, {agent:扳机} at 1+1 86%, {agent:橘福福} 79%, {agent:珂蕾妲} 76%, {agent:扳机} at 0+1 75%, {agent:莱卡恩} 67%; measured in play, within about 3%.",
+    "zh-tw": "各擊破手的輸出對比圖，以{agent:洛克茜}為 100%：{agent:诺姆} 91%、1+1 {agent:扳机} 86%、{agent:橘福福} 79%、{agent:珂蕾妲} 76%、0+1 {agent:扳机} 75%、{agent:莱卡恩} 67%；實戰測試偏差約在 3% 以內。",
+    "ja": "撃破役ごとの火力比較の図（{agent:洛克茜}＝100%）：{agent:诺姆}91%、1+1の{agent:扳机}86%、{agent:橘福福}79%、{agent:珂蕾妲}76%、0+1の{agent:扳机}75%、{agent:莱卡恩}67%。実戦テストの誤差は約3%以内。",
+    "ko": "격파 요원별 딜 비교 표({agent:洛克茜}=100%): {agent:诺姆} 91%, 1+1 {agent:扳机} 86%, {agent:橘福福} 79%, {agent:珂蕾妲} 76%, 0+1 {agent:扳机} 75%, {agent:莱卡恩} 67%. 실전 테스트 오차는 약 3% 이내."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "reason",
+   "at": 154,
+   "topic": "teams",
+   "text": {
+    "en": "{agent:琉音} for extra Ultimates does not work: she cannot trigger her additional ability with Armorer agents, and since the second stage of {agent:挽昼}'s Ultimate has a precondition, four Ultimates in one Stun window are impossible anyway.",
+    "zh-tw": "不少人會想到用{agent:琉音}轉大招，可惜{agent:琉音}和鋒御組隊無法觸發額外能力，況且{agent:挽昼}二段終結技也有前置條件，不存在失衡期打 4 次終結技的可能。",
+    "ja": "終結スキルを増やすために{agent:琉音}を考える人もいるが、{agent:琉音}は鋭御と組むと追加能力が発動せず、{agent:挽昼}の終結スキル2段目には前提条件もあるため、ブレイク中に4回撃つことはできない。",
+    "ko": "궁극기를 늘리려고 {agent:琉音}를 떠올릴 수 있지만, {agent:琉音}는 단조와 함께하면 추가 능력이 발동하지 않고, {agent:挽昼}의 궁극기 2단계에는 전제 조건도 있어 그로기 중 궁극기 4회는 불가능하다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "reason",
+   "at": 168,
+   "topic": "teams",
+   "text": {
+    "en": "{agent:莱卡恩} buffs more than {agent:珂蕾妲} in theory, but his additional ability is tied to {agent:丽娜}, and the 3.4 environment buff needs a Defense agent, so {agent:知更鸟} beats {agent:丽娜} and he cannot show his full value: not worth forcing.",
+    "zh-tw": "{agent:莱卡恩}理論上拐力比{agent:珂蕾妲}高，但額外能力需要綁定{agent:丽娜}，3.4 當期的環境增益又需要防護角色觸發，所以{agent:知更鸟}肯定比{agent:丽娜}強，{agent:莱卡恩}的價值沒辦法完全發揮，不建議強求。",
+    "ja": "{agent:莱卡恩}は理論上{agent:珂蕾妲}よりバフ量が多いが、追加能力は{agent:丽娜}が前提で、3.4の環境バフは防護エージェントが必要なため{agent:知更鸟}の方が{agent:丽娜}より強く、彼の価値は発揮しきれない。無理に使う必要はない。",
+    "ko": "{agent:莱卡恩}는 이론상 {agent:珂蕾妲}보다 버프가 크지만 추가 능력이 {agent:丽娜}에 묶여 있고, 3.4의 환경 버프는 방어 에이전트가 필요해 {agent:知更鸟}가 {agent:丽娜}보다 강하므로 그의 가치를 다 살릴 수 없다. 무리해서 쓸 필요는 없다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "reason",
+   "at": 183,
+   "topic": "teams",
+   "text": {
+    "en": "{agent:青衣} does not fit: {agent:挽昼} has to stay on the field building marks, leaving no time for {agent:青衣} to charge.",
+    "zh-tw": "{agent:青衣}則是因為{agent:挽昼}需要站場打殘痕，沒時間給{agent:青衣}蓄力。",
+    "ja": "{agent:青衣}は、{agent:挽昼}がフィールドに出続けて印を溜める必要があり、{agent:青衣}がチャージする時間がないため合わない。",
+    "ko": "{agent:青衣}는 {agent:挽昼}가 필드에 머물며 표식을 쌓아야 해서 {agent:青衣}가 차지할 시간이 없기 때문에 맞지 않는다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 556,
+   "topic": "teams",
+   "text": {
+    "en": "{agent:知更鸟} is her best slot-3 teammate (shield, DEF and damage), at zero cost and active in the background for a long time with simple play; whoever missed {agent:知更鸟} and the other Armorer supports can take {agent:丽娜}.",
+    "zh-tw": "{agent:知更鸟}是{agent:挽昼}的最佳 3 號位隊友，提供護盾、防禦力與傷害提升，最關鍵的是零成本，簡單操作就能長時間在後場發揮作用；錯過{agent:知更鸟}和其他鋒御拐的話，也可以考慮帶{agent:丽娜}。",
+    "ja": "{agent:知更鸟}は{agent:挽昼}の最良の3枠目で、シールド・防御力・ダメージアップを与え、コストはゼロ、簡単な操作で長く控えから働く。{agent:知更鸟}と他の鋭御サポートを逃した人は{agent:丽娜}でもよい。",
+    "ko": "{agent:知更鸟}는 {agent:挽昼}의 최고의 3번 자리 동료로 실드, 방어력, 피해 증가를 주며, 비용이 없고 간단한 조작으로 오래 대기석에서 활약한다. {agent:知更鸟}와 다른 단조 서포터를 놓쳤다면 {agent:丽娜}도 괜찮다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 569,
+   "topic": "teams",
+   "text": {
+    "en": "Slot 2: {agent:洛克茜} first, whose Core Skill and additional ability boost Armorer agents; then {agent:诺姆}, the new general-purpose slot 2; then {agent:扳机} at 1+1.",
+    "zh-tw": "2 號位：首先是{agent:洛克茜}，作為鋒御角色{agent:克拉蕾}的隊友，核心被動和額外能力都有針對鋒御的加成，最為般配；其次是同屬 3.0 時代的{agent:诺姆}，算是新時代通用 2 號位；再是 1+1 的{agent:扳机}。",
+    "ja": "2枠目：まず{agent:洛克茜}。鋭御の{agent:克拉蕾}の相棒で、コアスキルと追加能力に鋭御向けの強化がある。次に新時代の汎用2枠目{agent:诺姆}、その次が1+1の{agent:扳机}。",
+    "ko": "2번 자리: 먼저 {agent:洛克茜}. 단조 {agent:克拉蕾}의 동료로 핵심 스킬과 추가 능력에 단조용 강화가 있다. 다음은 새 시대의 범용 2번 {agent:诺姆}, 그다음은 1+1 {agent:扳机}."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "team",
+   "at": 587,
+   "key": "挽昼珂蕾妲知更鸟",
+   "members": [
+    [
+     "挽昼"
+    ],
+    [
+     "珂蕾妲"
+    ],
+    [
+     "知更鸟"
+    ]
+   ],
+   "note": {
+    "en": "the creator's example team for the rotation",
+    "zh-tw": "創作者示範流程用的隊伍",
+    "ja": "投稿者がスキル回しの例に使った編成",
+    "ko": "제작자가 스킬 순서 예시로 쓴 파티"
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "rotation",
+   "at": 590,
+   "team": "挽昼珂蕾妲知更鸟",
+   "text": {
+    "en": "{agent:知更鸟} opens with her Ultimate for the buffs, then a quick assist brings in {agent:挽昼}; after {agent:挽昼}'s opening damage, switch to {agent:珂蕾妲} for an EX Special Attack to build Daze, then back to {agent:挽昼} on the field, building marks; let her small form take parries against enemy skills.",
+    "zh-tw": "開局{agent:知更鸟}放終結技上增益，快速支援拉出{agent:挽昼}；{agent:挽昼}打完傷害後切{agent:珂蕾妲}打一個強化特殊技攢失衡值，再切回{agent:挽昼}站場輸出並積攢殘痕；敵人有控制技就讓小碗去角力。",
+    "ja": "開幕に{agent:知更鸟}が終結スキルでバフをかけ、クイック支援で{agent:挽昼}を出す。{agent:挽昼}がダメージを与えたら{agent:珂蕾妲}に替えて強化特殊スキルでブレイク値を溜め、{agent:挽昼}に戻してフィールドで攻撃しつつ印を溜める。敵の拘束技には小さい姿で受け流す。",
+    "ko": "개막에 {agent:知更鸟}가 궁극기로 버프를 걸고, 퀵 지원으로 {agent:挽昼}를 꺼낸다. {agent:挽昼}가 피해를 준 뒤 {agent:珂蕾妲}로 바꿔 강화 특수 스킬로 그로기 수치를 쌓고, 다시 {agent:挽昼}로 필드에서 공격하며 표식을 쌓는다. 적의 제압기에는 작은 형태로 맞받는다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "rotation",
+   "at": 604,
+   "team": "挽昼珂蕾妲知更鸟",
+   "text": {
+    "en": "Before the Stun, aim for three detonations, which fill 120 of her gauge, and keep 30-odd Sharpness for the Stun window; switch to {agent:珂蕾妲} whenever she has energy to Stun the enemy.",
+    "zh-tw": "首要目標是失衡前打出 3 次毀傷拿 120 願火，並留 30 多點銳能在失衡時間用；{agent:珂蕾妲}有能量就切出來打失衡。",
+    "ja": "ブレイク前に起爆を3回起こしてゲージを120溜め、シャープネスを30ほどブレイク中のために残すのが第一目標。{agent:珂蕾妲}にエネルギーがあれば替えてブレイクさせる。",
+    "ko": "그로기 전에 기폭을 3번 일으켜 게이지 120을 채우고, 예리를 30 남짓 그로기 시간을 위해 남기는 것이 첫 목표다. {agent:珂蕾妲}에게 에너지가 있으면 교체해 그로기를 만든다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "rotation",
+   "at": 614,
+   "team": "挽昼珂蕾妲知更鸟",
+   "text": {
+    "en": "In the Stun window: {agent:挽昼} holds Basic Attack to throw her spear (two tokens), takes the Chain Attack herself, casts the first stage of her Ultimate, uses one EX Special Attack, casts the second stage, and fills the rest with two EX Special Attacks; it ends right as the Stun does, and pays a little more than the simple 1-2-3.",
+    "zh-tw": "失衡後打固定流程：{agent:挽昼}長按普攻消耗願火投擲標槍、獲得兩顆豆子，觸發連攜窗口後連攜自己，先打一段終結技，動畫結束後消耗黃豆打一次強化特殊技，再打二段終結技，剩下的失衡時間打兩個強化特殊技；打完剛好失衡結束，倍率比 123 連招高一點，追求上限推薦練這套。",
+    "ja": "ブレイク中の固定手順：{agent:挽昼}が通常攻撃長押しで槍を投げ（トークン2個）、連携スキルで自分を選び、終結スキル1段目、強化特殊スキル1回、終結スキル2段目、残りの時間で強化特殊スキル2回。ちょうどブレイク終了で終わり、簡単な1-2-3より少し倍率が高い。",
+    "ko": "그로기 중 고정 순서: {agent:挽昼}가 일반 공격을 길게 눌러 창을 던지고(토큰 2개), 연계 스킬로 자신을 고르고, 궁극기 1단계, 강화 특수 스킬 1회, 궁극기 2단계, 남은 시간에 강화 특수 스킬 2회. 그로기가 끝날 때 딱 맞게 끝나며, 간단한 1-2-3보다 배율이 조금 높다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 47,
+   "topic": "play",
+   "text": {
+    "en": "Her Stun window is fixed: one charged Basic Attack, two Ultimates and three EX Special Attacks; as with {agent:叶瞬光}, do not press whatever lights up, but save resources for the Stun window.",
+    "zh-tw": "她在失衡期的操作固定，只需要打一個強化普攻、兩個終結技、三個強化特殊技；實戰中跟{agent:叶瞬光}一樣，哪裡亮了點哪裡是不行的，要留資源到失衡期。",
+    "ja": "ブレイク中の操作は固定で、強化通常攻撃1回、終結スキル2回、強化特殊スキル3回だけ。{agent:叶瞬光}と同じく光ったものを押すのではなく、ブレイクまでリソースを残す。",
+    "ko": "그로기 중 조작은 고정이다. 강화 일반 공격 1회, 궁극기 2회, 강화 특수 스킬 3회뿐이다. {agent:叶瞬光}처럼 빛나는 대로 누르면 안 되고, 그로기까지 자원을 남겨야 한다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 342,
+   "topic": "play",
+   "text": {
+    "en": "The 1-2-3 combo for when it all gets confusing: once her gauge is full, a charged Basic Attack (two tokens), then both Ultimates back to back, then three EX Special Attacks after the animation; when Sharpness runs out, start the next round. It is the simplest way and loses some multiplier.",
+    "zh-tw": "聽亂了就無腦記「123 連招」：資源打夠就長按普攻打重擊獲得兩個豆子，然後連按兩個終結技，動畫結束後連打三個強化特殊技，看到銳能耗完就開啟新一輪；這套只是最簡單的輪椅出招，代價是會丟失一些倍率。",
+    "ja": "迷ったら「1-2-3」：ゲージが溜まったら通常攻撃長押しで重撃（トークン2個）、終結スキルを2回続けて、演出後に強化特殊スキルを3回。シャープネスが尽きたら次の周回へ。最も簡単な出し方で、その分倍率は少し落ちる。",
+    "ko": "헷갈리면 '1-2-3': 게이지가 차면 일반 공격 길게 눌러 강공격(토큰 2개), 궁극기 2회 연속, 연출 후 강화 특수 스킬 3회. 예리가 바닥나면 다음 바퀴를 시작한다. 가장 간단한 방식이며 그만큼 배율을 조금 잃는다."
+   }
+  },
+  {
+   "source": "mengxuan-sunbringer",
+   "kind": "tip",
+   "at": 441,
+   "topic": "play",
+   "text": {
+    "en": "Skills: her Basic Attack, Special Attack and Ultimate share the damage evenly, so max all three; Dodge only a token amount.",
+    "zh-tw": "技能加點：普攻、特殊技、終結技的出傷分布比較平衡，優先級難分伯仲，全部拉滿即可；閃避意思意思就好。",
+    "ja": "スキル強化：通常攻撃・特殊スキル・終結スキルのダメージ配分が均等なので優先度に差はなく、すべて最大まで。回避は形だけでよい。",
+    "ko": "스킬: 일반 공격, 특수 스킬, 궁극기의 딜 비중이 고르게 나뉘어 우선순위를 가리기 어려우니 모두 최대로 올린다. 회피는 형식적으로만."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "pull",
+   "at": 20,
+   "text": {
+    "en": "{agent:知更鸟} is the slot-3 support of Armorer teams and a must-have there: anyone playing {agent:挽昼} or {agent:克拉蕾} should build her.",
+    "zh-tw": "{agent:知更鸟}是鋒御隊的 3 號位輔助，玩鋒御必帶：玩{agent:挽昼}或{agent:克拉蕾}的話一定要養她。",
+    "ja": "{agent:知更鸟}は鋭御チームの3枠目のサポートで、鋭御には必須：{agent:挽昼}か{agent:克拉蕾}を使うなら必ず育てたい。",
+    "ko": "{agent:知更鸟}는 단조 파티의 3번 자리 서포터로 단조에는 필수다. {agent:挽昼}나 {agent:克拉蕾}를 쓴다면 반드시 키워야 한다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "pull",
+   "at": 44,
+   "text": {
+    "en": "She is given free at login, so the question is only whether to add Mindscape Cinema or her W-Engine.",
+    "zh-tw": "她登入就送，要討論的只是要不要額外補意象影畫或音擎。",
+    "ja": "ログインで無料でもらえるので、考えるのは心象映画や音動機を追加するかどうかだけである。",
+    "ko": "로그인만 하면 무료로 받으므로, 고민할 것은 형상 시네마나 W-엔진을 더 투자할지뿐이다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "pull",
+   "at": 62,
+   "text": {
+    "en": "Gains the creator gives for the main damage dealers: {agent:挽昼}'s signature W-Engine 25%, her {ms:1} 15% with a faster start, her {ms:2} 29%; {agent:克拉蕾}'s signature W-Engine 20%, her {ms:1} 18%, her {ms:2} 12%.",
+    "zh-tw": "創作者給主 C 的提升：{agent:挽昼}專屬音擎 25%、{ms:1} 15% 並加速啟動、{ms:2} 29%；{agent:克拉蕾}專屬音擎 20%、{ms:1} 18%、{ms:2} 12%。",
+    "ja": "投稿者が示すメインアタッカーの効果：{agent:挽昼}のモチーフ音動機25%、{ms:1}15%で立ち上がりが速くなり、{ms:2}29%。{agent:克拉蕾}のモチーフ音動機20%、{ms:1}18%、{ms:2}12%。",
+    "ko": "제작자가 제시한 메인 딜러의 효과: {agent:挽昼} 전용 W-엔진 25%, {ms:1} 15%에 시동이 빨라짐, {ms:2} 29%. {agent:克拉蕾} 전용 W-엔진 20%, {ms:1} 18%, {ms:2} 12%."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "pull",
+   "at": 70,
+   "text": {
+    "en": "For a {agent:挽昼} team the best value is {agent:挽昼}'s signature W-Engine first, then her {ms:1}, then her {ms:2}, and only then {agent:知更鸟}'s W-Engine.",
+    "zh-tw": "對{agent:挽昼}隊伍而言，最有性價比的抽法是先抽{agent:挽昼}專屬音擎，再抽她的{ms:1}、{ms:2}，最後才是{agent:知更鸟}的音擎。",
+    "ja": "{agent:挽昼}チームで最もコスパが良いのは、{agent:挽昼}のモチーフ音動機、次に{ms:1}、{ms:2}、最後に{agent:知更鸟}の音動機。",
+    "ko": "{agent:挽昼} 파티라면 가성비가 가장 좋은 순서는 {agent:挽昼} 전용 W-엔진, 그다음 {ms:1}, {ms:2}, 마지막으로 {agent:知更鸟}의 W-엔진이다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "pull",
+   "at": 78,
+   "text": {
+    "en": "For {agent:克拉蕾}: her signature W-Engine, then her {ms:1}, then {agent:知更鸟}'s W-Engine; after that either {agent:知更鸟}'s {ms:1} or {agent:克拉蕾}'s {ms:2}.",
+    "zh-tw": "對{agent:克拉蕾}則是她的專屬音擎後抽{ms:1}，再抽{agent:知更鸟}音擎；之後抽{agent:知更鸟}的{ms:1}或{agent:克拉蕾}的{ms:2}都行。",
+    "ja": "{agent:克拉蕾}ならモチーフ音動機の後に{ms:1}、次に{agent:知更鸟}の音動機。その後は{agent:知更鸟}の{ms:1}でも{agent:克拉蕾}の{ms:2}でもよい。",
+    "ko": "{agent:克拉蕾}라면 전용 W-엔진 다음 {ms:1}, 그다음 {agent:知更鸟}의 W-엔진. 그 뒤로는 {agent:知更鸟}의 {ms:1}이든 {agent:克拉蕾}의 {ms:2}든 괜찮다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "pull",
+   "at": 85,
+   "text": {
+    "en": "If you cannot decide, pull what you like, not what is strongest or most expensive.",
+    "zh-tw": "實在拿不定主意的話，不抽對的不抽貴的，要抽就抽你喜歡的。",
+    "ja": "決めきれないなら、強さや値段ではなく好きなものを引けばよい。",
+    "ko": "정 결정하지 못하겠다면 강한 것이나 비싼 것보다 좋아하는 것을 뽑으면 된다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "pull",
+   "at": 449,
+   "text": {
+    "en": "With enough budget, her signature W-Engine at {ms:0} (0+1) comes first, then 1+1 and 2+1; past that, go straight to 6+1.",
+    "zh-tw": "預算充足的話優先 0+1，其次 1+1、2+1，再往上就建議一步到位 6+1。",
+    "ja": "予算に余裕があれば0+1（{ms:0}とモチーフ音動機）を優先し、次に1+1、2+1。その先は一気に6+1を勧める。",
+    "ko": "예산이 넉넉하면 0+1({ms:0}과 전용 W-엔진)을 우선하고, 다음은 1+1, 2+1. 그 이상은 한 번에 6+1까지 가기를 권한다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "gain",
+   "at": 482,
+   "item": {
+    "mindscape": 1
+   },
+   "value": {
+    "en": "15% for {agent:挽昼}; 12% in a {agent:克拉蕾} team",
+    "zh-tw": "對{agent:挽昼} 15%；放在{agent:克拉蕾}隊伍只有 12%",
+    "ja": "{agent:挽昼}で15%、{agent:克拉蕾}チームでは12%",
+    "ko": "{agent:挽昼}는 15%, {agent:克拉蕾} 파티에서는 12%"
+   },
+   "cond": {
+    "en": "both effects last, in theory, the whole fight",
+    "zh-tw": "兩個效果理論上全覆蓋",
+    "ja": "どちらの効果も理論上は常時発動",
+    "ko": "두 효과 모두 이론상 전투 내내 유지"
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "gain",
+   "at": 501,
+   "item": {
+    "mindscape": 2
+   },
+   "value": {
+    "en": "about 15% to 12%",
+    "zh-tw": "大約 15%～12%",
+    "ja": "約15〜12%",
+    "ko": "약 15~12%"
+   },
+   "cond": {
+    "en": "her follow-up attack every 10 seconds in the background keeps it up all fight",
+    "zh-tw": "她在後台每 10 秒發動一次追加攻擊，效果全覆蓋",
+    "ja": "控え中は10秒ごとに追加攻撃するため常時発動",
+    "ko": "대기 중 10초마다 추가 공격을 하므로 전투 내내 유지"
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "gain",
+   "at": 513,
+   "item": {
+    "mindscape": 4
+   },
+   "value": {
+    "en": "almost nothing, about 1% at most",
+    "zh-tw": "幾乎沒有提升，頂多 1%",
+    "ja": "ほぼ効果なし、多くて1%",
+    "ko": "거의 없음, 많아야 1%"
+   },
+   "cond": {
+    "en": "she deals little damage herself and the cooldown is long",
+    "zh-tw": "她本身沒什麼傷害，冷卻也較長",
+    "ja": "本人の与ダメージが少なく、クールタイムも長い",
+    "ko": "본인 피해가 적고 쿨타임도 길다"
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "gain",
+   "at": 525,
+   "item": {
+    "mindscape": 6
+   },
+   "value": {
+    "en": "about 10% overall; one of the few support {ms:6} effects that lift the whole team, not only herself",
+    "zh-tw": "綜合約 10%；少數不只提升自身、也提升全隊的輔助{ms:6}",
+    "ja": "総合で約10%。自身だけでなくチーム全体を強化する数少ないサポートの{ms:6}",
+    "ko": "종합 약 10%. 자신만이 아니라 파티 전체를 강화하는 몇 안 되는 서포터 {ms:6}"
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "build",
+   "at": 386,
+   "wengines": [
+    "星韵流彩",
+    "奔袭獠牙",
+    "半糖雪兔",
+    "兔能环",
+    "正版变身器"
+   ],
+   "disc4": [
+    "雪兔梦游仙境"
+   ],
+   "disc2": [
+    "云岿如我"
+   ],
+   "note": {
+    "en": "W-Engines in the creator's order; Drive Disc main stats: HP on slots 4 and 5, Energy Regen on slot 6",
+    "zh-tw": "音擎依創作者的順序；驅動光碟主屬性：4、5 號位生命值，6 號位能量自動回復",
+    "ja": "音動機は投稿者の順。ドライバディスクのメインステータス：4・5番はHP、6番はエネルギー自動回復",
+    "ko": "W-엔진은 제작자의 순서. 디스크 주 옵션: 4·5번 HP, 6번 에너지 자동 회복"
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "gain",
+   "at": 352,
+   "item": {
+    "weng": "星韵流彩"
+   },
+   "value": {
+    "en": "about 20%, and another 13% at full refinement",
+    "zh-tw": "約 20%，滿精再多 13%",
+    "ja": "約20%、完凸でさらに13%",
+    "ko": "약 20%, 풀재련 시 13% 추가"
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "reason",
+   "at": 362,
+   "topic": "gear",
+   "text": {
+    "en": "The most valuable part of {weng:星韵流彩} is its team Laceration DMG buff, rare for the new Armorer line-up.",
+    "zh-tw": "{weng:星韵流彩}含金量最高的是全隊銳暴傷害提升，這個增益對鋒御這個新體系而言比較稀缺。",
+    "ja": "{weng:星韵流彩}で最も価値があるのはチーム全体の暴傷ダメージアップで、新しい鋭御の体系では貴重な効果である。",
+    "ko": "{weng:星韵流彩}에서 가장 가치 있는 것은 파티 전체 절상 피해 증가로, 새 체계인 단조에는 드문 효과다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "tip",
+   "at": 389,
+   "topic": "gear",
+   "text": {
+    "en": "The first S-Rank substitute is {agent:凯撒}'s signature {weng:奔袭獠牙}, at about 85% of her own; next is {agent:照}'s signature {weng:半糖雪兔}.",
+    "zh-tw": "S 級下位替代優先用{agent:凯撒}的專屬{weng:奔袭獠牙}，約有專武的 85%；其次是{agent:照}的專屬{weng:半糖雪兔}。",
+    "ja": "S級の代わりはまず{agent:凯撒}のモチーフ{weng:奔袭獠牙}で、モチーフの約85%。次が{agent:照}のモチーフ{weng:半糖雪兔}。",
+    "ko": "S급 대체품으로는 먼저 {agent:凯撒}의 전용 {weng:奔袭獠牙}로 전용 무기의 약 85%이고, 다음은 {agent:照}의 전용 {weng:半糖雪兔}다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "tip",
+   "at": 400,
+   "topic": "gear",
+   "text": {
+    "en": "Without those, the A-Rank {weng:兔能环} or {weng:正版变身器} reach about 73% of her signature W-Engine.",
+    "zh-tw": "都沒有的話，A 級的{weng:兔能环}或{weng:正版变身器}也有專武差不多 73% 的水平。",
+    "ja": "どちらもなければ、A級の{weng:兔能环}か{weng:正版变身器}でもモチーフの約73%になる。",
+    "ko": "둘 다 없다면 A급 {weng:兔能环}나 {weng:正版变身器}로도 전용 무기의 약 73% 수준이다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "reason",
+   "at": 414,
+   "topic": "gear",
+   "text": {
+    "en": "Sub-stats: HP only; stack HP to 26,000 first, which she needs to get all of her buffs, then a little CRIT Rate.",
+    "zh-tw": "副屬性只要生命值：先把生命值堆到 26000 才能吃滿全部增益，之後可以堆一點暴擊率。",
+    "ja": "サブステータスはHPだけでよい。まずHPを26000まで積むとすべての強化を最大まで得られ、その後で会心率を少し積む。",
+    "ko": "보조 옵션은 HP만 있으면 된다. 먼저 HP를 26000까지 쌓아야 모든 버프를 최대로 받고, 그다음 치명타 확률을 조금 쌓는다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "tip",
+   "at": 341,
+   "topic": "play",
+   "text": {
+    "en": "Skills: max her Core Skill first, then her Special Attack.",
+    "zh-tw": "技能先點滿核心技，再拉滿特殊技。",
+    "ja": "スキルはまずコアスキルを最大まで上げ、次に特殊スキル。",
+    "ko": "스킬은 먼저 핵심 스킬을 최대로 올리고, 그다음 특수 스킬을 올린다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "reason",
+   "at": 36,
+   "topic": "play",
+   "text": {
+    "en": "In slot 3 she takes almost no skill: she comes on twice a run, and her buff lasts 95 seconds, so a 180-second fight needs one refresh.",
+    "zh-tw": "作為 3 號位操作難度約等於沒有：一局只要出場兩次，增益長達 95 秒，180 秒的戰鬥只需補一次。",
+    "ja": "3枠目としての操作難度はほぼゼロ：1戦で2回出るだけで、強化は95秒続くため、180秒の戦闘でかけ直しは1回で済む。",
+    "ko": "3번 자리로서 조작 난도는 거의 없다. 한 판에 두 번만 나오면 되고 버프가 95초 지속되어, 180초 전투에서 한 번만 갱신하면 된다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "tip",
+   "at": 420,
+   "topic": "teams",
+   "text": {
+    "en": "As the Armorer specialist support she goes with whichever of the two Armorer agents you have, {agent:克拉蕾} or {agent:挽昼}.",
+    "zh-tw": "作為鋒御專拐，搭配兩位鋒御角色{agent:克拉蕾}和{agent:挽昼}，有誰用誰。",
+    "ja": "鋭御専用のサポートで、2人の鋭御{agent:克拉蕾}と{agent:挽昼}のうち持っている方と組む。",
+    "ko": "단조 전용 서포터로, 두 단조 에이전트 {agent:克拉蕾}와 {agent:挽昼} 중 가진 쪽과 함께 쓴다."
+   }
+  },
+  {
+   "source": "mengxuan-robin",
+   "kind": "tip",
+   "at": 428,
+   "topic": "teams",
+   "text": {
+    "en": "Routine: she goes in first and casts her Ultimate at the start, which puts all her buffs up; then she sings in the background while the main damage dealer fights; when the bar under her portrait fills, switch her in once more, and she can stay out for the rest of the run.",
+    "zh-tw": "流程：她當 1 號位起手，開局直接放終結技，增益就上滿了，然後去後台唱歌，換主 C 輸出；看到頭像下方資源條打滿，再切她出來一次，之後不用再上場，整局都覆蓋。",
+    "ja": "手順：1番手で出し、開幕すぐに終結スキルを使えば強化がすべてかかる。あとは控えで歌わせ、メインアタッカーで攻撃する。立ち絵下のゲージが満タンになったらもう一度切り替えて出し、その後は最後まで出す必要がない。",
+    "ko": "순서: 1번으로 시작해 개막하자마자 궁극기를 쓰면 버프가 모두 걸린다. 이후 대기석에서 노래하게 두고 메인 딜러로 공격한다. 초상화 아래 게이지가 차면 한 번 더 교체해 내보내고, 그 뒤로는 끝까지 나올 필요가 없다."
+   }
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "蕾米埃尔",
+   "role": "damage",
+   "value": "T0"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "挽昼",
+   "role": "damage",
+   "value": "T0"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "蕾米埃尔",
+   "role": "support",
+   "value": "T0"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "卢西娅",
+   "role": "support",
+   "value": "T0"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "千夏",
+   "role": "support",
+   "value": "T0"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "知更鸟",
+   "role": "defense",
+   "value": "T0"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "叶瞬光",
+   "role": "damage",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "维琳娜",
+   "role": "damage",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "菲欧妮",
+   "role": "damage",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "洛克茜",
+   "role": "stun",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "琉音",
+   "role": "stun",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "诺姆",
+   "role": "stun",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "维琳娜",
+   "role": "support",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "耀嘉音",
+   "role": "support",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "柚叶",
+   "role": "support",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "丽娜",
+   "role": "support",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "照",
+   "role": "defense",
+   "value": "T0.5"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "雅",
+   "role": "damage",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "仪玄",
+   "role": "damage",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "希格莉德",
+   "role": "damage",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "赛维里安",
+   "role": "damage",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "克拉蕾",
+   "role": "damage",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "爱芮",
+   "role": "damage",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "柏妮思",
+   "role": "damage",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "爱丽丝",
+   "role": "damage",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "橘福福",
+   "role": "stun",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "扳机",
+   "role": "stun",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "南宫羽",
+   "role": "stun",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "薇薇安",
+   "role": "support",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "妮可",
+   "role": "support",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "席德",
+   "role": "support",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "凯撒",
+   "role": "defense",
+   "value": "T1"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "佩洛伊斯",
+   "role": "damage",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "伊德海莉",
+   "role": "damage",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "星徽·比利",
+   "role": "damage",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "希希芙",
+   "role": "damage",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "席德",
+   "role": "damage",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "普罗米娅",
+   "role": "damage",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "简",
+   "role": "damage",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "般岳",
+   "role": "damage",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "珂蕾妲",
+   "role": "stun",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "莱特",
+   "role": "stun",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "苍角",
+   "role": "support",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "奥菲丝&「鬼火」",
+   "role": "support",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "潘引壶",
+   "role": "defense",
+   "value": "T2"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "零号·安比",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "「11号」",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "柳",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "艾莲",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "悠真",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "雨果",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "猫又",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "伊芙琳",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "朱鸢",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "格莉丝",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "派派",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "安东",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "可琳",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "比利",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "真斗",
+   "role": "damage",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "莱卡恩",
+   "role": "stun",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "青衣",
+   "role": "stun",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "波可娜",
+   "role": "stun",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "安比",
+   "role": "stun",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "露西",
+   "role": "support",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "赛斯",
+   "role": "defense",
+   "value": "T3"
+  },
+  {
+   "source": "laowa-tier-3.4",
+   "kind": "tier",
+   "reply": 322347075057,
+   "agent": "本",
+   "role": "defense",
+   "value": "T3"
+  }
+ ]
+}

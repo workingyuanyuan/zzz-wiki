@@ -1,0 +1,279 @@
+// Shared site facts and URL rules. Plain JS so astro.config.mjs, Astro code and
+// the check script all use the same rules.
+
+// The public address, including the sub-path of a GitHub Pages project site, without a
+// trailing slash. SITE_URL overrides it for local agent tests (see tests/agent-eval/README.md).
+export const SITE = (process.env.SITE_URL ?? 'https://yuanaruru.com/zzz-wiki').replace(/\/+$/, '');
+/** Scheme and host of SITE. */
+export const ORIGIN = new URL(SITE).origin;
+/** Sub-path the site is served under: `/zzz-wiki`, or the empty string at a domain root. */
+export const BASE = new URL(SITE).pathname.replace(/\/+$/, '');
+export const TITLE = { en: 'ZZZ Wiki', 'zh-TW': '絕區零 Wiki', 'zh-CN': '绝区零 Wiki', ja: 'ゼンゼロ Wiki', ko: '젠레스 존 제로 Wiki' };
+export const DESCRIPTION =
+	"Unofficial reference for the game Zenless Zone Zero (絕區零, ゼンレスゾーンゼロ, 젠레스 존 제로): agents, W-Engines, Drive Discs, versions and Signal Search channels, read from the official site.";
+
+/** Root-relative address for an `href` or `src` in HTML: the site path behind BASE. */
+export function withBase(path) {
+	return BASE + path;
+}
+
+/**
+ * Locales: `dir` is the content sub-folder and URL prefix ('' = root); `maxDescription` is the
+ * length limit of the one-sentence answer, in characters. A language may lack pages for a
+ * time: `records/pending.json` lists the English pages it does not have yet.
+ */
+export const LOCALES = [
+	{ dir: '', lang: 'en', label: 'English', maxDescription: 110 },
+	{ dir: 'zh-tw', lang: 'zh-TW', label: '繁體中文', maxDescription: 70 },
+	{ dir: 'zh-cn', lang: 'zh-CN', label: '简体中文', maxDescription: 70 },
+	{ dir: 'ja', lang: 'ja', label: '日本語', maxDescription: 70 },
+	{ dir: 'ko', lang: 'ko', label: '한국어', maxDescription: 90 },
+];
+
+/** Starlight's route data gives the home page an empty id; the collection calls it `index`. */
+export function pageId(id) {
+	return id === '' ? 'index' : id;
+}
+
+/** Locale of a content entry id such as `agents/ellen`, `zh-tw/agents/ellen`, `index`, `zh-tw`. */
+export function localeOf(id) {
+	return (
+		LOCALES.find((l) => l.dir && (id === l.dir || id.startsWith(l.dir + '/'))) ?? LOCALES[0]
+	);
+}
+
+/** Entry id without its locale prefix. The home page is `index` in every locale. */
+export function bareId(id) {
+	const { dir } = localeOf(id);
+	if (!dir) return id;
+	return id === dir ? 'index' : id.slice(dir.length + 1);
+}
+
+/** Entry id of the same page in another locale. */
+export function idInLocale(id, locale) {
+	const bare = bareId(id);
+	if (!locale.dir) return bare;
+	return bare === 'index' ? locale.dir : `${locale.dir}/${bare}`;
+}
+
+/** Site path of the HTML page for an entry id. */
+export function htmlPath(id) {
+	return id === 'index' ? '/' : `/${id}/`;
+}
+
+/** Site path of the Markdown twin: drop the trailing slash, append `.md`; home is `/index.md`. */
+export function mdPath(id) {
+	return `/${id}.md`;
+}
+
+/** Markdown twin of an internal HTML path such as `/agents/ellen/` or `/`. */
+export function mdPathFromHtmlPath(path) {
+	const trimmed = path.replace(/^\/+|\/+$/g, '');
+	return mdPath(trimmed === '' ? 'index' : trimmed);
+}
+
+/** Site path of a language's page index: `/llms.txt`, `/zh-tw/llms.txt`. */
+export function llmsPath(locale) {
+	return `${locale.dir ? '/' + locale.dir : ''}/llms.txt`;
+}
+
+/**
+ * The opening of each language's llms.txt: what a reader gets wrong without being told.
+ * Site-specific. Keep it short: it shares the first 5,000 characters with the page list.
+ */
+export const LLMS_NOTES = {
+	en: {
+		summary: DESCRIPTION,
+		heading: 'Before you answer',
+		notes: [
+			"A Signal Search channel or event that starts \"after the update\" opens when the update maintenance ends; the maintenance starts at 06:00 UTC+8 on every server at once and takes about five hours. End times written as server time are counted on each server's own clock, so they fall at different moments by region. The Japanese and Korean notices write them as the Asia server's clock in JST or KST (14:59 server time becomes 15:59 JST). Pages give the dates and never say what is open now.",
+			"Facts are those of the global service (zenless.hoyoverse.com). The mainland China service is not covered; Simplified Chinese names come from the game data.",
+			"An agent or W-Engine is listed only once an official notice or the official Signal Search details show it obtainable. Agents shown in trailers, livestreams or test servers are not on any page, even when a notice already names them.",
+			"One agent has five spellings: English (Ellen), Traditional Chinese (艾蓮), Simplified Chinese (艾莲), Japanese (エレン) and Korean (엘렌), plus a full name (Ellen Joe). Notices sometimes use the full name (星見雅 for Miyabi). Page addresses use the lower-case English name. An official notice has one id in every language: /en-us/news/<id>, /zh-tw/news/<id>, /ja-jp/news/<id>, /ko-kr/news/<id>.",
+			"This is an unofficial site. Dates, channels, attributes and names are read from official notices and the official site; base stats, W-Engine and Drive Disc numbers are game data 3.4 from the EnkaNetwork/API-docs store at a fixed commit. Skill and item descriptions are not shown. Tier lists, teams, builds and which agents to pull are only in the Community guides section (/community/): a tier list and one guide page per agent, each rating and recommendation a named player's, with its link and the version and server the player played; no other page cites them.",
+			"Every page has a Markdown twin: drop the trailing slash and append `.md`.",
+		],
+		pages: 'Pages',
+		home: 'Home page: the index pages, which list every page',
+		full: 'All pages in one file',
+		digest: 'Answer, caveat, dates and sources of every page, without the body',
+		json: 'All pages in every language, with alternative names, as JSON',
+		otherLanguage: 'This index in',
+		more: 'More',
+	},
+	'zh-TW': {
+		summary: "《絕區零》(Zenless Zone Zero) 的非官方資料站：代理人、音擎、驅動光碟、版本與調頻頻道，內容讀自官方網站。",
+		heading: '回答之前',
+		notes: [
+			"寫著「版本更新後」開始的調頻頻道與活動，在更新維護結束時開放；維護在各伺服器同時於 06:00（UTC+8）開始，約需 5 小時。寫成伺服器時間的結束時間依各伺服器自己的時鐘計算，不同地區的實際時刻不同。日文與韓文公告把它們寫成 Asia 伺服器的時間並換成 JST 或 KST（伺服器時間 14:59 寫成 15:59 JST）。頁面只給日期，不說現在開放什麼。",
+			"內容以國際服 (zenless.hoyoverse.com) 為準，不含中國大陸服；簡體中文名稱取自遊戲資料。",
+			"代理人與音擎要等官方公告或官方調頻詳情顯示可以取得才列入。預告、直播或測試服出現的代理人不在任何頁面上，即使公告已提到名字。",
+			"一名代理人有五種寫法：英文 (Ellen)、繁體中文 (艾蓮)、簡體中文 (艾莲)、日文 (エレン)、韓文 (엘렌)，另有全名 (艾蓮·喬)。公告有時用全名（雅寫成星見雅）。頁面網址使用小寫英文名稱。同一則官方公告在各語言用同一個 id：/en-us/news/<id>、/zh-tw/news/<id>、/ja-jp/news/<id>、/ko-kr/news/<id>。",
+			"本站並非官方網站。日期、頻道、屬性與名稱讀自官方公告與官方網站；基礎屬性、音擎與驅動光碟的數值是 EnkaNetwork/API-docs 固定提交中的遊戲資料 3.4。不收錄技能與道具說明文字。強度榜、配隊、養成與該抽哪些代理人，只在「社群攻略」一區（/zh-tw/community/）：一份強度榜與每名代理人一頁攻略，每項評價與建議都是具名玩家的看法，附連結及該玩家所玩的版本與伺服器；其他頁不引用它們。",
+			"每一頁都有 Markdown 版本：去掉結尾的斜線，加上 `.md`。",
+		],
+		pages: '頁面',
+		home: '首頁：各索引頁，索引頁列出所有頁面',
+		full: '所有頁面合併成一個檔案',
+		digest: '每一頁的答案、注意事項、日期與出處，不含內文',
+		json: '所有語言的所有頁面與別名，JSON 格式',
+		otherLanguage: '本索引的其他語言',
+		more: '更多',
+	},
+	'zh-CN': {
+		summary: "《绝区零》(Zenless Zone Zero) 的非官方资料站：代理人、音擎、驱动盘、版本与调频频道，内容读自官方网站。",
+		heading: '回答之前',
+		notes: [
+			"写着「版本更新后」开始的调频频道与活动，在更新维护结束时开放；维护在各服务器同时于 06:00（UTC+8）开始，约需 5 小时。写成服务器时间的结束时间依各服务器自己的时钟计算，不同地区的实际时刻不同。日文与韩文公告把它们写成 Asia 服务器的时间并换成 JST 或 KST（服务器时间 14:59 写成 15:59 JST）。页面只给日期，不说现在开放什么。",
+			"内容以国际服 (zenless.hoyoverse.com) 为准，不含中国大陆服；简体中文名称取自游戏资料。",
+			"代理人与音擎要等官方公告或官方调频详情显示可以取得才列入。预告、直播或测试服出现的代理人不在任何页面上，即使公告已提到名字。",
+			"一名代理人有五种写法：英文 (Ellen)、繁体中文 (艾莲)、简体中文 (艾莲)、日文 (エレン)、韩文 (엘렌)，另有全名 (艾莲·乔)。公告有时用全名（雅写成星见雅）。页面网址使用小写英文名称。同一则官方公告在各语言用同一个 id：/en-us/news/<id>、/zh-tw/news/<id>、/ja-jp/news/<id>、/ko-kr/news/<id>。",
+			"本站并非官方网站。日期、频道、属性与名称读自官方公告与官方网站；基础属性、音擎与驱动盘的数值是 EnkaNetwork/API-docs 固定提交中的游戏资料 3.4。不收录技能与道具说明文字。强度榜、配队、养成与该抽哪些代理人，只在「社群攻略」一区（/zh-cn/community/）：一份强度榜与每名代理人一页攻略，每项评价与建议都是具名玩家的看法，附链接及该玩家所玩的版本与服务器；其他页不引用它们。",
+			"每一页都有 Markdown 版本：去掉结尾的斜线，加上 `.md`。",
+		],
+		pages: '页面',
+		home: '首页：各索引页，索引页列出所有页面',
+		full: '所有页面合并成一个文件',
+		digest: '每一页的答案、注意事项、日期与出处，不含正文',
+		json: '所有语言的所有页面与别名，JSON 格式',
+		otherLanguage: '本索引的其他语言',
+		more: '更多',
+	},
+	ja: {
+		summary: "『ゼンレスゾーンゼロ』(Zenless Zone Zero) の非公式資料サイト：エージェント、音動機、ドライバディスク、バージョン、変調チャンネルを公式サイトから読み取ってまとめています。",
+		heading: '回答の前に',
+		notes: [
+			"「アップデート後」に始まる変調チャンネルやイベントは、アップデートのメンテナンス終了時に開始します。メンテナンスは全サーバー同時に06:00（UTC+8）に始まり、約5時間かかります。サーバー時間で書かれた終了時刻は各サーバーの時計で数えるため、地域によって実際の時刻が異なります。日本語版のお知らせはこれを Asia サーバーの時刻として JST で書きます（サーバー時間14:59は15:59 JST）。ページは日付だけを載せ、いま何が開催中かは書きません。",
+			"内容はグローバル版 (zenless.hoyoverse.com) のものです。中国本土版は扱いません。簡体字の名前はゲームデータによります。",
+			"エージェントと音動機は、公式のお知らせか公式の変調詳細で入手できると確認できてから載せます。予告、生放送、テストサーバーに出たエージェントは、お知らせに名前があってもどのページにも載せません。",
+			"エージェントの名前は5通りあります：英語 (Ellen)、繁体字 (艾蓮)、簡体字 (艾莲)、日本語 (エレン)、韓国語 (엘렌)。ほかにフルネーム (エレン・ジョー) があります。お知らせはフルネームを使うことがあります（雅は星見雅）。ページのアドレスは小文字の英語名です。公式のお知らせは全言語で同じ id です：/en-us/news/<id>、/zh-tw/news/<id>、/ja-jp/news/<id>、/ko-kr/news/<id>。",
+			"このサイトは非公式です。日付、チャンネル、属性、名前は公式のお知らせと公式サイトから読み取っています。基礎ステータス、音動機とドライバディスクの数値は EnkaNetwork/API-docs の固定コミットにあるゲームデータ 3.4 です。スキルやアイテムの説明文は載せません。ティア表、編成、育成、どのエージェントを引くかは「コミュニティ攻略」（/ja/community/）だけにあります。ティア表が1つとエージェントごとの攻略ページがあり、どの評価と推奨も名前のあるプレイヤーのもので、リンクとそのプレイヤーがプレイしたバージョンとサーバーが付いています。ほかのページはこれを引用しません。",
+			"すべてのページに Markdown 版があります：末尾のスラッシュを取り、`.md` を付けます。",
+		],
+		pages: 'ページ',
+		home: 'ホームページ：各索引ページ。索引ページがすべてのページを載せています',
+		full: 'すべてのページを1つのファイルにまとめたもの',
+		digest: '各ページの答え、注意点、日付、出典（本文なし）',
+		json: 'すべての言語のすべてのページと別名（JSON）',
+		otherLanguage: 'この索引の他の言語',
+		more: 'その他',
+	},
+	ko: {
+		summary: "《젠레스 존 제로》(Zenless Zone Zero)의 비공식 자료 사이트: 에이전트, W-엔진, 디스크, 버전, 변조 채널을 공식 사이트에서 읽어 정리했습니다.",
+		heading: '답하기 전에',
+		notes: [
+			"「업데이트 후」 시작하는 변조 채널과 이벤트는 업데이트 점검이 끝날 때 열립니다. 점검은 모든 서버에서 06:00(UTC+8)에 동시에 시작해 약 5시간 걸립니다. 서버 시간으로 적힌 종료 시각은 각 서버의 시계로 계산하므로 지역마다 실제 시각이 다릅니다.한국어판 공지는 이를 Asia 서버 시각으로 보고 KST로 씁니다(서버 시간 14:59는 15:59 KST). 페이지는 날짜만 싣고 지금 무엇이 열려 있는지는 쓰지 않습니다.",
+			"내용은 글로벌 서비스(zenless.hoyoverse.com) 기준이며 중국 본토 서비스는 다루지 않습니다. 중국어 간체 이름은 게임 데이터에서 가져왔습니다.",
+			"에이전트와 W-엔진은 공식 공지나 공식 변조 상세에서 획득할 수 있다고 확인된 뒤에 싣습니다. 예고, 생방송, 테스트 서버에 나온 에이전트는 공지에 이름이 있어도 어느 페이지에도 없습니다.",
+			"에이전트 이름은 다섯 가지로 씁니다: 영어(Ellen), 중국어 번체(艾蓮), 중국어 간체(艾莲), 일본어(エレン), 한국어(엘렌). 그 밖에 전체 이름(엘렌 조)이 있습니다. 공지는 전체 이름을 쓰기도 합니다(미야비는 호시미 미야비). 페이지 주소는 소문자 영어 이름입니다. 공식 공지는 모든 언어에서 같은 id입니다: /en-us/news/<id>, /zh-tw/news/<id>, /ja-jp/news/<id>, /ko-kr/news/<id>.",
+			"이 사이트는 비공식 사이트입니다. 날짜, 채널, 속성, 이름은 공식 공지와 공식 사이트에서 읽었습니다. 기본 스탯, W-엔진과 디스크 수치는 EnkaNetwork/API-docs 고정 커밋의 게임 데이터 3.4입니다. 스킬과 아이템 설명문은 싣지 않습니다. 티어표, 파티 구성, 육성, 어떤 에이전트를 뽑을지는 「커뮤니티 공략」(/ko/community/)에만 있습니다. 티어표 하나와 에이전트별 공략 페이지가 있으며, 모든 평가와 추천은 이름이 밝혀진 플레이어의 것으로 링크와 그 플레이어가 플레이한 버전과 서버가 붙어 있습니다. 다른 페이지는 이를 인용하지 않습니다.",
+			"모든 페이지에 Markdown 버전이 있습니다: 끝의 슬래시를 빼고 `.md`를 붙입니다.",
+		],
+		pages: '페이지',
+		home: '홈페이지: 각 색인 페이지. 색인 페이지가 모든 페이지를 나열합니다',
+		full: '모든 페이지를 한 파일로 합친 것',
+		digest: '각 페이지의 답, 주의 사항, 날짜, 출처(본문 제외)',
+		json: '모든 언어의 모든 페이지와 다른 이름(JSON)',
+		otherLanguage: '이 색인의 다른 언어',
+		more: '더 보기',
+	},
+};
+
+/** UI labels for the facts shown on every page, in both outputs. */
+export const LABELS = {
+	en: {
+		appliesTo: 'Applies to',
+		caveat: 'Caveat',
+		effectiveDate: 'Source dated',
+		lastVerified: 'Last verified',
+		aliases: 'Also written',
+		sources: 'Sources',
+		art: 'Art',
+		artBy: 'HoYoverse, from the official site',
+		markdown: 'Markdown',
+		page: 'Page',
+		otherLanguage: 'Other language',
+		allPages: 'All pages',
+		home: 'Home',
+		pageList: 'list of all pages',
+		unofficial: 'unofficial',
+		sections: 'Sections',
+	},
+	'zh-TW': {
+		appliesTo: '適用範圍',
+		caveat: '注意事項',
+		effectiveDate: '來源日期',
+		lastVerified: '最後查證',
+		aliases: '其他寫法',
+		sources: '出處',
+		art: '美術',
+		artBy: 'HoYoverse，取自官方網站',
+		markdown: 'Markdown',
+		page: '頁面',
+		otherLanguage: '其他語言',
+		allPages: '所有頁面',
+		home: '首頁',
+		pageList: '所有頁面清單',
+		unofficial: '非官方',
+		sections: '分類',
+	},
+	'zh-CN': {
+		appliesTo: '适用范围',
+		caveat: '注意事项',
+		effectiveDate: '来源日期',
+		lastVerified: '最后查证',
+		aliases: '其他写法',
+		sources: '出处',
+		art: '美术',
+		artBy: 'HoYoverse，取自官方网站',
+		markdown: 'Markdown',
+		page: '页面',
+		otherLanguage: '其他语言',
+		allPages: '所有页面',
+		home: '首页',
+		pageList: '所有页面清单',
+		unofficial: '非官方',
+		sections: '分类',
+	},
+	ja: {
+		appliesTo: '対象',
+		caveat: '注意点',
+		effectiveDate: '出典の日付',
+		lastVerified: '最終確認',
+		aliases: '別表記',
+		sources: '出典',
+		art: 'アート',
+		artBy: 'HoYoverse、公式サイトより',
+		markdown: 'Markdown',
+		page: 'ページ',
+		otherLanguage: '他の言語',
+		allPages: 'すべてのページ',
+		home: 'ホーム',
+		pageList: 'ページ一覧',
+		unofficial: '非公式',
+		sections: 'セクション',
+	},
+	ko: {
+		appliesTo: '적용 범위',
+		caveat: '주의 사항',
+		effectiveDate: '출처 날짜',
+		lastVerified: '마지막 확인',
+		aliases: '다른 표기',
+		sources: '출처',
+		art: '아트',
+		artBy: 'HoYoverse, 공식 사이트에서',
+		markdown: 'Markdown',
+		page: '페이지',
+		otherLanguage: '다른 언어',
+		allPages: '모든 페이지',
+		home: '홈',
+		pageList: '페이지 목록',
+		unofficial: '비공식',
+		sections: '섹션',
+	},
+};
+
+/** Format a Date (or date string) as YYYY-MM-DD. */
+export function isoDate(d) {
+	return new Date(d).toISOString().slice(0, 10);
+}

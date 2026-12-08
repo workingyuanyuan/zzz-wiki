@@ -1,0 +1,92 @@
+---
+title: "安比"
+description: "安比是 A 級電屬性擊破代理人，屬於狡兔屋，1.0 版加入。"
+appliesTo: "《絕區零》國際服，3.4 版"
+caveat: "60 級基礎屬性已含核心技六次強化；強化次數較少時，攻擊力與核心技加成的屬性較低。"
+lastVerified: 2026-12-08
+aliases:
+  - "Anby"
+  - "Anby Demara"
+  - "安比·德瑪拉"
+  - "安比·德玛拉"
+  - "アンビー"
+  - "アンビー・デマラ"
+  - "엔비"
+  - "엔비 데마라"
+art:
+  - title: "官方網站 代理人"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+sources:
+  - title: "官方網站 代理人（HoYoverse）"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "「『查無此人』」調頻說明"
+    url: https://zenless.hoyoverse.com/en-us/news/125645
+  - title: "「休心沐月」調頻說明"
+    url: https://zenless.hoyoverse.com/en-us/news/126713
+  - title: "「慵懶逐浪」調頻說明"
+    url: https://zenless.hoyoverse.com/en-us/news/129523
+  - title: "「千千闕音」調頻說明"
+    url: https://zenless.hoyoverse.com/en-us/news/129524
+  - title: "2.2版本限時頻道（上期）"
+    url: https://zenless.hoyoverse.com/en-us/news/159104
+  - title: "2.5版本限時頻道"
+    url: https://zenless.hoyoverse.com/en-us/news/161695
+  - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
+    url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+---
+
+![安比，官方立繪](/art/agents/anby.webp)
+
+## 基本資料
+
+| 項目 | 內容 |
+| --- | --- |
+| 等級 | A 級 |
+| 屬性 | 電 |
+| 特性 | 擊破 |
+| 陣營 | 狡兔屋 |
+| 全名 | 安比·德瑪拉 |
+| 專屬音擎 | [德瑪拉電池Ⅱ型](/zh-tw/w-engines/) |
+| 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
+| 英語配音 | Sam Slade |
+| 日語配音 | 種﨑敦美 |
+| 中文配音 | 宴寧 |
+| 韓語配音 | 김보나 |
+
+## 基礎屬性
+
+60 級數值為突破 6 次、核心技強化 6 次，不含音擎與驅動光碟。
+
+| 屬性 | Lv.1 | Lv.60 |
+| --- | --- | --- |
+| 基礎生命值 | 603 | 7500 |
+| 基礎攻擊力 | 95 | 658 |
+| 基礎防禦力 | 49 | 612 |
+| 基礎衝擊力 | 118 | 136 |
+| 暴擊率 | 5% | 5% |
+| 暴擊傷害 | 50% | 50% |
+| 異常掌控 | 94 | 94 |
+| 異常精通 | 93 | 93 |
+| 基礎能量自動回復 | 1.2 | 1.2 |
+
+## 調頻頻道
+
+| 頻道 | 版本 | 機率提升 | 開始 | 結束 |
+| --- | --- | --- | --- | --- |
+| 『查無此人』 | [1.1 版](/zh-tw/versions/1-1/) | A 級 | 2024-09-04 12:00（伺服器時間） | 2024-09-24 14:59（伺服器時間） |
+| 休心沐月 | [1.3 版](/zh-tw/versions/1-3/) | A 級 | 1.3 版本更新後（2024-11-06） | 2024-11-27 11:59（伺服器時間） |
+| 慵懶逐浪 | [1.5 版](/zh-tw/versions/1-5/) | A 級 | 1.5 版本更新後（2025-01-22） | 2025-02-12 11:59（伺服器時間） |
+| 千千闕音 | [1.5 版](/zh-tw/versions/1-5/) | A 級 | 1.5 版本更新後（2025-01-22） | 2025-02-12 11:59（伺服器時間） |
+| 淚鑄生花 | [2.2 版](/zh-tw/versions/2-2/) | A 級 | 2.2 版本更新後（2025-09-04） | 2025-09-24 11:59（伺服器時間） |
+| 冥目幽華 | [2.2 版](/zh-tw/versions/2-2/) | A 級 | 2.2 版本更新後（2025-09-04） | 2025-09-24 11:59（伺服器時間） |
+| 無價之心 | [2.5 版](/zh-tw/versions/2-5/) | A 級 | 2.5 版本更新後（2025-12-30） | 2026-02-05 14:59（伺服器時間） |
+
+## 各語言名稱
+
+| 語言 | 名稱 |
+| --- | --- |
+| 英文 | Anby |
+| 繁體中文 | 安比 |
+| 簡體中文 | 安比 |
+| 日文 | アンビー |
+| 韓文 | 엔비 |

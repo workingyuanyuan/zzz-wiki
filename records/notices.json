@@ -1,0 +1,611 @@
+[
+ {
+  "id": 124563,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「卓越搭檔」調頻說明",
+  "published": "2024-07-03 12:00:00"
+ },
+ {
+  "id": 124564,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「熱門卡司」調頻說明",
+  "published": "2024-07-03 12:00:00"
+ },
+ {
+  "id": 124565,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2024-07-03 12:00:00"
+ },
+ {
+  "id": 124566,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「慵懒逐浪」调频说明",
+  "published": "2024-07-03 12:00:00"
+ },
+ {
+  "id": 124597,
+  "kind": "version",
+  "version": "1.0",
+  "title_zh_tw": "《絕區零》公測現已開啟！",
+  "published": "2024-07-04 10:00:00"
+ },
+ {
+  "id": 124924,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2024-07-22 12:00:04"
+ },
+ {
+  "id": 125221,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2024-08-13 12:00:00"
+ },
+ {
+  "id": 125222,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「青如玉壺冰」調頻說明",
+  "published": "2024-08-13 12:00:00"
+ },
+ {
+  "id": 125244,
+  "kind": "version",
+  "version": "1.1",
+  "title_zh_tw": "1.1版本「臥底藍調」更新說明",
+  "published": "2024-08-14 07:00:00"
+ },
+ {
+  "id": 125644,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2024-09-02 12:00:03"
+ },
+ {
+  "id": 125645,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「『查無此人』」調頻說明",
+  "published": "2024-09-02 12:00:04"
+ },
+ {
+  "id": 126045,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2024-09-24 12:00:04"
+ },
+ {
+  "id": 126046,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「榮焰桂冠」調頻說明",
+  "published": "2024-09-24 12:00:05"
+ },
+ {
+  "id": 126054,
+  "kind": "version",
+  "version": "1.2",
+  "title_zh_tw": "1.2版本「火獄騎行」更新說明",
+  "published": "2024-09-25 07:00:00"
+ },
+ {
+  "id": 126371,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「天生麗熾」調頻說明",
+  "published": "2024-10-14 12:00:00"
+ },
+ {
+  "id": 126372,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2024-10-14 12:00:00"
+ },
+ {
+  "id": 126712,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2024-11-05 12:00:00"
+ },
+ {
+  "id": 126713,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「休心沐月」調頻說明",
+  "published": "2024-11-05 12:00:00"
+ },
+ {
+  "id": 126739,
+  "kind": "version",
+  "version": "1.3",
+  "title_zh_tw": "1.3版本「虛擬殺機」更新說明",
+  "published": "2024-11-06 07:00:00"
+ },
+ {
+  "id": 127094,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2024-11-25 12:00:02"
+ },
+ {
+  "id": 127095,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「餘燼之冕」調頻說明",
+  "published": "2024-11-25 12:00:03"
+ },
+ {
+  "id": 127410,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「燦爛和聲」調頻說明",
+  "published": "2024-12-17 17:00:05"
+ },
+ {
+  "id": 127411,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2024-12-17 17:00:06"
+ },
+ {
+  "id": 127412,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「循此苦旅」調頻說明",
+  "published": "2024-12-17 17:00:07"
+ },
+ {
+  "id": 127414,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「礪世澄滄」調頻說明",
+  "published": "2024-12-17 17:00:08"
+ },
+ {
+  "id": 127445,
+  "kind": "version",
+  "version": "1.4",
+  "title_zh_tw": "1.4版本「星流霆擊」更新說明",
+  "published": "2024-12-18 07:00:00"
+ },
+ {
+  "id": 129521,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「燦爛和聲」調頻說明",
+  "published": "2025-01-21 13:00:02"
+ },
+ {
+  "id": 129522,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2025-01-21 13:00:03"
+ },
+ {
+  "id": 129523,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「慵懶逐浪」調頻說明",
+  "published": "2025-01-21 13:00:04"
+ },
+ {
+  "id": 129524,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「千千闕音」調頻說明",
+  "published": "2025-01-21 13:00:05"
+ },
+ {
+  "id": 129572,
+  "kind": "version",
+  "version": "1.5",
+  "title_zh_tw": "1.5版本「閃耀的此刻」更新說明",
+  "published": "2025-01-22 07:00:00"
+ },
+ {
+  "id": 129807,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「燦爛和聲」調頻說明",
+  "published": "2025-02-10 12:00:01"
+ },
+ {
+  "id": 129808,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2025-02-10 12:00:02"
+ },
+ {
+  "id": 129809,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「青如玉壺冰」調頻說明",
+  "published": "2025-02-10 12:00:03"
+ },
+ {
+  "id": 129810,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「光與影的紗網」調頻說明",
+  "published": "2025-02-10 12:00:04"
+ },
+ {
+  "id": 154645,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「露電倒影」調頻說明",
+  "published": "2025-03-11 15:00:00"
+ },
+ {
+  "id": 154646,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「天生麗熾」調頻說明",
+  "published": "2025-03-11 15:00:00"
+ },
+ {
+  "id": 154647,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「喧譁奏鳴」調頻說明",
+  "published": "2025-03-11 15:00:00"
+ },
+ {
+  "id": 154648,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「激盪諧振」調頻說明",
+  "published": "2025-03-11 15:00:00"
+ },
+ {
+  "id": 154662,
+  "kind": "version",
+  "version": "1.6",
+  "title_zh_tw": "1.6版本「在被遺忘的廢墟之上」更新說明",
+  "published": "2025-03-12 07:00:00"
+ },
+ {
+  "id": 155214,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「璀璨韻律」調頻說明",
+  "published": "2025-03-31 12:00:04"
+ },
+ {
+  "id": 155215,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「燦爛和聲」調頻說明",
+  "published": "2025-03-31 12:00:05"
+ },
+ {
+  "id": 155216,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「直如朱絲繩」調頻說明",
+  "published": "2025-03-31 12:00:06"
+ },
+ {
+  "id": 155217,
+  "kind": "banner",
+  "version": null,
+  "title_zh_tw": "「冥目幽華」調頻說明",
+  "published": "2025-03-31 12:00:07"
+ },
+ {
+  "id": 155563,
+  "kind": "banner",
+  "version": "1.7",
+  "title_zh_tw": "1.7版本限時頻道（上期）",
+  "published": "2025-04-21 18:30:00"
+ },
+ {
+  "id": 155604,
+  "kind": "version",
+  "version": "1.7",
+  "title_zh_tw": "1.7版本「將眼淚與過往一同埋葬」更新說明",
+  "published": "2025-04-23 07:00:00"
+ },
+ {
+  "id": 155886,
+  "kind": "banner",
+  "version": "1.7",
+  "title_zh_tw": "1.7版本限時頻道（下期）",
+  "published": "2025-05-11 18:00:00"
+ },
+ {
+  "id": 156655,
+  "kind": "banner",
+  "version": "2.0",
+  "title_zh_tw": "2.0版本限時頻道（上期）",
+  "published": "2025-06-02 18:10:00"
+ },
+ {
+  "id": 156753,
+  "kind": "version",
+  "version": "2.0",
+  "title_zh_tw": "2.0版本「雲霞同歸處」更新說明",
+  "published": "2025-06-06 07:00:00"
+ },
+ {
+  "id": 157218,
+  "kind": "banner",
+  "version": "2.0",
+  "title_zh_tw": "2.0版本限時頻道（下期）",
+  "published": "2025-06-23 12:30:00"
+ },
+ {
+  "id": 157675,
+  "kind": "banner",
+  "version": "2.1",
+  "title_zh_tw": "2.1版本限時頻道（上期）",
+  "published": "2025-07-15 12:00:00"
+ },
+ {
+  "id": 157696,
+  "kind": "version",
+  "version": "2.1",
+  "title_zh_tw": "2.1版本「遲吟的浪湧」更新說明",
+  "published": "2025-07-16 07:00:00"
+ },
+ {
+  "id": 158277,
+  "kind": "banner",
+  "version": "2.1",
+  "title_zh_tw": "2.1版本限時頻道（下期）",
+  "published": "2025-08-04 12:00:00"
+ },
+ {
+  "id": 159104,
+  "kind": "banner",
+  "version": "2.2",
+  "title_zh_tw": "2.2版本限時頻道（上期）",
+  "published": "2025-09-01 12:10:01"
+ },
+ {
+  "id": 159176,
+  "kind": "version",
+  "version": "2.2",
+  "title_zh_tw": "2.2版本更新說明",
+  "published": "2025-09-04 07:00:00"
+ },
+ {
+  "id": 159564,
+  "kind": "banner",
+  "version": "2.2",
+  "title_zh_tw": "2.2版本限時頻道（下期）",
+  "published": "2025-09-22 12:30:00"
+ },
+ {
+  "id": 160175,
+  "kind": "banner",
+  "version": "2.3",
+  "title_zh_tw": "2.3版本限時頻道（上期）",
+  "published": "2025-10-13 12:15:00"
+ },
+ {
+  "id": 160259,
+  "kind": "version",
+  "version": "2.3",
+  "title_zh_tw": "2.3版本「可曾記得夢」更新說明",
+  "published": "2025-10-15 07:00:00"
+ },
+ {
+  "id": 160694,
+  "kind": "banner",
+  "version": "2.3",
+  "title_zh_tw": "2.3版本限時頻道（下期）",
+  "published": "2025-11-03 12:00:00"
+ },
+ {
+  "id": 161024,
+  "kind": "banner",
+  "version": "2.4",
+  "title_zh_tw": "2.4版本限時頻道（上期）",
+  "published": "2025-11-24 12:30:00"
+ },
+ {
+  "id": 161086,
+  "kind": "version",
+  "version": "2.4",
+  "title_zh_tw": "2.4版本「將臨未抵的深淵」更新說明",
+  "published": "2025-11-26 07:00:00"
+ },
+ {
+  "id": 161417,
+  "kind": "banner",
+  "version": "2.4",
+  "title_zh_tw": "2.4版本限時頻道（下期）",
+  "published": "2025-12-16 12:30:00"
+ },
+ {
+  "id": 161695,
+  "kind": "banner",
+  "version": "2.5",
+  "title_zh_tw": "2.5版本限時頻道",
+  "published": "2025-12-28 12:15:00"
+ },
+ {
+  "id": 161728,
+  "kind": "version",
+  "version": "2.5",
+  "title_zh_tw": "2.5版本「微光引燈時」更新說明",
+  "published": "2025-12-30 07:00:00"
+ },
+ {
+  "id": 162207,
+  "kind": "banner",
+  "version": "2.5",
+  "title_zh_tw": "2.5版本獨家重映&音擎迴響",
+  "published": "2026-01-19 12:00:00"
+ },
+ {
+  "id": 162496,
+  "kind": "banner",
+  "version": "2.6",
+  "title_zh_tw": "2.6版本限時頻道（上期）",
+  "published": "2026-02-04 12:45:00"
+ },
+ {
+  "id": 162561,
+  "kind": "version",
+  "version": "2.6",
+  "title_zh_tw": "2.6版本「舊夢的安可曲」更新公告",
+  "published": "2026-02-06 07:00:00"
+ },
+ {
+  "id": 162981,
+  "kind": "banner",
+  "version": "2.6",
+  "title_zh_tw": "2.6版本限時頻道（下期）",
+  "published": "2026-03-02 12:00:00"
+ },
+ {
+  "id": 163213,
+  "kind": "banner",
+  "version": "2.7",
+  "title_zh_tw": "2.7版本限時頻道（上期）",
+  "published": "2026-03-22 13:00:00"
+ },
+ {
+  "id": 163253,
+  "kind": "version",
+  "version": "2.7",
+  "title_zh_tw": "2.7版本「英雄不死於往昔」更新公告",
+  "published": "2026-03-24 07:00:00"
+ },
+ {
+  "id": 163500,
+  "kind": "banner",
+  "version": "2.7",
+  "title_zh_tw": "2.7版本限時頻道（下期）",
+  "published": "2026-04-13 12:30:00"
+ },
+ {
+  "id": 163836,
+  "kind": "version",
+  "version": "2.8",
+  "title_zh_tw": "2.8版本「新·艾利都日落時」更新公告",
+  "published": "2026-05-06 07:00:00"
+ },
+ {
+  "id": 164330,
+  "kind": "banner",
+  "version": "2.8",
+  "title_zh_tw": "2.8版本限時頻道（下期）",
+  "published": "2026-05-25 12:00:00"
+ },
+ {
+  "id": 164735,
+  "kind": "banner",
+  "version": "3.0",
+  "title_zh_tw": "3.0版本限時頻道（上期）",
+  "published": "2026-06-15 13:00:00"
+ },
+ {
+  "id": 164775,
+  "kind": "version",
+  "version": "3.0",
+  "title_zh_tw": "3.0版本「某個夢遊者的自白」更新公告",
+  "published": "2026-06-17 07:00:00"
+ },
+ {
+  "id": 165144,
+  "kind": "banner",
+  "version": "3.0",
+  "title_zh_tw": "3.0版本限時頻道（下期）",
+  "published": "2026-07-06 12:30:00"
+ },
+ {
+  "id": 165363,
+  "kind": "banner",
+  "version": "3.1",
+  "title_zh_tw": "3.1版本限時頻道",
+  "published": "2026-07-27 12:30:00"
+ },
+ {
+  "id": 165414,
+  "kind": "version",
+  "version": "3.1",
+  "title_zh_tw": "3.1版本「漫長的告別」更新公告",
+  "published": "2026-07-29 07:00:00"
+ },
+ {
+  "id": 165737,
+  "kind": "banner",
+  "version": "3.1",
+  "title_zh_tw": "3.1版本限時頻道（下期）",
+  "published": "2026-08-17 13:00:00"
+ },
+ {
+  "id": 165979,
+  "kind": "banner",
+  "version": "3.2",
+  "title_zh_tw": "3.2版本限時頻道（上期）",
+  "published": "2026-09-07 12:30:00"
+ },
+ {
+  "id": 166000,
+  "kind": "version",
+  "version": "3.2",
+  "title_zh_tw": "3.2版本「她與她的隱秘往事」更新公告",
+  "published": "2026-09-09 07:00:00"
+ },
+ {
+  "id": 166475,
+  "kind": "banner",
+  "version": "3.2",
+  "title_zh_tw": "3.2版本限時頻道（下期）",
+  "published": "2026-09-28 12:15:00"
+ },
+ {
+  "id": 166926,
+  "kind": "banner",
+  "version": "3.3",
+  "title_zh_tw": "3.3版本限時頻道（上期）",
+  "published": "2026-10-19 14:00:00"
+ },
+ {
+  "id": 166963,
+  "kind": "version",
+  "version": "3.3",
+  "title_zh_tw": "3.3版本「重返天空的旅程」更新公告",
+  "published": "2026-10-21 07:00:00"
+ },
+ {
+  "id": 167269,
+  "kind": "banner",
+  "version": "3.3",
+  "title_zh_tw": "3.3版本限時頻道（下期）",
+  "published": "2026-11-09 14:00:00"
+ },
+ {
+  "id": 167503,
+  "kind": "banner",
+  "version": "3.4",
+  "title_zh_tw": "3.4版本限時頻道",
+  "published": "2026-11-30 12:10:00"
+ },
+ {
+  "id": 167559,
+  "kind": "version",
+  "version": "3.4",
+  "title_zh_tw": "3.4版本「長日終盡」更新公告",
+  "published": "2026-12-02 07:00:00"
+ }
+]

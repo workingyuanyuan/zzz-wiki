@@ -1,0 +1,96 @@
+---
+title: "Pulchra"
+description: "Pulchra is an A-Rank Physical Stun agent of Sons of Calydon, added in version 1.6."
+appliesTo: "Zenless Zone Zero, global servers, version 3.4"
+caveat: "Lv. 60 base stats include the six core skill enhancements; with fewer, ATK and the core skill stat are lower."
+lastVerified: 2026-12-08
+aliases:
+  - "Pulchra Fellini"
+  - "波可娜"
+  - "波可娜·費雷尼"
+  - "波可娜·费雷尼"
+  - "プルクラ"
+  - "プルクラ・フェリーニ"
+  - "펄크라"
+  - "펄크라 페리니"
+art:
+  - title: "Official site, Agents"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+sources:
+  - title: "Official site, Agents (HoYoverse)"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Electric Reflection Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/154645
+  - title: "Version 1.6 \"Among the Forgotten Ruins\" Update Details"
+    url: https://zenless.hoyoverse.com/en-us/news/154662
+  - title: "Born to Burn Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/154646
+  - title: "V2.0 Limited-Time Channels (Phase I)"
+    url: https://zenless.hoyoverse.com/en-us/news/156655
+  - title: "V2.3 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/160694
+  - title: "V2.7 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/163500
+  - title: "V3.0 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/165144
+  - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
+    url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+---
+
+![Pulchra, official character art](/art/agents/pulchra.webp)
+
+## Profile
+
+| Item | Value |
+| --- | --- |
+| Rank | A-Rank |
+| Attribute | Physical |
+| Specialty | Stun |
+| Faction | Sons of Calydon |
+| Full name | Pulchra Fellini |
+| Signature W-Engine | [Box Cutter](/w-engines/) |
+| Added in | [Version 1.6](/versions/1-6/) |
+| English voice | Marrisa Lenti |
+| Chinese voice | 潘丹妮 |
+| Korean voice | 손선영 |
+
+## Base stats
+
+Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+
+| Stat | Lv. 1 | Lv. 60 |
+| --- | --- | --- |
+| Base HP | 612 | 7612 |
+| Base ATK | 96 | 665 |
+| Base DEF | 49 | 606 |
+| Base Impact | 118 | 136 |
+| CRIT Rate | 5% | 5% |
+| CRIT DMG | 50% | 50% |
+| Anomaly Mastery | 92 | 92 |
+| Anomaly Proficiency | 90 | 90 |
+| Base Energy Regen | 1.2 | 1.2 |
+
+## Signal Search channels
+
+| Channel | Version | Featured | Start | End |
+| --- | --- | --- | --- | --- |
+| Electric Reflection | [Version 1.6](/versions/1-6/) | A-Rank | After the 1.6 update (2025-03-12) | 2025-04-02 11:59 server time |
+| Born to Burn | [Version 1.6](/versions/1-6/) | A-Rank | After the 1.6 update (2025-03-12) | 2025-04-02 11:59 server time |
+| Lonely Wayfarer Beyond | [Version 2.0](/versions/2-0/) | A-Rank | After the 2.0 update (2025-06-06) | 2025-06-25 11:59 server time |
+| Thousand Melodies | [Version 2.0](/versions/2-0/) | A-Rank | After the 2.0 update (2025-06-06) | 2025-06-25 11:59 server time |
+| Alone in a Shared Dream | [Version 2.3](/versions/2-3/) | A-Rank | 2025-11-05 12:00 server time | 2025-11-25 14:59 server time |
+| Fu-rocious Feline | [Version 2.3](/versions/2-3/) | A-Rank | 2025-11-05 12:00 server time | 2025-11-25 14:59 server time |
+| Evolution of Gluttony | [Version 2.7](/versions/2-7/) | A-Rank | 2026-04-15 12:00 server time | 2026-05-05 14:59 server time |
+| Tearforged Blossoms | [Version 2.7](/versions/2-7/) | A-Rank | 2026-04-15 12:00 server time | 2026-05-05 14:59 server time |
+| Outlier of Prodigies | [Version 3.0](/versions/3-0/) | A-Rank | 2026-07-08 12:00 server time | 2026-07-28 14:59 server time |
+| Whimsy in Triple Meter | [Version 3.0](/versions/3-0/) | A-Rank | 2026-07-08 12:00 server time | 2026-07-28 14:59 server time |
+
+## Names
+
+| Language | Name |
+| --- | --- |
+| English | Pulchra |
+| Traditional Chinese | 波可娜 |
+| Simplified Chinese | 波可娜 |
+| Japanese | プルクラ |
+| Korean | 펄크라 |

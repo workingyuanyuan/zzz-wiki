@@ -1,0 +1,494 @@
+[
+ {
+  "id": 31000,
+  "name": {
+   "en": "Woodpecker Electro",
+   "zh-tw": "啄木鳥電音",
+   "zh-cn": "啄木鸟电音",
+   "ja": "ウッドペッカー・エレクトロ",
+   "ko": "딱따구리 일렉트로"
+  },
+  "set_bonus_2": [
+   {
+    "property": 20103,
+    "value": 800
+   }
+  ]
+ },
+ {
+  "id": 31100,
+  "name": {
+   "en": "Puffer Electro",
+   "zh-tw": "河豚電音",
+   "zh-cn": "河豚电音",
+   "ja": "パファー・エレクトロ",
+   "ko": "복어 일렉트로"
+  },
+  "set_bonus_2": [
+   {
+    "property": 23103,
+    "value": 800
+   }
+  ]
+ },
+ {
+  "id": 31200,
+  "name": {
+   "en": "Shockstar Disco",
+   "zh-tw": "震星迪斯可",
+   "zh-cn": "震星迪斯科",
+   "ja": "ショックスター・ディスコ",
+   "ko": "쇼크스타 디스코"
+  },
+  "set_bonus_2": [
+   {
+    "property": 12202,
+    "value": 600
+   }
+  ]
+ },
+ {
+  "id": 31300,
+  "name": {
+   "en": "Freedom Blues",
+   "zh-tw": "自由藍調",
+   "zh-cn": "自由蓝调",
+   "ja": "フリーダム・ブルース",
+   "ko": "자유의 블루스"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31203,
+    "value": 30
+   }
+  ]
+ },
+ {
+  "id": 31400,
+  "name": {
+   "en": "Hormone Punk",
+   "zh-tw": "激素龐克",
+   "zh-cn": "激素朋克",
+   "ja": "ホルモン・パンク",
+   "ko": "호르몬 펑크"
+  },
+  "set_bonus_2": [
+   {
+    "property": 12102,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 31500,
+  "name": {
+   "en": "Soul Rock",
+   "zh-tw": "靈魂搖滾",
+   "zh-cn": "灵魂摇滚",
+   "ja": "ソウル・ロック",
+   "ko": "소울 록"
+  },
+  "set_bonus_2": [
+   {
+    "property": 13102,
+    "value": 1600
+   }
+  ]
+ },
+ {
+  "id": 31600,
+  "name": {
+   "en": "Swing Jazz",
+   "zh-tw": "搖擺爵士",
+   "zh-cn": "摇摆爵士",
+   "ja": "スイング・ジャズ",
+   "ko": "스윙 재즈"
+  },
+  "set_bonus_2": [
+   {
+    "property": 30502,
+    "value": 2000
+   }
+  ]
+ },
+ {
+  "id": 31800,
+  "name": {
+   "en": "Chaos Jazz",
+   "zh-tw": "混沌爵士",
+   "zh-cn": "混沌爵士",
+   "ja": "ケイオス・ジャズ",
+   "ko": "카오스 재즈"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31203,
+    "value": 30
+   }
+  ]
+ },
+ {
+  "id": 31900,
+  "name": {
+   "en": "Proto Punk",
+   "zh-tw": "原始龐克",
+   "zh-cn": "原始朋克",
+   "ja": "プロト・パンク",
+   "ko": "원시 펑크"
+  },
+  "set_bonus_2": []
+ },
+ {
+  "id": 32200,
+  "name": {
+   "en": "Inferno Metal",
+   "zh-tw": "炎獄重金屬",
+   "zh-cn": "炎狱重金属",
+   "ja": "炎獄のヘヴィメタル",
+   "ko": "불지옥 메탈"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31603,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 32300,
+  "name": {
+   "en": "Chaotic Metal",
+   "zh-tw": "混沌重金屬",
+   "zh-cn": "混沌重金属",
+   "ja": "混沌のヘヴィメタル",
+   "ko": "카오스 메탈"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31903,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 32400,
+  "name": {
+   "en": "Thunder Metal",
+   "zh-tw": "雷暴重金屬",
+   "zh-cn": "雷暴重金属",
+   "ja": "霹靂のヘヴィメタル",
+   "ko": "썬더 메탈"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31803,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 32500,
+  "name": {
+   "en": "Polar Metal",
+   "zh-tw": "極地重金屬",
+   "zh-cn": "极地重金属",
+   "ja": "極地のヘヴィメタル",
+   "ko": "극지 메탈"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31703,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 32600,
+  "name": {
+   "en": "Fanged Metal",
+   "zh-tw": "獠牙重金屬",
+   "zh-cn": "獠牙重金属",
+   "ja": "獣牙のヘヴィメタル",
+   "ko": "송곳니 메탈"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31503,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 32700,
+  "name": {
+   "en": "Branch & Blade Song",
+   "zh-tw": "折枝劍歌",
+   "zh-cn": "折枝剑歌",
+   "ja": "折枝の刀歌",
+   "ko": "나뭇가지 검의 노래"
+  },
+  "set_bonus_2": [
+   {
+    "property": 21103,
+    "value": 1600
+   }
+  ]
+ },
+ {
+  "id": 32800,
+  "name": {
+   "en": "Astral Voice",
+   "zh-tw": "靜聽嘉音",
+   "zh-cn": "静听嘉音",
+   "ja": "静寂のアストラ",
+   "ko": "고요 속의 별"
+  },
+  "set_bonus_2": [
+   {
+    "property": 12102,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 32900,
+  "name": {
+   "en": "Shadow Harmony",
+   "zh-tw": "如影相隨",
+   "zh-cn": "如影相随",
+   "ja": "シャドウハーモニー",
+   "ko": "그림자처럼 함께"
+  },
+  "set_bonus_2": []
+ },
+ {
+  "id": 33000,
+  "name": {
+   "en": "Phaethon's Melody",
+   "zh-tw": "法厄同之歌",
+   "zh-cn": "法厄同之歌",
+   "ja": "「パエトーン」の歌",
+   "ko": "파에톤의 노래"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31402,
+    "value": 800
+   }
+  ]
+ },
+ {
+  "id": 33100,
+  "name": {
+   "en": "Yunkui Tales",
+   "zh-tw": "雲巋如我",
+   "zh-cn": "云岿如我",
+   "ja": "雲嶽は我に似たり",
+   "ko": "운규 이야기"
+  },
+  "set_bonus_2": [
+   {
+    "property": 11102,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 33200,
+  "name": {
+   "en": "King of the Summit",
+   "zh-tw": "山大王",
+   "zh-cn": "山大王",
+   "ja": "大山を統べる者",
+   "ko": "산림의 왕"
+  },
+  "set_bonus_2": []
+ },
+ {
+  "id": 33300,
+  "name": {
+   "en": "Dawn's Bloom",
+   "zh-tw": "拂曉生花",
+   "zh-cn": "拂晓生花",
+   "ja": "暁に咲く花",
+   "ko": "여명의 꽃"
+  },
+  "set_bonus_2": []
+ },
+ {
+  "id": 33400,
+  "name": {
+   "en": "Moonlight Lullaby",
+   "zh-tw": "月光騎士頌",
+   "zh-cn": "月光骑士颂",
+   "ja": "月光騎士の讃歌",
+   "ko": "달빛 기사의 칭송"
+  },
+  "set_bonus_2": [
+   {
+    "property": 30502,
+    "value": 2000
+   }
+  ]
+ },
+ {
+  "id": 33500,
+  "name": {
+   "en": "White Water Ballad",
+   "zh-tw": "滄浪行歌",
+   "zh-cn": "沧浪行歌",
+   "ja": "純白の行歌",
+   "ko": "물빛 노랫소리"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31503,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 33600,
+  "name": {
+   "en": "Shining Aria",
+   "zh-tw": "流光詠嘆",
+   "zh-cn": "流光咏叹",
+   "ja": "流光のアリア",
+   "ko": "빛의 아리아"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31903,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 33700,
+  "name": {
+   "en": "Bunny in Wonderland",
+   "zh-tw": "雪兔夢遊仙境 ",
+   "zh-cn": "雪兔梦游仙境 ",
+   "ja": "雪うさぎワンダーランド",
+   "ko": "이상한 나라의 눈토끼"
+  },
+  "set_bonus_2": [
+   {
+    "property": 11102,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 33800,
+  "name": {
+   "en": "Notes From the Chained",
+   "zh-tw": "囚徒手記",
+   "zh-cn": "囚徒手记",
+   "ja": "獄中の手記",
+   "ko": "수감자 수기"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31703,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 33900,
+  "name": {
+   "en": "Wuthering Salon",
+   "zh-tw": "呼嘯沙龍",
+   "zh-cn": "呼啸沙龙",
+   "ja": "風鳴りのサロン",
+   "ko": "울부짖는 살롱"
+  },
+  "set_bonus_2": [
+   {
+    "property": 32303,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 34000,
+  "name": {
+   "en": "The Sky Ablaze",
+   "zh-tw": "拂曉行紀",
+   "zh-cn": "拂晓行纪",
+   "ja": "夜明けの紀行",
+   "ko": "새벽녘 여행기"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31903,
+    "value": 1000
+   }
+  ]
+ },
+ {
+  "id": 34100,
+  "name": {
+   "en": "Feathered Fate",
+   "zh-tw": "讖羽之誓",
+   "zh-cn": "谶羽之誓",
+   "ja": "契る翼の運命",
+   "ko": "깃털에 얽힌 맹세"
+  },
+  "set_bonus_2": [
+   {
+    "property": 31203,
+    "value": 30
+   }
+  ]
+ },
+ {
+  "id": 34200,
+  "name": {
+   "en": "Thorned Rose",
+   "zh-tw": "荊棘玫瑰",
+   "zh-cn": "荆棘玫瑰",
+   "ja": "棘まとう薔薇",
+   "ko": "가시 돋친 장미"
+  },
+  "set_bonus_2": [
+   {
+    "property": 13102,
+    "value": 1600
+   }
+  ]
+ },
+ {
+  "id": 34300,
+  "name": {
+   "en": "Monument of the Star",
+   "zh-tw": "星之碑",
+   "zh-cn": "星之碑",
+   "ja": "星の碑",
+   "ko": "별의 비석"
+  },
+  "set_bonus_2": [
+   {
+    "property": 13102,
+    "value": 1600
+   }
+  ]
+ },
+ {
+  "id": 34400,
+  "name": {
+   "en": "Bloodwing Nocturne",
+   "zh-tw": "赤翼夜曲",
+   "zh-cn": "赤翼夜曲",
+   "ja": "紅き翼の夜想曲",
+   "ko": "붉은 날개의 야상곡"
+  },
+  "set_bonus_2": [
+   {
+    "property": 30502,
+    "value": 2000
+   }
+  ]
+ }
+]

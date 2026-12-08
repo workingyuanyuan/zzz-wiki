@@ -1,0 +1,60 @@
+{
+ "_about": "One record per guide of the community section (社群攻略): a Bilibili video. Fields: creator (the Bilibili channel), platform, title and address as published, publication date (UTC+8), reading date, the game version the creator played (the version live on the publication date: 3.4 from 2026-12-02 06:00 UTC+8, records/versions.json), the server (`cn`: the mainland China server, where the creators play), and the subject: the agent the guide is about, or `tier-list`. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, ja and ko. No transcript, frame or picture is kept.",
+ "sources": [
+  {
+   "id": "mengxuan-sunbringer",
+   "creator": "梦轩dada",
+   "platform": "Bilibili",
+   "title": "【绝区零】全新人权卡？堆料最猛的虚狩？挽昼值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 挽昼保姆级攻略 绝区零3.4卡池",
+   "url": "https://www.bilibili.com/video/BV1mi1rzZEKk/",
+   "published": "2026-12-02",
+   "read": "2026-12-08",
+   "version": "3.4",
+   "server": "cn",
+   "subject": "sunbringer"
+  },
+  {
+   "id": "mengxuan-robin",
+   "creator": "梦轩dada",
+   "platform": "Bilibili",
+   "title": "【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池",
+   "url": "https://www.bilibili.com/video/BV1xZ16zREh1/",
+   "published": "2026-12-02",
+   "read": "2026-12-08",
+   "version": "3.4",
+   "server": "cn",
+   "subject": "robin"
+  },
+  {
+   "id": "laowa-tier-3.4",
+   "creator": "老袜不是老袜",
+   "platform": "Bilibili",
+   "title": "【绝区零】挽昼版本-最新全角色强度榜！",
+   "url": "https://www.bilibili.com/video/BV1BECMz5EPE/",
+   "published": "2026-12-06",
+   "read": "2026-12-08",
+   "version": "3.4",
+   "server": "cn",
+   "subject": "tier-list",
+   "scale": [
+    "T0",
+    "T0.5",
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "caveat": {
+    "en": "The tiers are 老袜不是老袜's overall rating, weighing value for money and teams as well as strength; the pinned chart's T3 joins the video's T3 and T4.",
+    "zh-tw": "梯度是老襪不是老襪的綜合評價，兼顧性價比與配隊，不只看強度；置頂圖的 T3 合併了影片中的 T3 與 T4。",
+    "ja": "段階は老袜不是老袜の総合評価で、強さだけでなくコスパと編成も考慮している。固定コメントの図のT3は動画のT3とT4を合わせたもの。",
+    "ko": "등급은 老袜不是老袜의 종합 평가로, 강함뿐 아니라 가성비와 파티 구성도 고려한다. 고정 댓글 그림의 T3는 영상의 T3와 T4를 합친 것이다."
+   },
+   "conditions": {
+    "en": "An overall rating from the creator's own play on stream, weighing value for money, strength and teams, not raw numbers alone. The chart in the pinned comment labels T0 must pull, T0.5 more recommended, T1 optional, T2 not recommended to pull, T3 not recommended to build; it puts the video's T3 and T4 together as T3.",
+    "zh-tw": "創作者依自己直播時的實戰經驗，綜合性價比、強度與配隊所做的評價，不是單純的數值強度。置頂留言的圖把 T0 標為必抽、T0.5 較推薦、T1 可選、T2 不推薦抽、T3 不推薦養；影片中的 T3 與 T4 在圖上合為 T3。",
+    "ja": "投稿者が配信での実戦経験から、コスパ・強さ・編成を総合して付けた評価で、単純な数値の強さではない。固定コメントの図はT0を必ず引く、T0.5をおすすめ、T1を任意、T2を引くのは非推奨、T3を育成は非推奨とし、動画のT3とT4を図ではT3にまとめている。",
+    "ko": "제작자가 방송에서의 실전 경험을 바탕으로 가성비, 강함, 파티 구성을 종합해 매긴 평가이며 단순한 수치 강함이 아니다. 고정 댓글의 그림은 T0을 필수 뽑기, T0.5를 추천, T1을 선택, T2를 뽑기 비추천, T3를 육성 비추천으로 표시하고, 영상의 T3와 T4를 그림에서는 T3로 합쳤다."
+   }
+  }
+ ]
+}

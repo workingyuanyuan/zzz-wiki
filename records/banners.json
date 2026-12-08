@@ -1,0 +1,4835 @@
+[
+ {
+  "notice": 124563,
+  "channel": "卓越搭檔",
+  "names": {
+   "en": "An Outstanding Partner",
+   "zh-tw": "卓越搭檔",
+   "ja": "優秀なパートナー",
+   "ko": "뛰어난 파트너"
+  },
+  "kind": "agent",
+  "start": null,
+  "end": null,
+  "s": [],
+  "a": [],
+  "s_ids": [],
+  "a_ids": []
+ },
+ {
+  "notice": 124564,
+  "channel": "熱門卡司",
+  "names": {
+   "en": "• Requirements: Unlock",
+   "zh-tw": "熱門卡司",
+   "ja": "話題のキャスト",
+   "ko": "인기 출연진"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-07-04 10:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": null,
+  "s": [
+   "萊卡恩",
+   "貓又",
+   "格莉絲",
+   "麗娜",
+   "「11號」",
+   "珂蕾妲"
+  ],
+  "a": [],
+  "s_ids": [
+   1141,
+   1021,
+   1181,
+   1211,
+   1041,
+   1101
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 124565,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-07-04 10:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2024-07-24 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "深海訪客"
+  ],
+  "a": [
+   "含羞惡面",
+   "旋鑽機-赤軸"
+  ],
+  "s_ids": [
+   14119
+  ],
+  "a_ids": [
+   13113,
+   13111
+  ]
+ },
+ {
+  "notice": 124566,
+  "channel": "慵懶逐浪",
+  "names": {
+   "en": "Mellow Waveride",
+   "zh-tw": "慵懶逐浪",
+   "ja": "気だるげな波",
+   "ko": "게으른 파도"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-07-04 10:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2024-07-24 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "艾蓮"
+  ],
+  "a": [
+   "蒼角",
+   "安東"
+  ],
+  "s_ids": [
+   1191
+  ],
+  "a_ids": [
+   1131,
+   1111
+  ]
+ },
+ {
+  "notice": 124924,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-07-24 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2024-08-13 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "防暴者Ⅵ型"
+  ],
+  "a": [
+   "聚寶箱",
+   "比格氣缸"
+  ],
+  "s_ids": [
+   14124
+  ],
+  "a_ids": [
+   13103,
+   13112
+  ]
+ },
+ {
+  "notice": 125221,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-08-14 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2024-09-04 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "玉壺青冰"
+  ],
+  "a": [
+   "仿製星徽引擎",
+   "居家服務員"
+  ],
+  "s_ids": [
+   14125
+  ],
+  "a_ids": [
+   13108,
+   13106
+  ]
+ },
+ {
+  "notice": 125222,
+  "channel": "青如玉壺冰",
+  "names": {
+   "en": "Untainted Jade",
+   "zh-tw": "青如玉壺冰",
+   "ja": "青氷が如き清白",
+   "ko": "옥호빙처럼 푸른"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-08-14 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2024-09-04 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "青衣"
+  ],
+  "a": [
+   "比利",
+   "可琳"
+  ],
+  "s_ids": [
+   1251
+  ],
+  "a_ids": [
+   1081,
+   1061
+  ]
+ },
+ {
+  "notice": 125644,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-09-04 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2024-09-24 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "淬鋒鉗刺"
+  ],
+  "a": [
+   "維序者·特化型",
+   "德瑪拉電池Ⅱ型"
+  ],
+  "s_ids": [
+   14126
+  ],
+  "a_ids": [
+   13127,
+   13101
+  ]
+ },
+ {
+  "notice": 125645,
+  "channel": "『查無此人』",
+  "names": {
+   "en": "No Match Found",
+   "zh-tw": "『查無此人』",
+   "ja": "『該当する人物なし』",
+   "ko": "『신원 조회 불가』"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-09-04 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2024-09-24 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "簡"
+  ],
+  "a": [
+   "賽斯",
+   "安比"
+  ],
+  "s_ids": [
+   1261
+  ],
+  "a_ids": [
+   1271,
+   1011
+  ]
+ },
+ {
+  "notice": 126045,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-09-25 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2024-10-16 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "奔襲獠牙"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "旋鑽機-赤軸"
+  ],
+  "s_ids": [
+   14107
+  ],
+  "a_ids": [
+   13128,
+   13111
+  ]
+ },
+ {
+  "notice": 126046,
+  "channel": "榮焰桂冠",
+  "names": {
+   "en": "Ember-Crowned Overlord",
+   "zh-tw": "榮焰桂冠",
+   "ja": "燃ゆる桂冠",
+   "ko": "광염의 월계관"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-09-25 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2024-10-16 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "凱撒"
+  ],
+  "a": [
+   "派派",
+   "安東"
+  ],
+  "s_ids": [
+   1071
+  ],
+  "a_ids": [
+   1281,
+   1111
+  ]
+ },
+ {
+  "notice": 126371,
+  "channel": "天生麗熾",
+  "names": {
+   "en": "Born to Burn",
+   "zh-tw": "天生麗熾",
+   "ja": "高嶺の火花",
+   "ko": "타고난 불꽃"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-10-16 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2024-11-05 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "柏妮思"
+  ],
+  "a": [
+   "露西",
+   "妮可"
+  ],
+  "s_ids": [
+   1171
+  ],
+  "a_ids": [
+   1151,
+   1031
+  ]
+ },
+ {
+  "notice": 126372,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-10-16 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2024-11-05 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "灼心搖壺"
+  ],
+  "a": [
+   "好鬥的阿炮",
+   "聚寶箱"
+  ],
+  "s_ids": [
+   14117
+  ],
+  "a_ids": [
+   13115,
+   13103
+  ]
+ },
+ {
+  "notice": 126712,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-11-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2024-11-27 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "時流賢者"
+  ],
+  "a": [
+   "德瑪拉電池Ⅱ型",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14122
+  ],
+  "a_ids": [
+   13101,
+   13108
+  ]
+ },
+ {
+  "notice": 126713,
+  "channel": "休心沐月",
+  "names": {
+   "en": "Moonlit Serenity",
+   "zh-tw": "休心沐月",
+   "ja": "賜暇の心月",
+   "ko": "달빛 아래 휴식"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-11-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2024-11-27 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "柳"
+  ],
+  "a": [
+   "安比",
+   "比利"
+  ],
+  "s_ids": [
+   1221
+  ],
+  "a_ids": [
+   1011,
+   1081
+  ]
+ },
+ {
+  "notice": 127094,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-11-27 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2024-12-17 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "焰心桂冠"
+  ],
+  "a": [
+   "比格氣缸",
+   "居家服務員"
+  ],
+  "s_ids": [
+   14116
+  ],
+  "a_ids": [
+   13112,
+   13106
+  ]
+ },
+ {
+  "notice": 127095,
+  "channel": "餘燼之冕",
+  "names": {
+   "en": "Champion of Embers",
+   "zh-tw": "餘燼之冕",
+   "ja": "栄光の残り火",
+   "ko": "잿불의 챔피언"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-11-27 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2024-12-17 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "萊特"
+  ],
+  "a": [
+   "本",
+   "可琳"
+  ],
+  "s_ids": [
+   1161
+  ],
+  "a_ids": [
+   1121,
+   1061
+  ]
+ },
+ {
+  "notice": 127410,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-12-18 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-01-21 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "殘心青囊"
+  ],
+  "a": [
+   "好鬥的阿炮",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14120
+  ],
+  "a_ids": [
+   13115,
+   13127
+  ]
+ },
+ {
+  "notice": 127411,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2024-12-18 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-01-21 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "霰落星殿"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "含羞惡面"
+  ],
+  "s_ids": [
+   14109
+  ],
+  "a_ids": [
+   13128,
+   13113
+  ]
+ },
+ {
+  "notice": 127412,
+  "channel": "循此苦旅",
+  "names": {
+   "en": "Per Aspera",
+   "zh-tw": "循此苦旅",
+   "ja": "苦難の果てに",
+   "ko": "역경을 넘어 별을 향해"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-12-18 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-01-21 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "淺羽悠真"
+  ],
+  "a": [
+   "露西",
+   "賽斯"
+  ],
+  "s_ids": [
+   1201
+  ],
+  "a_ids": [
+   1151,
+   1271
+  ]
+ },
+ {
+  "notice": 127414,
+  "channel": "礪世澄滄",
+  "names": {
+   "en": "Honed Blade of Reflection",
+   "zh-tw": "礪世澄滄",
+   "ja": "世を正す清澄",
+   "ko": "세상을 벼리는 시린 검"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2024-12-18 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-01-21 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "星見雅"
+  ],
+  "a": [
+   "派派",
+   "蒼角"
+  ],
+  "s_ids": [
+   1091
+  ],
+  "a_ids": [
+   1281,
+   1131
+  ]
+ },
+ {
+  "notice": 129521,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-01-22 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-02-12 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "深海訪客"
+  ],
+  "a": [
+   "德瑪拉電池Ⅱ型",
+   "居家服務員"
+  ],
+  "s_ids": [
+   14119
+  ],
+  "a_ids": [
+   13101,
+   13106
+  ]
+ },
+ {
+  "notice": 129522,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-01-22 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-02-12 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "玲瓏妝匣"
+  ],
+  "a": [
+   "德瑪拉電池Ⅱ型",
+   "居家服務員"
+  ],
+  "s_ids": [
+   14131
+  ],
+  "a_ids": [
+   13101,
+   13106
+  ]
+ },
+ {
+  "notice": 129523,
+  "channel": "慵懶逐浪",
+  "names": {
+   "en": "Mellow Waveride",
+   "zh-tw": "慵懶逐浪",
+   "ja": "気だるげな波",
+   "ko": "게으른 파도"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-01-22 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-02-12 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "艾蓮"
+  ],
+  "a": [
+   "安比",
+   "可琳"
+  ],
+  "s_ids": [
+   1191
+  ],
+  "a_ids": [
+   1011,
+   1061
+  ]
+ },
+ {
+  "notice": 129524,
+  "channel": "千千闕音",
+  "names": {
+   "en": "Thousand Melodies",
+   "zh-tw": "千千闕音",
+   "ja": "千の音を奏でて",
+   "ko": "수천 개의 선율"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-01-22 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-02-12 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "耀嘉音"
+  ],
+  "a": [
+   "安比",
+   "可琳"
+  ],
+  "s_ids": [
+   1311
+  ],
+  "a_ids": [
+   1011,
+   1061
+  ]
+ },
+ {
+  "notice": 129807,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-02-12 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-03-11 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "玉壺青冰"
+  ],
+  "a": [
+   "旋鑽機-赤軸",
+   "聚寶箱"
+  ],
+  "s_ids": [
+   14125
+  ],
+  "a_ids": [
+   13111,
+   13103
+  ]
+ },
+ {
+  "notice": 129808,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-02-12 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-03-11 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "心弦夜響"
+  ],
+  "a": [
+   "旋鑽機-赤軸",
+   "聚寶箱"
+  ],
+  "s_ids": [
+   14132
+  ],
+  "a_ids": [
+   13111,
+   13103
+  ]
+ },
+ {
+  "notice": 129809,
+  "channel": "青如玉壺冰",
+  "names": {
+   "en": "Untainted Jade",
+   "zh-tw": "青如玉壺冰",
+   "ja": "青氷が如き清白",
+   "ko": "옥호빙처럼 푸른"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-02-12 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-03-11 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "青衣"
+  ],
+  "a": [
+   "安東",
+   "妮可"
+  ],
+  "s_ids": [
+   1251
+  ],
+  "a_ids": [
+   1111,
+   1031
+  ]
+ },
+ {
+  "notice": 129810,
+  "channel": "光與影的紗網",
+  "names": {
+   "en": "Web of Light and Shadow",
+   "zh-tw": "光與影的紗網",
+   "ja": "光と影の網",
+   "ko": "얽혀있는 빛과 그림자"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-02-12 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-03-11 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "伊芙琳"
+  ],
+  "a": [
+   "安東",
+   "妮可"
+  ],
+  "s_ids": [
+   1321
+  ],
+  "a_ids": [
+   1111,
+   1031
+  ]
+ },
+ {
+  "notice": 154645,
+  "channel": "露電倒影",
+  "names": {
+   "en": "Electric Reflection",
+   "zh-tw": "露電倒影",
+   "ja": "瞬雷に映る影",
+   "ko": "찰나의 그림자"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-03-12 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-04-02 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "零號·安比"
+  ],
+  "a": [
+   "波可娜",
+   "本"
+  ],
+  "s_ids": [
+   1381
+  ],
+  "a_ids": [
+   1351,
+   1121
+  ]
+ },
+ {
+  "notice": 154646,
+  "channel": "天生麗熾",
+  "names": {
+   "en": "Born to Burn",
+   "zh-tw": "天生麗熾",
+   "ja": "高嶺の火花",
+   "ko": "타고난 불꽃"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-03-12 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-04-02 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "柏妮思"
+  ],
+  "a": [
+   "波可娜",
+   "本"
+  ],
+  "s_ids": [
+   1171
+  ],
+  "a_ids": [
+   1351,
+   1121
+  ]
+ },
+ {
+  "notice": 154647,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-03-12 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-04-02 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "犧牲潔純"
+  ],
+  "a": [
+   "裁紙刀",
+   "比格氣缸"
+  ],
+  "s_ids": [
+   14138
+  ],
+  "a_ids": [
+   13135,
+   13112
+  ]
+ },
+ {
+  "notice": 154648,
+  "channel": "激盪諧振",
+  "names": {
+   "en": "Vibrant Resonance",
+   "zh-tw": "激盪諧振",
+   "ja": "揺れ動く共振",
+   "ko": "요동치는 공명"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-03-12 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-04-02 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "灼心搖壺"
+  ],
+  "a": [
+   "裁紙刀",
+   "比格氣缸"
+  ],
+  "s_ids": [
+   14117
+  ],
+  "a_ids": [
+   13135,
+   13112
+  ]
+ },
+ {
+  "notice": 155214,
+  "channel": "璀璨韻律",
+  "names": {
+   "en": "Dazzling Melody",
+   "zh-tw": "璀璨韻律",
+   "ja": "煌めくリズム",
+   "ko": "찬란한 운율"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-04-02 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-04-22 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "防暴者Ⅵ型"
+  ],
+  "a": [
+   "好鬥的阿炮",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14124
+  ],
+  "a_ids": [
+   13115,
+   13108
+  ]
+ },
+ {
+  "notice": 155215,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-04-02 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-04-22 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "索魂影眸"
+  ],
+  "a": [
+   "好鬥的阿炮",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14136
+  ],
+  "a_ids": [
+   13115,
+   13108
+  ]
+ },
+ {
+  "notice": 155216,
+  "channel": "直如朱絲繩",
+  "names": {
+   "en": "Unswerving Bullet",
+   "zh-tw": "直如朱絲繩",
+   "ja": "朱弦が如き実直",
+   "ko": "곧게 발사된 총알"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-04-02 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-04-22 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "朱鳶"
+  ],
+  "a": [
+   "露西",
+   "比利"
+  ],
+  "s_ids": [
+   1241
+  ],
+  "a_ids": [
+   1151,
+   1081
+  ]
+ },
+ {
+  "notice": 155217,
+  "channel": "冥目幽華",
+  "names": {
+   "en": "Sights of Asphodel",
+   "zh-tw": "冥目幽華",
+   "ja": "冥き目と幽世の花",
+   "ko": "어둠 속에서 핀 꽃"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-04-02 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-04-22 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "「扳機」"
+  ],
+  "a": [
+   "露西",
+   "比利"
+  ],
+  "s_ids": [
+   1361
+  ],
+  "a_ids": [
+   1151,
+   1081
+  ]
+ },
+ {
+  "notice": 155563,
+  "channel": "飛鳥墜入良夜",
+  "names": {
+   "en": "Soar Into the Gentle Night",
+   "zh-tw": "飛鳥墜入良夜",
+   "ja": "鳥は優しい夜に抱かれ",
+   "ko": "밤 속으로 날아든 새"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-04-23 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-05-14 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "薇薇安"
+  ],
+  "a": [
+   "派派",
+   "賽斯"
+  ],
+  "s_ids": [
+   1331
+  ],
+  "a_ids": [
+   1281,
+   1271
+  ]
+ },
+ {
+  "notice": 155563,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-04-23 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-05-14 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "飛鳥星夢"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14133
+  ],
+  "a_ids": [
+   13128,
+   13127
+  ]
+ },
+ {
+  "notice": 155563,
+  "channel": "『查無此人』",
+  "names": {
+   "en": "No Match Found",
+   "zh-tw": "『查無此人』",
+   "ja": "『該当する人物なし』",
+   "ko": "『신원 조회 불가』"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-04-23 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-05-14 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "簡"
+  ],
+  "a": [
+   "派派",
+   "賽斯"
+  ],
+  "s_ids": [
+   1261
+  ],
+  "a_ids": [
+   1281,
+   1271
+  ]
+ },
+ {
+  "notice": 155563,
+  "channel": "激盪諧振",
+  "names": {
+   "en": "Vibrant Resonance",
+   "zh-tw": "激盪諧振",
+   "ja": "揺れ動く共振",
+   "ko": "요동치는 공명"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-04-23 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-05-14 11:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "淬鋒鉗刺"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14126
+  ],
+  "a_ids": [
+   13128,
+   13127
+  ]
+ },
+ {
+  "notice": 155886,
+  "channel": "譬如昨日死",
+  "names": {
+   "en": "As Yesterday Dies",
+   "zh-tw": "譬如昨日死",
+   "ja": "昨日、死んだとして",
+   "ko": "어제는 과거에 묻어두고"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-05-14 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-06-05 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "雨果"
+  ],
+  "a": [
+   "蒼角",
+   "安東"
+  ],
+  "s_ids": [
+   1291
+  ],
+  "a_ids": [
+   1131,
+   1111
+  ]
+ },
+ {
+  "notice": 155886,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-05-14 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-06-05 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "千面日隕"
+  ],
+  "a": [
+   "含羞惡面",
+   "旋鑽機-赤軸"
+  ],
+  "s_ids": [
+   14129
+  ],
+  "a_ids": [
+   13113,
+   13111
+  ]
+ },
+ {
+  "notice": 155886,
+  "channel": "餘燼之冕",
+  "names": {
+   "en": "Champion of Embers",
+   "zh-tw": "餘燼之冕",
+   "ja": "栄光の残り火",
+   "ko": "잿불의 챔피언"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-05-14 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-06-05 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "萊特"
+  ],
+  "a": [
+   "蒼角",
+   "安東"
+  ],
+  "s_ids": [
+   1161
+  ],
+  "a_ids": [
+   1131,
+   1111
+  ]
+ },
+ {
+  "notice": 155886,
+  "channel": "璀璨韻律",
+  "names": {
+   "en": "Dazzling Melody",
+   "zh-tw": "璀璨韻律",
+   "ja": "煌めくリズム",
+   "ko": "찬란한 운율"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-05-14 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-06-05 14:59:59",
+   "clock": "server"
+  },
+  "s": [
+   "焰心桂冠"
+  ],
+  "a": [
+   "含羞惡面",
+   "旋鑽機-赤軸"
+  ],
+  "s_ids": [
+   14116
+  ],
+  "a_ids": [
+   13113,
+   13111
+  ]
+ },
+ {
+  "notice": 156655,
+  "channel": "獨步滄溟",
+  "names": {
+   "en": "Lonely Wayfarer Beyond",
+   "zh-tw": "獨步滄溟",
+   "ja": "蒼溟を独り歩む",
+   "ko": "홀로 걷는 아득한 세상"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-06-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-06-25 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "儀玄"
+  ],
+  "a": [
+   "潘引壺",
+   "波可娜"
+  ],
+  "s_ids": [
+   1371
+  ],
+  "a_ids": [
+   1421,
+   1351
+  ]
+ },
+ {
+  "notice": 156655,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-06-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-06-25 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "青溟籠舍"
+  ],
+  "a": [
+   "震元奇樞",
+   "裁紙刀"
+  ],
+  "s_ids": [
+   14137
+  ],
+  "a_ids": [
+   13142,
+   13135
+  ]
+ },
+ {
+  "notice": 156655,
+  "channel": "千千闕音",
+  "names": {
+   "en": "Thousand Melodies",
+   "zh-tw": "千千闕音",
+   "ja": "千の音を奏でて",
+   "ko": "수천 개의 선율"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-06-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-06-25 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "耀嘉音"
+  ],
+  "a": [
+   "潘引壺",
+   "波可娜"
+  ],
+  "s_ids": [
+   1311
+  ],
+  "a_ids": [
+   1421,
+   1351
+  ]
+ },
+ {
+  "notice": 156655,
+  "channel": "激盪諧振",
+  "names": {
+   "en": "Vibrant Resonance",
+   "zh-tw": "激盪諧振",
+   "ja": "揺れ動く共振",
+   "ko": "요동치는 공명"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-06-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-06-25 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "玲瓏妝匣"
+  ],
+  "a": [
+   "震元奇樞",
+   "裁紙刀"
+  ],
+  "s_ids": [
+   14131
+  ],
+  "a_ids": [
+   13142,
+   13135
+  ]
+ },
+ {
+  "notice": 157218,
+  "channel": "福福生威",
+  "names": {
+   "en": "Fu-rocious Feline",
+   "zh-tw": "福福生威",
+   "ja": "福福しきこと、虎の如し！",
+   "ko": "복 나와라, 어흥!"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-06-25 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-07-15 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "橘福福"
+  ],
+  "a": [
+   "可琳",
+   "本"
+  ],
+  "s_ids": [
+   1391
+  ],
+  "a_ids": [
+   1061,
+   1121
+  ]
+ },
+ {
+  "notice": 157218,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-06-25 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-07-15 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "福虓爐爐"
+  ],
+  "a": [
+   "居家服務員",
+   "比格氣缸"
+  ],
+  "s_ids": [
+   14139
+  ],
+  "a_ids": [
+   13106,
+   13112
+  ]
+ },
+ {
+  "notice": 157218,
+  "channel": "榮焰桂冠",
+  "names": {
+   "en": "Ember-Crowned Overlord",
+   "zh-tw": "榮焰桂冠",
+   "ja": "燃ゆる桂冠",
+   "ko": "광염의 월계관"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-06-25 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-07-15 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "凱撒"
+  ],
+  "a": [
+   "可琳",
+   "本"
+  ],
+  "s_ids": [
+   1071
+  ],
+  "a_ids": [
+   1061,
+   1121
+  ]
+ },
+ {
+  "notice": 157218,
+  "channel": "璀璨韻律",
+  "names": {
+   "en": "Dazzling Melody",
+   "zh-tw": "璀璨韻律",
+   "ja": "煌めくリズム",
+   "ko": "찬란한 운율"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-06-25 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-07-15 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "奔襲獠牙"
+  ],
+  "a": [
+   "居家服務員",
+   "比格氣缸"
+  ],
+  "s_ids": [
+   14107
+  ],
+  "a_ids": [
+   13106,
+   13112
+  ]
+ },
+ {
+  "notice": 157675,
+  "channel": "戲語幽譚",
+  "names": {
+   "en": "Whispered Tales",
+   "zh-tw": "戲語幽譚",
+   "ja": "芝居がかった幽々談",
+   "ko": "기이하고 기괴한 기담"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-07-16 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-08-06 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "柚葉"
+  ],
+  "a": [
+   "派派",
+   "比利"
+  ],
+  "s_ids": [
+   1411
+  ],
+  "a_ids": [
+   1281,
+   1081
+  ]
+ },
+ {
+  "notice": 157675,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-07-16 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-08-06 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "狸法七變化"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14141
+  ],
+  "a_ids": [
+   13128,
+   13108
+  ]
+ },
+ {
+  "notice": 157675,
+  "channel": "礪世澄滄",
+  "names": {
+   "en": "Honed Blade of Reflection",
+   "zh-tw": "礪世澄滄",
+   "ja": "世を正す清澄",
+   "ko": "세상을 벼리는 시린 검"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-07-16 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-08-06 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "星見雅"
+  ],
+  "a": [
+   "派派",
+   "比利"
+  ],
+  "s_ids": [
+   1091
+  ],
+  "a_ids": [
+   1281,
+   1081
+  ]
+ },
+ {
+  "notice": 157675,
+  "channel": "激盪諧振",
+  "names": {
+   "en": "Vibrant Resonance",
+   "zh-tw": "激盪諧振",
+   "ja": "揺れ動く共振",
+   "ko": "요동치는 공명"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-07-16 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-08-06 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "霰落星殿"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14109
+  ],
+  "a_ids": [
+   13128,
+   13108
+  ]
+ },
+ {
+  "notice": 158277,
+  "channel": "馥草芳誓",
+  "names": {
+   "en": "Sworn to Noble Courage",
+   "zh-tw": "馥草芳誓",
+   "ja": "芳しきタイムの誓い",
+   "ko": "고결한 백리향의 맹세"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-08-06 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-09-03 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "愛麗絲"
+  ],
+  "a": [
+   "蒼角",
+   "賽斯"
+  ],
+  "s_ids": [
+   1401
+  ],
+  "a_ids": [
+   1131,
+   1271
+  ]
+ },
+ {
+  "notice": 158277,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-08-06 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-09-03 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "十方鍛星"
+  ],
+  "a": [
+   "含羞惡面",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14140
+  ],
+  "a_ids": [
+   13113,
+   13127
+  ]
+ },
+ {
+  "notice": 158277,
+  "channel": "休心沐月",
+  "names": {
+   "en": "Moonlit Serenity",
+   "zh-tw": "休心沐月",
+   "ja": "賜暇の心月",
+   "ko": "달빛 아래 휴식"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-08-06 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-09-03 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "月城柳"
+  ],
+  "a": [
+   "蒼角",
+   "賽斯"
+  ],
+  "s_ids": [
+   1221
+  ],
+  "a_ids": [
+   1131,
+   1271
+  ]
+ },
+ {
+  "notice": 158277,
+  "channel": "璀璨韻律",
+  "names": {
+   "en": "Dazzling Melody",
+   "zh-tw": "璀璨韻律",
+   "ja": "煌めくリズム",
+   "ko": "찬란한 운율"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-08-06 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-09-03 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "時流賢者"
+  ],
+  "a": [
+   "含羞惡面",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14122
+  ],
+  "a_ids": [
+   13113,
+   13127
+  ]
+ },
+ {
+  "notice": 159104,
+  "channel": "淚鑄生花",
+  "names": {
+   "en": "Tearforged Blossoms",
+   "zh-tw": "淚鑄生花",
+   "ja": "鋼より芽吹くは涙の花",
+   "ko": "눈물로 주조한 꽃"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-09-04 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-09-24 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "「席德」"
+  ],
+  "a": [
+   "妮可",
+   "安比"
+  ],
+  "s_ids": [
+   1461
+  ],
+  "a_ids": [
+   1031,
+   1011
+  ]
+ },
+ {
+  "notice": 159104,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-09-04 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-09-24 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "機巧心種"
+  ],
+  "a": [
+   "聚寶箱",
+   "德瑪拉電池Ⅱ型"
+  ],
+  "s_ids": [
+   14146
+  ],
+  "a_ids": [
+   13103,
+   13101
+  ]
+ },
+ {
+  "notice": 159104,
+  "channel": "冥目幽華",
+  "names": {
+   "en": "Sights of Asphodel",
+   "zh-tw": "冥目幽華",
+   "ja": "冥き目と幽世の花",
+   "ko": "어둠 속에서 핀 꽃"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-09-04 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-09-24 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "「扳機」"
+  ],
+  "a": [
+   "妮可",
+   "安比"
+  ],
+  "s_ids": [
+   1361
+  ],
+  "a_ids": [
+   1031,
+   1011
+  ]
+ },
+ {
+  "notice": 159104,
+  "channel": "激盪諧振",
+  "names": {
+   "en": "Vibrant Resonance",
+   "zh-tw": "激盪諧振",
+   "ja": "揺れ動く共振",
+   "ko": "요동치는 공명"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-09-04 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-09-24 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "索魂影眸"
+  ],
+  "a": [
+   "聚寶箱",
+   "德瑪拉電池Ⅱ型"
+  ],
+  "s_ids": [
+   14136
+  ],
+  "a_ids": [
+   13103,
+   13101
+  ]
+ },
+ {
+  "notice": 159564,
+  "channel": "孽火兩畔",
+  "names": {
+   "en": "Wrathborn Duo",
+   "zh-tw": "孽火兩畔",
+   "ja": "業火の両端",
+   "ko": "양기슭의 업화"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-09-24 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-10-14 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "奧菲絲&「鬼火」"
+  ],
+  "a": [
+   "露西",
+   "安東"
+  ],
+  "s_ids": [
+   1301
+  ],
+  "a_ids": [
+   1151,
+   1111
+  ]
+ },
+ {
+  "notice": 159564,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-09-24 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-10-14 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "囂槍喧焰"
+  ],
+  "a": [
+   "好鬥的阿炮",
+   "旋鑽機-赤軸"
+  ],
+  "s_ids": [
+   14130
+  ],
+  "a_ids": [
+   13115,
+   13111
+  ]
+ },
+ {
+  "notice": 159564,
+  "channel": "光與影的紗網",
+  "names": {
+   "en": "Web of Light and Shadow",
+   "zh-tw": "光與影的紗網",
+   "ja": "光と影の網",
+   "ko": "얽혀있는 빛과 그림자"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-09-24 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-10-14 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "伊芙琳"
+  ],
+  "a": [
+   "露西",
+   "安東"
+  ],
+  "s_ids": [
+   1321
+  ],
+  "a_ids": [
+   1151,
+   1111
+  ]
+ },
+ {
+  "notice": 159564,
+  "channel": "璀璨韻律",
+  "names": {
+   "en": "Dazzling Melody",
+   "zh-tw": "璀璨韻律",
+   "ja": "煌めくリズム",
+   "ko": "찬란한 운율"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-09-24 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-10-14 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "心弦夜響"
+  ],
+  "a": [
+   "好鬥的阿炮",
+   "旋鑽機-赤軸"
+  ],
+  "s_ids": [
+   14132
+  ],
+  "a_ids": [
+   13115,
+   13111
+  ]
+ },
+ {
+  "notice": 160175,
+  "channel": "綺夜遊燈",
+  "names": {
+   "en": "Wandering Night Lantern",
+   "zh-tw": "綺夜遊燈",
+   "ja": "きらびやかな夜の燈火",
+   "ko": "비단결 밤을 노니는 등불"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-10-15 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-11-05 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "盧西婭"
+  ],
+  "a": [
+   "狛野真斗",
+   "派派"
+  ],
+  "s_ids": [
+   1451
+  ],
+  "a_ids": [
+   1441,
+   1281
+  ]
+ },
+ {
+  "notice": 160175,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-10-15 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-11-05 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "鑄夢爐歌"
+  ],
+  "a": [
+   "燔火朧夜",
+   "轟鳴座駕"
+  ],
+  "s_ids": [
+   14145
+  ],
+  "a_ids": [
+   13144,
+   13128
+  ]
+ },
+ {
+  "notice": 160175,
+  "channel": "飛鳥墜入良夜",
+  "names": {
+   "en": "Soar Into the Gentle Night",
+   "zh-tw": "飛鳥墜入良夜",
+   "ja": "鳥は優しい夜に抱かれ",
+   "ko": "밤 속으로 날아든 새"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-10-15 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-11-05 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "薇薇安"
+  ],
+  "a": [
+   "狛野真斗",
+   "派派"
+  ],
+  "s_ids": [
+   1331
+  ],
+  "a_ids": [
+   1441,
+   1281
+  ]
+ },
+ {
+  "notice": 160175,
+  "channel": "激盪諧振",
+  "names": {
+   "en": "Vibrant Resonance",
+   "zh-tw": "激盪諧振",
+   "ja": "揺れ動く共振",
+   "ko": "요동치는 공명"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-10-15 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-11-05 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "飛鳥星夢"
+  ],
+  "a": [
+   "燔火朧夜",
+   "轟鳴座駕"
+  ],
+  "s_ids": [
+   14133
+  ],
+  "a_ids": [
+   13144,
+   13128
+  ]
+ },
+ {
+  "notice": 160694,
+  "channel": "孤旅同夢",
+  "names": {
+   "en": "Alone in a Shared Dream",
+   "zh-tw": "孤旅同夢",
+   "ja": "独り旅で同じ夢を",
+   "ko": "고독한 여정, 함께하는 꿈"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-11-05 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-11-25 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "伊德海莉"
+  ],
+  "a": [
+   "潘引壺",
+   "波可娜"
+  ],
+  "s_ids": [
+   1051
+  ],
+  "a_ids": [
+   1421,
+   1351
+  ]
+ },
+ {
+  "notice": 160694,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-11-05 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-11-25 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "海妖搖籃"
+  ],
+  "a": [
+   "震元奇樞",
+   "裁紙刀"
+  ],
+  "s_ids": [
+   14105
+  ],
+  "a_ids": [
+   13142,
+   13135
+  ]
+ },
+ {
+  "notice": 160694,
+  "channel": "福福生威",
+  "names": {
+   "en": "Fu-rocious Feline",
+   "zh-tw": "福福生威",
+   "ja": "福福しきこと、虎の如し！",
+   "ko": "복 나와라, 어흥!"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-11-05 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-11-25 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "橘福福"
+  ],
+  "a": [
+   "潘引壺",
+   "波可娜"
+  ],
+  "s_ids": [
+   1391
+  ],
+  "a_ids": [
+   1421,
+   1351
+  ]
+ },
+ {
+  "notice": 160694,
+  "channel": "璀璨韻律",
+  "names": {
+   "en": "Dazzling Melody",
+   "zh-tw": "璀璨韻律",
+   "ja": "煌めくリズム",
+   "ko": "찬란한 운율"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-11-05 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-11-25 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "福虓爐爐"
+  ],
+  "a": [
+   "震元奇樞",
+   "裁紙刀"
+  ],
+  "s_ids": [
+   14139
+  ],
+  "a_ids": [
+   13142,
+   13135
+  ]
+ },
+ {
+  "notice": 161024,
+  "channel": "喚寂昔聲",
+  "names": {
+   "en": "Voice of the Once-Spoken",
+   "zh-tw": "喚寂昔聲",
+   "ja": "木霊する往時の声",
+   "ko": "적막을 울리는 과거의 소리"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-11-26 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-12-17 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "琉音"
+  ],
+  "a": [
+   "可琳",
+   "比利"
+  ],
+  "s_ids": [
+   1481
+  ],
+  "a_ids": [
+   1061,
+   1081
+  ]
+ },
+ {
+  "notice": 161024,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-11-26 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-12-17 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "昨夜來電"
+  ],
+  "a": [
+   "居家服務員",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14148
+  ],
+  "a_ids": [
+   13106,
+   13108
+  ]
+ },
+ {
+  "notice": 161024,
+  "channel": "譬如昨日死",
+  "names": {
+   "en": "As Yesterday Dies",
+   "zh-tw": "譬如昨日死",
+   "ja": "昨日、死んだとして",
+   "ko": "어제는 과거에 묻어두고"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-11-26 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-12-17 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "雨果"
+  ],
+  "a": [
+   "可琳",
+   "比利"
+  ],
+  "s_ids": [
+   1291
+  ],
+  "a_ids": [
+   1061,
+   1081
+  ]
+ },
+ {
+  "notice": 161024,
+  "channel": "激盪諧振",
+  "names": {
+   "en": "Vibrant Resonance",
+   "zh-tw": "激盪諧振",
+   "ja": "揺れ動く共振",
+   "ko": "요동치는 공명"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-11-26 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2025-12-17 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "千面日隕"
+  ],
+  "a": [
+   "居家服務員",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14129
+  ],
+  "a_ids": [
+   13106,
+   13108
+  ]
+ },
+ {
+  "notice": 161417,
+  "channel": "渡夜焚心",
+  "names": {
+   "en": "Through Night's Inferno",
+   "zh-tw": "渡夜焚心",
+   "ja": "焼くる心を篝火となす",
+   "ko": "밤을 건너 타오르는 마음"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-12-17 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-12-29 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "般岳"
+  ],
+  "a": [
+   "蒼角",
+   "賽斯"
+  ],
+  "s_ids": [
+   1471
+  ],
+  "a_ids": [
+   1131,
+   1271
+  ]
+ },
+ {
+  "notice": 161417,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-12-17 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-12-29 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "怒目金剛"
+  ],
+  "a": [
+   "含羞惡面",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14147
+  ],
+  "a_ids": [
+   13113,
+   13127
+  ]
+ },
+ {
+  "notice": 161417,
+  "channel": "慵懶逐浪",
+  "names": {
+   "en": "Mellow Waveride",
+   "zh-tw": "慵懶逐浪",
+   "ja": "気だるげな波",
+   "ko": "게으른 파도"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-12-17 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-12-29 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "艾蓮"
+  ],
+  "a": [
+   "蒼角",
+   "賽斯"
+  ],
+  "s_ids": [
+   1191
+  ],
+  "a_ids": [
+   1131,
+   1271
+  ]
+ },
+ {
+  "notice": 161417,
+  "channel": "璀璨韻律",
+  "names": {
+   "en": "Dazzling Melody",
+   "zh-tw": "璀璨韻律",
+   "ja": "煌めくリズム",
+   "ko": "찬란한 운율"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-12-17 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2025-12-29 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "深海訪客"
+  ],
+  "a": [
+   "含羞惡面",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14119
+  ],
+  "a_ids": [
+   13113,
+   13127
+  ]
+ },
+ {
+  "notice": 161695,
+  "channel": "光落於指尖",
+  "names": {
+   "en": "Light Upon Fingertips",
+   "zh-tw": "光落於指尖",
+   "ja": "ふる光、この指とまれ",
+   "ko": "손끝에 내려앉은 빛"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-12-30 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-02-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "葉瞬光"
+  ],
+  "a": [
+   "妮可",
+   "露西"
+  ],
+  "s_ids": [
+   1431
+  ],
+  "a_ids": [
+   1031,
+   1151
+  ]
+ },
+ {
+  "notice": 161695,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-12-30 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-02-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "雲霓孤光"
+  ],
+  "a": [
+   "聚寶箱",
+   "好鬥的阿炮"
+  ],
+  "s_ids": [
+   14143
+  ],
+  "a_ids": [
+   13103,
+   13115
+  ]
+ },
+ {
+  "notice": 161695,
+  "channel": "無價之心",
+  "names": {
+   "en": "Priceless Heart",
+   "zh-tw": "無價之心",
+   "ja": "心はプライスレス",
+   "ko": "값을 매길 수 없는 마음"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2025-12-30 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-02-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "照"
+  ],
+  "a": [
+   "安比",
+   "本"
+  ],
+  "s_ids": [
+   1341
+  ],
+  "a_ids": [
+   1011,
+   1121
+  ]
+ },
+ {
+  "notice": 161695,
+  "channel": "激盪諧振",
+  "names": {
+   "en": "Vibrant Resonance",
+   "zh-tw": "激盪諧振",
+   "ja": "揺れ動く共振",
+   "ko": "요동치는 공명"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2025-12-30 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-02-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "半糖雪兔"
+  ],
+  "a": [
+   "德瑪拉電池Ⅱ型",
+   "比格氣缸"
+  ],
+  "s_ids": [
+   14134
+  ],
+  "a_ids": [
+   13101,
+   13112
+  ]
+ },
+ {
+  "notice": 162207,
+  "channel": "獨家重映",
+  "names": {
+   "en": "Exclusive Rescreening",
+   "zh-tw": "獨家重映",
+   "ja": "独占再上映",
+   "ko": "독점 재개봉"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-01-21 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-02-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "愛麗絲",
+   "零號·安比",
+   "耀嘉音"
+  ],
+  "a": [],
+  "s_ids": [
+   1401,
+   1381,
+   1311
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 162207,
+  "channel": "音擎迴響",
+  "names": {
+   "en": "W-Engine Reverberation",
+   "zh-tw": "音擎迴響",
+   "ja": "音動機再奏",
+   "ko": "W-엔진의 메아리"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-01-21 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-02-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "十方鍛星",
+   "犧牲潔純",
+   "玲瓏妝匣"
+  ],
+  "a": [],
+  "s_ids": [
+   14140,
+   14138,
+   14131
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 162496,
+  "channel": "三四拍謬想",
+  "names": {
+   "en": "Whimsy in Triple Meter",
+   "zh-tw": "三四拍謬想",
+   "ja": "3/4拍子の妄想",
+   "ko": "3/4박자의 망상"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-02-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-03-04 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "千夏"
+  ],
+  "a": [
+   "可琳",
+   "比利"
+  ],
+  "s_ids": [
+   1491
+  ],
+  "a_ids": [
+   1061,
+   1081
+  ]
+ },
+ {
+  "notice": 162496,
+  "channel": "喧譁奏鳴",
+  "names": {
+   "en": "Dissonant Sonata",
+   "zh-tw": "喧譁奏鳴",
+   "ja": "喧噪のソナタ",
+   "ko": "불협화음 소나타"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-02-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-03-04 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "思絡成歌"
+  ],
+  "a": [
+   "居家服務員",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14149
+  ],
+  "a_ids": [
+   13106,
+   13108
+  ]
+ },
+ {
+  "notice": 162496,
+  "channel": "獨步滄溟",
+  "names": {
+   "en": "Lonely Wayfarer Beyond",
+   "zh-tw": "獨步滄溟",
+   "ja": "蒼溟を独り歩む",
+   "ko": "홀로 걷는 아득한 세상"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-02-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-03-04 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "儀玄"
+  ],
+  "a": [
+   "可琳",
+   "比利"
+  ],
+  "s_ids": [
+   1371
+  ],
+  "a_ids": [
+   1061,
+   1081
+  ]
+ },
+ {
+  "notice": 162496,
+  "channel": "激盪諧振",
+  "names": {
+   "en": "Vibrant Resonance",
+   "zh-tw": "激盪諧振",
+   "ja": "揺れ動く共振",
+   "ko": "요동치는 공명"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-02-06 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-03-04 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "青溟籠舍"
+  ],
+  "a": [
+   "居家服務員",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14137
+  ],
+  "a_ids": [
+   13106,
+   13108
+  ]
+ },
+ {
+  "notice": 162981,
+  "channel": "霓色天使",
+  "names": {
+   "en": "Neon Angel",
+   "zh-tw": "霓色天使",
+   "ja": "ネオンエンジェル",
+   "ko": "네온색 천사"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-03-04 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-03-23 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "愛芮"
+  ],
+  "a": [
+   "安東",
+   "賽斯"
+  ],
+  "s_ids": [
+   1501
+  ],
+  "a_ids": [
+   1111,
+   1271
+  ]
+ },
+ {
+  "notice": 162981,
+  "channel": "燦爛和聲",
+  "names": {
+   "en": "Dazzling Choir",
+   "zh-tw": "燦爛和聲",
+   "ja": "燦々たるハーモニー",
+   "ko": "찬란한 화음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-03-04 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-03-23 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "殼中之靈"
+  ],
+  "a": [
+   "旋鑽機-赤軸",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14150
+  ],
+  "a_ids": [
+   13111,
+   13127
+  ]
+ },
+ {
+  "notice": 162981,
+  "channel": "戲語幽譚",
+  "names": {
+   "en": "Whispered Tales",
+   "zh-tw": "戲語幽譚",
+   "ja": "芝居がかった幽々談",
+   "ko": "기이하고 기괴한 기담"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-03-04 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-03-23 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "柚葉"
+  ],
+  "a": [
+   "安東",
+   "賽斯"
+  ],
+  "s_ids": [
+   1411
+  ],
+  "a_ids": [
+   1111,
+   1271
+  ]
+ },
+ {
+  "notice": 162981,
+  "channel": "璀璨韻律",
+  "names": {
+   "en": "Dazzling Melody",
+   "zh-tw": "璀璨韻律",
+   "ja": "煌めくリズム",
+   "ko": "찬란한 운율"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-03-04 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-03-23 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "狸法七變化"
+  ],
+  "a": [
+   "旋鑽機-赤軸",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14141
+  ],
+  "a_ids": [
+   13111,
+   13127
+  ]
+ },
+ {
+  "notice": 163213,
+  "channel": "視線定格公理",
+  "names": {
+   "en": "Axiom of Captivation",
+   "zh-tw": "視線定格公理",
+   "ja": "目を奪う絶対法則",
+   "ko": "시선 고정 공식"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-03-24 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-04-15 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "南宮羽"
+  ],
+  "a": [
+   "派派",
+   "妮可"
+  ],
+  "s_ids": [
+   1511
+  ],
+  "a_ids": [
+   1281,
+   1031
+  ]
+ },
+ {
+  "notice": 163213,
+  "channel": "霓虹妄想",
+  "names": {
+   "en": "Neon Fantasies",
+   "zh-tw": "霓虹妄想",
+   "ja": "妄想ディスコテック",
+   "ko": "네온사인 망상"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-03-24 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-04-15 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "霓虹妄想"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "聚寶箱"
+  ],
+  "s_ids": [
+   14151
+  ],
+  "a_ids": [
+   13128,
+   13103
+  ]
+ },
+ {
+  "notice": 163213,
+  "channel": "孤旅同夢",
+  "names": {
+   "en": "Alone in a Shared Dream",
+   "zh-tw": "孤旅同夢",
+   "ja": "独り旅で同じ夢を",
+   "ko": "고독한 여정, 함께하는 꿈"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-03-24 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-04-15 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "伊德海莉"
+  ],
+  "a": [
+   "派派",
+   "妮可"
+  ],
+  "s_ids": [
+   1051
+  ],
+  "a_ids": [
+   1281,
+   1031
+  ]
+ },
+ {
+  "notice": 163213,
+  "channel": "海妖搖籃",
+  "names": {
+   "en": "Kraken's Cradle",
+   "zh-tw": "海妖搖籃",
+   "ja": "セイレーンクレードル",
+   "ko": "크라켄의 요람"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-03-24 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-04-15 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "海妖搖籃"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "聚寶箱"
+  ],
+  "s_ids": [
+   14105
+  ],
+  "a_ids": [
+   13128,
+   13103
+  ]
+ },
+ {
+  "notice": 163500,
+  "channel": "貪食進化論",
+  "names": {
+   "en": "Evolution of Gluttony",
+   "zh-tw": "貪食進化論",
+   "ja": "食いしん坊の進化論",
+   "ko": "식탐 진화론"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-04-15 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-05-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "希希芙"
+  ],
+  "a": [
+   "波可娜",
+   "本"
+  ],
+  "s_ids": [
+   1521
+  ],
+  "a_ids": [
+   1351,
+   1121
+  ]
+ },
+ {
+  "notice": 163500,
+  "channel": "鱗齒尋蹤",
+  "names": {
+   "en": "Serpentine Seeker",
+   "zh-tw": "鱗齒尋蹤",
+   "ja": "影を追う白き牙",
+   "ko": "추적하는 송곳니"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-04-15 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-05-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "鱗齒尋蹤"
+  ],
+  "a": [
+   "裁紙刀",
+   "比格氣缸"
+  ],
+  "s_ids": [
+   14152
+  ],
+  "a_ids": [
+   13135,
+   13112
+  ]
+ },
+ {
+  "notice": 163500,
+  "channel": "淚鑄生花",
+  "names": {
+   "en": "Tearforged Blossoms",
+   "zh-tw": "淚鑄生花",
+   "ja": "鋼より芽吹くは涙の花",
+   "ko": "눈물로 주조한 꽃"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-04-15 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-05-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "「席德」"
+  ],
+  "a": [
+   "波可娜",
+   "本"
+  ],
+  "s_ids": [
+   1461
+  ],
+  "a_ids": [
+   1351,
+   1121
+  ]
+ },
+ {
+  "notice": 163500,
+  "channel": "機巧心種",
+  "names": {
+   "en": "Cordis Germina",
+   "zh-tw": "機巧心種",
+   "ja": "駆動する種",
+   "ko": "기계 심장에 내린 씨앗"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-04-15 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-05-05 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "機巧心種"
+  ],
+  "a": [
+   "裁紙刀",
+   "比格氣缸"
+  ],
+  "s_ids": [
+   14146
+  ],
+  "a_ids": [
+   13135,
+   13112
+  ]
+ },
+ {
+  "notice": 164330,
+  "channel": "星徽於此閃耀",
+  "names": {
+   "en": "Starlight, Shine Bright!",
+   "zh-tw": "星徽於此閃耀",
+   "ja": "スターライト、ここに輝く",
+   "ko": "스타라이트, 여기서 빛나리"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-05-27 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-06-16 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "星徽·比利"
+  ],
+  "a": [
+   "潘引壺",
+   "狛野真斗"
+  ],
+  "s_ids": [
+   1531
+  ],
+  "a_ids": [
+   1421,
+   1441
+  ]
+ },
+ {
+  "notice": 164330,
+  "channel": "輝騎面鎧",
+  "names": {
+   "en": "Starlight Rider Faceplate",
+   "zh-tw": "輝騎面鎧",
+   "ja": "スターライトバイザー",
+   "ko": "별빛 기사의 가면"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-05-27 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-06-16 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "輝騎面鎧"
+  ],
+  "a": [
+   "震元奇樞",
+   "燔火朧夜"
+  ],
+  "s_ids": [
+   14153
+  ],
+  "a_ids": [
+   13142,
+   13144
+  ]
+ },
+ {
+  "notice": 164330,
+  "channel": "孽火兩畔",
+  "names": {
+   "en": "Wrathborn Duo",
+   "zh-tw": "孽火兩畔",
+   "ja": "業火の両端",
+   "ko": "양기슭의 업화"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-05-27 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-06-16 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "奧菲絲&「鬼火」"
+  ],
+  "a": [
+   "潘引壺",
+   "狛野真斗"
+  ],
+  "s_ids": [
+   1301
+  ],
+  "a_ids": [
+   1421,
+   1441
+  ]
+ },
+ {
+  "notice": 164330,
+  "channel": "囂槍喧焰",
+  "names": {
+   "en": "Bellicose Blaze",
+   "zh-tw": "囂槍喧焰",
+   "ja": "憤怒の銃騒",
+   "ko": "소란한 총성과 화염"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-05-27 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-06-16 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "囂槍喧焰"
+  ],
+  "a": [
+   "震元奇樞",
+   "燔火朧夜"
+  ],
+  "s_ids": [
+   14130
+  ],
+  "a_ids": [
+   13142,
+   13144
+  ]
+ },
+ {
+  "notice": 164735,
+  "channel": "凜風吟儀",
+  "names": {
+   "en": "Graceful Gale",
+   "zh-tw": "凜風吟儀",
+   "ja": "凛として詠う風の如く",
+   "ko": "차갑고 우아한 바람처럼"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-06-17 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-07-08 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "維琳娜"
+  ],
+  "a": [
+   "派派",
+   "妮可"
+  ],
+  "s_ids": [
+   1561
+  ],
+  "a_ids": [
+   1281,
+   1031
+  ]
+ },
+ {
+  "notice": 164735,
+  "channel": "琳琅鎏心",
+  "names": {
+   "en": "Joyau Dore",
+   "zh-tw": "琳琅鎏心",
+   "ja": "金襴の心",
+   "ko": "영롱한 금빛 마음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-06-17 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-07-08 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "琳琅鎏心"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "聚寶箱"
+  ],
+  "s_ids": [
+   14156
+  ],
+  "a_ids": [
+   13128,
+   13103
+  ]
+ },
+ {
+  "notice": 164735,
+  "channel": "光落於指尖",
+  "names": {
+   "en": "Light Upon Fingertips",
+   "zh-tw": "光落於指尖",
+   "ja": "ふる光、この指とまれ",
+   "ko": "손끝에 내려앉은 빛"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-06-17 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-07-08 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "葉瞬光"
+  ],
+  "a": [
+   "派派",
+   "妮可"
+  ],
+  "s_ids": [
+   1431
+  ],
+  "a_ids": [
+   1281,
+   1031
+  ]
+ },
+ {
+  "notice": 164735,
+  "channel": "雲霓孤光",
+  "names": {
+   "en": "Cloudcleave Radiance",
+   "zh-tw": "雲霓孤光",
+   "ja": "孤光彩雲",
+   "ko": "구름을 헤친 빛"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-06-17 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-07-08 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "雲霓孤光"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "聚寶箱"
+  ],
+  "s_ids": [
+   14143
+  ],
+  "a_ids": [
+   13128,
+   13103
+  ]
+ },
+ {
+  "notice": 165144,
+  "channel": "天才不等式",
+  "names": {
+   "en": "Outlier of Prodigies",
+   "zh-tw": "天才不等式",
+   "ja": "天才を解く式はない！",
+   "ko": "천재 부등식"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-07-08 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-07-28 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "諾姆"
+  ],
+  "a": [
+   "可琳",
+   "波可娜"
+  ],
+  "s_ids": [
+   1571
+  ],
+  "a_ids": [
+   1061,
+   1351
+  ]
+ },
+ {
+  "notice": 165144,
+  "channel": "首席跟班",
+  "names": {
+   "en": "Chief Sidekick",
+   "zh-tw": "首席跟班",
+   "ja": "エースのオトモ",
+   "ko": "수석 조수"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-07-08 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-07-28 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "首席跟班"
+  ],
+  "a": [
+   "居家服務員",
+   "裁紙刀"
+  ],
+  "s_ids": [
+   14157
+  ],
+  "a_ids": [
+   13106,
+   13135
+  ]
+ },
+ {
+  "notice": 165144,
+  "channel": "三四拍謬想",
+  "names": {
+   "en": "Whimsy in Triple Meter",
+   "zh-tw": "三四拍謬想",
+   "ja": "3/4拍子の妄想",
+   "ko": "3/4박자의 망상"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-07-08 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-07-28 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "千夏"
+  ],
+  "a": [
+   "可琳",
+   "波可娜"
+  ],
+  "s_ids": [
+   1491
+  ],
+  "a_ids": [
+   1061,
+   1351
+  ]
+ },
+ {
+  "notice": 165144,
+  "channel": "思絡成歌",
+  "names": {
+   "en": "Thoughtbop",
+   "zh-tw": "思絡成歌",
+   "ja": "想いが織りなす歌",
+   "ko": "사유로 빚은 노래"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-07-08 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-07-28 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "思絡成歌"
+  ],
+  "a": [
+   "居家服務員",
+   "裁紙刀"
+  ],
+  "s_ids": [
+   14149
+  ],
+  "a_ids": [
+   13106,
+   13135
+  ]
+ },
+ {
+  "notice": 165363,
+  "channel": "復樂園",
+  "names": {
+   "en": "Paradise Regained",
+   "zh-tw": "復樂園",
+   "ja": "復楽園",
+   "ko": "복낙원"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-07-29 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-09-08 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "蕾米埃爾"
+  ],
+  "a": [
+   "派派",
+   "賽斯"
+  ],
+  "s_ids": [
+   1581
+  ],
+  "a_ids": [
+   1281,
+   1271
+  ]
+ },
+ {
+  "notice": 165363,
+  "channel": "空羽復歸之詩",
+  "names": {
+   "en": "Ode of Resurrected Wings",
+   "zh-tw": "空羽復歸之詩",
+   "ja": "目覚めし翼の聖歌",
+   "ko": "돌아온 날개의 시"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-07-29 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-09-08 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "空羽復歸之詩"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14158
+  ],
+  "a_ids": [
+   13128,
+   13127
+  ]
+ },
+ {
+  "notice": 165363,
+  "channel": "霓色天使",
+  "names": {
+   "en": "Neon Angel",
+   "zh-tw": "霓色天使",
+   "ja": "ネオンエンジェル",
+   "ko": "네온색 천사"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-07-29 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-08-19 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "愛芮"
+  ],
+  "a": [
+   "派派",
+   "賽斯"
+  ],
+  "s_ids": [
+   1501
+  ],
+  "a_ids": [
+   1281,
+   1271
+  ]
+ },
+ {
+  "notice": 165363,
+  "channel": "殼中之靈",
+  "names": {
+   "en": "Angel in the Shell",
+   "zh-tw": "殼中之靈",
+   "ja": "殻の中の魂",
+   "ko": "껍데기 속 영혼"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-07-29 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-08-19 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "殼中之靈"
+  ],
+  "a": [
+   "轟鳴座駕",
+   "維序者-特化型"
+  ],
+  "s_ids": [
+   14150
+  ],
+  "a_ids": [
+   13128,
+   13127
+  ]
+ },
+ {
+  "notice": 165737,
+  "channel": "直到天空沉落",
+  "names": {
+   "en": "'Till the Ends of the Sky",
+   "zh-tw": "直到天空沉落",
+   "ja": "天空を不落とせしむ",
+   "ko": "하늘이 함락되기 전까지"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-08-19 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-09-08 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "希格莉德"
+  ],
+  "a": [
+   "蒼角",
+   "露西"
+  ],
+  "s_ids": [
+   1591
+  ],
+  "a_ids": [
+   1131,
+   1151
+  ]
+ },
+ {
+  "notice": 165737,
+  "channel": "驍騎禮讚",
+  "names": {
+   "en": "Knight's Extolment",
+   "zh-tw": "驍騎禮讚",
+   "ja": "栄光の騎士道",
+   "ko": "기사 예찬"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-08-19 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-09-08 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "驍騎禮讚"
+  ],
+  "a": [
+   "含羞惡面",
+   "好鬥的阿炮"
+  ],
+  "s_ids": [
+   14159
+  ],
+  "a_ids": [
+   13113,
+   13115
+  ]
+ },
+ {
+  "notice": 165737,
+  "channel": "獨家重映",
+  "names": {
+   "en": "Exclusive Rescreening",
+   "zh-tw": "獨家重映",
+   "ja": "独占再上映",
+   "ko": "독점 재개봉"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-08-19 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-09-08 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "琉音",
+   "浮波柚葉",
+   "淺羽悠真"
+  ],
+  "a": [],
+  "s_ids": [
+   1481,
+   1411,
+   1201
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 165737,
+  "channel": "音擎迴響",
+  "names": {
+   "en": "W-Engine Reverberation",
+   "zh-tw": "音擎迴響",
+   "ja": "音動機再奏",
+   "ko": "W-엔진의 메아리"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-08-19 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-09-08 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "昨夜來電",
+   "狸法七變化",
+   "殘心青囊"
+  ],
+  "a": [],
+  "s_ids": [
+   14148,
+   14141,
+   14120
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 165979,
+  "channel": "紅月初升",
+  "names": {
+   "en": "Bloodmoon Rising",
+   "zh-tw": "紅月初升",
+   "ja": "赤き月が昇るころ",
+   "ko": "붉은 달이 떠오를 때"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-09-09 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-09-30 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "克拉蕾"
+  ],
+  "a": [
+   "安東",
+   "妮可"
+  ],
+  "s_ids": [
+   1611
+  ],
+  "a_ids": [
+   1111,
+   1031
+  ]
+ },
+ {
+  "notice": 165979,
+  "channel": "猩紅渴望",
+  "names": {
+   "en": "Crimson Thirst",
+   "zh-tw": "猩紅渴望",
+   "ja": "深紅の渇望",
+   "ko": "핏빛 갈망"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-09-09 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-09-30 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "猩紅渴望"
+  ],
+  "a": [
+   "旋鑽機-赤軸",
+   "聚寶箱"
+  ],
+  "s_ids": [
+   14161
+  ],
+  "a_ids": [
+   13111,
+   13103
+  ]
+ },
+ {
+  "notice": 165979,
+  "channel": "視線定格公理",
+  "names": {
+   "en": "Axiom of Captivation",
+   "zh-tw": "視線定格公理",
+   "ja": "目を奪う絶対法則",
+   "ko": "시선 고정 공식"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-09-09 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-09-30 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "南宮羽"
+  ],
+  "a": [
+   "安東",
+   "妮可"
+  ],
+  "s_ids": [
+   1511
+  ],
+  "a_ids": [
+   1111,
+   1031
+  ]
+ },
+ {
+  "notice": 165979,
+  "channel": "霓虹妄想",
+  "names": {
+   "en": "Neon Fantasies",
+   "zh-tw": "霓虹妄想",
+   "ja": "妄想ディスコテック",
+   "ko": "네온사인 망상"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-09-09 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-09-30 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "霓虹妄想"
+  ],
+  "a": [
+   "旋鑽機-赤軸",
+   "聚寶箱"
+  ],
+  "s_ids": [
+   14151
+  ],
+  "a_ids": [
+   13111,
+   13103
+  ]
+ },
+ {
+  "notice": 166475,
+  "channel": "燼夜安眠",
+  "names": {
+   "en": "Cindernight Respite",
+   "zh-tw": "燼夜安眠",
+   "ja": "燃えさしのまどろみ",
+   "ko": "잿빛 밤에 내린 안식"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-09-30 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-10-20 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "洛克茜"
+  ],
+  "a": [
+   "可琳",
+   "比利"
+  ],
+  "s_ids": [
+   1621
+  ],
+  "a_ids": [
+   1061,
+   1081
+  ]
+ },
+ {
+  "notice": 166475,
+  "channel": "緋月銀棺",
+  "names": {
+   "en": "Crimson Moon Casket",
+   "zh-tw": "緋月銀棺",
+   "ja": "緋月の銀棺",
+   "ko": "진홍달의 은관"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-09-30 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-10-20 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "緋月銀棺"
+  ],
+  "a": [
+   "居家服務員",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14162
+  ],
+  "a_ids": [
+   13106,
+   13108
+  ]
+ },
+ {
+  "notice": 166475,
+  "channel": "冷雨將盡之夜",
+  "names": {
+   "en": "Cold Rain Wanes in the Night",
+   "zh-tw": "冷雨將盡之夜",
+   "ja": "冷たい雨の止む夜に",
+   "ko": "찬비가 그치는 밤"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-09-30 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-10-20 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "普羅米婭"
+  ],
+  "a": [
+   "可琳",
+   "比利"
+  ],
+  "s_ids": [
+   1541
+  ],
+  "a_ids": [
+   1061,
+   1081
+  ]
+ },
+ {
+  "notice": 166475,
+  "channel": "朔月裁霜",
+  "names": {
+   "en": "Frostfall Sickle",
+   "zh-tw": "朔月裁霜",
+   "ja": "フロスト・クレセント",
+   "ko": "삭월에 끊어지는 서리"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-09-30 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-10-20 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "朔月裁霜"
+  ],
+  "a": [
+   "居家服務員",
+   "仿製星徽引擎"
+  ],
+  "s_ids": [
+   14154
+  ],
+  "a_ids": [
+   13106,
+   13108
+  ]
+ },
+ {
+  "notice": 166926,
+  "channel": "傾擲浮生",
+  "names": {
+   "en": "Into the Flames of Life",
+   "zh-tw": "傾擲浮生",
+   "ja": "この命を焚べながら",
+   "ko": "내던진 덧없는 삶"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-10-21 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-11-11 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "菲歐妮"
+  ],
+  "a": [],
+  "s_ids": [
+   1641
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 166926,
+  "channel": "涅槃初翎",
+  "names": {
+   "en": "Plume of Rebirth",
+   "zh-tw": "涅槃初翎",
+   "ja": "転生の炎翼",
+   "ko": "열반의 첫 깃"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-10-21 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-11-11 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "涅槃初翎"
+  ],
+  "a": [],
+  "s_ids": [
+   14164
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 166926,
+  "channel": "凜風吟儀",
+  "names": {
+   "en": "Graceful Gale",
+   "zh-tw": "凜風吟儀",
+   "ja": "凛として詠う風の如く",
+   "ko": "차갑고 우아한 바람처럼"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-10-21 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-11-11 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "維琳娜"
+  ],
+  "a": [],
+  "s_ids": [
+   1561
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 166926,
+  "channel": "琳琅鎏心",
+  "names": {
+   "en": "Joyau Dore",
+   "zh-tw": "琳琅鎏心",
+   "ja": "金襴の心",
+   "ko": "영롱한 금빛 마음"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-10-21 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2026-11-11 11:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "琳琅鎏心"
+  ],
+  "a": [],
+  "s_ids": [
+   14156
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 167269,
+  "channel": "答案在風中",
+  "names": {
+   "en": "Answers in the Wind",
+   "zh-tw": "答案在風中",
+   "ja": "答えは風に吹かれて",
+   "ko": "답은 바람에 실려"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-11-11 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-12-01 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "賽維里安"
+  ],
+  "a": [],
+  "s_ids": [
+   1631
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 167269,
+  "channel": "禁罪囚籠",
+  "names": {
+   "en": "Incarcerating Grip",
+   "zh-tw": "禁罪囚籠",
+   "ja": "罪捕らえる牢獄",
+   "ko": "금단의 감옥"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-11-11 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-12-01 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "禁罪囚籠"
+  ],
+  "a": [],
+  "s_ids": [
+   14163
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 167269,
+  "channel": "天才不等式",
+  "names": {
+   "en": "Outlier of Prodigies",
+   "zh-tw": "天才不等式",
+   "ja": "天才を解く式はない！",
+   "ko": "천재 부등식"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-11-11 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-12-01 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "諾姆"
+  ],
+  "a": [],
+  "s_ids": [
+   1571
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 167269,
+  "channel": "首席跟班",
+  "names": {
+   "en": "Chief Sidekick",
+   "zh-tw": "首席跟班",
+   "ja": "エースのオトモ",
+   "ko": "수석 조수"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-11-11 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2026-12-01 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "首席跟班"
+  ],
+  "a": [],
+  "s_ids": [
+   14157
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 167503,
+  "channel": "燃夜為晝",
+  "names": {
+   "en": "Burning Night Into Day",
+   "zh-tw": "燃夜為晝",
+   "ja": "夜を燃やし昼と為す",
+   "ko": "밤을 태워 이룬 낮"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-12-02 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2027-01-12 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "挽晝"
+  ],
+  "a": [],
+  "s_ids": [
+   1601
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 167503,
+  "channel": "蜃炎夢火",
+  "names": {
+   "en": "Dragonfire Mirage",
+   "zh-tw": "蜃炎夢火",
+   "ja": "夢幻の黒炎",
+   "ko": "몽환의 흑염"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-12-02 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2027-01-12 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "蜃炎夢火"
+  ],
+  "a": [],
+  "s_ids": [
+   14160
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 167503,
+  "channel": "璨光清音",
+  "names": {
+   "en": "Radiant Timbre",
+   "zh-tw": "璨光清音",
+   "ja": "光に紡ぐ純正律",
+   "ko": "빛에 실린 맑은 선율"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2026-12-02 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2027-01-12 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "知更鳥"
+  ],
+  "a": [],
+  "s_ids": [
+   1661
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 167503,
+  "channel": "星韻流彩",
+  "names": {
+   "en": "Iridescent Starsong",
+   "zh-tw": "星韻流彩",
+   "ja": "流麗なる星々の歌",
+   "ko": "은하의 운율"
+  },
+  "kind": "w-engine",
+  "start": {
+   "at": "2026-12-02 06:00:00",
+   "clock": "UTC+8",
+   "after_update": true
+  },
+  "end": {
+   "at": "2027-01-12 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "星韻流彩"
+  ],
+  "a": [],
+  "s_ids": [
+   14166
+  ],
+  "a_ids": []
+ }
+]

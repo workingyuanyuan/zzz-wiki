@@ -1,0 +1,84 @@
+---
+title: "簡"
+description: "簡是 S 級物理屬性異常代理人，屬於刑偵特勤組，1.1 版加入。"
+appliesTo: "《絕區零》國際服，3.4 版"
+caveat: "簡是限定 S 級代理人：限定 S 級代理人不會進入「熱門卡司」常駐頻道。"
+lastVerified: 2026-12-08
+aliases:
+  - "Jane"
+  - "Jane Doe"
+  - "簡·杜"
+  - "简"
+  - "简·杜"
+  - "ジェーン"
+  - "ジェーン・ドゥ"
+  - "제인"
+  - "제인 도"
+art:
+  - title: "官方網站 代理人"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+sources:
+  - title: "官方網站 代理人（HoYoverse）"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "「『查無此人』」調頻說明"
+    url: https://zenless.hoyoverse.com/en-us/news/125645
+  - title: "1.1版本「臥底藍調」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/125244
+  - title: "1.7版本限時頻道（上期）"
+    url: https://zenless.hoyoverse.com/en-us/news/155563
+  - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
+    url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "官方調頻詳情 熱門卡司（2026-12-08 讀取）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
+---
+
+![簡，官方立繪](/art/agents/jane.webp)
+
+## 基本資料
+
+| 項目 | 內容 |
+| --- | --- |
+| 等級 | S 級 |
+| 屬性 | 物理 |
+| 特性 | 異常 |
+| 陣營 | 刑偵特勤組 |
+| 全名 | 簡·杜 |
+| 專屬音擎 | [淬鋒鉗刺](/zh-tw/w-engines/) |
+| 加入版本 | [1.1 版](/zh-tw/versions/1-1/) |
+| 英語配音 | Kelsey Jaffer |
+| 日語配音 | 嶋村侑 |
+| 中文配音 | 曾彤 |
+| 韓語配音 | 장예나 |
+
+## 基礎屬性
+
+60 級數值為突破 6 次、核心技強化 6 次，不含音擎與驅動光碟。
+
+| 屬性 | Lv.1 | Lv.60 |
+| --- | --- | --- |
+| 基礎生命值 | 626 | 7788 |
+| 基礎攻擊力 | 127 | 880 |
+| 基礎防禦力 | 49 | 606 |
+| 基礎衝擊力 | 86 | 86 |
+| 暴擊率 | 5% | 5% |
+| 暴擊傷害 | 50% | 50% |
+| 異常掌控 | 112 | 148 |
+| 異常精通 | 114 | 114 |
+| 基礎能量自動回復 | 1.2 | 1.2 |
+
+## 調頻頻道
+
+| 頻道 | 版本 | 機率提升 | 開始 | 結束 |
+| --- | --- | --- | --- | --- |
+| 『查無此人』 | [1.1 版](/zh-tw/versions/1-1/) | S 級 | 2024-09-04 12:00（伺服器時間） | 2024-09-24 14:59（伺服器時間） |
+| 『查無此人』 | [1.7 版](/zh-tw/versions/1-7/) | S 級 | 1.7 版本更新後（2025-04-23） | 2025-05-14 11:59（伺服器時間） |
+
+## 各語言名稱
+
+| 語言 | 名稱 |
+| --- | --- |
+| 英文 | Jane |
+| 繁體中文 | 簡 |
+| 簡體中文 | 简 |
+| 日文 | ジェーン |
+| 韓文 | 제인 |

@@ -1,0 +1,37 @@
+{
+  "_source": "Bracketed tags of the version and banner notices in each edition (official content API); counted 2026-12-08. zh-cn is written from zh-tw by scripts/to-zh-cn.py.",
+  "specialty": {
+    "Attack":  {"en": "Attack",  "zh-tw": "強攻", "ja": "強攻", "ko": "강공"},
+    "Stun":    {"en": "Stun",    "zh-tw": "擊破", "ja": "撃破", "ko": "격파"},
+    "Anomaly": {"en": "Anomaly", "zh-tw": "異常", "ja": "異常", "ko": "이상"},
+    "Support": {"en": "Support", "zh-tw": "支援", "ja": "支援", "ko": "지원"},
+    "Defense": {"en": "Defense", "zh-tw": "防護", "ja": "防護", "ko": "방어"},
+    "Rupture": {"en": "Rupture", "zh-tw": "命破", "ja": "命破", "ko": "명파"},
+    "Armorer": {"en": "Armorer", "zh-tw": "鋒御", "ja": "鋭御", "ko": "단조"}
+  },
+  "attribute": {
+    "Physics": {"en": "Physical", "zh-tw": "物理", "ja": "物理", "ko": "물리"},
+    "Fire":    {"en": "Fire",     "zh-tw": "火",   "ja": "炎",   "ko": "불"},
+    "Ice":     {"en": "Ice",      "zh-tw": "冰",   "ja": "氷",   "ko": "얼음"},
+    "Elec":    {"en": "Electric", "zh-tw": "電",   "ja": "電気", "ko": "전기"},
+    "Ether":   {"en": "Ether",    "zh-tw": "以太", "ja": "エーテル", "ko": "에테르"},
+    "Wind":    {"en": "Wind",     "zh-tw": "風",   "ja": "風",   "ko": "바람"},
+    "Lumen":   {"en": "Lumiflux", "zh-tw": "流明", "ja": "流明", "ko": "루멘"}
+  },
+  "attribute_form": {
+    "FireFrost":       {"base": "Ice",   "en": "Frost",         "zh-tw": "烈霜", "ja": "霜烈", "ko": "서리"},
+    "AuricEther":      {"base": "Ether", "en": "Auric Ink",     "zh-tw": "玄墨", "ja": "玄墨", "ko": "현묵"},
+    "ZhenZhenAssault": {"base": "Physics", "en": "Honed Edge",  "zh-tw": "凜刃", "ja": "凛刃", "ko": "서슬"},
+    "GenesisFlare":    {"base": "Fire",  "en": "Genesis Flare", "zh-tw": "燎源", "ja": "燎源", "ko": "요원"}
+  },
+  "noun": {
+    "agent":     {"en": "Agent",       "zh-tw": "代理人",   "ja": "エージェント", "ko": "에이전트"},
+    "w_engine":  {"en": "W-Engine",    "zh-tw": "音擎",     "ja": "音動機",       "ko": "W-엔진"},
+    "drive_disc":{"en": "Drive Disc",  "zh-tw": "驅動光碟", "ja": "ドライバディスク", "ko": "디스크"},
+    "bangboo":   {"en": "Bangboo",     "zh-tw": "邦布",     "ja": "ボンプ",       "ko": "방부"},
+    "search":    {"en": "Signal Search","zh-tw": "調頻",    "ja": "変調",         "ko": "변조"},
+    "exclusive": {"en": "Exclusive Channel", "zh-tw": "獨家頻道", "ja": "独占チャンネル", "ko": "독점 채널"},
+    "w_channel": {"en": "W-Engine Channel",  "zh-tw": "音擎頻道", "ja": "音動機チャンネル", "ko": "W-엔진 채널"},
+    "stable":    {"en": "Stable Channel",    "zh-tw": "常駐頻道", "ja": "常設チャンネル", "ko": "일반 채널"}
+  }
+}

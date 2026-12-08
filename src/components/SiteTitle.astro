@@ -1,0 +1,140 @@
+---
+// Override of Starlight's SiteTitle: the site name, a mark that the site is not the
+// publisher's, and a link to the first page of each top-level sidebar group (agents,
+// gear, versions, systems, community), in the sidebar's order and labels. The Markdown twin,
+// llms.txt and index.json are linked from the page notes (MarkdownContent.astro).
+import { LABELS, pageId, localeOf } from '../lib/site.mjs';
+
+const { siteTitle, siteTitleHref, id: routeId, sidebar } = Astro.locals.starlightRoute;
+// The header follows the address: on Starlight's English fallback at a Japanese or Korean
+// address it stays Japanese or Korean.
+const t = LABELS[localeOf(pageId(routeId)).lang];
+const links = (entries) => entries.flatMap((e) => (e.type === 'link' ? [e] : links(e.entries)));
+const sections = sidebar
+	.filter((entry) => entry.type === 'group')
+	.map((group) => {
+		const inner = links(group.entries);
+		return { label: group.label, href: inner[0]?.href, current: inner.some((e) => e.isCurrent) };
+	})
+	.filter((s) => s.href);
+---
+
+<a href={siteTitleHref} class="site-title" translate="no">
+	<span class="name">{siteTitle}</span>
+	<span class="unofficial">{t.unofficial}</span>
+</a>
+<nav class="sections" aria-label={t.sections}>
+	{sections.map((s) => <a href={s.href} aria-current={s.current ? 'true' : undefined}>{s.label}</a>)}
+</nav>
+
+<script is:inline>
+	// Entrance of section headings, tables and the page notes: each plays once, when it
+	// first comes into view (see the motion section of zzz.css). The class on <html>
+	// is set here, in the header, before the body is parsed; without this script or
+	// without IntersectionObserver nothing is hidden.
+	const motion = matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window;
+	if (motion) document.documentElement.classList.add('zz-motion');
+	document.addEventListener('DOMContentLoaded', () => {
+		if (!motion) return;
+		const targets = document.querySelectorAll(
+			'.sl-markdown-content > .sl-heading-wrapper.level-h2, .sl-markdown-content > table, .sl-markdown-content > .facts',
+		);
+		let first = true;
+		const io = new IntersectionObserver((entries) => {
+			let n = 0;
+			for (const entry of entries) {
+				if (!entry.isIntersecting) continue;
+				const el = entry.target;
+				// Blocks on the first screen follow the title in turn; later ones start at once.
+				if (first) el.style.setProperty('--zz-delay', `${0.35 + n++ * 0.08}s`);
+				el.classList.add('zz-in');
+				io.unobserve(el);
+			}
+			first = false;
+		});
+		targets.forEach((el) => io.observe(el));
+	});
+</script>
+
+<style>
+	.site-title {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.6rem;
+		font-family: var(--zz-display);
+		font-style: italic;
+		font-synthesis: none;
+		font-size: 1.35rem;
+		font-weight: 800;
+		letter-spacing: -0.01em;
+		line-height: 1;
+		color: var(--sl-color-white);
+		text-decoration: none;
+		text-transform: uppercase;
+		white-space: nowrap;
+	}
+	/* A slanted lime chip before the name, as on the labels of the official site. */
+	.name::before {
+		content: '';
+		display: inline-block;
+		width: 0.5em;
+		height: 0.9em;
+		margin-inline-end: 0.45em;
+		background: var(--zz-lime);
+		box-shadow: 0 0 0 1px var(--zz-ink);
+		vertical-align: -0.08em;
+	}
+	.unofficial {
+		padding: 0.25em 0.6em;
+		border-radius: 999px;
+		background: var(--sl-color-white);
+		color: var(--sl-color-black);
+		font-size: 0.62rem;
+		font-weight: 500;
+		letter-spacing: 0.08em;
+	}
+	.sections {
+		display: none;
+		gap: 1.4rem;
+		margin-inline-start: 1.75rem;
+		font-family: var(--zz-display);
+		font-style: italic;
+		font-synthesis: none;
+		font-size: 0.95rem;
+		font-weight: 800;
+		letter-spacing: 0.02em;
+		white-space: nowrap;
+	}
+	@media (min-width: 72rem) {
+		.sections {
+			display: flex;
+		}
+	}
+	/* Just above 72rem the English links, the search and the buttons fill the one header row;
+	   closer spacing keeps the row inside the window. */
+	@media (min-width: 72rem) and (max-width: 80rem) {
+		.sections {
+			gap: 0.9rem;
+			margin-inline-start: 1.1rem;
+			letter-spacing: 0.03em;
+		}
+	}
+	.sections a {
+		padding: 0.35em 0.9em;
+		border-radius: 999px;
+		color: var(--sl-color-gray-3);
+		text-decoration: none;
+		text-transform: uppercase;
+	}
+	/* The section of the current page, marked as the sidebar marks the current page. */
+	/* The current section is the lit tab: lime, black label (Drive Tuning). */
+	.sections a[aria-current] {
+		background: var(--zz-lime);
+		color: #000000;
+	}
+	.sections a:hover,
+	.sections a:focus-visible {
+		background: #ffffff;
+		color: #000000;
+	}
+</style>

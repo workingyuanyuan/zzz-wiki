@@ -1,0 +1,1490 @@
+{
+ "today": "2026-12-08",
+ "entries": [
+  {
+   "kind": "agent",
+   "id": 1011,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125645,
+   "how": "launch"
+  },
+  {
+   "kind": "agent",
+   "id": 1021,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1031,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126371,
+   "how": "launch"
+  },
+  {
+   "kind": "agent",
+   "id": 1041,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1051,
+   "version": "2.3",
+   "date": "2025-11-05",
+   "clock": "server",
+   "notice": 160694,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1061,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125222,
+   "how": "launch"
+  },
+  {
+   "kind": "agent",
+   "id": 1071,
+   "version": "1.2",
+   "date": "2024-09-25",
+   "clock": "UTC+8",
+   "notice": 126046,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1081,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125222,
+   "how": "launch"
+  },
+  {
+   "kind": "agent",
+   "id": 1091,
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127414,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1101,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1111,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124566,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1121,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 127095,
+   "how": "launch"
+  },
+  {
+   "kind": "agent",
+   "id": 1131,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124566,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1141,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1151,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126371,
+   "how": "launch"
+  },
+  {
+   "kind": "agent",
+   "id": 1161,
+   "version": "1.3",
+   "date": "2024-11-27",
+   "clock": "server",
+   "notice": 127095,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1171,
+   "version": "1.2",
+   "date": "2024-10-16",
+   "clock": "server",
+   "notice": 126371,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1181,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1191,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124566,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1201,
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127412,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1211,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124564,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1221,
+   "version": "1.3",
+   "date": "2024-11-06",
+   "clock": "UTC+8",
+   "notice": 126713,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1241,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 155216,
+   "how": "launch"
+  },
+  {
+   "kind": "agent",
+   "id": 1251,
+   "version": "1.1",
+   "date": "2024-08-14",
+   "clock": "UTC+8",
+   "notice": 125222,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1261,
+   "version": "1.1",
+   "date": "2024-09-04",
+   "clock": "server",
+   "notice": 125645,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1271,
+   "version": "1.1",
+   "date": "2024-09-04",
+   "clock": "server",
+   "notice": 125645,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1281,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126046,
+   "how": "launch"
+  },
+  {
+   "kind": "agent",
+   "id": 1291,
+   "version": "1.7",
+   "date": "2025-05-14",
+   "clock": "server",
+   "notice": 155886,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1301,
+   "version": "2.2",
+   "date": "2025-09-24",
+   "clock": "server",
+   "notice": 159564,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1311,
+   "version": "1.5",
+   "date": "2025-01-22",
+   "clock": "UTC+8",
+   "notice": 129524,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1321,
+   "version": "1.5",
+   "date": "2025-02-12",
+   "clock": "server",
+   "notice": 129810,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1331,
+   "version": "1.7",
+   "date": "2025-04-23",
+   "clock": "UTC+8",
+   "notice": 155563,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1341,
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161695,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1351,
+   "version": "1.6",
+   "date": "2025-03-12",
+   "clock": "UTC+8",
+   "notice": 154645,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1361,
+   "version": "1.6",
+   "date": "2025-04-02",
+   "clock": "server",
+   "notice": 155217,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1371,
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156655,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1381,
+   "version": "1.6",
+   "date": "2025-03-12",
+   "clock": "UTC+8",
+   "notice": 154645,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1391,
+   "version": "2.0",
+   "date": "2025-06-25",
+   "clock": "server",
+   "notice": 157218,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1401,
+   "version": "2.1",
+   "date": "2025-08-06",
+   "clock": "server",
+   "notice": 158277,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1411,
+   "version": "2.1",
+   "date": "2025-07-16",
+   "clock": "UTC+8",
+   "notice": 157675,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1421,
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156655,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1431,
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161695,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1441,
+   "version": "2.3",
+   "date": "2025-10-15",
+   "clock": "UTC+8",
+   "notice": 160175,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1451,
+   "version": "2.3",
+   "date": "2025-10-15",
+   "clock": "UTC+8",
+   "notice": 160175,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1461,
+   "version": "2.2",
+   "date": "2025-09-04",
+   "clock": "UTC+8",
+   "notice": 159104,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1471,
+   "version": "2.4",
+   "date": "2025-12-17",
+   "clock": "server",
+   "notice": 161417,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1481,
+   "version": "2.4",
+   "date": "2025-11-26",
+   "clock": "UTC+8",
+   "notice": 161024,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1491,
+   "version": "2.6",
+   "date": "2026-02-06",
+   "clock": "UTC+8",
+   "notice": 162496,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1501,
+   "version": "2.6",
+   "date": "2026-03-04",
+   "clock": "server",
+   "notice": 162981,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1511,
+   "version": "2.7",
+   "date": "2026-03-24",
+   "clock": "UTC+8",
+   "notice": 163213,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1521,
+   "version": "2.7",
+   "date": "2026-04-15",
+   "clock": "server",
+   "notice": 163500,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1531,
+   "version": "2.8",
+   "date": "2026-05-27",
+   "clock": "server",
+   "notice": 164330,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1541,
+   "version": "2.8",
+   "date": null,
+   "clock": null,
+   "notice": 166475,
+   "how": "version"
+  },
+  {
+   "kind": "agent",
+   "id": 1551,
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164775,
+   "how": "update"
+  },
+  {
+   "kind": "agent",
+   "id": 1561,
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164735,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1571,
+   "version": "3.0",
+   "date": "2026-07-08",
+   "clock": "server",
+   "notice": 165144,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1581,
+   "version": "3.1",
+   "date": "2026-07-29",
+   "clock": "UTC+8",
+   "notice": 165363,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1591,
+   "version": "3.1",
+   "date": "2026-08-19",
+   "clock": "server",
+   "notice": 165737,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1601,
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167503,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1611,
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 165979,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1621,
+   "version": "3.2",
+   "date": "2026-09-30",
+   "clock": "server",
+   "notice": 166475,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1631,
+   "version": "3.3",
+   "date": "2026-11-11",
+   "clock": "server",
+   "notice": 167269,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1641,
+   "version": "3.3",
+   "date": "2026-10-21",
+   "clock": "UTC+8",
+   "notice": 166926,
+   "how": "banner"
+  },
+  {
+   "kind": "agent",
+   "id": 1661,
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167503,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12001,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12002,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12003,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12004,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12005,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12006,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12007,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12008,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12009,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12010,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12011,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12012,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12013,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12014,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12015,
+   "version": "2.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "version"
+  },
+  {
+   "kind": "w-engine",
+   "id": 12016,
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 166000,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13001,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13002,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13003,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13004,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13005,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13006,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13007,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13008,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13010,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13012,
+   "version": "2.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "version"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13013,
+   "version": "1.1",
+   "date": "2024-08-14",
+   "clock": "UTC+8",
+   "notice": 125244,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13014,
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156753,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13015,
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127445,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13016,
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156753,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13017,
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 166000,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13018,
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164775,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13019,
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161728,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13020,
+   "version": "2.7",
+   "date": "2026-03-24",
+   "clock": "UTC+8",
+   "notice": 163253,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13021,
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 166000,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13022,
+   "version": "3.3",
+   "date": "2026-10-21",
+   "clock": "UTC+8",
+   "notice": 166963,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13101,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125644,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13103,
+   "version": "1.0",
+   "date": "2024-07-24",
+   "clock": "server",
+   "notice": 124924,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13106,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125221,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13108,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125221,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13111,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124565,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13112,
+   "version": "1.0",
+   "date": "2024-07-24",
+   "clock": "server",
+   "notice": 124924,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13113,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124565,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13115,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126372,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13127,
+   "version": "1.1",
+   "date": "2024-09-04",
+   "clock": "server",
+   "notice": 125644,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13128,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126045,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13135,
+   "version": "1.6",
+   "date": "2025-03-12",
+   "clock": "UTC+8",
+   "notice": 154647,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13142,
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156655,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 13144,
+   "version": "2.3",
+   "date": "2025-10-15",
+   "clock": "UTC+8",
+   "notice": 160175,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14102,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14104,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14105,
+   "version": "2.3",
+   "date": "2025-11-05",
+   "clock": "server",
+   "notice": 160694,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14107,
+   "version": "1.2",
+   "date": "2024-09-25",
+   "clock": "UTC+8",
+   "notice": 126045,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14109,
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127411,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14110,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14114,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14116,
+   "version": "1.3",
+   "date": "2024-11-27",
+   "clock": "server",
+   "notice": 127094,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14117,
+   "version": "1.2",
+   "date": "2024-10-16",
+   "clock": "server",
+   "notice": 126372,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14118,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14119,
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124565,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14120,
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127410,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14121,
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0,
+   "how": "launch"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14122,
+   "version": "1.3",
+   "date": "2024-11-06",
+   "clock": "UTC+8",
+   "notice": 126712,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14124,
+   "version": "1.0",
+   "date": "2024-07-24",
+   "clock": "server",
+   "notice": 124924,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14125,
+   "version": "1.1",
+   "date": "2024-08-14",
+   "clock": "UTC+8",
+   "notice": 125221,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14126,
+   "version": "1.1",
+   "date": "2024-09-04",
+   "clock": "server",
+   "notice": 125644,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14129,
+   "version": "1.7",
+   "date": "2025-05-14",
+   "clock": "server",
+   "notice": 155886,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14130,
+   "version": "2.2",
+   "date": "2025-09-24",
+   "clock": "server",
+   "notice": 159564,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14131,
+   "version": "1.5",
+   "date": "2025-01-22",
+   "clock": "UTC+8",
+   "notice": 129522,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14132,
+   "version": "1.5",
+   "date": "2025-02-12",
+   "clock": "server",
+   "notice": 129808,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14133,
+   "version": "1.7",
+   "date": "2025-04-23",
+   "clock": "UTC+8",
+   "notice": 155563,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14134,
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161695,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14136,
+   "version": "1.6",
+   "date": "2025-04-02",
+   "clock": "server",
+   "notice": 155215,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14137,
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156655,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14138,
+   "version": "1.6",
+   "date": "2025-03-12",
+   "clock": "UTC+8",
+   "notice": 154647,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14139,
+   "version": "2.0",
+   "date": "2025-06-25",
+   "clock": "server",
+   "notice": 157218,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14140,
+   "version": "2.1",
+   "date": "2025-08-06",
+   "clock": "server",
+   "notice": 158277,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14141,
+   "version": "2.1",
+   "date": "2025-07-16",
+   "clock": "UTC+8",
+   "notice": 157675,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14143,
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161695,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14145,
+   "version": "2.3",
+   "date": "2025-10-15",
+   "clock": "UTC+8",
+   "notice": 160175,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14146,
+   "version": "2.2",
+   "date": "2025-09-04",
+   "clock": "UTC+8",
+   "notice": 159104,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14147,
+   "version": "2.4",
+   "date": "2025-12-17",
+   "clock": "server",
+   "notice": 161417,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14148,
+   "version": "2.4",
+   "date": "2025-11-26",
+   "clock": "UTC+8",
+   "notice": 161024,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14149,
+   "version": "2.6",
+   "date": "2026-02-06",
+   "clock": "UTC+8",
+   "notice": 162496,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14150,
+   "version": "2.6",
+   "date": "2026-03-04",
+   "clock": "server",
+   "notice": 162981,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14151,
+   "version": "2.7",
+   "date": "2026-03-24",
+   "clock": "UTC+8",
+   "notice": 163213,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14152,
+   "version": "2.7",
+   "date": "2026-04-15",
+   "clock": "server",
+   "notice": 163500,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14153,
+   "version": "2.8",
+   "date": "2026-05-27",
+   "clock": "server",
+   "notice": 164330,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14154,
+   "version": "2.8",
+   "date": null,
+   "clock": null,
+   "notice": 166475,
+   "how": "version"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14155,
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164775,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14156,
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164735,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14157,
+   "version": "3.0",
+   "date": "2026-07-08",
+   "clock": "server",
+   "notice": 165144,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14158,
+   "version": "3.1",
+   "date": "2026-07-29",
+   "clock": "UTC+8",
+   "notice": 165363,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14159,
+   "version": "3.1",
+   "date": "2026-08-19",
+   "clock": "server",
+   "notice": 165737,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14160,
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167503,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14161,
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 165979,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14162,
+   "version": "3.2",
+   "date": "2026-09-30",
+   "clock": "server",
+   "notice": 166475,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14163,
+   "version": "3.3",
+   "date": "2026-11-11",
+   "clock": "server",
+   "notice": 167269,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14164,
+   "version": "3.3",
+   "date": "2026-10-21",
+   "clock": "UTC+8",
+   "notice": 166926,
+   "how": "banner"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14165,
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167559,
+   "how": "update"
+  },
+  {
+   "kind": "w-engine",
+   "id": 14166,
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167503,
+   "how": "banner"
+  }
+ ]
+}

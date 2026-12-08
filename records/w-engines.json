@@ -1,0 +1,2426 @@
+[
+ {
+  "id": 14102,
+  "name": {
+   "en": "Steel Cushion",
+   "zh-tw": "鋼鐵肉墊",
+   "zh-cn": "钢铁肉垫",
+   "ja": "鋼の肉球",
+   "ko": "스틸 쿠션"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 46,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1021,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 14104,
+  "name": {
+   "en": "The Brimstone",
+   "zh-tw": "硫磺石",
+   "zh-cn": "硫磺石",
+   "ja": "ブリムストーン",
+   "ko": "유황석"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 46,
+  "secondary": {
+   "property": 12102,
+   "value": 1200
+  },
+  "signature_of": 1041,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 14105,
+  "name": {
+   "en": "Kraken's Cradle",
+   "zh-tw": "海妖搖籃",
+   "zh-cn": "海妖摇篮",
+   "ja": "セイレーンクレードル",
+   "ko": "크라켄의 요람"
+  },
+  "rarity": "S",
+  "specialty": "Rupture",
+  "base_atk": 48,
+  "secondary": {
+   "property": 11102,
+   "value": 1200
+  },
+  "signature_of": 1051,
+  "release": {
+   "version": "2.3",
+   "date": "2025-11-05",
+   "clock": "server",
+   "notice": 160694
+  }
+ },
+ {
+  "id": 14107,
+  "name": {
+   "en": "Tusks of Fury",
+   "zh-tw": "奔襲獠牙",
+   "zh-cn": "奔袭獠牙",
+   "ja": "猛進するキバ",
+   "ko": "저돌적인 송곳니"
+  },
+  "rarity": "S",
+  "specialty": "Defense",
+  "base_atk": 48,
+  "secondary": {
+   "property": 12202,
+   "value": 720
+  },
+  "signature_of": 1071,
+  "release": {
+   "version": "1.2",
+   "date": "2024-09-25",
+   "clock": "UTC+8",
+   "notice": 126045
+  }
+ },
+ {
+  "id": 14109,
+  "name": {
+   "en": "Hailstorm Shrine",
+   "zh-tw": "霰落星殿",
+   "zh-cn": "霰落星殿",
+   "ja": "あられ落つ星殿",
+   "ko": "싸락눈 내린 별각"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 50,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1091,
+  "release": {
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127411
+  }
+ },
+ {
+  "id": 14110,
+  "name": {
+   "en": "Hellfire Gears",
+   "zh-tw": "燃獄齒輪",
+   "zh-cn": "燃狱齿轮",
+   "ja": "燃獄ギア",
+   "ko": "헬파이어 기어"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 46,
+  "secondary": {
+   "property": 12202,
+   "value": 720
+  },
+  "signature_of": 1101,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 14114,
+  "name": {
+   "en": "The Restrained",
+   "zh-tw": "拘縛者",
+   "zh-cn": "拘缚者",
+   "ja": "拘縛されし者",
+   "ko": "구속된 자"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 46,
+  "secondary": {
+   "property": 12202,
+   "value": 720
+  },
+  "signature_of": 1141,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 14116,
+  "name": {
+   "en": "Blazing Laurel",
+   "zh-tw": "焰心桂冠",
+   "zh-cn": "焰心桂冠",
+   "ja": "炎心の桂冠",
+   "ko": "화염의 월계관"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 48,
+  "secondary": {
+   "property": 12202,
+   "value": 720
+  },
+  "signature_of": 1161,
+  "release": {
+   "version": "1.3",
+   "date": "2024-11-27",
+   "clock": "server",
+   "notice": 127094
+  }
+ },
+ {
+  "id": 14117,
+  "name": {
+   "en": "Flamemaker Shaker",
+   "zh-tw": "灼心搖壺",
+   "zh-cn": "灼心摇壶",
+   "ja": "バーニング・シェイカー",
+   "ko": "타오르는 셰이커"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 12102,
+   "value": 1200
+  },
+  "signature_of": 1171,
+  "release": {
+   "version": "1.2",
+   "date": "2024-10-16",
+   "clock": "server",
+   "notice": 126372
+  }
+ },
+ {
+  "id": 14118,
+  "name": {
+   "en": "Fusion Compiler",
+   "zh-tw": "嵌合編譯器",
+   "zh-cn": "嵌合编译器",
+   "ja": "複合コンパイラ",
+   "ko": "감입 컴파일러"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 46,
+  "secondary": {
+   "property": 23103,
+   "value": 960
+  },
+  "signature_of": 1181,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 14119,
+  "name": {
+   "en": "Deep Sea Visitor",
+   "zh-tw": "深海訪客",
+   "zh-cn": "深海访客",
+   "ja": "ディープシー・ビジター",
+   "ko": "심해 방문객"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1191,
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124565
+  }
+ },
+ {
+  "id": 14120,
+  "name": {
+   "en": "Zanshin Herb Case",
+   "zh-tw": "殘心青囊",
+   "zh-cn": "残心青囊",
+   "ja": "残心の青籠",
+   "ko": "잔심의 청낭"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 21103,
+   "value": 1920
+  },
+  "signature_of": 1201,
+  "release": {
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127410
+  }
+ },
+ {
+  "id": 14121,
+  "name": {
+   "en": "Weeping Cradle",
+   "zh-tw": "啜泣搖籃",
+   "zh-cn": "啜泣摇篮",
+   "ja": "啜り泣くゆりかご",
+   "ko": "흐느끼는 요람"
+  },
+  "rarity": "S",
+  "specialty": "Support",
+  "base_atk": 46,
+  "secondary": {
+   "property": 23103,
+   "value": 960
+  },
+  "signature_of": 1211,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 14122,
+  "name": {
+   "en": "Timeweaver",
+   "zh-tw": "時流賢者",
+   "zh-cn": "时流贤者",
+   "ja": "刻流の賢者",
+   "ko": "시류의 현자"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 12102,
+   "value": 1200
+  },
+  "signature_of": 1221,
+  "release": {
+   "version": "1.3",
+   "date": "2024-11-06",
+   "clock": "UTC+8",
+   "notice": 126712
+  }
+ },
+ {
+  "id": 14124,
+  "name": {
+   "en": "Riot Suppressor Mark VI",
+   "zh-tw": "防暴者Ⅵ型",
+   "zh-cn": "防暴者Ⅵ型",
+   "ja": "サプレッサーⅥ型",
+   "ko": "서프레서 Ⅵ형"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 21103,
+   "value": 1920
+  },
+  "signature_of": 1241,
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-24",
+   "clock": "server",
+   "notice": 124924
+  }
+ },
+ {
+  "id": 14125,
+  "name": {
+   "en": "Ice-Jade Teapot",
+   "zh-tw": "玉壺青冰",
+   "zh-cn": "玉壶青冰",
+   "ja": "玉壺青氷",
+   "ko": "맑은 옥주전자"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 48,
+  "secondary": {
+   "property": 12202,
+   "value": 720
+  },
+  "signature_of": 1251,
+  "release": {
+   "version": "1.1",
+   "date": "2024-08-14",
+   "clock": "UTC+8",
+   "notice": 125221
+  }
+ },
+ {
+  "id": 14126,
+  "name": {
+   "en": "Sharpened Stinger",
+   "zh-tw": "淬鋒鉗刺",
+   "zh-cn": "淬锋钳刺",
+   "ja": "磨き抜かれた切っ先",
+   "ko": "예리한 집게칼"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 31203,
+   "value": 36
+  },
+  "signature_of": 1261,
+  "release": {
+   "version": "1.1",
+   "date": "2024-09-04",
+   "clock": "server",
+   "notice": 125644
+  }
+ },
+ {
+  "id": 14129,
+  "name": {
+   "en": "Myriad Eclipse",
+   "zh-tw": "千面日隕",
+   "zh-cn": "千面日陨",
+   "ja": "千面の落日",
+   "ko": "천변하는 태양의 몰락"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1291,
+  "release": {
+   "version": "1.7",
+   "date": "2025-05-14",
+   "clock": "server",
+   "notice": 155886
+  }
+ },
+ {
+  "id": 14130,
+  "name": {
+   "en": "Bellicose Blaze",
+   "zh-tw": "囂槍喧焰",
+   "zh-cn": "嚣枪喧焰",
+   "ja": "憤怒の銃騒",
+   "ko": "소란한 총성과 화염"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 30502,
+   "value": 2400
+  },
+  "signature_of": 1301,
+  "release": {
+   "version": "2.2",
+   "date": "2025-09-24",
+   "clock": "server",
+   "notice": 159564
+  }
+ },
+ {
+  "id": 14131,
+  "name": {
+   "en": "Elegant Vanity",
+   "zh-tw": "玲瓏妝匣",
+   "zh-cn": "玲珑妆匣",
+   "ja": "優美のヴァニティ",
+   "ko": "우아한 베니티백"
+  },
+  "rarity": "S",
+  "specialty": "Support",
+  "base_atk": 48,
+  "secondary": {
+   "property": 12102,
+   "value": 1200
+  },
+  "signature_of": 1311,
+  "release": {
+   "version": "1.5",
+   "date": "2025-01-22",
+   "clock": "UTC+8",
+   "notice": 129522
+  }
+ },
+ {
+  "id": 14132,
+  "name": {
+   "en": "Heartstring Nocturne",
+   "zh-tw": "心弦夜響",
+   "zh-cn": "心弦夜响",
+   "ja": "心弦のノクターン",
+   "ko": "심금을 울리는 야상곡"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1321,
+  "release": {
+   "version": "1.5",
+   "date": "2025-02-12",
+   "clock": "server",
+   "notice": 129808
+  }
+ },
+ {
+  "id": 14133,
+  "name": {
+   "en": "Flight of Fancy",
+   "zh-tw": "飛鳥星夢",
+   "zh-cn": "飞鸟星梦",
+   "ja": "鳥は夢へと羽ばたいて",
+   "ko": "별빛 꿈을 누비는 새"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 31203,
+   "value": 36
+  },
+  "signature_of": 1331,
+  "release": {
+   "version": "1.7",
+   "date": "2025-04-23",
+   "clock": "UTC+8",
+   "notice": 155563
+  }
+ },
+ {
+  "id": 14134,
+  "name": {
+   "en": "Half-Sugar Bunny",
+   "zh-tw": "半糖雪兔",
+   "zh-cn": "半糖雪兔",
+   "ja": "甘さ控えめ雪うさぎ",
+   "ko": "당도 50% 눈토끼"
+  },
+  "rarity": "S",
+  "specialty": "Defense",
+  "base_atk": 48,
+  "secondary": {
+   "property": 11102,
+   "value": 1200
+  },
+  "signature_of": 1341,
+  "release": {
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161695
+  }
+ },
+ {
+  "id": 14136,
+  "name": {
+   "en": "Spectral Gaze",
+   "zh-tw": "索魂影眸",
+   "zh-cn": "索魂影眸",
+   "ja": "奪魂の瞑目",
+   "ko": "탐혼의 눈동자"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 48,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1361,
+  "release": {
+   "version": "1.6",
+   "date": "2025-04-02",
+   "clock": "server",
+   "notice": 155215
+  }
+ },
+ {
+  "id": 14137,
+  "name": {
+   "en": "Qingming Birdcage",
+   "zh-tw": "青溟籠舍",
+   "zh-cn": "青溟笼舍",
+   "ja": "青溟の鳥籠",
+   "ko": "청명의 보금자리"
+  },
+  "rarity": "S",
+  "specialty": "Rupture",
+  "base_atk": 50,
+  "secondary": {
+   "property": 11102,
+   "value": 1200
+  },
+  "signature_of": 1371,
+  "release": {
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156655
+  }
+ },
+ {
+  "id": 14138,
+  "name": {
+   "en": "Severed Innocence",
+   "zh-tw": "犧牲潔純",
+   "zh-cn": "牺牲洁纯",
+   "ja": "純然たる犠牲",
+   "ko": "순결한 희생"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 21103,
+   "value": 1920
+  },
+  "signature_of": 1381,
+  "release": {
+   "version": "1.6",
+   "date": "2025-03-12",
+   "clock": "UTC+8",
+   "notice": 154647
+  }
+ },
+ {
+  "id": 14139,
+  "name": {
+   "en": "Roaring Fur-nace",
+   "zh-tw": "福虓爐爐",
+   "zh-cn": "福虓炉炉",
+   "ja": "招福の虎炉",
+   "ko": "복을 뿜는 맹호"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 48,
+  "secondary": {
+   "property": 12102,
+   "value": 1200
+  },
+  "signature_of": 1391,
+  "release": {
+   "version": "2.0",
+   "date": "2025-06-25",
+   "clock": "server",
+   "notice": 157218
+  }
+ },
+ {
+  "id": 14140,
+  "name": {
+   "en": "Practiced Perfection",
+   "zh-tw": "十方鍛星",
+   "zh-cn": "十方锻星",
+   "ja": "十面百錬の星",
+   "ko": "완벽하게 단조된 별"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 12102,
+   "value": 1200
+  },
+  "signature_of": 1401,
+  "release": {
+   "version": "2.1",
+   "date": "2025-08-06",
+   "clock": "server",
+   "notice": 158277
+  }
+ },
+ {
+  "id": 14141,
+  "name": {
+   "en": "Metanukimorphosis",
+   "zh-tw": "狸法七變化",
+   "zh-cn": "狸法七变化",
+   "ja": "狸の七変化",
+   "ko": "너구리의 7단 변신"
+  },
+  "rarity": "S",
+  "specialty": "Support",
+  "base_atk": 48,
+  "secondary": {
+   "property": 30502,
+   "value": 2400
+  },
+  "signature_of": 1411,
+  "release": {
+   "version": "2.1",
+   "date": "2025-07-16",
+   "clock": "UTC+8",
+   "notice": 157675
+  }
+ },
+ {
+  "id": 14143,
+  "name": {
+   "en": "Cloudcleave Radiance",
+   "zh-tw": "雲霓孤光",
+   "zh-cn": "云霓孤光",
+   "ja": "孤光彩雲",
+   "ko": "구름을 헤친 빛"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 50,
+  "secondary": {
+   "property": 21103,
+   "value": 1920
+  },
+  "signature_of": 1431,
+  "release": {
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161695
+  }
+ },
+ {
+  "id": 14145,
+  "name": {
+   "en": "Dreamlit Hearth",
+   "zh-tw": "鑄夢爐歌",
+   "zh-cn": "铸梦炉歌",
+   "ja": "炉で歌い上げられる夢",
+   "ko": "꿈을 빚는 용광로의 노래"
+  },
+  "rarity": "S",
+  "specialty": "Support",
+  "base_atk": 48,
+  "secondary": {
+   "property": 11102,
+   "value": 1200
+  },
+  "signature_of": 1451,
+  "release": {
+   "version": "2.3",
+   "date": "2025-10-15",
+   "clock": "UTC+8",
+   "notice": 160175
+  }
+ },
+ {
+  "id": 14146,
+  "name": {
+   "en": "Cordis Germina",
+   "zh-tw": "機巧心種",
+   "zh-cn": "机巧心种",
+   "ja": "駆動する種",
+   "ko": "기계 심장에 내린 씨앗"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1461,
+  "release": {
+   "version": "2.2",
+   "date": "2025-09-04",
+   "clock": "UTC+8",
+   "notice": 159104
+  }
+ },
+ {
+  "id": 14147,
+  "name": {
+   "en": "Wrathful Vajra",
+   "zh-tw": "怒目金剛",
+   "zh-cn": "怒目金刚",
+   "ja": "金剛不壊怒髪衝冠",
+   "ko": "성난 눈의 금강"
+  },
+  "rarity": "S",
+  "specialty": "Rupture",
+  "base_atk": 48,
+  "secondary": {
+   "property": 11102,
+   "value": 1200
+  },
+  "signature_of": 1471,
+  "release": {
+   "version": "2.4",
+   "date": "2025-12-17",
+   "clock": "server",
+   "notice": 161417
+  }
+ },
+ {
+  "id": 14148,
+  "name": {
+   "en": "Yesterday Calls",
+   "zh-tw": "昨夜來電",
+   "zh-cn": "昨夜来电",
+   "ja": "昨夜からの着信",
+   "ko": "지난밤의 전화"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 48,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1481,
+  "release": {
+   "version": "2.4",
+   "date": "2025-11-26",
+   "clock": "UTC+8",
+   "notice": 161024
+  }
+ },
+ {
+  "id": 14149,
+  "name": {
+   "en": "Thoughtbop",
+   "zh-tw": "思絡成歌",
+   "zh-cn": "思络成歌",
+   "ja": "想いが織りなす歌",
+   "ko": "사유로 빚은 노래"
+  },
+  "rarity": "S",
+  "specialty": "Support",
+  "base_atk": 48,
+  "secondary": {
+   "property": 30502,
+   "value": 2400
+  },
+  "signature_of": 1491,
+  "release": {
+   "version": "2.6",
+   "date": "2026-02-06",
+   "clock": "UTC+8",
+   "notice": 162496
+  }
+ },
+ {
+  "id": 14150,
+  "name": {
+   "en": "Angel in the Shell",
+   "zh-tw": "殼中之靈",
+   "zh-cn": "壳中之灵",
+   "ja": "殻の中の魂",
+   "ko": "껍데기 속 영혼"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 31402,
+   "value": 1200
+  },
+  "signature_of": 1501,
+  "release": {
+   "version": "2.6",
+   "date": "2026-03-04",
+   "clock": "server",
+   "notice": 162981
+  }
+ },
+ {
+  "id": 14151,
+  "name": {
+   "en": "Neon Fantasies",
+   "zh-tw": "霓虹妄想",
+   "zh-cn": "霓虹妄想",
+   "ja": "妄想ディスコテック",
+   "ko": "네온사인 망상"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 48,
+  "secondary": {
+   "property": 31402,
+   "value": 1200
+  },
+  "signature_of": 1511,
+  "release": {
+   "version": "2.7",
+   "date": "2026-03-24",
+   "clock": "UTC+8",
+   "notice": 163213
+  }
+ },
+ {
+  "id": 14152,
+  "name": {
+   "en": "Serpentine Seeker",
+   "zh-tw": "鱗齒尋蹤",
+   "zh-cn": "鳞齿寻踪",
+   "ja": "影を追う白き牙",
+   "ko": "추적하는 송곳니"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 30502,
+   "value": 2400
+  },
+  "signature_of": 1521,
+  "release": {
+   "version": "2.7",
+   "date": "2026-04-15",
+   "clock": "server",
+   "notice": 163500
+  }
+ },
+ {
+  "id": 14153,
+  "name": {
+   "en": "Starlight Rider Faceplate",
+   "zh-tw": "輝騎面鎧",
+   "zh-cn": "辉骑面铠",
+   "ja": "スターライトバイザー",
+   "ko": "별빛 기사의 가면"
+  },
+  "rarity": "S",
+  "specialty": "Rupture",
+  "base_atk": 48,
+  "secondary": {
+   "property": 11102,
+   "value": 1200
+  },
+  "signature_of": 1531,
+  "release": {
+   "version": "2.8",
+   "date": "2026-05-27",
+   "clock": "server",
+   "notice": 164330
+  }
+ },
+ {
+  "id": 14154,
+  "name": {
+   "en": "Frostfall Sickle",
+   "zh-tw": "朔月裁霜",
+   "zh-cn": "朔月裁霜",
+   "ja": "フロスト・クレセント",
+   "ko": "삭월에 끊어지는 서리"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 31402,
+   "value": 1200
+  },
+  "signature_of": 1541,
+  "release": {
+   "version": "2.8",
+   "date": null,
+   "clock": null,
+   "notice": 166475
+  }
+ },
+ {
+  "id": 14155,
+  "name": {
+   "en": "Sol Exuvia",
+   "zh-tw": "日冕遺蛻",
+   "zh-cn": "日冕遗蜕",
+   "ja": "太陽の抜け殻",
+   "ko": "태양의 유체"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 12102,
+   "value": 1200
+  },
+  "signature_of": 1551,
+  "release": {
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164775
+  }
+ },
+ {
+  "id": 14156,
+  "name": {
+   "en": "Joyau Dore",
+   "zh-tw": "琳琅鎏心",
+   "zh-cn": "琳琅鎏心",
+   "ja": "金襴の心",
+   "ko": "영롱한 금빛 마음"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 30502,
+   "value": 2400
+  },
+  "signature_of": 1561,
+  "release": {
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164735
+  }
+ },
+ {
+  "id": 14157,
+  "name": {
+   "en": "Chief Sidekick",
+   "zh-tw": "首席跟班",
+   "zh-cn": "首席跟班",
+   "ja": "エースのオトモ",
+   "ko": "수석 조수"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 48,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1571,
+  "release": {
+   "version": "3.0",
+   "date": "2026-07-08",
+   "clock": "server",
+   "notice": 165144
+  }
+ },
+ {
+  "id": 14158,
+  "name": {
+   "en": "Ode of Resurrected Wings",
+   "zh-tw": "空羽復歸之詩",
+   "zh-cn": "空羽复归之诗",
+   "ja": "目覚めし翼の聖歌",
+   "ko": "돌아온 날개의 시"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 50,
+  "secondary": {
+   "property": 12102,
+   "value": 1440
+  },
+  "signature_of": 1581,
+  "release": {
+   "version": "3.1",
+   "date": "2026-07-29",
+   "clock": "UTC+8",
+   "notice": 165363
+  }
+ },
+ {
+  "id": 14159,
+  "name": {
+   "en": "Knight's Extolment",
+   "zh-tw": "驍騎禮讚",
+   "zh-cn": "骁骑礼赞",
+   "ja": "栄光の騎士道",
+   "ko": "기사 예찬"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 21103,
+   "value": 1920
+  },
+  "signature_of": 1591,
+  "release": {
+   "version": "3.1",
+   "date": "2026-08-19",
+   "clock": "server",
+   "notice": 165737
+  }
+ },
+ {
+  "id": 14160,
+  "name": {
+   "en": "Dragonfire Mirage",
+   "zh-tw": "蜃炎夢火",
+   "zh-cn": "蜃炎梦火",
+   "ja": "夢幻の黒炎",
+   "ko": "몽환의 흑염"
+  },
+  "rarity": "S",
+  "specialty": "Armorer",
+  "base_atk": 30,
+  "secondary": {
+   "property": 13102,
+   "value": 1920
+  },
+  "signature_of": 1601,
+  "release": {
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167503
+  }
+ },
+ {
+  "id": 14161,
+  "name": {
+   "en": "Crimson Thirst",
+   "zh-tw": "猩紅渴望",
+   "zh-cn": "猩红渴望",
+   "ja": "深紅の渇望",
+   "ko": "핏빛 갈망"
+  },
+  "rarity": "S",
+  "specialty": "Armorer",
+  "base_atk": 29,
+  "secondary": {
+   "property": 13102,
+   "value": 1920
+  },
+  "signature_of": 1611,
+  "release": {
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 165979
+  }
+ },
+ {
+  "id": 14162,
+  "name": {
+   "en": "Crimson Moon Casket",
+   "zh-tw": "緋月銀棺",
+   "zh-cn": "绯月银棺",
+   "ja": "緋月の銀棺",
+   "ko": "진홍달의 은관"
+  },
+  "rarity": "S",
+  "specialty": "Stun",
+  "base_atk": 48,
+  "secondary": {
+   "property": 30502,
+   "value": 2400
+  },
+  "signature_of": 1621,
+  "release": {
+   "version": "3.2",
+   "date": "2026-09-30",
+   "clock": "server",
+   "notice": 166475
+  }
+ },
+ {
+  "id": 14163,
+  "name": {
+   "en": "Incarcerating Grip",
+   "zh-tw": "禁罪囚籠",
+   "zh-cn": "禁罪囚笼",
+   "ja": "罪捕らえる牢獄",
+   "ko": "금단의 감옥"
+  },
+  "rarity": "S",
+  "specialty": "Attack",
+  "base_atk": 48,
+  "secondary": {
+   "property": 20103,
+   "value": 960
+  },
+  "signature_of": 1631,
+  "release": {
+   "version": "3.3",
+   "date": "2026-11-11",
+   "clock": "server",
+   "notice": 167269
+  }
+ },
+ {
+  "id": 14164,
+  "name": {
+   "en": "Plume of Rebirth",
+   "zh-tw": "涅槃初翎",
+   "zh-cn": "涅槃初翎",
+   "ja": "転生の炎翼",
+   "ko": "열반의 첫 깃"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 31402,
+   "value": 1200
+  },
+  "signature_of": 1641,
+  "release": {
+   "version": "3.3",
+   "date": "2026-10-21",
+   "clock": "UTC+8",
+   "notice": 166926
+  }
+ },
+ {
+  "id": 14165,
+  "name": {
+   "en": "Requiem Araneae",
+   "zh-tw": "蛛蛻遺歌",
+   "zh-cn": "蛛蜕遗歌",
+   "ja": "蜘蛛の遺せる楽章",
+   "ko": "거미가 남긴 악장"
+  },
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "base_atk": 48,
+  "secondary": {
+   "property": 30502,
+   "value": 2400
+  },
+  "signature_of": null,
+  "release": {
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167559
+  }
+ },
+ {
+  "id": 14166,
+  "name": {
+   "en": "Iridescent Starsong",
+   "zh-tw": "星韻流彩",
+   "zh-cn": "星韵流彩",
+   "ja": "流麗なる星々の歌",
+   "ko": "은하의 운율"
+  },
+  "rarity": "S",
+  "specialty": "Defense",
+  "base_atk": 48,
+  "secondary": {
+   "property": 11102,
+   "value": 1200
+  },
+  "signature_of": 1661,
+  "release": {
+   "version": "3.4",
+   "date": "2026-12-02",
+   "clock": "UTC+8",
+   "notice": 167503
+  }
+ },
+ {
+  "id": 13001,
+  "name": {
+   "en": "Street Superstar",
+   "zh-tw": "街頭巨星",
+   "zh-cn": "街头巨星",
+   "ja": "ストリートスター",
+   "ko": "거리의 슈퍼스타"
+  },
+  "rarity": "A",
+  "specialty": "Attack",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13002,
+  "name": {
+   "en": "Slice of Time",
+   "zh-tw": "時光切片",
+   "zh-cn": "时光切片",
+   "ja": "歳月の薄片",
+   "ko": "시간의 파편"
+  },
+  "rarity": "A",
+  "specialty": "Support",
+  "base_atk": 40,
+  "secondary": {
+   "property": 23103,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13003,
+  "name": {
+   "en": "Rainforest Gourmet",
+   "zh-tw": "雨林饕客",
+   "zh-cn": "雨林饕客",
+   "ja": "密林の食いしん坊",
+   "ko": "우림의 식객"
+  },
+  "rarity": "A",
+  "specialty": "Anomaly",
+  "base_atk": 40,
+  "secondary": {
+   "property": 31203,
+   "value": 30
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13004,
+  "name": {
+   "en": "Starlight Engine",
+   "zh-tw": "星徽引擎",
+   "zh-cn": "星徽引擎",
+   "ja": "スターライトエンジン",
+   "ko": "별빛 엔진"
+  },
+  "rarity": "A",
+  "specialty": "Attack",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13005,
+  "name": {
+   "en": "Steam Oven",
+   "zh-tw": "人為刀俎",
+   "zh-cn": "人为刀俎",
+   "ja": "まな板の鯉",
+   "ko": "스팀오븐"
+  },
+  "rarity": "A",
+  "specialty": "Stun",
+  "base_atk": 40,
+  "secondary": {
+   "property": 30502,
+   "value": 2000
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13006,
+  "name": {
+   "en": "Precious Fossilized Core",
+   "zh-tw": "貴重骨核",
+   "zh-cn": "贵重骨核",
+   "ja": "貴重な石化コア",
+   "ko": "귀중한 화석 코어"
+  },
+  "rarity": "A",
+  "specialty": "Stun",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12202,
+   "value": 600
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13007,
+  "name": {
+   "en": "Original Transmorpher",
+   "zh-tw": "正版變身器",
+   "zh-cn": "正版变身器",
+   "ja": "正規版変身装置",
+   "ko": "오리지널 변신 아이템"
+  },
+  "rarity": "A",
+  "specialty": "Defense",
+  "base_atk": 40,
+  "secondary": {
+   "property": 11102,
+   "value": 1000
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13008,
+  "name": {
+   "en": "Weeping Gemini",
+   "zh-tw": "雙生泣星",
+   "zh-cn": "双生泣星",
+   "ja": "双生の涙",
+   "ko": "쌍둥이의 눈물"
+  },
+  "rarity": "A",
+  "specialty": "Anomaly",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13010,
+  "name": {
+   "en": "Bunny Band",
+   "zh-tw": "兔能環",
+   "zh-cn": "兔能环",
+   "ja": "ラビットチャージャー",
+   "ko": "버니 밴드"
+  },
+  "rarity": "A",
+  "specialty": "Defense",
+  "base_atk": 40,
+  "secondary": {
+   "property": 13102,
+   "value": 1600
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13012,
+  "name": {
+   "en": "Puzzle Sphere",
+   "zh-tw": "幻變魔方",
+   "zh-cn": "幻变魔方",
+   "ja": "魔法の立体パズル",
+   "ko": "기변의 큐브"
+  },
+  "rarity": "A",
+  "specialty": "Rupture",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": null,
+  "release": {
+   "version": "2.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 13013,
+  "name": {
+   "en": "Gilded Blossom",
+   "zh-tw": "鎏金花信",
+   "zh-cn": "鎏金花信",
+   "ja": "金メッキの花信",
+   "ko": "도금된 화신풍"
+  },
+  "rarity": "A",
+  "specialty": "Attack",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.1",
+   "date": "2024-08-14",
+   "clock": "UTC+8",
+   "notice": 125244
+  }
+ },
+ {
+  "id": 13014,
+  "name": {
+   "en": "Radiowave Journey",
+   "zh-tw": "電波漫步",
+   "zh-cn": "电波漫步",
+   "ja": "エレクトロウォーク",
+   "ko": "일렉트로 워크"
+  },
+  "rarity": "A",
+  "specialty": "Rupture",
+  "base_atk": 40,
+  "secondary": {
+   "property": 11102,
+   "value": 1000
+  },
+  "signature_of": null,
+  "release": {
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156753
+  }
+ },
+ {
+  "id": 13015,
+  "name": {
+   "en": "Marcato Desire",
+   "zh-tw": "強音熱望",
+   "zh-cn": "强音热望",
+   "ja": "強音デザイア",
+   "ko": "열망의 악센트"
+  },
+  "rarity": "A",
+  "specialty": "Attack",
+  "base_atk": 40,
+  "secondary": {
+   "property": 20103,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.4",
+   "date": "2024-12-18",
+   "clock": "UTC+8",
+   "notice": 127445
+  }
+ },
+ {
+  "id": 13016,
+  "name": {
+   "en": "Reel Projector",
+   "zh-tw": "光影刻刀",
+   "zh-cn": "光影刻刀",
+   "ja": "光と影のカット",
+   "ko": "조명을 새기는 칼"
+  },
+  "rarity": "A",
+  "specialty": "Defense",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12202,
+   "value": 600
+  },
+  "signature_of": null,
+  "release": {
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156753
+  }
+ },
+ {
+  "id": 13017,
+  "name": {
+   "en": "Catty Luck",
+   "zh-tw": "喵運當頭",
+   "zh-cn": "喵运当头",
+   "ja": "ニャン運到来",
+   "ko": "묘운이 눈앞에"
+  },
+  "rarity": "A",
+  "specialty": "Armorer",
+  "base_atk": 24,
+  "secondary": {
+   "property": 13102,
+   "value": 1600
+  },
+  "signature_of": null,
+  "release": {
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 166000
+  }
+ },
+ {
+  "id": 13018,
+  "name": {
+   "en": "Boisterous Echoes",
+   "zh-tw": "咚噠回聲",
+   "zh-cn": "咚哒回声",
+   "ja": "ドンカツエコー",
+   "ko": "둥둥 메아리"
+  },
+  "rarity": "A",
+  "specialty": "Anomaly",
+  "base_atk": 40,
+  "secondary": {
+   "property": 31203,
+   "value": 30
+  },
+  "signature_of": null,
+  "release": {
+   "version": "3.0",
+   "date": "2026-06-17",
+   "clock": "UTC+8",
+   "notice": 164775
+  }
+ },
+ {
+  "id": 13019,
+  "name": {
+   "en": "Cauldron of Clarity",
+   "zh-tw": "青漪靈鼎",
+   "zh-cn": "青漪灵鼎",
+   "ja": "蒼き波の霊器",
+   "ko": "푸른 물결의 솥"
+  },
+  "rarity": "A",
+  "specialty": "Rupture",
+  "base_atk": 40,
+  "secondary": {
+   "property": 11102,
+   "value": 1000
+  },
+  "signature_of": null,
+  "release": {
+   "version": "2.5",
+   "date": "2025-12-30",
+   "clock": "UTC+8",
+   "notice": 161728
+  }
+ },
+ {
+  "id": 13020,
+  "name": {
+   "en": "The Simmering Pot",
+   "zh-tw": "炎炙沸釜",
+   "zh-cn": "炎炙沸釜",
+   "ja": "炎々沸々鍋一丁",
+   "ko": "들끓는 가마솥"
+  },
+  "rarity": "A",
+  "specialty": "Stun",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12202,
+   "value": 600
+  },
+  "signature_of": null,
+  "release": {
+   "version": "2.7",
+   "date": "2026-03-24",
+   "clock": "UTC+8",
+   "notice": 163253
+  }
+ },
+ {
+  "id": 13021,
+  "name": {
+   "en": "Bloodmarrow Coffer",
+   "zh-tw": "血髓秘匣",
+   "zh-cn": "血髓秘匣",
+   "ja": "ブラッドボックス",
+   "ko": "진혈의 비갑"
+  },
+  "rarity": "A",
+  "specialty": "Armorer",
+  "base_atk": 24,
+  "secondary": {
+   "property": 20103,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 166000
+  }
+ },
+ {
+  "id": 13022,
+  "name": {
+   "en": "Candlelit Scheme",
+   "zh-tw": "燭光詭計",
+   "zh-cn": "烛光诡计",
+   "ja": "キャンドル・トリック",
+   "ko": "촛불 트릭"
+  },
+  "rarity": "A",
+  "specialty": "Armorer",
+  "base_atk": 24,
+  "secondary": {
+   "property": 13102,
+   "value": 1600
+  },
+  "signature_of": null,
+  "release": {
+   "version": "3.3",
+   "date": "2026-10-21",
+   "clock": "UTC+8",
+   "notice": 166963
+  }
+ },
+ {
+  "id": 13101,
+  "name": {
+   "en": "Demara Battery Mark II",
+   "zh-tw": "德瑪拉電池Ⅱ型",
+   "zh-cn": "德玛拉电池Ⅱ型",
+   "ja": "デマラ式電池Ⅱ型",
+   "ko": "데마라 배터리 Ⅱ형"
+  },
+  "rarity": "A",
+  "specialty": "Stun",
+  "base_atk": 42,
+  "secondary": {
+   "property": 12202,
+   "value": 600
+  },
+  "signature_of": 1011,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125644
+  }
+ },
+ {
+  "id": 13103,
+  "name": {
+   "en": "The Vault",
+   "zh-tw": "聚寶箱",
+   "zh-cn": "聚宝箱",
+   "ja": "ザ・ボールト",
+   "ko": "보물함"
+  },
+  "rarity": "A",
+  "specialty": "Support",
+  "base_atk": 42,
+  "secondary": {
+   "property": 30502,
+   "value": 2000
+  },
+  "signature_of": 1031,
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-24",
+   "clock": "server",
+   "notice": 124924
+  }
+ },
+ {
+  "id": 13106,
+  "name": {
+   "en": "Housekeeper",
+   "zh-tw": "居家服務員",
+   "zh-cn": "家政员",
+   "ja": "ハウスキーパー",
+   "ko": "하우스키퍼"
+  },
+  "rarity": "A",
+  "specialty": "Attack",
+  "base_atk": 42,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": 1061,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125221
+  }
+ },
+ {
+  "id": 13108,
+  "name": {
+   "en": "Starlight Engine Replica",
+   "zh-tw": "仿製星徽引擎",
+   "zh-cn": "仿制星徽引擎",
+   "ja": "なんちゃってスターライトエンジン",
+   "ko": "별빛 엔진 레플리카"
+  },
+  "rarity": "A",
+  "specialty": "Attack",
+  "base_atk": 42,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": 1081,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 125221
+  }
+ },
+ {
+  "id": 13111,
+  "name": {
+   "en": "Drill Rig - Red Axis",
+   "zh-tw": "旋鑽機-赤軸",
+   "zh-cn": "旋钻机-赤轴",
+   "ja": "ドリルリグ-レッドシャフト",
+   "ko": "굴착기-붉은 축"
+  },
+  "rarity": "A",
+  "specialty": "Attack",
+  "base_atk": 42,
+  "secondary": {
+   "property": 30502,
+   "value": 2000
+  },
+  "signature_of": 1111,
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124565
+  }
+ },
+ {
+  "id": 13112,
+  "name": {
+   "en": "Big Cylinder",
+   "zh-tw": "比格氣缸",
+   "zh-cn": "比格气缸",
+   "ja": "ビガー・シリンダー",
+   "ko": "빅 실린더"
+  },
+  "rarity": "A",
+  "specialty": "Defense",
+  "base_atk": 42,
+  "secondary": {
+   "property": 13102,
+   "value": 1600
+  },
+  "signature_of": 1121,
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-24",
+   "clock": "server",
+   "notice": 124924
+  }
+ },
+ {
+  "id": 13113,
+  "name": {
+   "en": "Bashful Demon",
+   "zh-tw": "含羞惡面",
+   "zh-cn": "含羞恶面",
+   "ja": "恥じらう悪面",
+   "ko": "수줍은 악마"
+  },
+  "rarity": "A",
+  "specialty": "Support",
+  "base_atk": 42,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": 1131,
+  "release": {
+   "version": "1.0",
+   "date": "2024-07-04",
+   "clock": "UTC+8",
+   "notice": 124565
+  }
+ },
+ {
+  "id": 13115,
+  "name": {
+   "en": "Kaboom the Cannon",
+   "zh-tw": "好鬥的阿炮",
+   "zh-cn": "好斗的阿炮",
+   "ja": "喧嘩腰のボンバルダム",
+   "ko": "호전적인 꽝꽝이"
+  },
+  "rarity": "A",
+  "specialty": "Support",
+  "base_atk": 42,
+  "secondary": {
+   "property": 30502,
+   "value": 2000
+  },
+  "signature_of": 1151,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126372
+  }
+ },
+ {
+  "id": 13127,
+  "name": {
+   "en": "Peacekeeper - Specialized",
+   "zh-tw": "維序者-特化型",
+   "zh-cn": "维序者-特化型",
+   "ja": "秩序の守り手・特化型",
+   "ko": "평화 수호자-특화형"
+  },
+  "rarity": "A",
+  "specialty": "Defense",
+  "base_atk": 42,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": 1271,
+  "release": {
+   "version": "1.1",
+   "date": "2024-09-04",
+   "clock": "server",
+   "notice": 125644
+  }
+ },
+ {
+  "id": 13128,
+  "name": {
+   "en": "Roaring Ride",
+   "zh-tw": "轟鳴座駕",
+   "zh-cn": "轰鸣座驾",
+   "ja": "グロウル・マイ・カー",
+   "ko": "뛰뛰빵빵"
+  },
+  "rarity": "A",
+  "specialty": "Anomaly",
+  "base_atk": 42,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": 1281,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 126045
+  }
+ },
+ {
+  "id": 13135,
+  "name": {
+   "en": "Box Cutter",
+   "zh-tw": "裁紙刀",
+   "zh-cn": "裁纸刀",
+   "ja": "ペーパーカッター",
+   "ko": "커터칼"
+  },
+  "rarity": "A",
+  "specialty": "Stun",
+  "base_atk": 42,
+  "secondary": {
+   "property": 12202,
+   "value": 600
+  },
+  "signature_of": 1351,
+  "release": {
+   "version": "1.6",
+   "date": "2025-03-12",
+   "clock": "UTC+8",
+   "notice": 154647
+  }
+ },
+ {
+  "id": 13142,
+  "name": {
+   "en": "Tremor Trigram Vessel",
+   "zh-tw": "震元奇樞",
+   "zh-cn": "震元奇枢",
+   "ja": "雷鳴が如き八卦",
+   "ko": "진괘를 담은 함"
+  },
+  "rarity": "A",
+  "specialty": "Defense",
+  "base_atk": 42,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "signature_of": 1421,
+  "release": {
+   "version": "2.0",
+   "date": "2025-06-06",
+   "clock": "UTC+8",
+   "notice": 156655
+  }
+ },
+ {
+  "id": 13144,
+  "name": {
+   "en": "Grill O'Wisp",
+   "zh-tw": "燔火朧夜",
+   "zh-cn": "燔火胧夜",
+   "ja": "燔火の朧夜",
+   "ko": "어스름한 밤의 화염"
+  },
+  "rarity": "A",
+  "specialty": "Rupture",
+  "base_atk": 42,
+  "secondary": {
+   "property": 11102,
+   "value": 1000
+  },
+  "signature_of": 1441,
+  "release": {
+   "version": "2.3",
+   "date": "2025-10-15",
+   "clock": "UTC+8",
+   "notice": 160175
+  }
+ },
+ {
+  "id": 12001,
+  "name": {
+   "en": "[Lunar] Pleniluna",
+   "zh-tw": "「月相」-望",
+   "zh-cn": "「月相」-望",
+   "ja": "「月相」-望",
+   "ko": "「루나」-보름달"
+  },
+  "rarity": "B",
+  "specialty": "Attack",
+  "base_atk": 32,
+  "secondary": {
+   "property": 12102,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12002,
+  "name": {
+   "en": "[Lunar] Decrescent",
+   "zh-tw": "「月相」-晦",
+   "zh-cn": "「月相」-晦",
+   "ja": "「月相」-晦",
+   "ko": "「루나」-그믐달"
+  },
+  "rarity": "B",
+  "specialty": "Attack",
+  "base_atk": 32,
+  "secondary": {
+   "property": 12102,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12003,
+  "name": {
+   "en": "[Lunar] Noviluna",
+   "zh-tw": "「月相」-朔",
+   "zh-cn": "「月相」-朔",
+   "ja": "「月相」-朔",
+   "ko": "「루나」-초승달"
+  },
+  "rarity": "B",
+  "specialty": "Attack",
+  "base_atk": 32,
+  "secondary": {
+   "property": 20103,
+   "value": 640
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12004,
+  "name": {
+   "en": "[Reverb] Mark I",
+   "zh-tw": "「殘響」-Ⅰ型",
+   "zh-cn": "「残响」-Ⅰ型",
+   "ja": "「残響」-Ⅰ型",
+   "ko": "「잔향」-Ⅰ형"
+  },
+  "rarity": "B",
+  "specialty": "Support",
+  "base_atk": 32,
+  "secondary": {
+   "property": 12102,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12005,
+  "name": {
+   "en": "[Reverb] Mark II",
+   "zh-tw": "「殘響」-Ⅱ型",
+   "zh-cn": "「残响」-Ⅱ型",
+   "ja": "「残響」-Ⅱ型",
+   "ko": "「잔향」-Ⅱ형"
+  },
+  "rarity": "B",
+  "specialty": "Support",
+  "base_atk": 32,
+  "secondary": {
+   "property": 30502,
+   "value": 1600
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12006,
+  "name": {
+   "en": "[Reverb] Mark III",
+   "zh-tw": "「殘響」-Ⅲ型",
+   "zh-cn": "「残响」-Ⅲ型",
+   "ja": "「残響」-Ⅲ型",
+   "ko": "「잔향」-Ⅲ형"
+  },
+  "rarity": "B",
+  "specialty": "Support",
+  "base_atk": 32,
+  "secondary": {
+   "property": 11102,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12007,
+  "name": {
+   "en": "[Vortex] Revolver",
+   "zh-tw": "「湍流」-銃型",
+   "zh-cn": "「湍流」-铳型",
+   "ja": "「激流」-銃型",
+   "ko": "「급류」-총"
+  },
+  "rarity": "B",
+  "specialty": "Stun",
+  "base_atk": 32,
+  "secondary": {
+   "property": 12102,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12008,
+  "name": {
+   "en": "[Vortex] Arrow",
+   "zh-tw": "「湍流」-矢型",
+   "zh-cn": "「湍流」-矢型",
+   "ja": "「激流」-矢型",
+   "ko": "「급류」-화살"
+  },
+  "rarity": "B",
+  "specialty": "Stun",
+  "base_atk": 32,
+  "secondary": {
+   "property": 12202,
+   "value": 480
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12009,
+  "name": {
+   "en": "[Vortex] Hatchet",
+   "zh-tw": "「湍流」-斧型",
+   "zh-cn": "「湍流」-斧型",
+   "ja": "「激流」-斧型",
+   "ko": "「급류」-도끼"
+  },
+  "rarity": "B",
+  "specialty": "Stun",
+  "base_atk": 32,
+  "secondary": {
+   "property": 30502,
+   "value": 1600
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12010,
+  "name": {
+   "en": "[Magnetic Storm] Alpha",
+   "zh-tw": "「電磁暴」-壹式",
+   "zh-cn": "「电磁暴」-壹式",
+   "ja": "「磁気嵐」-壱式",
+   "ko": "「자기 폭풍」-알파"
+  },
+  "rarity": "B",
+  "specialty": "Anomaly",
+  "base_atk": 32,
+  "secondary": {
+   "property": 12102,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12011,
+  "name": {
+   "en": "[Magnetic Storm] Bravo",
+   "zh-tw": "「電磁暴」-貳式",
+   "zh-cn": "「电磁暴」-贰式",
+   "ja": "「磁気嵐」-弐式",
+   "ko": "「자기 폭풍」-브라보"
+  },
+  "rarity": "B",
+  "specialty": "Anomaly",
+  "base_atk": 32,
+  "secondary": {
+   "property": 31203,
+   "value": 24
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12012,
+  "name": {
+   "en": "[Magnetic Storm] Charlie",
+   "zh-tw": "「電磁暴」-參式",
+   "zh-cn": "「电磁暴」-叁式",
+   "ja": "「磁気嵐」-参式",
+   "ko": "「자기 폭풍」-찰리"
+  },
+  "rarity": "B",
+  "specialty": "Anomaly",
+  "base_atk": 32,
+  "secondary": {
+   "property": 23103,
+   "value": 640
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12013,
+  "name": {
+   "en": "[Identity] Base",
+   "zh-tw": "「恆等式」-本格",
+   "zh-cn": "「恒等式」-本格",
+   "ja": "「恒等式」-本格",
+   "ko": "「아이덴티티」-베이스"
+  },
+  "rarity": "B",
+  "specialty": "Defense",
+  "base_atk": 32,
+  "secondary": {
+   "property": 13102,
+   "value": 1280
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12014,
+  "name": {
+   "en": "[Identity] Inflection",
+   "zh-tw": "「恆等式」-變格",
+   "zh-cn": "「恒等式」-变格",
+   "ja": "「恒等式」-変格",
+   "ko": "「아이덴티티」-인플렉션"
+  },
+  "rarity": "B",
+  "specialty": "Defense",
+  "base_atk": 32,
+  "secondary": {
+   "property": 13102,
+   "value": 1280
+  },
+  "signature_of": null,
+  "release": {
+   "version": "1.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12015,
+  "name": {
+   "en": "[Cinder] Cobalt",
+   "zh-tw": "「灰燼」-鈷藍",
+   "zh-cn": "「灰烬」-钴蓝",
+   "ja": "「灰燼」-蒼藍",
+   "ko": "「잿더미」-코발트블루"
+  },
+  "rarity": "B",
+  "specialty": "Rupture",
+  "base_atk": 32,
+  "secondary": {
+   "property": 11102,
+   "value": 800
+  },
+  "signature_of": null,
+  "release": {
+   "version": "2.0",
+   "date": null,
+   "clock": null,
+   "notice": 0
+  }
+ },
+ {
+  "id": 12016,
+  "name": {
+   "en": "[Lunar] Semiluna",
+   "zh-tw": "「月相」-弦",
+   "zh-cn": "「月相」-弦",
+   "ja": "「月相」-弦",
+   "ko": "「루나」-반달"
+  },
+  "rarity": "B",
+  "specialty": "Armorer",
+  "base_atk": 19,
+  "secondary": {
+   "property": 13102,
+   "value": 1280
+  },
+  "signature_of": null,
+  "release": {
+   "version": "3.2",
+   "date": "2026-09-09",
+   "clock": "UTC+8",
+   "notice": 166000
+  }
+ }
+]

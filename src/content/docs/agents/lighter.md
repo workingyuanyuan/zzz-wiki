@@ -1,0 +1,78 @@
+---
+title: "Lighter"
+description: "Lighter is an S-Rank Fire Stun agent of Sons of Calydon, added in version 1.3."
+appliesTo: "Zenless Zone Zero, global servers, version 3.4"
+caveat: "Lighter is a limited S-Rank agent: limited S-Rank agents are never added to the Star-Studded Cast stable channel."
+lastVerified: 2026-12-08
+aliases:
+  - "萊特"
+  - "莱特"
+  - "ライト"
+  - "라이터"
+art:
+  - title: "Official site, Agents"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+sources:
+  - title: "Official site, Agents (HoYoverse)"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "\"Champion of Embers\" Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/127095
+  - title: "Version 1.3 \"Virtual Revenge\" Update Details"
+    url: https://zenless.hoyoverse.com/en-us/news/126739
+  - title: "V1.7 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/155886
+  - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
+    url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
+---
+
+![Lighter, official character art](/art/agents/lighter.webp)
+
+## Profile
+
+| Item | Value |
+| --- | --- |
+| Rank | S-Rank |
+| Attribute | Fire |
+| Specialty | Stun |
+| Faction | Sons of Calydon |
+| Signature W-Engine | [Blazing Laurel](/w-engines/) |
+| Added in | [Version 1.3](/versions/1-3/) |
+| English voice | Aleks Le |
+| Japanese voice | Takahashi Hiroki |
+| Chinese voice | 张沛 |
+| Korean voice | 정의한 |
+
+## Base stats
+
+Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+
+| Stat | Lv. 1 | Lv. 60 |
+| --- | --- | --- |
+| Base HP | 677 | 8253 |
+| Base ATK | 109 | 797 |
+| Base DEF | 49 | 612 |
+| Base Impact | 119 | 137 |
+| CRIT Rate | 5% | 5% |
+| CRIT DMG | 50% | 50% |
+| Anomaly Mastery | 91 | 91 |
+| Anomaly Proficiency | 90 | 90 |
+| Base Energy Regen | 1.2 | 1.2 |
+
+## Signal Search channels
+
+| Channel | Version | Featured | Start | End |
+| --- | --- | --- | --- | --- |
+| Champion of Embers | [Version 1.3](/versions/1-3/) | S-Rank | 2024-11-27 12:00 server time | 2024-12-17 14:59 server time |
+| Champion of Embers | [Version 1.7](/versions/1-7/) | S-Rank | 2025-05-14 12:00 server time | 2025-06-05 14:59 server time |
+
+## Names
+
+| Language | Name |
+| --- | --- |
+| English | Lighter |
+| Traditional Chinese | 萊特 |
+| Simplified Chinese | 莱特 |
+| Japanese | ライト |
+| Korean | 라이터 |

@@ -1,0 +1,81 @@
+---
+title: "悠真"
+description: "悠真是 S 级电属性强攻代理人，属于对空六课，1.4 版加入。"
+appliesTo: "《绝区零》国际服，3.4 版"
+caveat: "悠真是限定 S 级代理人：限定 S 级代理人不会进入「热门卡司」常驻频道。"
+lastVerified: 2026-12-08
+aliases:
+  - "Harumasa"
+  - "Asaba Harumasa"
+  - "淺羽悠真"
+  - "浅羽悠真"
+  - "하루마사"
+  - "아사바 하루마사"
+art:
+  - title: "官方网站 代理人"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+sources:
+  - title: "官方网站 代理人（HoYoverse）"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "「循此苦旅」调频说明"
+    url: https://zenless.hoyoverse.com/en-us/news/127412
+  - title: "1.4版本「星流霆击」更新说明"
+    url: https://zenless.hoyoverse.com/en-us/news/127445
+  - title: "3.1版本限时频道（下期）"
+    url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
+    url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "官方调频详情 热门卡司（2026-12-08 读取）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
+---
+
+![悠真，官方立绘](/art/agents/harumasa.webp)
+
+## 基本资料
+
+| 项目 | 内容 |
+| --- | --- |
+| 等级 | S 级 |
+| 属性 | 电 |
+| 特性 | 强攻 |
+| 阵营 | 对空六课 |
+| 全名 | 浅羽悠真 |
+| 专属音擎 | [残心青囊](/zh-cn/w-engines/) |
+| 加入版本 | [1.4 版](/zh-cn/versions/1-4/) |
+| 英语配音 | Micah Solusod |
+| 日语配音 | 柿原彻也 |
+| 中文配音 | 徐翔 |
+| 韩语配音 | 정의택 |
+
+## 基础属性
+
+60 级数值为突破 6 次、核心技强化 6 次，不含音擎与驱动盘。
+
+| 属性 | Lv.1 | Lv.60 |
+| --- | --- | --- |
+| 基础生命值 | 595 | 7405 |
+| 基础攻击力 | 132 | 915 |
+| 基础防御力 | 48 | 600 |
+| 基础冲击力 | 90 | 90 |
+| 暴击率 | 5% | 19.4% |
+| 暴击伤害 | 50% | 50% |
+| 异常掌控 | 80 | 80 |
+| 异常精通 | 95 | 95 |
+| 基础能量自动回复 | 1.2 | 1.2 |
+
+## 调频频道
+
+| 频道 | 版本 | 概率提升 | 开始 | 结束 |
+| --- | --- | --- | --- | --- |
+| 循此苦旅 | [1.4 版](/zh-cn/versions/1-4/) | S 级 | 1.4 版本更新后（2024-12-18） | 2025-01-21 14:59（服务器时间） |
+| 独家重映 | [3.1 版](/zh-cn/versions/3-1/) | S 级 | 2026-08-19 12:00（服务器时间） | 2026-09-08 14:59（服务器时间） |
+
+## 各语言名称
+
+| 语言 | 名称 |
+| --- | --- |
+| 英文 | Harumasa |
+| 繁体中文 | 悠真 |
+| 简体中文 | 悠真 |
+| 日文 | 浅羽悠真 |
+| 韩文 | 하루마사 |

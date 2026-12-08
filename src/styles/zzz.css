@@ -1,0 +1,987 @@
+/* Skin for the Zenless Zone Zero wiki, taken from the game's own interface as the official
+   trailers show it (gamescom 2023 showcase, the Tuning and Equalizing test trailers, the
+   version 3.0 demo) and from the official site:
+   - lime pill tabs with heavy italic condensed labels (Drive Tuning / Dismantling);
+   - dark rounded panels with a thick black bezel (Knock Knock, Drive Tuning);
+   - white chat bubbles with black text (Knock Knock);
+   - the Proxy's case file: cream paper, stitched border, spiral binding, a photo with a clip;
+   - halftone dots on the ground, and the red ring of the back button;
+   - a black header bar and a light grey page, as on the official site.
+   No wordmark, image or font of the publisher is used.
+   Rule: every mark and prefix here is drawn with CSS and is never written into the page
+   text, so the text an agent extracts from a page stays clean. Motion is at the end of
+   this file. */
+
+:root,
+::backdrop {
+	--zz-lime: #d7ff00;
+	--zz-ink: #0b0b0b;
+	--zz-panel: #1a1a1a;
+	--zz-line: #333333;
+	--zz-muted: #9a9a9a;
+	--zz-row: rgb(255 255 255 / 0.04);
+	--zz-head-bg: #000000;
+	--zz-head-text: var(--zz-lime);
+	--zz-radius: 18px;
+	--zz-red: #f0362b;
+	--zz-blue: #2f5ce8;
+	--zz-cream: #ece6d4;
+	--zz-cream-ink: #24211b;
+	--zz-bezel: #000000;
+	--zz-dots: rgb(255 255 255 / 0.045);
+	--zz-stripe: rgb(255 255 255 / 0.022);
+	/* Lexend (SIL OFL 1.1) for Latin headings and labels; system fonts for Chinese. */
+	--zz-display: 'Barlow Condensed', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+	/* System fonts for Japanese and Korean; used below on pages and lines in those languages. */
+	--zz-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif;
+	--zz-ko: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+
+	--sl-color-accent-low: #3a4500;
+	--sl-color-accent: #a8c800;
+	--sl-color-accent-high: #d7ff00;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #ededed;
+	--sl-color-gray-2: #c9c9c9;
+	--sl-color-gray-3: #9a9a9a;
+	--sl-color-gray-4: #5c5c5c;
+	--sl-color-gray-5: #333333;
+	--sl-color-gray-6: #1a1a1a;
+	--sl-color-black: #0e0e0e;
+
+	--sl-color-bg-nav: #000000;
+	--sl-color-bg-sidebar: #0e0e0e;
+
+	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+	--sl-content-width: 50rem;
+	--sl-text-h1: 1.9rem;
+	--sl-text-h2: 1.35rem;
+	--sl-text-h3: 1.1rem;
+}
+
+/* Simplified Chinese pages take Simplified fonts, so punctuation sits where mainland readers expect it. */
+:root[lang='zh-CN'] {
+	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+	--zz-display: 'Barlow Condensed', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+}
+
+/* Japanese and Korean pages take their own system fonts, so kanji never take Chinese glyph
+   forms and hangul never falls back to a Chinese font. No web fonts are loaded for them. */
+:root[lang='ja'] {
+	--sl-font: 'Inter', 'Segoe UI', var(--zz-ja);
+	--zz-display: 'Barlow Condensed', var(--zz-ja);
+	/* No line starts with small kana or a prolonged sound mark. */
+	line-break: strict;
+}
+:root[lang='ko'] {
+	--sl-font: 'Inter', 'Segoe UI', var(--zz-ko);
+	--zz-display: 'Barlow Condensed', var(--zz-ko);
+	/* Korean wraps between words, as it is written with spaces; a long word still breaks
+	   rather than push the page sideways. */
+	word-break: keep-all;
+	overflow-wrap: break-word;
+}
+/* Small labels are spaced for Latin capitals; kana and hangul read as separate letters at
+   that spacing, so Japanese and Korean pages space them only slightly. The uppercase
+   transforms (site name, output links) leave kana and hangul as they are. */
+:root:is([lang='ja'], [lang='ko'])
+	:is(
+		.unofficial,
+		.sidebar-content .large,
+		starlight-toc h2,
+		mobile-starlight-toc .toggle,
+		theme-buttons button,
+		site-search button[data-open-modal],
+		starlight-lang-select select,
+		.sl-markdown-content th,
+		.sl-markdown-content .facts dt
+	) {
+	letter-spacing: 0.02em;
+}
+/* A Japanese or Korean line on a page of another language (the 404 page). */
+body :not(:root)[lang='ja'] {
+	font-family: 'Inter', 'Segoe UI', var(--zz-ja);
+	line-break: strict;
+}
+body :not(:root)[lang='ko'] {
+	font-family: 'Inter', 'Segoe UI', var(--zz-ko);
+	word-break: keep-all;
+}
+
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+	--zz-panel: #ffffff;
+	--zz-line: #d6d6d6;
+	--zz-muted: #6b6b6b;
+	--zz-row: rgb(0 0 0 / 0.035);
+	--zz-head-bg: #0b0b0b;
+	--zz-head-text: #ffffff;
+	--zz-stripe: rgb(0 0 0 / 0.028);
+	--zz-dots: rgb(0 0 0 / 0.06);
+	--zz-panel: #ffffff;
+
+	/* Lime cannot carry text on white, so the accent for text is the ink itself;
+	   lime stays a ground colour (marks, highlights, the selected row). */
+	--sl-color-accent-low: #d7ff00;
+	--sl-color-accent: #0b0b0b;
+	--sl-color-accent-high: #0b0b0b;
+	--sl-color-white: #0b0b0b;
+	--sl-color-gray-1: #161616;
+	--sl-color-gray-2: #2e2e2e;
+	--sl-color-gray-3: #555555;
+	--sl-color-gray-4: #7c7c7c;
+	--sl-color-gray-5: #b3b3b3;
+	--sl-color-gray-6: #e3e3e3;
+	--sl-color-gray-7: #efefef;
+	--sl-color-black: #efefef;
+
+	--sl-color-bg-nav: #000000;
+	--sl-color-bg-sidebar: #efefef;
+}
+
+@media (min-width: 50em) {
+	:root {
+		--sl-text-h1: 2.6rem;
+		--sl-text-h2: 1.5rem;
+	}
+}
+
+/* The ground: halftone dots, as behind the game's menus. */
+body {
+	background-color: var(--sl-color-black);
+	background-image: radial-gradient(var(--zz-dots) 1px, transparent 1.5px);
+	background-size: 7px 7px;
+}
+@media (min-width: 50rem) {
+	.page > header.header + div,
+	.main-frame {
+		background: transparent;
+	}
+}
+
+::selection {
+	background: var(--zz-lime);
+	color: var(--zz-ink);
+}
+:focus-visible {
+	outline: 3px solid var(--zz-lime);
+	outline-offset: 2px;
+	box-shadow: 0 0 0 5px var(--zz-ink);
+}
+
+/* Wide windows: the table of contents keeps the width of the left sidebar and the text
+   column sits in the middle of the space between the two. Starlight's default gives the
+   table of contents all the spare width and pushes the text column against it. */
+@media (min-width: 72rem) {
+	.right-sidebar-container {
+		width: var(--sl-sidebar-width);
+	}
+	[data-has-sidebar][data-has-toc] .main-pane {
+		--sl-content-margin-inline: auto;
+		width: calc(100% - var(--sl-sidebar-width));
+	}
+}
+@media (min-width: 110rem) {
+	:root {
+		--sl-content-width: 60rem;
+	}
+}
+
+/* Frame (root AGENTS.md, Visible page): no line between the text and either sidebar or
+   beside nested sidebar items, no visible heading over the table of contents, sidebar
+   scrollbars only under the pointer, a fade on the edge that has more to scroll, one
+   header row, and one centred frame on very wide windows. Shared by every skin; see the
+   "Frame" row in STACK.md. The same block is in the reference site's tui.css. */
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		border-inline-end: 0;
+		scroll-padding-block: 1rem;
+	}
+}
+.sidebar-content ul ul li {
+	border-inline-start: 0;
+}
+/* The heading names the nav for screen readers (aria-labelledby), so it is hidden, not removed.
+   The phone's "On this page" toggle is its only control and stays. */
+starlight-toc h2 {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+/* The current heading: a static bar at the list edge, drawn as a border so that it survives
+   forced colours. Indentation is padding, so the bar sits at the same edge at every depth. */
+starlight-toc a {
+	border-inline-start: 2px solid transparent;
+}
+starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--sl-color-accent);
+}
+@media (forced-colors: active) {
+	starlight-toc a:not([aria-current='true']) {
+		border-inline-start-color: Canvas;
+	}
+}
+@media (min-width: 72rem) {
+	.right-sidebar {
+		border-inline-start: 0;
+		width: var(--sl-sidebar-width);
+		scroll-padding-block: calc(var(--sl-nav-height) + 1rem) 1rem;
+	}
+}
+/* Scrollbar only while the pointer is over a sidebar or focus is in it. Below 50rem the
+   pane is the phone menu and keeps the system scrollbar; the table of contents is a
+   sidebar from 72rem (Starlight hides its scrollbar altogether). Forced colours reset
+   scrollbar-color to the system scrollbar. */
+@media (min-width: 50rem) and (hover: hover) {
+	.sidebar-pane {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+	}
+	.sidebar-pane:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+@media (min-width: 72rem) and (hover: hover) {
+	.right-sidebar {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+		scrollbar-gutter: stable;
+	}
+	.right-sidebar:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+/* Edge fade, only where the browser drives it by scroll position: the top edge fades once
+   the list has moved, the bottom edge until its end. A list that does not scroll has no
+   timeline, keeps 0px and shows no fade. No static fallback: it would dim the last item. */
+@property --fade-top {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@property --fade-bottom {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@keyframes edge-fade {
+	0% {
+		--fade-top: 0px;
+		--fade-bottom: 1rem;
+	}
+	8% {
+		--fade-top: 1rem;
+	}
+	92% {
+		--fade-bottom: 1rem;
+	}
+	100% {
+		--fade-top: 1rem;
+		--fade-bottom: 0px;
+	}
+}
+/* The right sidebar only from 72rem: below that it holds the phone's fixed "On this page" bar
+   in a box of no height, and a mask on it hides the bar. */
+@supports (animation-timeline: scroll()) {
+	@media (min-width: 50rem) {
+		.sidebar-pane {
+			--fade-start: 0px;
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			/* Longhands only: with the `animation` shorthand the build folds the timeline into it,
+			   which Chromium rejects, and the fade never runs. */
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	@media (min-width: 72rem) {
+		/* The table of contents starts behind the fixed header; its visible top edge is below it. */
+		.right-sidebar {
+			--fade-start: var(--sl-nav-height);
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	/* Keyboard focus is never dimmed, and forced colours show the lists plain. */
+	.sidebar-pane:has(:focus-visible),
+	.right-sidebar:has(:focus-visible) {
+		mask-image: none;
+	}
+	@media (forced-colors: active) {
+		.sidebar-pane,
+		.right-sidebar {
+			mask-image: none;
+		}
+	}
+}
+/* Header: the site name on the left, the section links in the middle, the buttons on the right,
+   and search at the top of the left sidebar. The side tracks never shrink below their content,
+   so where the left side is wide the links move right instead of being cut. Search stays the
+   one instance Starlight renders (one dialog, one Ctrl+K), moved by position only: in the tab
+   order it follows the section links. The sidebar's ground is the page's (see above), so the
+   band under it needs none. Pages without a sidebar (404) keep search in the header's middle. */
+@media screen and (min-width: 50rem) {
+	:root[data-has-sidebar] {
+		--search-band: 3.5rem;
+	}
+	:root[data-has-sidebar] header.header > .header > :has(> site-search) {
+		position: absolute;
+		inset-block-start: var(--sl-nav-height);
+		inset-inline-start: var(--frame-gap, 0px);
+		box-sizing: border-box;
+		width: var(--sl-sidebar-width);
+		height: var(--search-band);
+		align-items: flex-end;
+		padding-inline: var(--sl-sidebar-pad-x);
+	}
+	:root[data-has-sidebar] header.header > .header > .right-group {
+		grid-column: 3;
+		justify-self: end;
+	}
+	:root[data-has-sidebar] .sidebar-pane {
+		inset-block-start: calc(var(--sl-nav-height) + var(--search-band));
+	}
+}
+@media (min-width: 72rem) {
+	header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) minmax(10rem, 22rem) minmax(max-content, 1fr);
+	}
+	header.header > .header > .right-group {
+		justify-self: end;
+	}
+}
+@media screen and (min-width: 72rem) {
+	:root[data-has-sidebar] header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper {
+		display: contents;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > .site-title {
+		grid-column: 1;
+		justify-self: start;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > nav {
+		grid-column: 2;
+		margin-inline: 0;
+	}
+}
+/* Very wide windows: header, sidebar, text and table of contents in one centred frame.
+   --frame-gap is 0 up to 120rem (1920 px); % resolves against the viewport (fixed boxes) or the page. */
+@media (min-width: 72rem) {
+	:root {
+		--frame-gap: max(0px, (100% - 120rem) / 2);
+	}
+	header.header {
+		padding-inline: calc(var(--sl-nav-pad-x) + var(--frame-gap));
+	}
+	.sidebar-pane {
+		inset-inline-start: var(--frame-gap);
+	}
+	.main-frame {
+		padding-inline: calc(var(--sl-content-inline-start, 0rem) + var(--frame-gap)) var(--frame-gap);
+	}
+}
+
+/* Header: a black bar in both themes, as on the official site; inside it the colours of the
+   dark theme hold. */
+header.header {
+	border-bottom: 0;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #ededed;
+	--sl-color-gray-2: #c9c9c9;
+	--sl-color-gray-3: #a8a8a8;
+	--sl-color-gray-5: #333333;
+	--sl-color-gray-6: #1a1a1a;
+	--sl-color-black: #000000;
+	--sl-color-text: #ededed;
+	--sl-color-text-accent: #d7ff00;
+	--zz-line: #333333;
+	color-scheme: dark;
+}
+theme-buttons button,
+site-search button[data-open-modal],
+starlight-lang-select select {
+	font-family: var(--zz-display);
+	font-size: 0.75rem;
+	letter-spacing: 0.04em;
+}
+site-search button[data-open-modal] {
+	border: 1px solid var(--zz-line);
+	border-radius: 999px;
+}
+theme-buttons button {
+	border-radius: 999px;
+}
+/* Starlight sizes the language menu for its own font; in Lexend with this spacing the
+   names were cut ("Engli…"), so it takes the width of its longest name. */
+starlight-lang-select select {
+	width: auto;
+}
+theme-buttons button[aria-pressed='true'] {
+	background: var(--zz-lime);
+	color: var(--zz-ink);
+}
+
+/* Page title. */
+.content-panel h1#_top {
+	font-family: var(--zz-display);
+	font-style: italic;
+	font-synthesis: none;
+	font-weight: 800;
+	text-transform: uppercase;
+	line-height: 1.15;
+	letter-spacing: -0.01em;
+}
+.content-panel + .content-panel {
+	border-top: 0;
+	padding-top: 0;
+}
+/* The rule under the title spans the text column, not the space between the sidebars. */
+.content-panel + .content-panel > .sl-container {
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--zz-line);
+}
+
+/* The one-sentence answer under the title: a chat bubble, white with black text, as the
+   messages of Knock Knock. Its tail is drawn at the start edge. */
+.sl-markdown-content .answer.answer {
+	position: relative;
+	width: fit-content;
+	max-width: 100%;
+	margin-inline-start: 0.6rem;
+	padding: 0.65rem 1.15rem;
+	border: 2px solid var(--zz-bezel);
+	border-radius: 22px;
+	background: #ffffff;
+	color: #111111;
+	font-weight: 700;
+}
+.sl-markdown-content .answer::before {
+	content: '';
+	position: absolute;
+	inset-inline-start: -0.5rem;
+	top: 50%;
+	width: 0.85rem;
+	height: 0.85rem;
+	margin-top: -0.425rem;
+	background: #ffffff;
+	border-inline-start: 2px solid var(--zz-bezel);
+	border-bottom: 2px solid var(--zz-bezel);
+	transform: rotate(45deg);
+}
+.sl-markdown-content .answer a {
+	color: #111111;
+}
+
+/* Section headings: a lime pill tab with a heavy italic label (Drive Tuning); a third-level
+   heading is a black pill (the inactive tab). The italic is the Latin font's own; Chinese,
+   Japanese and Korean stay upright (no synthesised slant). */
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+	margin-top: 3rem;
+	clear: both;
+}
+.sl-markdown-content :is(h2, h3) {
+	display: inline-block;
+	font-family: var(--zz-display);
+	font-style: italic;
+	font-synthesis: none;
+	font-weight: 800;
+	line-height: 1.25;
+	border-radius: 999px;
+}
+.sl-markdown-content h2 {
+	padding: 0.18em 1em 0.2em;
+	border: 2px solid var(--zz-bezel);
+	background: var(--zz-lime);
+	color: #000000;
+}
+.sl-markdown-content h3 {
+	padding: 0.15em 0.9em;
+	background: #000000;
+	color: #ffffff;
+}
+
+/* Links in the text: ink on a lime highlight in the light theme, lime in the dark one.
+   On hover the lime fills the link: in the light theme the highlight rises, in the dark
+   theme the fill sweeps in from the left (animated with background-size). */
+.sl-markdown-content a:not(:where(.not-content *)) {
+	color: var(--sl-color-white);
+	text-decoration: none;
+	background: linear-gradient(var(--zz-lime), var(--zz-lime)) no-repeat left bottom / 100% 38%;
+}
+.sl-markdown-content a:not(:where(.not-content *)):hover {
+	background-size: 100% 100%;
+	color: var(--zz-ink);
+}
+:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)) {
+	color: var(--zz-lime);
+	background-size: 0% 100%;
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+	text-decoration-thickness: 1px;
+}
+:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)):hover {
+	background-size: 100% 100%;
+	color: var(--zz-ink);
+	text-decoration: none;
+}
+/* A link in a table's dark header row (a community guide's creator) is lime in both themes:
+   ink on the header's black would not be read. */
+.sl-markdown-content th a:not(:where(.not-content *)) {
+	color: var(--zz-lime);
+	background-size: 0% 100%;
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+	text-decoration-thickness: 1px;
+}
+.sl-markdown-content th a:not(:where(.not-content *)):hover {
+	background-size: 100% 100%;
+	color: var(--zz-ink);
+	text-decoration: none;
+}
+
+/* Tables: an inverse header row with small spaced labels, hairlines between rows.
+   A wide table scrolls inside itself, so the page never scrolls sideways. */
+.sl-markdown-content table:not(:where(.not-content *)) {
+	display: block;
+	overflow-x: auto;
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	width: fit-content;
+	max-width: 100%;
+	border: 3px solid var(--zz-bezel);
+	border-radius: var(--zz-radius);
+	background: var(--zz-panel);
+	box-shadow: 0 0 0 1px var(--zz-line);
+	font-size: var(--sl-text-sm);
+	line-height: 1.55;
+}
+.sl-markdown-content :is(th, td):not(:where(.not-content *)) {
+	min-width: 5.5rem;
+	padding: 0.5rem 0.75rem;
+	border: 0;
+	border-bottom: 1px solid var(--zz-line);
+	vertical-align: top;
+}
+.sl-markdown-content th:not(:where(.not-content *)) {
+	background: var(--zz-head-bg);
+	color: var(--zz-head-text);
+	font-family: var(--zz-display);
+	font-style: italic;
+	font-synthesis: none;
+	font-size: 0.85rem;
+	font-weight: 800;
+	letter-spacing: 0.03em;
+	text-transform: uppercase;
+	text-align: start;
+	white-space: nowrap;
+}
+.sl-markdown-content thead th:first-child:not(:where(.not-content *)) {
+	border-start-start-radius: var(--zz-radius);
+}
+.sl-markdown-content thead th:last-child:not(:where(.not-content *)) {
+	border-start-end-radius: var(--zz-radius);
+}
+.sl-markdown-content tbody tr:nth-child(even):not(:where(.not-content *)) {
+	background: var(--zz-row);
+}
+.sl-markdown-content td:first-child:not(:where(.not-content *)) {
+	font-weight: 600;
+	color: var(--sl-color-white);
+}
+.sl-markdown-content td code {
+	overflow-wrap: anywhere;
+}
+
+/* Agent art: a photo pinned in the Proxy's case file: cream mount, wider at the foot, a
+   black bezel and a paper clip drawn at the top. The art itself is shown as it is. */
+.sl-markdown-content img[src*='/art/'] {
+	display: block;
+	box-sizing: border-box;
+	padding: 0.7rem 0.7rem 2.2rem;
+	border: 3px solid var(--zz-bezel);
+	border-radius: 6px;
+	background: var(--zz-cream);
+}
+.sl-markdown-content p:has(> img[src*='/art/agents/']) {
+	position: relative;
+}
+.sl-markdown-content p:has(> img[src*='/art/agents/'])::before {
+	content: '';
+	position: absolute;
+	top: -0.9rem;
+	inset-inline-end: 22%;
+	width: 0.85rem;
+	height: 2.6rem;
+	border: 3px solid #9aa0a6;
+	border-radius: 0.5rem;
+	transform: rotate(8deg);
+	box-shadow: inset 0 0 0 2px var(--zz-cream);
+}
+/* The key visual on the home page spans the column as the official site shows it: its own
+   rounded panel and the car that breaks out of it are part of the image, so no frame. */
+.sl-markdown-content img[src*='/art/key-visual.'] {
+	width: 100%;
+	height: auto;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: none;
+}
+@media (min-width: 50rem) {
+	.sl-markdown-content p:has(> img[src*='/art/agents/']) {
+		float: right;
+		width: min(42%, 18rem);
+		margin: 0.25rem 0 1.25rem 1.75rem;
+	}
+	/* The first section sits beside the portrait; flow-root keeps its rule from running under the picture. */
+	.sl-markdown-content p:has(> img[src*='/art/agents/']) + .sl-heading-wrapper.level-h2 {
+		clear: none;
+		display: flow-root;
+	}
+	/* The first table fills the width beside the picture, or the column once it is below it
+	   (root AGENTS.md, Visible page): a table next to a float stretches to the space left. */
+	.sl-markdown-content p:has(> img[src*='/art/agents/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		display: table;
+	}
+	/* One value per @supports: in one rule the build keeps only the last. */
+	@supports (width: -webkit-fill-available) {
+		.sl-markdown-content p:has(> img[src*='/art/agents/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: -webkit-fill-available;
+		}
+	}
+	@supports (width: -moz-available) {
+		.sl-markdown-content p:has(> img[src*='/art/agents/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: -moz-available;
+		}
+	}
+	@supports (width: stretch) {
+		.sl-markdown-content p:has(> img[src*='/art/agents/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: stretch;
+		}
+	}
+}
+
+/* The first section after the portrait follows the answer line with no rule above it
+   (root AGENTS.md, Visible page); the drawn rule of the motion is left out with it. */
+.sl-markdown-content p:has(> img[src*='/art/agents/']) + .sl-heading-wrapper.level-h2 {
+	margin-top: 1.5rem;
+	padding-top: 0;
+	border-top: 0;
+}
+.sl-markdown-content p:has(> img[src*='/art/agents/']) + .sl-heading-wrapper.level-h2::before {
+	content: none;
+}
+
+/* Page notes after the body: a grey panel under a heavy rule. */
+/* The page notes: the Proxy's case file. Cream paper in a black bezel, a stitched border
+   inside, and the spiral binding along the start edge. Its own dark ink in both themes. */
+.sl-markdown-content .facts.facts {
+	--sl-color-white: var(--zz-cream-ink);
+	--sl-color-text: var(--zz-cream-ink);
+	--sl-color-gray-2: #3a362c;
+	--sl-color-gray-3: #5c5647;
+	--zz-muted: #6f6857;
+	clear: both;
+	position: relative;
+	border: 3px solid var(--zz-bezel);
+	border-radius: var(--zz-radius);
+	padding: 1.2rem 1.4rem 1.2rem 3rem;
+	background: var(--zz-cream);
+	color: var(--zz-cream-ink);
+	box-shadow: none;
+	outline: 2px dashed rgb(0 0 0 / 0.22);
+	outline-offset: -9px;
+}
+.sl-markdown-content .facts::before {
+	content: '';
+	position: absolute;
+	inset-block: 1.1rem;
+	inset-inline-start: 0.7rem;
+	width: 1.1rem;
+	background: radial-gradient(circle at 50% 50%, #2a2a2a 0 3px, #8d8d8d 3.5px 5px, transparent 5.5px) 0 0 / 100% 1.6rem repeat-y;
+}
+.sl-markdown-content .facts dt {
+	color: var(--zz-muted);
+	font-style: italic;
+	font-synthesis: none;
+	font-weight: 800;
+	text-transform: uppercase;
+	font-family: var(--zz-display);
+	font-size: 0.72rem;
+	letter-spacing: 0.06em;
+	line-height: 1.9;
+}
+.sl-markdown-content .facts a {
+	color: var(--sl-color-white);
+	text-decoration: underline;
+	text-decoration-color: var(--zz-muted);
+	text-underline-offset: 0.2em;
+}
+
+/* Sidebar: group names as small spaced labels; the current page is a lime row. From 50rem
+   it lies on the page's own ground, so no change of tone marks its edge (root AGENTS.md:
+   the frame holds for a look taken from a source too). Below that it is the phone menu
+   over the page and keeps its own ground. */
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		background: transparent;
+	}
+}
+.sidebar-content .large,
+.sidebar-content summary .large {
+	font-family: var(--zz-display);
+	font-style: italic;
+	font-synthesis: none;
+	font-size: 0.85rem;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--zz-muted);
+}
+.sidebar-content a {
+	font-size: var(--sl-text-sm);
+}
+.sidebar-content a {
+	border-radius: 999px;
+}
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus {
+	background: var(--zz-lime);
+	color: var(--zz-ink);
+	font-weight: 700;
+	box-shadow: inset 0 0 0 2px var(--zz-bezel);
+}
+
+/* Table of contents. */
+starlight-toc h2,
+mobile-starlight-toc .toggle {
+	font-family: var(--zz-display);
+	font-size: 0.75rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	color: var(--zz-muted);
+}
+starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--zz-lime);
+	color: var(--sl-color-white);
+	font-weight: 700;
+}
+
+/* Motion, taken from the game's official site and login screen (measured 2026-11-22):
+   interface changes take 0.2 to 0.3 s with a plain ease; a block appears with a short
+   flicker (opacity 0, 0.5, 0, 0.5, 0, then up to 1); a thin lime line draws across
+   before the title lands; a panel opens with a wipe from the left. Every animation runs
+   once, on load or when the element first scrolls into view (the script in
+   SiteTitle.astro adds .zz-in). The sidebar stripes and the lamp before the site name keep going; images do not move, and all of it sits
+   inside prefers-reduced-motion: no-preference. A block waits unseen for its entrance
+   only while the script runs; without it, every block shows at once. */
+:root {
+	--zz-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes zz-flicker {
+	0% { opacity: 0; }
+	10% { opacity: 0.5; }
+	11% { opacity: 0; }
+	20% { opacity: 0.5; }
+	21% { opacity: 0; }
+	40% { opacity: 0.5; }
+	41% { opacity: 0; }
+	100% { opacity: 1; }
+}
+@keyframes zz-draw-fade {
+	0% { transform: scaleX(0); opacity: 1; }
+	55% { transform: scaleX(1); opacity: 1; }
+	100% { transform: scaleX(1); opacity: 0; }
+}
+@keyframes zz-wipe {
+	from { clip-path: inset(0 100% 0 0); }
+	to { clip-path: inset(0 0 0 0); }
+}
+@keyframes zz-rise {
+	from { opacity: 0; transform: translateY(6px); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes zz-pulse {
+	0%, 100% { opacity: 1; }
+	50% { opacity: 0.35; }
+}
+@keyframes zz-drift {
+	from { background-position: 0 0; }
+	to { background-position: 124.45px 0; }
+}
+@keyframes zz-grow-y {
+	from { transform: scaleY(0); }
+	to { transform: scaleY(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	/* Between pages the header and the sidebar stay put; only the page changes. */
+	@view-transition {
+		navigation: auto;
+	}
+	header.header {
+		view-transition-name: zz-header;
+	}
+	.sidebar-pane {
+		view-transition-name: zz-sidebar;
+	}
+	::view-transition-group(zz-header),
+	::view-transition-group(zz-sidebar),
+	::view-transition-old(zz-header),
+	::view-transition-new(zz-header),
+	::view-transition-old(zz-sidebar),
+	::view-transition-new(zz-sidebar) {
+		animation: none;
+	}
+	::view-transition-old(root),
+	::view-transition-new(root) {
+		animation-duration: 0.18s;
+	}
+
+	/* On load: a lime line draws along the foot of the header, then gives way to the hairline. */
+	header.header::after {
+		content: '';
+		position: absolute;
+		inset-inline: 0;
+		bottom: -1px;
+		height: 2px;
+		background: var(--zz-lime);
+		transform-origin: left;
+		opacity: 0;
+		pointer-events: none;
+		animation: zz-draw-fade 0.9s var(--zz-ease) both;
+	}
+	.content-panel h1#_top {
+		animation: zz-flicker 0.45s linear 0.08s both;
+	}
+	.sl-markdown-content .answer {
+		animation: zz-wipe 0.5s var(--zz-ease) 0.2s both;
+	}
+	/* The first blocks of the body rise in one after another; headings, tables and the
+	   page notes have their own entrance below. */
+	.sl-markdown-content > :is(p, ul, ol, blockquote):not(.not-content, :has(img)):nth-child(-n + 9) {
+		animation: zz-rise 0.3s ease-out both;
+		animation-delay: calc(0.3s + var(--zz-i, 0) * 0.04s);
+	}
+	.sl-markdown-content > :nth-child(4) { --zz-i: 1; }
+	.sl-markdown-content > :nth-child(5) { --zz-i: 2; }
+	.sl-markdown-content > :nth-child(6) { --zz-i: 3; }
+	.sl-markdown-content > :nth-child(7) { --zz-i: 4; }
+	.sl-markdown-content > :nth-child(8) { --zz-i: 5; }
+	.sl-markdown-content > :nth-child(9) { --zz-i: 6; }
+
+	/* When a section first comes into view: a lime line runs along its rule and the
+	   heading flickers in. */
+	.sl-markdown-content .sl-heading-wrapper.level-h2 {
+		position: relative;
+	}
+	.sl-markdown-content .sl-heading-wrapper.level-h2::before {
+		content: '';
+		position: absolute;
+		inset-inline: 0;
+		top: -1px;
+		height: 2px;
+		background: var(--zz-lime);
+		transform-origin: left;
+		opacity: 0;
+		pointer-events: none;
+	}
+	.sl-markdown-content .sl-heading-wrapper.level-h2.zz-in::before {
+		animation: zz-draw-fade 0.8s var(--zz-ease) var(--zz-delay, 0s) both;
+	}
+	.sl-markdown-content .sl-heading-wrapper.level-h2.zz-in h2 {
+		animation: zz-flicker 0.4s linear calc(var(--zz-delay, 0s) + 0.1s) both;
+	}
+	/* Until its entrance a heading, table or the page notes waits unseen, so it does not
+	   show for a frame and then vanish. Only on screen and only with the script running. */
+	@media screen {
+		.zz-motion .sl-markdown-content > :is(.sl-heading-wrapper.level-h2, table, .facts):not(.zz-in) {
+			opacity: 0;
+		}
+	}
+	/* A table opens with a wipe from the left; the page notes rise in. */
+	.sl-markdown-content > table.zz-in {
+		animation: zz-wipe 0.45s var(--zz-ease) var(--zz-delay, 0s) both;
+	}
+	.sl-markdown-content > .facts.zz-in {
+		animation: zz-rise 0.3s ease-out var(--zz-delay, 0s) both;
+	}
+
+	/* The lime chip before the site name grows once, then pulses slowly like a recording lamp. */
+	.site-title .name::before {
+		transform-origin: bottom;
+		animation:
+			zz-grow-y 0.3s var(--zz-ease) both,
+			zz-pulse 2.4s ease-in-out 0.6s infinite;
+	}
+
+	/* Behind the left sidebar, faint diagonal stripes drift without end, as the black bands of
+	   the official site. They stay out of the text column and under the links. */
+	@media (min-width: 50rem) {
+		.sidebar-pane {
+			background-image: repeating-linear-gradient(-45deg, transparent 0 22px, var(--zz-stripe) 22px 44px);
+			background-size: 124.45px 124.45px;
+			animation: zz-drift 9s linear infinite;
+		}
+	}
+
+	/* Response to the pointer: 0.2 s, as on the official site. */
+	.sl-markdown-content a:not(:where(.not-content *)),
+	.sidebar-content a,
+	starlight-toc a,
+	theme-buttons button,
+	nav.outputs a,
+	.sl-markdown-content :is(th, td) {
+		transition:
+			background-color 0.2s ease,
+			background-size 0.2s ease,
+			color 0.2s ease,
+			box-shadow 0.2s ease;
+	}
+}
+
+/* Hover marks in the sidebar and table rows: a lime tick at the start edge. Without
+   motion it appears at once. */
+.sidebar-content a:not([aria-current='page']):hover {
+	box-shadow: inset 0 0 0 2px var(--zz-lime);
+}
+.sl-markdown-content tbody tr:hover td:first-child:not(:where(.not-content *)) {
+	box-shadow: inset 3px 0 0 var(--zz-lime);
+}
+
+/* Footnotes (a fact from one secondary source): the brackets around the mark and the glyph of
+   the back link are drawn here, since the plugin in src/lib/hast-base.mjs leaves the link without text. */
+.sl-markdown-content section.footnotes {
+	margin-top: 2rem;
+	border-top: 1px solid var(--zz-line);
+	padding-top: 0.75rem;
+	font-size: var(--sl-text-sm);
+}
+.sl-markdown-content sup > a[data-footnote-ref] { text-decoration: none; padding-inline: 0.1em; }
+.sl-markdown-content sup > a[data-footnote-ref]::before { content: '['; }
+.sl-markdown-content sup > a[data-footnote-ref]::after { content: ']'; }
+.sl-markdown-content .data-footnote-backref { text-decoration: none; margin-inline-start: 0.4em; }
+.sl-markdown-content .data-footnote-backref::after { content: '↩'; }

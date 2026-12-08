@@ -1,0 +1,101 @@
+---
+title: "Nicole"
+description: "Nicole is an A-Rank Ether Support agent of Cunning Hares AKA Gentle House, added in version 1.0."
+appliesTo: "Zenless Zone Zero, global servers, version 3.4"
+caveat: "Lv. 60 base stats include the six core skill enhancements; with fewer, ATK and the core skill stat are lower."
+lastVerified: 2026-12-08
+aliases:
+  - "Nicole Demara"
+  - "妮可"
+  - "妮可·德瑪拉"
+  - "妮可·德玛拉"
+  - "ニコ"
+  - "ニコ・デマラ"
+  - "니콜"
+  - "니콜 데마라"
+art:
+  - title: "Official site, Agents"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+sources:
+  - title: "Official site, Agents (HoYoverse)"
+    url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "\"Born to Burn\" Channel Details"
+    url: https://zenless.hoyoverse.com/en-us/news/126371
+  - title: "Untainted Jade Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/129809
+  - title: "Web of Light and Shadow Signal Search Details"
+    url: https://zenless.hoyoverse.com/en-us/news/129810
+  - title: "V2.2 Limited-Time Channels (Phase I)"
+    url: https://zenless.hoyoverse.com/en-us/news/159104
+  - title: "V2.5 Limited-Time Channels"
+    url: https://zenless.hoyoverse.com/en-us/news/161695
+  - title: "V2.7 Limited-Time Channels (Phase I)"
+    url: https://zenless.hoyoverse.com/en-us/news/163213
+  - title: "V3.0 Limited-Time Channels (Phase I)"
+    url: https://zenless.hoyoverse.com/en-us/news/164735
+  - title: "V3.2 Limited-Time Channels (Phase I)"
+    url: https://zenless.hoyoverse.com/en-us/news/165979
+  - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
+    url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+---
+
+![Nicole, official character art](/art/agents/nicole.webp)
+
+## Profile
+
+| Item | Value |
+| --- | --- |
+| Rank | A-Rank |
+| Attribute | Ether |
+| Specialty | Support |
+| Faction | Cunning Hares AKA Gentle House |
+| Full name | Nicole Demara |
+| Signature W-Engine | [The Vault](/w-engines/) |
+| Added in | [Version 1.0](/versions/1-0/) |
+| English voice | Nadia Marshall |
+| Japanese voice | Yu Serizawa |
+| Chinese voice | 陈婷婷 |
+| Korean voice | 신나리 |
+
+## Base stats
+
+Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+
+| Stat | Lv. 1 | Lv. 60 |
+| --- | --- | --- |
+| Base HP | 655 | 8145 |
+| Base ATK | 93 | 649 |
+| Base DEF | 50 | 622 |
+| Base Impact | 88 | 88 |
+| CRIT Rate | 5% | 5% |
+| CRIT DMG | 50% | 50% |
+| Anomaly Mastery | 90 | 90 |
+| Anomaly Proficiency | 93 | 93 |
+| Base Energy Regen | 1.2 | 1.56 |
+
+## Signal Search channels
+
+| Channel | Version | Featured | Start | End |
+| --- | --- | --- | --- | --- |
+| Born to Burn | [Version 1.2](/versions/1-2/) | A-Rank | 2024-10-16 12:00 server time | 2024-11-05 14:59 server time |
+| Untainted Jade | [Version 1.5](/versions/1-5/) | A-Rank | 2025-02-12 12:00 server time | 2025-03-11 14:59 server time |
+| Web of Light and Shadow | [Version 1.5](/versions/1-5/) | A-Rank | 2025-02-12 12:00 server time | 2025-03-11 14:59 server time |
+| Tearforged Blossoms | [Version 2.2](/versions/2-2/) | A-Rank | After the 2.2 update (2025-09-04) | 2025-09-24 11:59 server time |
+| Sights of Asphodel | [Version 2.2](/versions/2-2/) | A-Rank | After the 2.2 update (2025-09-04) | 2025-09-24 11:59 server time |
+| Light Upon Fingertips | [Version 2.5](/versions/2-5/) | A-Rank | After the 2.5 update (2025-12-30) | 2026-02-05 14:59 server time |
+| Axiom of Captivation | [Version 2.7](/versions/2-7/) | A-Rank | After the 2.7 update (2026-03-24) | 2026-04-15 11:59 server time |
+| Alone in a Shared Dream | [Version 2.7](/versions/2-7/) | A-Rank | After the 2.7 update (2026-03-24) | 2026-04-15 11:59 server time |
+| Graceful Gale | [Version 3.0](/versions/3-0/) | A-Rank | After the 3.0 update (2026-06-17) | 2026-07-08 11:59 server time |
+| Light Upon Fingertips | [Version 3.0](/versions/3-0/) | A-Rank | After the 3.0 update (2026-06-17) | 2026-07-08 11:59 server time |
+| Bloodmoon Rising | [Version 3.2](/versions/3-2/) | A-Rank | After the 3.2 update (2026-09-09) | 2026-09-30 11:59 server time |
+| Axiom of Captivation | [Version 3.2](/versions/3-2/) | A-Rank | After the 3.2 update (2026-09-09) | 2026-09-30 11:59 server time |
+
+## Names
+
+| Language | Name |
+| --- | --- |
+| English | Nicole |
+| Traditional Chinese | 妮可 |
+| Simplified Chinese | 妮可 |
+| Japanese | ニコ |
+| Korean | 니콜 |
