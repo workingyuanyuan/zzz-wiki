@@ -42,13 +42,21 @@ sources:
 | 分類 | 數量 |
 | --- | --- |
 | [代理人列表](/zh-tw/agents/) | 64 名（S 級 51 名） |
-| [音擎列表](/zh-tw/w-engines/) | 101 把 |
+| [音擎列表](/zh-tw/w-engines/) | 106 把 |
 | [驅動光碟列表](/zh-tw/drive-discs/) | 32 套 |
+| [邦布列表](/zh-tw/bangboo/) | 42 隻 |
+| [時裝列表](/zh-tw/outfits/) | 35 套 |
+| [主線劇情](/zh-tw/story/) | 30 個章節與幕間 |
+| [調頻歷史](/zh-tw/banners/) | 147 個限定頻道 |
+| [常駐玩法](/zh-tw/modes/) | 10 個 |
 | [版本列表](/zh-tw/versions/) | 22 個，1.0 至 3.4 |
 | [屬性與特性](/zh-tw/systems/attributes/) | 7 種屬性、7 種特性 |
 | [陣營](/zh-tw/systems/factions/) | 22 個 |
+| [用語對照](/zh-tw/glossary/) | 51 個用語，五種語言 |
 | [調頻](/zh-tw/systems/signal-search/) |  |
 | [伺服器與時間](/zh-tw/systems/servers-and-time/) |  |
+| [戰鬥機制](/zh-tw/systems/combat/) |  |
+| [驅動光碟屬性](/zh-tw/systems/drive-disc-stats/) |  |
 | [社群攻略](/zh-tw/community/) |  |
 
 ## 3.4 版代理人

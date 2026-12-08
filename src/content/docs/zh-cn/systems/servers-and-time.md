@@ -17,7 +17,7 @@ aliases:
 sources:
   - title: "3.4版本「长日终尽」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/167559
-  - title: "3.4版本限时频道"
+  - title: "3.4版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "What Time is Daily Reset in Zenless Zone Zero (ZZZ)?, The Escapist, 2024-07-04"
     url: https://www.escapistmagazine.com/what-time-is-daily-reset-in-zenless-zone-zero-zzz/

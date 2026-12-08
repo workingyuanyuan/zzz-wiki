@@ -42,13 +42,21 @@ sources:
 | 분류 | 수 |
 | --- | --- |
 | [에이전트 목록](/ko/agents/) | 64명(S급 51명) |
-| [W-엔진 목록](/ko/w-engines/) | 101개 |
+| [W-엔진 목록](/ko/w-engines/) | 106개 |
 | [디스크 목록](/ko/drive-discs/) | 32세트 |
+| [Bangboo 목록](/ko/bangboo/) | 42종 |
+| [코스튬 목록](/ko/outfits/) | 35벌 |
+| [메인 스토리](/ko/story/) | 30편 |
+| [변조 기록](/ko/banners/) | 한정 채널 147개 |
+| [상시 콘텐츠](/ko/modes/) | 10종 |
 | [버전 목록](/ko/versions/) | 22개, 1.0~3.4 |
 | [속성과 특성](/ko/systems/attributes/) | 7개 속성, 7개 특성 |
 | [진영](/ko/systems/factions/) | 22개 |
+| [용어집](/ko/glossary/) | 51개, 5개 언어 |
 | [변조](/ko/systems/signal-search/) |  |
 | [서버와 시간](/ko/systems/servers-and-time/) |  |
+| [전투 메커니즘](/ko/systems/combat/) |  |
+| [디스크 속성](/ko/systems/drive-disc-stats/) |  |
 | [커뮤니티 공략](/ko/community/) |  |
 
 ## 3.4 버전 에이전트

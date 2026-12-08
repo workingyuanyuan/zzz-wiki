@@ -42,13 +42,21 @@ sources:
 | Section | Count |
 | --- | --- |
 | [Agent list](/agents/) | 64 agents (51 S-Rank) |
-| [W-Engine list](/w-engines/) | 101 W-Engines |
+| [W-Engine list](/w-engines/) | 106 W-Engines |
 | [Drive Disc list](/drive-discs/) | 32 sets |
+| [Bangboo list](/bangboo/) | 42 Bangboo |
+| [Outfit list](/outfits/) | 35 outfits |
+| [Main story](/story/) | 30 chapters, intermissions and episodes |
+| [Banner history](/banners/) | 147 limited channels |
+| [Game modes](/modes/) | 10 permanent modes |
 | [Version list](/versions/) | 22 versions, 1.0 to 3.4 |
 | [Attributes and specialties](/systems/attributes/) | 7 attributes, 7 specialties |
 | [Factions](/systems/factions/) | 22 factions |
+| [Glossary](/glossary/) | 51 terms in five languages |
 | [Signal Search](/systems/signal-search/) |  |
 | [Servers and time](/systems/servers-and-time/) |  |
+| [Combat mechanics](/systems/combat/) |  |
+| [Drive Disc stats](/systems/drive-disc-stats/) |  |
 | [Community guides](/community/) |  |
 
 ## Version 3.4 agents

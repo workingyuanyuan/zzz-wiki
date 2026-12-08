@@ -20,8 +20,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155604
   - title: "2.3版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/160175
+  - title: "2.3版本「可曾記得夢」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/160259
+  - title: "3.1版本「漫長的告別」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/165414
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "官方調頻詳情 熱門卡司（2026-12-08 讀取）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -38,13 +44,15 @@ sources:
 | 陣營 | 反舌鳥 |
 | 專屬音擎 | [飛鳥星夢](/zh-tw/w-engines/) |
 | 加入版本 | [1.7 版](/zh-tw/versions/1-7/) |
+| 取得方式 | 獨家頻道（限定） |
+| 時裝 | [鳶花池畔](/zh-tw/outfits/) |
 | 英語配音 | Sarah Wiedenheft |
 | 日語配音 | 水野朔 |
 | 韓語配音 | 장미 |
 
 ## 基礎屬性
 
-60 級數值為突破 6 次、核心技強化 6 次，不含音擎與驅動光碟。
+60 級數值為突破 5 次、核心技強化 6 次後的數值，不含音擎與驅動光碟。
 
 | 屬性 | Lv.1 | Lv.60 |
 | --- | --- | --- |
@@ -57,6 +65,38 @@ sources:
 | 異常掌控 | 108 | 144 |
 | 異常精通 | 118 | 118 |
 | 基礎能量自動回復 | 1.2 | 1.2 |
+
+## 各突破階段屬性
+
+不含核心技強化的基礎生命值、攻擊力與防禦力。每次突破都在同一等級提升屬性。
+
+| 等級 | 突破次數 | 基礎生命值 | 基礎攻擊力 | 基礎防禦力 |
+| --- | --- | --- | --- | --- |
+| Lv.1 | 0 | 617 | 127 | 49 |
+| Lv.10 | 0 | 1370 | 196 | 108 |
+| Lv.10 | 1 | 1793 | 241 | 141 |
+| Lv.20 | 1 | 2630 | 317 | 207 |
+| Lv.20 | 2 | 3054 | 362 | 241 |
+| Lv.30 | 2 | 3891 | 439 | 307 |
+| Lv.30 | 3 | 4314 | 485 | 340 |
+| Lv.40 | 3 | 5152 | 562 | 407 |
+| Lv.40 | 4 | 5576 | 607 | 441 |
+| Lv.50 | 4 | 6413 | 683 | 507 |
+| Lv.50 | 5 | 6836 | 728 | 540 |
+| Lv.60 | 5 | 7673 | 805 | 606 |
+
+## 核心技強化
+
+六次強化各提升一項屬性；累計為該次強化後的加成總和。
+
+| 強化 | 提升 | 累計 |
+| --- | --- | --- |
+| 1 | 異常掌控 +12 | 異常掌控 +12 |
+| 2 | 基礎攻擊力 +25 | 異常掌控 +12、基礎攻擊力 +25 |
+| 3 | 異常掌控 +12 | 異常掌控 +24、基礎攻擊力 +25 |
+| 4 | 基礎攻擊力 +25 | 異常掌控 +24、基礎攻擊力 +50 |
+| 5 | 異常掌控 +12 | 異常掌控 +36、基礎攻擊力 +50 |
+| 6 | 基礎攻擊力 +25 | 異常掌控 +36、基礎攻擊力 +75 |
 
 ## 調頻頻道
 

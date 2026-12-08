@@ -28,6 +28,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -45,6 +47,7 @@ sources:
 | Full name | Norma Hollowell |
 | Signature W-Engine | [Chief Sidekick](/w-engines/) |
 | Added in | [Version 3.0](/versions/3-0/) |
+| Obtained | Exclusive Channels (limited) |
 | English voice | Madeline Dorroh |
 | Japanese voice | Izumi Fuka |
 | Chinese voice | 王晓彤 |
@@ -52,7 +55,7 @@ sources:
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -65,6 +68,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 99 | 99 |
 | Anomaly Proficiency | 98 | 98 |
 | Base Energy Regen | 1.2 | 1.2 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 627 | 110 | 47 |
+| Lv. 10 | 0 | 1392 | 168 | 104 |
+| Lv. 10 | 1 | 1822 | 207 | 136 |
+| Lv. 20 | 1 | 2673 | 271 | 199 |
+| Lv. 20 | 2 | 3104 | 310 | 231 |
+| Lv. 30 | 2 | 3955 | 375 | 295 |
+| Lv. 30 | 3 | 4385 | 414 | 327 |
+| Lv. 40 | 3 | 5236 | 479 | 390 |
+| Lv. 40 | 4 | 5666 | 518 | 422 |
+| Lv. 50 | 4 | 6517 | 582 | 486 |
+| Lv. 50 | 5 | 6948 | 622 | 519 |
+| Lv. 60 | 5 | 7799 | 687 | 582 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | CRIT Rate +4.8% | CRIT Rate +4.8% |
+| 2 | Base ATK +25 | CRIT Rate +4.8%, Base ATK +25 |
+| 3 | CRIT Rate +4.8% | CRIT Rate +9.6%, Base ATK +25 |
+| 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
+| 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
+| 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
 
 ## Signal Search channels
 

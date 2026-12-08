@@ -33,8 +33,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "V3.0 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/165144
+  - title: "Version 1.7 \"Bury Your Tears With the Past\" Update Details"
+    url: https://zenless.hoyoverse.com/en-us/news/155604
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
+  - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
 
 ![Pulchra, official character art](/art/agents/pulchra.webp)
@@ -50,13 +56,14 @@ sources:
 | Full name | Pulchra Fellini |
 | Signature W-Engine | [Box Cutter](/w-engines/) |
 | Added in | [Version 1.6](/versions/1-6/) |
+| Obtained | Star-Studded Cast (stable channel) from version 1.7, Exclusive Channels |
 | English voice | Marrisa Lenti |
 | Chinese voice | 潘丹妮 |
 | Korean voice | 손선영 |
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -69,6 +76,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 92 | 92 |
 | Anomaly Proficiency | 90 | 90 |
 | Base Energy Regen | 1.2 | 1.2 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 612 | 96 | 49 |
+| Lv. 10 | 0 | 1359 | 145 | 108 |
+| Lv. 10 | 1 | 1779 | 179 | 141 |
+| Lv. 20 | 1 | 2610 | 234 | 207 |
+| Lv. 20 | 2 | 3030 | 268 | 241 |
+| Lv. 30 | 2 | 3860 | 323 | 307 |
+| Lv. 30 | 3 | 4280 | 358 | 340 |
+| Lv. 40 | 3 | 5111 | 413 | 407 |
+| Lv. 40 | 4 | 5531 | 447 | 441 |
+| Lv. 50 | 4 | 6362 | 501 | 507 |
+| Lv. 50 | 5 | 6782 | 535 | 540 |
+| Lv. 60 | 5 | 7612 | 590 | 606 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | Base Impact +6 | Base Impact +6 |
+| 2 | Base ATK +25 | Base Impact +6, Base ATK +25 |
+| 3 | Base Impact +6 | Base Impact +12, Base ATK +25 |
+| 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
+| 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
+| 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
 
 ## Signal Search channels
 

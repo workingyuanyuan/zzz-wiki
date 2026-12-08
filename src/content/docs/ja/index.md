@@ -42,13 +42,21 @@ sources:
 | 分類 | 数 |
 | --- | --- |
 | [エージェント一覧](/ja/agents/) | 64人（S級51人） |
-| [音動機一覧](/ja/w-engines/) | 101個 |
+| [音動機一覧](/ja/w-engines/) | 106個 |
 | [ドライバディスク一覧](/ja/drive-discs/) | 32セット |
+| [ボンプ一覧](/ja/bangboo/) | 42体 |
+| [コスチューム一覧](/ja/outfits/) | 35着 |
+| [メインストーリー](/ja/story/) | 30編 |
+| [変調履歴](/ja/banners/) | 限定チャンネル147個 |
+| [常設コンテンツ](/ja/modes/) | 10種 |
 | [バージョン一覧](/ja/versions/) | 22バージョン、1.0〜3.4 |
 | [属性と特性](/ja/systems/attributes/) | 7属性・7特性 |
 | [陣営](/ja/systems/factions/) | 22陣営 |
+| [用語集](/ja/glossary/) | 51語、5言語 |
 | [変調](/ja/systems/signal-search/) |  |
 | [サーバーと時間](/ja/systems/servers-and-time/) |  |
+| [戦闘メカニクス](/ja/systems/combat/) |  |
+| [ドライバディスクのステータス](/ja/systems/drive-disc-stats/) |  |
 | [コミュニティ攻略](/ja/community/) |  |
 
 ## Ver.3.4のエージェント

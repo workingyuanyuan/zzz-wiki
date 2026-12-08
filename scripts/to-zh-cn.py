@@ -4,8 +4,9 @@
 #   uv run --with opencc-python-reimplemented scripts/to-zh-cn.py
 #
 # Steps: replace names whose Simplified form in the game data is not the plain conversion of the
-# Traditional one (from records/), replace Taiwan wording with mainland wording (VOC), convert the
-# characters (OpenCC tw2s), swap the title with its Simplified alias, and point links at /zh-cn/.
+# Traditional one (from records/), replace Taiwan wording with mainland wording (VOC) and the game's
+# Traditional terms with its Simplified ones (GAME_TERMS), convert the characters (OpenCC tw2s),
+# swap the title with its Simplified alias, and point links at /zh-cn/.
 # Source URLs are kept as they are.
 # OpenCC's phrase mode (tw2sp) is not used: it rewrites game terms.
 
@@ -41,12 +42,25 @@ def _names():
     return sorted(set(pairs), key=lambda p: -len(p[0]))
 
 
+# The game's own terms where its zh-cn edition differs from the conversion of the zh-tw edition, read
+# from the two editions of the Signal Search details (cache/gacha/<day>/{1001,2001,3001,5001}-zh-cn.json:
+# 獨家頻道 / 独家频段, 邦布頻道 / 邦布频段, S級訊號 / S级信号, 訊源清單 / 信源清单). On the site's own
+# pages 頻道 and 訊號 only ever mean the game's channel and signal; on community/ pages, which can
+# name a creator's video channel, only the game's compound terms are replaced.
+GAME_TERMS = [('頻道', '频段'), ('訊號', '信号'), ('訊源', '信源')]
+GAME_TERMS_COMMUNITY = [(a, a[:-2] + '频段') for a in ('獨家頻道', '常駐頻道', '音擎頻道', '邦布頻道', '限時頻道')] + [
+    ('訊號餘波', '信号余波'), ('訊號殘響', '信号残响'), ('級訊號', '级信号')]
+
 VOC = _names() + VOC
-FIXES = {}
+# Text after conversion that must read otherwise: a sentence that names the Traditional term itself.
+FIXES = {
+    'glossary.md': [('繁体中文版的「频段」在简体版是「频段」，如邦布频段为「邦布频段」',
+                     '繁体中文版的「頻道」在简体版是「频段」，如邦布頻道为「邦布频段」')],
+}
 
 
-def conv(s):
-    for a, b in VOC:
+def conv(s, rel=''):
+    for a, b in VOC + (GAME_TERMS_COMMUNITY if rel.startswith('community/') else GAME_TERMS):
         s = s.replace(a, b)
     return cc.convert(s)
 
@@ -66,7 +80,7 @@ def page(src, rel):
             end += 1
     # The Simplified name is an alias of the zh-tw page: it becomes the title, and the
     # Traditional title takes its place among the aliases.
-    simplified = conv(title)
+    simplified = conv(title, rel)
     if simplified != title:
         if simplified not in aliases:
             sys.exit(f'{rel}: add the alias "{simplified}" to the zh-tw page')
@@ -82,7 +96,7 @@ def page(src, rel):
         elif l.lstrip().startswith('url:'):
             out.append(l)
         else:
-            out.append(conv(l))
+            out.append(conv(l, rel))
     front = '\n'.join(out)
 
     if '```' in body:
@@ -95,9 +109,9 @@ def page(src, rel):
             keep = False
         elif '繁體中文' in l and '簡體中文' in l:
             keep = True
-            out_lines.append(conv(l))
+            out_lines.append(conv(l, rel))
             continue
-        out_lines.append(l if keep else conv(l))
+        out_lines.append(l if keep else conv(l, rel))
     body = '\n'.join(out_lines)
     for a, b in FIXES.get(rel, []):
         if a not in front + body:

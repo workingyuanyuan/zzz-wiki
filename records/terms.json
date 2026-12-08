@@ -28,7 +28,7 @@
     "agent":     {"en": "Agent",       "zh-tw": "代理人",   "ja": "エージェント", "ko": "에이전트"},
     "w_engine":  {"en": "W-Engine",    "zh-tw": "音擎",     "ja": "音動機",       "ko": "W-엔진"},
     "drive_disc":{"en": "Drive Disc",  "zh-tw": "驅動光碟", "ja": "ドライバディスク", "ko": "디스크"},
-    "bangboo":   {"en": "Bangboo",     "zh-tw": "邦布",     "ja": "ボンプ",       "ko": "방부"},
+    "bangboo":   {"en": "Bangboo",     "zh-tw": "邦布",     "ja": "ボンプ",       "ko": "Bangboo"},
     "search":    {"en": "Signal Search","zh-tw": "調頻",    "ja": "変調",         "ko": "변조"},
     "exclusive": {"en": "Exclusive Channel", "zh-tw": "獨家頻道", "ja": "独占チャンネル", "ko": "독점 채널"},
     "w_channel": {"en": "W-Engine Channel",  "zh-tw": "音擎頻道", "ja": "音動機チャンネル", "ko": "W-엔진 채널"},

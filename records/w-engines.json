@@ -15,6 +15,10 @@
    "property": 20103,
    "value": 960
   },
+  "lv60": {
+   "base_atk": 684,
+   "secondary": 2400
+  },
   "signature_of": 1021,
   "release": {
    "version": "1.0",
@@ -38,6 +42,10 @@
   "secondary": {
    "property": 12102,
    "value": 1200
+  },
+  "lv60": {
+   "base_atk": 684,
+   "secondary": 3000
   },
   "signature_of": 1041,
   "release": {
@@ -63,6 +71,10 @@
    "property": 11102,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
+  },
   "signature_of": 1051,
   "release": {
    "version": "2.3",
@@ -86,6 +98,10 @@
   "secondary": {
    "property": 12202,
    "value": 720
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 1800
   },
   "signature_of": 1071,
   "release": {
@@ -111,6 +127,10 @@
    "property": 20103,
    "value": 960
   },
+  "lv60": {
+   "base_atk": 743,
+   "secondary": 2400
+  },
   "signature_of": 1091,
   "release": {
    "version": "1.4",
@@ -134,6 +154,10 @@
   "secondary": {
    "property": 12202,
    "value": 720
+  },
+  "lv60": {
+   "base_atk": 684,
+   "secondary": 1800
   },
   "signature_of": 1101,
   "release": {
@@ -159,6 +183,10 @@
    "property": 12202,
    "value": 720
   },
+  "lv60": {
+   "base_atk": 684,
+   "secondary": 1800
+  },
   "signature_of": 1141,
   "release": {
    "version": "1.0",
@@ -182,6 +210,10 @@
   "secondary": {
    "property": 12202,
    "value": 720
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 1800
   },
   "signature_of": 1161,
   "release": {
@@ -207,6 +239,10 @@
    "property": 12102,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
+  },
   "signature_of": 1171,
   "release": {
    "version": "1.2",
@@ -230,6 +266,10 @@
   "secondary": {
    "property": 23103,
    "value": 960
+  },
+  "lv60": {
+   "base_atk": 684,
+   "secondary": 2400
   },
   "signature_of": 1181,
   "release": {
@@ -255,6 +295,10 @@
    "property": 20103,
    "value": 960
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 2400
+  },
   "signature_of": 1191,
   "release": {
    "version": "1.0",
@@ -278,6 +322,10 @@
   "secondary": {
    "property": 21103,
    "value": 1920
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 4800
   },
   "signature_of": 1201,
   "release": {
@@ -303,6 +351,10 @@
    "property": 23103,
    "value": 960
   },
+  "lv60": {
+   "base_atk": 684,
+   "secondary": 2400
+  },
   "signature_of": 1211,
   "release": {
    "version": "1.0",
@@ -326,6 +378,10 @@
   "secondary": {
    "property": 12102,
    "value": 1200
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
   },
   "signature_of": 1221,
   "release": {
@@ -351,6 +407,10 @@
    "property": 21103,
    "value": 1920
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 4800
+  },
   "signature_of": 1241,
   "release": {
    "version": "1.0",
@@ -374,6 +434,10 @@
   "secondary": {
    "property": 12202,
    "value": 720
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 1800
   },
   "signature_of": 1251,
   "release": {
@@ -399,6 +463,10 @@
    "property": 31203,
    "value": 36
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 90
+  },
   "signature_of": 1261,
   "release": {
    "version": "1.1",
@@ -422,6 +490,10 @@
   "secondary": {
    "property": 20103,
    "value": 960
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 2400
   },
   "signature_of": 1291,
   "release": {
@@ -447,6 +519,10 @@
    "property": 30502,
    "value": 2400
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 6000
+  },
   "signature_of": 1301,
   "release": {
    "version": "2.2",
@@ -470,6 +546,10 @@
   "secondary": {
    "property": 12102,
    "value": 1200
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
   },
   "signature_of": 1311,
   "release": {
@@ -495,6 +575,10 @@
    "property": 20103,
    "value": 960
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 2400
+  },
   "signature_of": 1321,
   "release": {
    "version": "1.5",
@@ -518,6 +602,10 @@
   "secondary": {
    "property": 31203,
    "value": 36
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 90
   },
   "signature_of": 1331,
   "release": {
@@ -543,6 +631,10 @@
    "property": 11102,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
+  },
   "signature_of": 1341,
   "release": {
    "version": "2.5",
@@ -566,6 +658,10 @@
   "secondary": {
    "property": 20103,
    "value": 960
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 2400
   },
   "signature_of": 1361,
   "release": {
@@ -591,6 +687,10 @@
    "property": 11102,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 743,
+   "secondary": 3000
+  },
   "signature_of": 1371,
   "release": {
    "version": "2.0",
@@ -614,6 +714,10 @@
   "secondary": {
    "property": 21103,
    "value": 1920
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 4800
   },
   "signature_of": 1381,
   "release": {
@@ -639,6 +743,10 @@
    "property": 12102,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
+  },
   "signature_of": 1391,
   "release": {
    "version": "2.0",
@@ -662,6 +770,10 @@
   "secondary": {
    "property": 12102,
    "value": 1200
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
   },
   "signature_of": 1401,
   "release": {
@@ -687,6 +799,10 @@
    "property": 30502,
    "value": 2400
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 6000
+  },
   "signature_of": 1411,
   "release": {
    "version": "2.1",
@@ -710,6 +826,10 @@
   "secondary": {
    "property": 21103,
    "value": 1920
+  },
+  "lv60": {
+   "base_atk": 743,
+   "secondary": 4800
   },
   "signature_of": 1431,
   "release": {
@@ -735,6 +855,10 @@
    "property": 11102,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
+  },
   "signature_of": 1451,
   "release": {
    "version": "2.3",
@@ -758,6 +882,10 @@
   "secondary": {
    "property": 20103,
    "value": 960
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 2400
   },
   "signature_of": 1461,
   "release": {
@@ -783,6 +911,10 @@
    "property": 11102,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
+  },
   "signature_of": 1471,
   "release": {
    "version": "2.4",
@@ -806,6 +938,10 @@
   "secondary": {
    "property": 20103,
    "value": 960
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 2400
   },
   "signature_of": 1481,
   "release": {
@@ -831,6 +967,10 @@
    "property": 30502,
    "value": 2400
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 6000
+  },
   "signature_of": 1491,
   "release": {
    "version": "2.6",
@@ -854,6 +994,10 @@
   "secondary": {
    "property": 31402,
    "value": 1200
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
   },
   "signature_of": 1501,
   "release": {
@@ -879,6 +1023,10 @@
    "property": 31402,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
+  },
   "signature_of": 1511,
   "release": {
    "version": "2.7",
@@ -902,6 +1050,10 @@
   "secondary": {
    "property": 30502,
    "value": 2400
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 6000
   },
   "signature_of": 1521,
   "release": {
@@ -927,6 +1079,10 @@
    "property": 11102,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
+  },
   "signature_of": 1531,
   "release": {
    "version": "2.8",
@@ -950,6 +1106,10 @@
   "secondary": {
    "property": 31402,
    "value": 1200
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
   },
   "signature_of": 1541,
   "release": {
@@ -975,6 +1135,10 @@
    "property": 12102,
    "value": 1200
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
+  },
   "signature_of": 1551,
   "release": {
    "version": "3.0",
@@ -998,6 +1162,10 @@
   "secondary": {
    "property": 30502,
    "value": 2400
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 6000
   },
   "signature_of": 1561,
   "release": {
@@ -1023,6 +1191,10 @@
    "property": 20103,
    "value": 960
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 2400
+  },
   "signature_of": 1571,
   "release": {
    "version": "3.0",
@@ -1046,6 +1218,10 @@
   "secondary": {
    "property": 12102,
    "value": 1440
+  },
+  "lv60": {
+   "base_atk": 743,
+   "secondary": 3600
   },
   "signature_of": 1581,
   "release": {
@@ -1071,6 +1247,10 @@
    "property": 21103,
    "value": 1920
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 4800
+  },
   "signature_of": 1591,
   "release": {
    "version": "3.1",
@@ -1094,6 +1274,10 @@
   "secondary": {
    "property": 13102,
    "value": 1920
+  },
+  "lv60": {
+   "base_atk": 446,
+   "secondary": 4800
   },
   "signature_of": 1601,
   "release": {
@@ -1119,6 +1303,10 @@
    "property": 13102,
    "value": 1920
   },
+  "lv60": {
+   "base_atk": 431,
+   "secondary": 4800
+  },
   "signature_of": 1611,
   "release": {
    "version": "3.2",
@@ -1142,6 +1330,10 @@
   "secondary": {
    "property": 30502,
    "value": 2400
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 6000
   },
   "signature_of": 1621,
   "release": {
@@ -1167,6 +1359,10 @@
    "property": 20103,
    "value": 960
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 2400
+  },
   "signature_of": 1631,
   "release": {
    "version": "3.3",
@@ -1190,6 +1386,10 @@
   "secondary": {
    "property": 31402,
    "value": 1200
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
   },
   "signature_of": 1641,
   "release": {
@@ -1215,6 +1415,10 @@
    "property": 30502,
    "value": 2400
   },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 6000
+  },
   "signature_of": null,
   "release": {
    "version": "3.4",
@@ -1238,6 +1442,10 @@
   "secondary": {
    "property": 11102,
    "value": 1200
+  },
+  "lv60": {
+   "base_atk": 713,
+   "secondary": 3000
   },
   "signature_of": 1661,
   "release": {
@@ -1263,6 +1471,10 @@
    "property": 12102,
    "value": 1000
   },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2500
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -1286,6 +1498,10 @@
   "secondary": {
    "property": 23103,
    "value": 800
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2000
   },
   "signature_of": null,
   "release": {
@@ -1311,6 +1527,10 @@
    "property": 31203,
    "value": 30
   },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 75
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -1334,6 +1554,10 @@
   "secondary": {
    "property": 12102,
    "value": 1000
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2500
   },
   "signature_of": null,
   "release": {
@@ -1359,6 +1583,10 @@
    "property": 30502,
    "value": 2000
   },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 5000
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -1382,6 +1610,10 @@
   "secondary": {
    "property": 12202,
    "value": 600
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 1500
   },
   "signature_of": null,
   "release": {
@@ -1407,6 +1639,10 @@
    "property": 11102,
    "value": 1000
   },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2500
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -1431,12 +1667,44 @@
    "property": 12102,
    "value": 1000
   },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2500
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
    "date": null,
    "clock": null,
    "notice": 0
+  }
+ },
+ {
+  "id": 13009,
+  "name": {
+   "en": "Electro-Lip Gloss",
+   "zh-tw": "觸電唇彩",
+   "zh-cn": "触电唇彩",
+   "ja": "電撃リップグロス",
+   "ko": "감전 립글로스"
+  },
+  "rarity": "A",
+  "specialty": "Anomaly",
+  "base_atk": 40,
+  "secondary": {
+   "property": 31203,
+   "value": 30
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 75
+  },
+  "signature_of": null,
+  "release": {
+   "version": null,
+   "date": null,
+   "clock": null,
+   "notice": 166000
   }
  },
  {
@@ -1455,12 +1723,44 @@
    "property": 13102,
    "value": 1600
   },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 4000
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
    "date": null,
    "clock": null,
    "notice": 0
+  }
+ },
+ {
+  "id": 13011,
+  "name": {
+   "en": "Spring Embrace",
+   "zh-tw": "春日融融",
+   "zh-cn": "春日融融",
+   "ja": "ホットスプリング",
+   "ko": "봄날의 포옹"
+  },
+  "rarity": "A",
+  "specialty": "Defense",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12102,
+   "value": 1000
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2500
+  },
+  "signature_of": null,
+  "release": {
+   "version": null,
+   "date": null,
+   "clock": null,
+   "notice": 166000
   }
  },
  {
@@ -1478,6 +1778,10 @@
   "secondary": {
    "property": 12102,
    "value": 1000
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2500
   },
   "signature_of": null,
   "release": {
@@ -1503,6 +1807,10 @@
    "property": 12102,
    "value": 1000
   },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2500
+  },
   "signature_of": null,
   "release": {
    "version": "1.1",
@@ -1526,6 +1834,10 @@
   "secondary": {
    "property": 11102,
    "value": 1000
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2500
   },
   "signature_of": null,
   "release": {
@@ -1551,6 +1863,10 @@
    "property": 20103,
    "value": 800
   },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2000
+  },
   "signature_of": null,
   "release": {
    "version": "1.4",
@@ -1574,6 +1890,10 @@
   "secondary": {
    "property": 12202,
    "value": 600
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 1500
   },
   "signature_of": null,
   "release": {
@@ -1599,6 +1919,10 @@
    "property": 13102,
    "value": 1600
   },
+  "lv60": {
+   "base_atk": 356,
+   "secondary": 4000
+  },
   "signature_of": null,
   "release": {
    "version": "3.2",
@@ -1622,6 +1946,10 @@
   "secondary": {
    "property": 31203,
    "value": 30
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 75
   },
   "signature_of": null,
   "release": {
@@ -1647,6 +1975,10 @@
    "property": 11102,
    "value": 1000
   },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2500
+  },
   "signature_of": null,
   "release": {
    "version": "2.5",
@@ -1670,6 +2002,10 @@
   "secondary": {
    "property": 12202,
    "value": 600
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 1500
   },
   "signature_of": null,
   "release": {
@@ -1695,6 +2031,10 @@
    "property": 20103,
    "value": 800
   },
+  "lv60": {
+   "base_atk": 356,
+   "secondary": 2000
+  },
   "signature_of": null,
   "release": {
    "version": "3.2",
@@ -1718,6 +2058,10 @@
   "secondary": {
    "property": 13102,
    "value": 1600
+  },
+  "lv60": {
+   "base_atk": 356,
+   "secondary": 4000
   },
   "signature_of": null,
   "release": {
@@ -1743,6 +2087,10 @@
    "property": 12202,
    "value": 600
   },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 1500
+  },
   "signature_of": 1011,
   "release": {
    "version": "1.0",
@@ -1766,6 +2114,10 @@
   "secondary": {
    "property": 30502,
    "value": 2000
+  },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 5000
   },
   "signature_of": 1031,
   "release": {
@@ -1791,6 +2143,10 @@
    "property": 12102,
    "value": 1000
   },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 2500
+  },
   "signature_of": 1061,
   "release": {
    "version": "1.0",
@@ -1814,6 +2170,10 @@
   "secondary": {
    "property": 12102,
    "value": 1000
+  },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 2500
   },
   "signature_of": 1081,
   "release": {
@@ -1839,6 +2199,10 @@
    "property": 30502,
    "value": 2000
   },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 5000
+  },
   "signature_of": 1111,
   "release": {
    "version": "1.0",
@@ -1862,6 +2226,10 @@
   "secondary": {
    "property": 13102,
    "value": 1600
+  },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 4000
   },
   "signature_of": 1121,
   "release": {
@@ -1887,6 +2255,10 @@
    "property": 12102,
    "value": 1000
   },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 2500
+  },
   "signature_of": 1131,
   "release": {
    "version": "1.0",
@@ -1910,6 +2282,10 @@
   "secondary": {
    "property": 30502,
    "value": 2000
+  },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 5000
   },
   "signature_of": 1151,
   "release": {
@@ -1935,6 +2311,10 @@
    "property": 12102,
    "value": 1000
   },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 2500
+  },
   "signature_of": 1271,
   "release": {
    "version": "1.1",
@@ -1958,6 +2338,10 @@
   "secondary": {
    "property": 12102,
    "value": 1000
+  },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 2500
   },
   "signature_of": 1281,
   "release": {
@@ -1983,6 +2367,10 @@
    "property": 12202,
    "value": 600
   },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 1500
+  },
   "signature_of": 1351,
   "release": {
    "version": "1.6",
@@ -2006,6 +2394,10 @@
   "secondary": {
    "property": 12102,
    "value": 1000
+  },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 2500
   },
   "signature_of": 1421,
   "release": {
@@ -2031,12 +2423,100 @@
    "property": 11102,
    "value": 1000
   },
+  "lv60": {
+   "base_atk": 624,
+   "secondary": 2500
+  },
   "signature_of": 1441,
   "release": {
    "version": "2.3",
    "date": "2025-10-15",
    "clock": "UTC+8",
    "notice": 160175
+  }
+ },
+ {
+  "id": 14001,
+  "name": {
+   "en": "Cannon Rotor",
+   "zh-tw": "加農轉子",
+   "zh-cn": "加农转子",
+   "ja": "キャノンローラー",
+   "ko": "캐논 로터"
+  },
+  "rarity": "A",
+  "specialty": "Attack",
+  "base_atk": 40,
+  "secondary": {
+   "property": 20103,
+   "value": 800
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 2000
+  },
+  "signature_of": null,
+  "release": {
+   "version": null,
+   "date": null,
+   "clock": null,
+   "notice": 166000
+  }
+ },
+ {
+  "id": 14002,
+  "name": {
+   "en": "Unfettered Game Ball",
+   "zh-tw": "逍遙遊球",
+   "zh-cn": "逍遥游球",
+   "ja": "ゲームボール",
+   "ko": "내 맘대로 게임 볼"
+  },
+  "rarity": "A",
+  "specialty": "Support",
+  "base_atk": 40,
+  "secondary": {
+   "property": 30502,
+   "value": 2000
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 5000
+  },
+  "signature_of": null,
+  "release": {
+   "version": null,
+   "date": null,
+   "clock": null,
+   "notice": 166000
+  }
+ },
+ {
+  "id": 14003,
+  "name": {
+   "en": "Six Shooter",
+   "zh-tw": "左輪轉子",
+   "zh-cn": "左轮转子",
+   "ja": "シックスシューター",
+   "ko": "리볼버 로터"
+  },
+  "rarity": "A",
+  "specialty": "Stun",
+  "base_atk": 40,
+  "secondary": {
+   "property": 12202,
+   "value": 600
+  },
+  "lv60": {
+   "base_atk": 594,
+   "secondary": 1500
+  },
+  "signature_of": null,
+  "release": {
+   "version": null,
+   "date": null,
+   "clock": null,
+   "notice": 166000
   }
  },
  {
@@ -2054,6 +2534,10 @@
   "secondary": {
    "property": 12102,
    "value": 800
+  },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 2000
   },
   "signature_of": null,
   "release": {
@@ -2079,6 +2563,10 @@
    "property": 12102,
    "value": 800
   },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 2000
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -2102,6 +2590,10 @@
   "secondary": {
    "property": 20103,
    "value": 640
+  },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 1600
   },
   "signature_of": null,
   "release": {
@@ -2127,6 +2619,10 @@
    "property": 12102,
    "value": 800
   },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 2000
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -2150,6 +2646,10 @@
   "secondary": {
    "property": 30502,
    "value": 1600
+  },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 4000
   },
   "signature_of": null,
   "release": {
@@ -2175,6 +2675,10 @@
    "property": 11102,
    "value": 800
   },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 2000
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -2198,6 +2702,10 @@
   "secondary": {
    "property": 12102,
    "value": 800
+  },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 2000
   },
   "signature_of": null,
   "release": {
@@ -2223,6 +2731,10 @@
    "property": 12202,
    "value": 480
   },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 1200
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -2246,6 +2758,10 @@
   "secondary": {
    "property": 30502,
    "value": 1600
+  },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 4000
   },
   "signature_of": null,
   "release": {
@@ -2271,6 +2787,10 @@
    "property": 12102,
    "value": 800
   },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 2000
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -2294,6 +2814,10 @@
   "secondary": {
    "property": 31203,
    "value": 24
+  },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 60
   },
   "signature_of": null,
   "release": {
@@ -2319,6 +2843,10 @@
    "property": 23103,
    "value": 640
   },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 1600
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -2342,6 +2870,10 @@
   "secondary": {
    "property": 13102,
    "value": 1280
+  },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 3200
   },
   "signature_of": null,
   "release": {
@@ -2367,6 +2899,10 @@
    "property": 13102,
    "value": 1280
   },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 3200
+  },
   "signature_of": null,
   "release": {
    "version": "1.0",
@@ -2391,6 +2927,10 @@
    "property": 11102,
    "value": 800
   },
+  "lv60": {
+   "base_atk": 475,
+   "secondary": 2000
+  },
   "signature_of": null,
   "release": {
    "version": "2.0",
@@ -2414,6 +2954,10 @@
   "secondary": {
    "property": 13102,
    "value": 1280
+  },
+  "lv60": {
+   "base_atk": 282,
+   "secondary": 3200
   },
   "signature_of": null,
   "release": {

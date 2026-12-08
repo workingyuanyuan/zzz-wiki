@@ -24,6 +24,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -41,6 +43,7 @@ sources:
 | Full name | Von Lycaon |
 | Signature W-Engine | [The Restrained](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
+| Obtained | Star-Studded Cast (stable channel) |
 | English voice | Will de Renzy-Martin |
 | Japanese voice | Kobayashi Chikahiro |
 | Chinese voice | 王宇航 |
@@ -48,7 +51,7 @@ sources:
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -61,6 +64,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 91 | 91 |
 | Anomaly Proficiency | 90 | 90 |
 | Base Energy Regen | 1.2 | 1.2 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 677 | 105 | 49 |
+| Lv. 10 | 0 | 1503 | 160 | 108 |
+| Lv. 10 | 1 | 1967 | 197 | 141 |
+| Lv. 20 | 1 | 2885 | 258 | 207 |
+| Lv. 20 | 2 | 3350 | 296 | 241 |
+| Lv. 30 | 2 | 4268 | 357 | 307 |
+| Lv. 30 | 3 | 4732 | 394 | 340 |
+| Lv. 40 | 3 | 5650 | 456 | 407 |
+| Lv. 40 | 4 | 6114 | 494 | 441 |
+| Lv. 50 | 4 | 7033 | 555 | 507 |
+| Lv. 50 | 5 | 7498 | 592 | 540 |
+| Lv. 60 | 5 | 8416 | 653 | 606 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | Base Impact +6 | Base Impact +6 |
+| 2 | Base ATK +25 | Base Impact +6, Base ATK +25 |
+| 3 | Base Impact +6 | Base Impact +12, Base ATK +25 |
+| 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
+| 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
+| 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
 
 ## Signal Search channels
 

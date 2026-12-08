@@ -2,14 +2,15 @@
 agent a guide is about, the tier list page, and the index, in en, zh-tw, ja and ko.
 
   python3 -I pipeline/build_community.py
-  python3 -I pipeline/build_community.py --check <claims.json>   # validate one claims file, write nothing
+  python3 -I pipeline/build_community.py --check <claims.json> [<sources.json>]   # validate one claims file (with sources not yet recorded), write nothing
 
 Run it after pipeline/build_pages.py and before scripts/to-zh-cn.py, which writes the zh-cn pages
 from the zh-tw ones as for every other page. The claims carry no zh-cn text.
 
 records/community/sources.json holds one record per guide (a Bilibili video): creator, platform,
-title and address as published, publication and reading dates, the game version and server the
-creator played, and the subject: the agent the guide is about, or `tier-list`. A tier list also
+title and address as published, publication and reading dates, the video's length in seconds
+(`seconds`: a claim's `at` must fall inside it, or the build stops), the game version and server
+the creator played, and the subject: the agent the guide is about, or `tier-list`. A tier list also
 carries its scale (the creator's tiers, best first) and its conditions in each language.
 records/community/claims.json holds one record per rating or piece of advice, with the second of the
 video it rests on (`at`) or the id of the creator's comment (`reply`, the pinned comment included);
@@ -144,6 +145,13 @@ DESC_TOPIC = {
     'teams': {'en': 'teams', 'zh-tw': '配隊與出招順序', 'ja': '編成とスキル回し', 'ko': '파티와 스킬 순서'},
     'play': {'en': 'play', 'zh-tw': '技能與操作', 'ja': 'スキルと操作', 'ko': '스킬과 조작'},
 }
+DESC_TOPIC_SHORT = {
+    'pull': {'en': 'pulls', 'zh-tw': '抽取', 'ja': '入手', 'ko': '획득'},
+    'gear': {'en': 'W-Engines and Drive Discs', 'zh-tw': '音擎與驅動光碟', 'ja': '音動機とドライバディスク', 'ko': 'W-엔진과 디스크'},
+    'teams': {'en': 'teams', 'zh-tw': '配隊', 'ja': '編成', 'ko': '파티'},
+    'play': {'en': 'play', 'zh-tw': '操作', 'ja': '操作', 'ko': '조작'},
+}
+DESC_MAX = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 70}
 VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'ja': 'Ver.{v}', 'ko': '{v} 버전'}
 DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{a}', '{a}〜{b}'), 'ko': ('{a}', '{a}~{b}')}
 # Title and aliases name the same set of strings in every language: every language's title, the
@@ -242,6 +250,11 @@ def validate(claims, sources, names, fill):
             die(f'a claim needs one of at, reply: {json.dumps(c, ensure_ascii=False)[:120]}')
         if 'at' in c and not isinstance(c['at'], int):
             die(f"at is a whole number of seconds: {c['at']!r}")
+        if 'at' in c:  # a time in the video needs the video's length, and falls inside it
+            if not isinstance(s.get('seconds'), int) or s['seconds'] <= 0:
+                die(f"source {s['id']} has claims with at but no seconds (the video's duration)")
+            if not 0 <= c['at'] < s['seconds']:
+                die(f"at {c['at']} is outside {s['id']}, which lasts {s['seconds']} s: {json.dumps(c, ensure_ascii=False)[:120]}")
         kind = c.get('kind')
         if kind not in KINDS:
             die(f'unknown kind {kind!r}')
@@ -307,10 +320,13 @@ def main():
     claims = json.load(open(path, encoding='utf-8'))['claims'] if os.path.exists(path) else []
     check = sys.argv[1:2] == ['--check']
     if check:
-        if len(sys.argv) != 3:
-            raise SystemExit('usage: build_community.py --check <claims.json>')
+        if len(sys.argv) not in (3, 4):
+            raise SystemExit('usage: build_community.py --check <claims.json> [<sources.json>]')
         data = json.load(open(sys.argv[2], encoding='utf-8'))
         claims = data['claims'] if isinstance(data, dict) else data
+        if len(sys.argv) == 4:  # sources not yet in records/community/sources.json (a batch in staging)
+            extra = json.load(open(sys.argv[3], encoding='utf-8'))
+            sources.update({s['id']: s for s in (extra['sources'] if isinstance(extra, dict) else extra)})
     names = Names()
     order = agent_order()
 
@@ -328,6 +344,8 @@ def main():
                 die(f'{{ms:…}} needs a number: {arg!r}')
             return MINDSCAPE[lang].format(n=arg)
         pat = r'\{(agent|weng|disc|ms):([^}]+)\}'
+        if lang == 'zh-tw':  # "意象影畫 1" ends in a digit: a space before the Han word or name that follows
+            text = re.sub(r'(\{ms:\d+\})(?=[\u4e00-\u9fff「]|\{(?:agent|weng|disc):)', r'\1 ', text)
         if lang == 'ko':  # a particle right after a name follows the Korean name's last syllable
             def josa(m):
                 name = one(m)
@@ -508,6 +526,8 @@ def main():
             name = agent['name'][lang]
             titles = [T[x]['title'].format(name=agent['name'][x]) for x in LANGS] + [T['zh-tw']['title'].format(name=agent['name']['zh-cn'])]
             desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC[k][lang] for k in shown))
+            if len(desc) > DESC_MAX[lang]:  # a long name: the topics' short words (root AGENTS.md, description)
+                desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC_SHORT[k][lang] for k in shown))
             fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
             write(f'{subj}.md', fm, '\n'.join(body))
             for s in srcs:
@@ -563,7 +583,7 @@ def main():
         body = []
         if tier_srcs:
             body += [f"## {t['topics']}", '', f"- [{t['tier_title']}](/{p}community/tier-list/)", '']
-        body += [f"## {t['agents']}", '', *[f"- [{t['title'].format(name=names.agents[x]['name'][lang])}](/{p}community/{x}/)" for x in agents], '',
+        body += [f"## {t['agents']}", '', *[f"- [{names.agents[x]['name'][lang]}](/{p}community/{x}/)" for x in agents], '',
                  f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], rows)]
         n = len(agents)
         desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs))

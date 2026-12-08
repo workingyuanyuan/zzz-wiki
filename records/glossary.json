@@ -1,0 +1,927 @@
+{
+ "_about": {
+  "source": "pipeline/build_glossary.py: each name checked against a source in its edition.",
+  "read": "enka:<locs.json key> | notice:<id>:<edition> (first cached notice holding the name) | gacha:<type>:<edition> (Signal Search details, read 2026-12-08) | converted (Simplified from the zh-tw name by the site's conversion) | null (no name: the zh-cn edition writes a word of it otherwise, 頻道 / 频段, 訊號 / 信号, 訊源 / 信源)",
+  "groups": "search: Signal Search and currencies; game: agents, gear and the world; stat; attribute; attribute_form; specialty"
+ },
+ "terms": [
+  {
+   "group": "search",
+   "key": "signal-search",
+   "names": {
+    "en": "Signal Search",
+    "zh-tw": "調頻",
+    "zh-cn": "调频",
+    "ja": "変調",
+    "ko": "변조"
+   },
+   "read": {
+    "en": "notice:124563:en-us",
+    "zh-tw": "notice:124563:zh-tw",
+    "zh-cn": "gacha:1001:zh-cn",
+    "ja": "notice:124563:ja-jp",
+    "ko": "notice:124563:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "exclusive-channel",
+   "names": {
+    "en": "Exclusive Channel",
+    "zh-tw": "獨家頻道",
+    "zh-cn": "独家频段",
+    "ja": "独占チャンネル",
+    "ko": "독점 채널"
+   },
+   "read": {
+    "en": "notice:124566:en-us",
+    "zh-tw": "notice:124566:zh-tw",
+    "zh-cn": "gacha:2001:zh-cn",
+    "ja": "notice:124566:ja-jp",
+    "ko": "notice:124566:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "w-engine-channel",
+   "names": {
+    "en": "W-Engine Channel",
+    "zh-tw": "音擎頻道",
+    "zh-cn": "音擎频段",
+    "ja": "音動機チャンネル",
+    "ko": "W-엔진 채널"
+   },
+   "read": {
+    "en": "notice:124565:en-us",
+    "zh-tw": "notice:124565:zh-tw",
+    "zh-cn": "gacha:3001:zh-cn",
+    "ja": "notice:124565:ja-jp",
+    "ko": "notice:124565:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "stable-channel",
+   "names": {
+    "en": "Stable Channel",
+    "zh-tw": "常駐頻道",
+    "zh-cn": "常驻频段",
+    "ja": "常設チャンネル",
+    "ko": "일반 채널"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "gacha:1001:zh-cn",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "bangboo-channel",
+   "names": {
+    "en": "Bangboo Channel",
+    "zh-tw": "邦布頻道",
+    "zh-cn": "邦布频段",
+    "ja": "ボンプチャンネル",
+    "ko": "Bangboo 채널"
+   },
+   "read": {
+    "en": "notice:124563:en-us",
+    "zh-tw": "notice:124563:zh-tw",
+    "zh-cn": "gacha:5001:zh-cn",
+    "ja": "notice:124563:ja-jp",
+    "ko": "notice:124563:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "polychrome",
+   "names": {
+    "en": "Polychrome",
+    "zh-tw": "菲林",
+    "zh-cn": "菲林",
+    "ja": "ポリクローム",
+    "ko": "폴리크롬"
+   },
+   "read": {
+    "en": "notice:125244:en-us",
+    "zh-tw": "notice:125244:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:125244:ja-jp",
+    "ko": "notice:125244:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "monochrome",
+   "names": {
+    "en": "Monochrome",
+    "zh-tw": "菲林底片",
+    "zh-cn": "菲林底片",
+    "ja": "モノクローム",
+    "ko": "모노크롬"
+   },
+   "read": {
+    "en": "notice:129572:en-us",
+    "zh-tw": "notice:129572:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:129572:ja-jp",
+    "ko": "notice:129572:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "master-tape",
+   "names": {
+    "en": "Master Tape",
+    "zh-tw": "原裝母帶",
+    "zh-cn": "原装母带",
+    "ja": "未加工マスターテープ",
+    "ko": "오리지널 마스터 테이프"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "encrypted-master-tape",
+   "names": {
+    "en": "Encrypted Master Tape",
+    "zh-tw": "加密母帶",
+    "zh-cn": "加密母带",
+    "ja": "暗号化マスターテープ",
+    "ko": "기밀 마스터 테이프"
+   },
+   "read": {
+    "en": "notice:125244:en-us",
+    "zh-tw": "notice:125244:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:125244:ja-jp",
+    "ko": "notice:125244:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "boopon",
+   "names": {
+    "en": "Boopon",
+    "zh-tw": "邦布券",
+    "zh-cn": "邦布券",
+    "ja": "ボンプチケット",
+    "ko": "Bangboo 티켓"
+   },
+   "read": {
+    "en": "notice:124563:en-us",
+    "zh-tw": "notice:124563:zh-tw",
+    "zh-cn": "gacha:5001:zh-cn",
+    "ja": "notice:124563:ja-jp",
+    "ko": "notice:124563:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "bangbuck",
+   "names": {
+    "en": "Bangbuck",
+    "zh-tw": "邦布幣",
+    "zh-cn": "邦布币",
+    "ja": "ボンプコイン",
+    "ko": "Bangboo 코인"
+   },
+   "read": {
+    "en": "notice:155604:en-us",
+    "zh-tw": "notice:155604:zh-tw",
+    "zh-cn": "gacha:5001:zh-cn",
+    "ja": "notice:155604:ja-jp",
+    "ko": "notice:155604:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "residual-signal",
+   "names": {
+    "en": "Residual Signal",
+    "zh-tw": "訊號餘波",
+    "zh-cn": "信号余波",
+    "ja": "余波シグナル",
+    "ko": "잔류 신호"
+   },
+   "read": {
+    "en": "notice:155604:en-us",
+    "zh-tw": "notice:155604:zh-tw",
+    "zh-cn": "gacha:1001:zh-cn",
+    "ja": "notice:155604:ja-jp",
+    "ko": "notice:155604:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "fading-signal",
+   "names": {
+    "en": "Fading Signal",
+    "zh-tw": "訊號殘響",
+    "zh-cn": "信号残响",
+    "ja": "残響シグナル",
+    "ko": "잔향 신호"
+   },
+   "read": {
+    "en": "notice:164775:en-us",
+    "zh-tw": "notice:164775:zh-tw",
+    "zh-cn": "gacha:1001:zh-cn",
+    "ja": "notice:164775:ja-jp",
+    "ko": "notice:164775:ko-kr"
+   }
+  },
+  {
+   "group": "search",
+   "key": "denny",
+   "names": {
+    "en": "Denny",
+    "zh-tw": "丁尼",
+    "zh-cn": "丁尼",
+    "ja": "ディニー",
+    "ko": "데니"
+   },
+   "read": {
+    "en": "notice:126054:en-us",
+    "zh-tw": "notice:126054:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:126054:ja-jp",
+    "ko": "notice:126054:ko-kr"
+   }
+  },
+  {
+   "group": "game",
+   "key": "agent",
+   "names": {
+    "en": "Agent",
+    "zh-tw": "代理人",
+    "zh-cn": "代理人",
+    "ja": "エージェント",
+    "ko": "에이전트"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "game",
+   "key": "proxy",
+   "names": {
+    "en": "Proxy",
+    "zh-tw": "繩匠",
+    "zh-cn": "绳匠",
+    "ja": "プロキシ",
+    "ko": "로프꾼"
+   },
+   "read": {
+    "en": "notice:124565:en-us",
+    "zh-tw": "notice:124563:zh-tw",
+    "zh-cn": "gacha:2001:zh-cn",
+    "ja": "notice:124565:ja-jp",
+    "ko": "notice:124565:ko-kr"
+   }
+  },
+  {
+   "group": "game",
+   "key": "inter-knot-level",
+   "names": {
+    "en": "Inter-Knot Level",
+    "zh-tw": "繩網等級",
+    "zh-cn": "绳网等级",
+    "ja": "インターノットレベル",
+    "ko": "로프넷 레벨"
+   },
+   "read": {
+    "en": "notice:161728:en-us",
+    "zh-tw": "notice:124566:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124566:ja-jp",
+    "ko": "notice:125244:ko-kr"
+   }
+  },
+  {
+   "group": "game",
+   "key": "core-skill",
+   "names": {
+    "en": "Core Skill",
+    "zh-tw": "核心技",
+    "zh-cn": "核心技",
+    "ja": "コアスキル",
+    "ko": "핵심 스킬"
+   },
+   "read": {
+    "en": "notice:125244:en-us",
+    "zh-tw": "notice:125244:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:125244:ja-jp",
+    "ko": "notice:125244:ko-kr"
+   }
+  },
+  {
+   "group": "game",
+   "key": "mindscape-cinema",
+   "names": {
+    "en": "Mindscape Cinema",
+    "zh-tw": "意象影畫",
+    "zh-cn": "意象影画",
+    "ja": "心象映画",
+    "ko": "형상 시네마"
+   },
+   "read": {
+    "en": "notice:125244:en-us",
+    "zh-tw": "notice:125244:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:125244:ja-jp",
+    "ko": "notice:125244:ko-kr"
+   }
+  },
+  {
+   "group": "game",
+   "key": "w-engine",
+   "names": {
+    "en": "W-Engine",
+    "zh-tw": "音擎",
+    "zh-cn": "音擎",
+    "ja": "音動機",
+    "ko": "W-엔진"
+   },
+   "read": {
+    "en": "notice:124565:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "game",
+   "key": "drive-disc",
+   "names": {
+    "en": "Drive Disc",
+    "zh-tw": "驅動光碟",
+    "zh-cn": "驱动盘",
+    "ja": "ドライバディスク",
+    "ko": "디스크"
+   },
+   "read": {
+    "en": "notice:125244:en-us",
+    "zh-tw": "notice:125244:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:125244:ja-jp",
+    "ko": "notice:125244:ko-kr"
+   }
+  },
+  {
+   "group": "game",
+   "key": "bangboo",
+   "names": {
+    "en": "Bangboo",
+    "zh-tw": "邦布",
+    "zh-cn": "邦布",
+    "ja": "ボンプ",
+    "ko": "Bangboo"
+   },
+   "read": {
+    "en": "notice:124563:en-us",
+    "zh-tw": "notice:124563:zh-tw",
+    "zh-cn": "gacha:5001:zh-cn",
+    "ja": "notice:124563:ja-jp",
+    "ko": "notice:124563:ko-kr"
+   }
+  },
+  {
+   "group": "game",
+   "key": "hollow",
+   "names": {
+    "en": "Hollow",
+    "zh-tw": "空洞",
+    "zh-cn": "空洞",
+    "ja": "ホロウ",
+    "ko": "공동"
+   },
+   "read": {
+    "en": "notice:124597:en-us",
+    "zh-tw": "notice:124597:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124597:ja-jp",
+    "ko": "notice:124597:ko-kr"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "hp",
+   "names": {
+    "en": "HP",
+    "zh-tw": "生命值",
+    "zh-cn": "生命值",
+    "ja": "HP",
+    "ko": "HP"
+   },
+   "read": {
+    "en": "enka:HpMax",
+    "zh-tw": "enka:HpMax",
+    "zh-cn": "enka:HpMax",
+    "ja": "enka:HpMax",
+    "ko": "enka:HpMax"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "atk",
+   "names": {
+    "en": "ATK",
+    "zh-tw": "攻擊力",
+    "zh-cn": "攻击力",
+    "ja": "攻撃力",
+    "ko": "공격력"
+   },
+   "read": {
+    "en": "enka:Atk",
+    "zh-tw": "enka:Atk",
+    "zh-cn": "enka:Atk",
+    "ja": "enka:Atk",
+    "ko": "enka:Atk"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "def",
+   "names": {
+    "en": "DEF",
+    "zh-tw": "防禦力",
+    "zh-cn": "防御力",
+    "ja": "防御力",
+    "ko": "방어력"
+   },
+   "read": {
+    "en": "enka:Def",
+    "zh-tw": "enka:Def",
+    "zh-cn": "enka:Def",
+    "ja": "enka:Def",
+    "ko": "enka:Def"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "impact",
+   "names": {
+    "en": "Impact",
+    "zh-tw": "衝擊力",
+    "zh-cn": "冲击力",
+    "ja": "衝撃力",
+    "ko": "충격력"
+   },
+   "read": {
+    "en": "enka:BreakStun",
+    "zh-tw": "enka:BreakStun",
+    "zh-cn": "enka:BreakStun",
+    "ja": "enka:BreakStun",
+    "ko": "enka:BreakStun"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "crit-rate",
+   "names": {
+    "en": "CRIT Rate",
+    "zh-tw": "暴擊率",
+    "zh-cn": "暴击率",
+    "ja": "会心率",
+    "ko": "치명타 확률"
+   },
+   "read": {
+    "en": "enka:Crit",
+    "zh-tw": "enka:Crit",
+    "zh-cn": "enka:Crit",
+    "ja": "enka:Crit",
+    "ko": "enka:Crit"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "crit-dmg",
+   "names": {
+    "en": "CRIT DMG",
+    "zh-tw": "暴擊傷害",
+    "zh-cn": "暴击伤害",
+    "ja": "会心ダメージ",
+    "ko": "치명타 피해"
+   },
+   "read": {
+    "en": "enka:CritDmg",
+    "zh-tw": "enka:CritDmg",
+    "zh-cn": "enka:CritDmg",
+    "ja": "enka:CritDmg",
+    "ko": "enka:CritDmg"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "anomaly-mastery",
+   "names": {
+    "en": "Anomaly Mastery",
+    "zh-tw": "異常掌控",
+    "zh-cn": "异常掌控",
+    "ja": "異常掌握",
+    "ko": "이상 장악력"
+   },
+   "read": {
+    "en": "enka:ElementAbnormalPower",
+    "zh-tw": "enka:ElementAbnormalPower",
+    "zh-cn": "enka:ElementAbnormalPower",
+    "ja": "enka:ElementAbnormalPower",
+    "ko": "enka:ElementAbnormalPower"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "anomaly-proficiency",
+   "names": {
+    "en": "Anomaly Proficiency",
+    "zh-tw": "異常精通",
+    "zh-cn": "异常精通",
+    "ja": "異常マスタリー",
+    "ko": "이상 마스터리"
+   },
+   "read": {
+    "en": "enka:ElementMystery",
+    "zh-tw": "enka:ElementMystery",
+    "zh-cn": "enka:ElementMystery",
+    "ja": "enka:ElementMystery",
+    "ko": "enka:ElementMystery"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "pen-ratio",
+   "names": {
+    "en": "PEN Ratio",
+    "zh-tw": "穿透率",
+    "zh-cn": "穿透率",
+    "ja": "貫通率",
+    "ko": "관통률"
+   },
+   "read": {
+    "en": "enka:PenRatio",
+    "zh-tw": "enka:PenRatio",
+    "zh-cn": "enka:PenRatio",
+    "ja": "enka:PenRatio",
+    "ko": "enka:PenRatio"
+   }
+  },
+  {
+   "group": "stat",
+   "key": "energy-regen",
+   "names": {
+    "en": "Energy Regen",
+    "zh-tw": "能量自動回復",
+    "zh-cn": "能量自动回复",
+    "ja": "エネルギー自動回復",
+    "ko": "에너지 자동 회복"
+   },
+   "read": {
+    "en": "enka:SpRecover",
+    "zh-tw": "enka:SpRecover",
+    "zh-cn": "enka:SpRecover",
+    "ja": "enka:SpRecover",
+    "ko": "enka:SpRecover"
+   }
+  },
+  {
+   "group": "attribute",
+   "key": "physics",
+   "names": {
+    "en": "Physical",
+    "zh-tw": "物理",
+    "zh-cn": "物理",
+    "ja": "物理",
+    "ko": "물리"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "enka:AddedDamageRatio_Physics",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "attribute",
+   "key": "fire",
+   "names": {
+    "en": "Fire",
+    "zh-tw": "火",
+    "zh-cn": "火",
+    "ja": "炎",
+    "ko": "불"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "enka:AddedDamageRatio_Fire",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "attribute",
+   "key": "ice",
+   "names": {
+    "en": "Ice",
+    "zh-tw": "冰",
+    "zh-cn": "冰",
+    "ja": "氷",
+    "ko": "얼음"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "enka:AddedDamageRatio_Ice",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "attribute",
+   "key": "elec",
+   "names": {
+    "en": "Electric",
+    "zh-tw": "電",
+    "zh-cn": "电",
+    "ja": "電気",
+    "ko": "전기"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "enka:AddedDamageRatio_Elec",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "attribute",
+   "key": "ether",
+   "names": {
+    "en": "Ether",
+    "zh-tw": "以太",
+    "zh-cn": "以太",
+    "ja": "エーテル",
+    "ko": "에테르"
+   },
+   "read": {
+    "en": "notice:126371:en-us",
+    "zh-tw": "notice:126371:zh-tw",
+    "zh-cn": "enka:AddedDamageRatio_Ether",
+    "ja": "notice:126371:ja-jp",
+    "ko": "notice:126371:ko-kr"
+   }
+  },
+  {
+   "group": "attribute",
+   "key": "wind",
+   "names": {
+    "en": "Wind",
+    "zh-tw": "風",
+    "zh-cn": "风",
+    "ja": "風",
+    "ko": "바람"
+   },
+   "read": {
+    "en": "notice:164735:en-us",
+    "zh-tw": "notice:164735:zh-tw",
+    "zh-cn": "enka:AddedDamageRatio_Wind",
+    "ja": "notice:164735:ja-jp",
+    "ko": "notice:164735:ko-kr"
+   }
+  },
+  {
+   "group": "attribute",
+   "key": "lumen",
+   "names": {
+    "en": "Lumiflux",
+    "zh-tw": "流明",
+    "zh-cn": "流明",
+    "ja": "流明",
+    "ko": "루멘"
+   },
+   "read": {
+    "en": "notice:165363:en-us",
+    "zh-tw": "notice:165363:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:165363:ja-jp",
+    "ko": "notice:165363:ko-kr"
+   }
+  },
+  {
+   "group": "attribute_form",
+   "key": "firefrost",
+   "names": {
+    "en": "Frost",
+    "zh-tw": "烈霜",
+    "zh-cn": "烈霜",
+    "ja": "霜烈",
+    "ko": "서리"
+   },
+   "read": {
+    "en": "notice:127414:en-us",
+    "zh-tw": "notice:127414:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:127414:ja-jp",
+    "ko": "notice:127414:ko-kr"
+   }
+  },
+  {
+   "group": "attribute_form",
+   "key": "auricether",
+   "names": {
+    "en": "Auric Ink",
+    "zh-tw": "玄墨",
+    "zh-cn": "玄墨",
+    "ja": "玄墨",
+    "ko": "현묵"
+   },
+   "read": {
+    "en": "notice:156655:en-us",
+    "zh-tw": "notice:156655:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:156655:ja-jp",
+    "ko": "notice:156655:ko-kr"
+   }
+  },
+  {
+   "group": "attribute_form",
+   "key": "zhenzhenassault",
+   "names": {
+    "en": "Honed Edge",
+    "zh-tw": "凜刃",
+    "zh-cn": "凛刃",
+    "ja": "凛刃",
+    "ko": "서슬"
+   },
+   "read": {
+    "en": "notice:161695:en-us",
+    "zh-tw": "notice:161695:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:161695:ja-jp",
+    "ko": "notice:161695:ko-kr"
+   }
+  },
+  {
+   "group": "attribute_form",
+   "key": "genesisflare",
+   "names": {
+    "en": "Genesis Flare",
+    "zh-tw": "燎源",
+    "zh-cn": "燎源",
+    "ja": "燎源",
+    "ko": "요원"
+   },
+   "read": {
+    "en": "notice:167503:en-us",
+    "zh-tw": "notice:167503:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:167503:ja-jp",
+    "ko": "notice:167503:ko-kr"
+   }
+  },
+  {
+   "group": "specialty",
+   "key": "attack",
+   "names": {
+    "en": "Attack",
+    "zh-tw": "強攻",
+    "zh-cn": "强攻",
+    "ja": "強攻",
+    "ko": "강공"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "specialty",
+   "key": "stun",
+   "names": {
+    "en": "Stun",
+    "zh-tw": "擊破",
+    "zh-cn": "击破",
+    "ja": "撃破",
+    "ko": "격파"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "specialty",
+   "key": "anomaly",
+   "names": {
+    "en": "Anomaly",
+    "zh-tw": "異常",
+    "zh-cn": "异常",
+    "ja": "異常",
+    "ko": "이상"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "specialty",
+   "key": "support",
+   "names": {
+    "en": "Support",
+    "zh-tw": "支援",
+    "zh-cn": "支援",
+    "ja": "支援",
+    "ko": "지원"
+   },
+   "read": {
+    "en": "notice:124564:en-us",
+    "zh-tw": "notice:124564:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124564:ja-jp",
+    "ko": "notice:124564:ko-kr"
+   }
+  },
+  {
+   "group": "specialty",
+   "key": "defense",
+   "names": {
+    "en": "Defense",
+    "zh-tw": "防護",
+    "zh-cn": "防护",
+    "ja": "防護",
+    "ko": "방어"
+   },
+   "read": {
+    "en": "notice:124924:en-us",
+    "zh-tw": "notice:124924:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:124924:ja-jp",
+    "ko": "notice:124924:ko-kr"
+   }
+  },
+  {
+   "group": "specialty",
+   "key": "rupture",
+   "names": {
+    "en": "Rupture",
+    "zh-tw": "命破",
+    "zh-cn": "命破",
+    "ja": "命破",
+    "ko": "명파"
+   },
+   "read": {
+    "en": "notice:156655:en-us",
+    "zh-tw": "notice:156655:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:156655:ja-jp",
+    "ko": "notice:156655:ko-kr"
+   }
+  },
+  {
+   "group": "specialty",
+   "key": "armorer",
+   "names": {
+    "en": "Armorer",
+    "zh-tw": "鋒御",
+    "zh-cn": "锋御",
+    "ja": "鋭御",
+    "ko": "단조"
+   },
+   "read": {
+    "en": "notice:165979:en-us",
+    "zh-tw": "notice:165979:zh-tw",
+    "zh-cn": "converted",
+    "ja": "notice:165979:ja-jp",
+    "ko": "notice:165979:ko-kr"
+   }
+  }
+ ]
+}

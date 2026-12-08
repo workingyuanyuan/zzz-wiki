@@ -22,8 +22,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160259
   - title: "V2.8 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/164330
+  - title: "Version 2.4 \"On the Precipice of the Abyss\" Update Details"
+    url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
+  - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
 
 ![Manato, official character art](/art/agents/manato.webp)
@@ -39,6 +45,8 @@ sources:
 | Full name | Komano Manato |
 | Signature W-Engine | [Grill O'Wisp](/w-engines/) |
 | Added in | [Version 2.3](/versions/2-3/) |
+| Obtained | Star-Studded Cast (stable channel) from version 2.4, Exclusive Channels |
+| Outfits | [White Heart Silhouette](/outfits/) |
 | English voice | anonymous |
 | Japanese voice | Okitsu Kazuyuki |
 | Chinese voice | 李卓霆 |
@@ -46,7 +54,7 @@ sources:
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -59,6 +67,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 87 | 87 |
 | Anomaly Proficiency | 90 | 90 |
 | Base Energy Regen | 0 | 0 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 621 | 109 | 36 |
+| Lv. 10 | 0 | 1379 | 166 | 79 |
+| Lv. 10 | 1 | 1805 | 205 | 103 |
+| Lv. 20 | 1 | 2648 | 269 | 151 |
+| Lv. 20 | 2 | 3074 | 308 | 176 |
+| Lv. 30 | 2 | 3917 | 372 | 225 |
+| Lv. 30 | 3 | 4344 | 410 | 249 |
+| Lv. 40 | 3 | 5187 | 474 | 297 |
+| Lv. 40 | 4 | 5613 | 513 | 322 |
+| Lv. 50 | 4 | 6455 | 577 | 371 |
+| Lv. 50 | 5 | 6881 | 616 | 395 |
+| Lv. 60 | 5 | 7724 | 680 | 443 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | Percent HP +6% | Percent HP +6% |
+| 2 | Base ATK +25 | Percent HP +6%, Base ATK +25 |
+| 3 | Percent HP +6% | Percent HP +12%, Base ATK +25 |
+| 4 | Base ATK +25 | Percent HP +12%, Base ATK +50 |
+| 5 | Percent HP +6% | Percent HP +18%, Base ATK +50 |
+| 6 | Base ATK +25 | Percent HP +18%, Base ATK +75 |
 
 ## Signal Search channels
 

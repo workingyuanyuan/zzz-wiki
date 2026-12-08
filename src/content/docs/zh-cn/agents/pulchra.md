@@ -25,16 +25,22 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "「天生丽炽」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/154646
-  - title: "2.0版本限时频道（上期）"
+  - title: "2.0版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/156655
-  - title: "2.3版本限时频道（下期）"
+  - title: "2.3版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/160694
-  - title: "2.7版本限时频道（下期）"
+  - title: "2.7版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/163500
-  - title: "3.0版本限时频道（下期）"
+  - title: "3.0版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/165144
+  - title: "1.7版本「将眼泪与过往一同埋葬」更新说明"
+    url: https://zenless.hoyoverse.com/en-us/news/155604
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
+  - title: "官方调频详情 热门卡司（2026-12-08 读取）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
 
 ![波可娜，官方立绘](/art/agents/pulchra.webp)
@@ -50,6 +56,7 @@ sources:
 | 全名 | 波可娜·费雷尼 |
 | 专属音擎 | [裁纸刀](/zh-cn/w-engines/) |
 | 加入版本 | [1.6 版](/zh-cn/versions/1-6/) |
+| 取得方式 | 「热门卡司」常驻频段（1.7 版起）、独家频段 |
 | 英语配音 | Marrisa Lenti |
 | 日语配音 | 藤原夏海 |
 | 中文配音 | 潘丹妮 |
@@ -57,7 +64,7 @@ sources:
 
 ## 基础属性
 
-60 级数值为突破 6 次、核心技强化 6 次，不含音擎与驱动盘。
+60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
 
 | 属性 | Lv.1 | Lv.60 |
 | --- | --- | --- |
@@ -71,9 +78,41 @@ sources:
 | 异常精通 | 90 | 90 |
 | 基础能量自动回复 | 1.2 | 1.2 |
 
-## 调频频道
+## 各突破阶段属性
 
-| 频道 | 版本 | 概率提升 | 开始 | 结束 |
+不含核心技强化的基础生命值、攻击力与防御力。每次突破都在同一等级提升属性。
+
+| 等级 | 突破次数 | 基础生命值 | 基础攻击力 | 基础防御力 |
+| --- | --- | --- | --- | --- |
+| Lv.1 | 0 | 612 | 96 | 49 |
+| Lv.10 | 0 | 1359 | 145 | 108 |
+| Lv.10 | 1 | 1779 | 179 | 141 |
+| Lv.20 | 1 | 2610 | 234 | 207 |
+| Lv.20 | 2 | 3030 | 268 | 241 |
+| Lv.30 | 2 | 3860 | 323 | 307 |
+| Lv.30 | 3 | 4280 | 358 | 340 |
+| Lv.40 | 3 | 5111 | 413 | 407 |
+| Lv.40 | 4 | 5531 | 447 | 441 |
+| Lv.50 | 4 | 6362 | 501 | 507 |
+| Lv.50 | 5 | 6782 | 535 | 540 |
+| Lv.60 | 5 | 7612 | 590 | 606 |
+
+## 核心技强化
+
+六次强化各提升一项属性；累计为该次强化后的加成总和。
+
+| 强化 | 提升 | 累计 |
+| --- | --- | --- |
+| 1 | 基础冲击力 +6 | 基础冲击力 +6 |
+| 2 | 基础攻击力 +25 | 基础冲击力 +6、基础攻击力 +25 |
+| 3 | 基础冲击力 +6 | 基础冲击力 +12、基础攻击力 +25 |
+| 4 | 基础攻击力 +25 | 基础冲击力 +12、基础攻击力 +50 |
+| 5 | 基础冲击力 +6 | 基础冲击力 +18、基础攻击力 +50 |
+| 6 | 基础攻击力 +25 | 基础冲击力 +18、基础攻击力 +75 |
+
+## 调频频段
+
+| 频段 | 版本 | 概率提升 | 开始 | 结束 |
 | --- | --- | --- | --- | --- |
 | 露电倒影 | [1.6 版](/zh-cn/versions/1-6/) | A 级 | 1.6 版本更新后（2025-03-12） | 2025-04-02 11:59（服务器时间） |
 | 天生丽炽 | [1.6 版](/zh-cn/versions/1-6/) | A 级 | 1.6 版本更新后（2025-03-12） | 2025-04-02 11:59（服务器时间） |

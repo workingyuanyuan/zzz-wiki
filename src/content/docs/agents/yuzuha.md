@@ -28,6 +28,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -45,6 +47,8 @@ sources:
 | Full name | Ukinami Yuzuha |
 | Signature W-Engine | [Metanukimorphosis](/w-engines/) |
 | Added in | [Version 2.1](/versions/2-1/) |
+| Obtained | Exclusive Channels (limited) |
+| Outfits | [Tanuki in Broad Daylight](/outfits/) |
 | English voice | anonymous |
 | Japanese voice | Hasegawa Ikumi |
 | Chinese voice | 金娜 |
@@ -52,7 +56,7 @@ sources:
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -65,6 +69,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 88 | 124 |
 | Anomaly Proficiency | 93 | 93 |
 | Base Energy Regen | 1.2 | 1.2 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 710 | 109 | 49 |
+| Lv. 10 | 0 | 1576 | 166 | 109 |
+| Lv. 10 | 1 | 2063 | 205 | 143 |
+| Lv. 20 | 1 | 3027 | 270 | 210 |
+| Lv. 20 | 2 | 3514 | 309 | 244 |
+| Lv. 30 | 2 | 4477 | 373 | 310 |
+| Lv. 30 | 3 | 4964 | 412 | 343 |
+| Lv. 40 | 3 | 5927 | 476 | 410 |
+| Lv. 40 | 4 | 6415 | 515 | 444 |
+| Lv. 50 | 4 | 7379 | 579 | 511 |
+| Lv. 50 | 5 | 7866 | 618 | 545 |
+| Lv. 60 | 5 | 8829 | 683 | 612 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | Anomaly Mastery +12 | Anomaly Mastery +12 |
+| 2 | Base ATK +25 | Anomaly Mastery +12, Base ATK +25 |
+| 3 | Anomaly Mastery +12 | Anomaly Mastery +24, Base ATK +25 |
+| 4 | Base ATK +25 | Anomaly Mastery +24, Base ATK +50 |
+| 5 | Anomaly Mastery +12 | Anomaly Mastery +36, Base ATK +50 |
+| 6 | Base ATK +25 | Anomaly Mastery +36, Base ATK +75 |
 
 ## Signal Search channels
 

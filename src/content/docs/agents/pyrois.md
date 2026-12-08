@@ -18,6 +18,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -34,10 +36,11 @@ sources:
 | Faction | Phaethon |
 | Signature W-Engine | [Sol Exuvia](/w-engines/) |
 | Added in | [Version 3.0](/versions/3-0/) |
+| Obtained | Free from the main story (version 3.0) |
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -50,6 +53,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 94 | 94 |
 | Anomaly Proficiency | 93 | 93 |
 | Base Energy Regen | 1 | 1 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 617 | 133 | 49 |
+| Lv. 10 | 0 | 1370 | 206 | 109 |
+| Lv. 10 | 1 | 1793 | 253 | 143 |
+| Lv. 20 | 1 | 2630 | 334 | 210 |
+| Lv. 20 | 2 | 3054 | 382 | 244 |
+| Lv. 30 | 2 | 3891 | 463 | 310 |
+| Lv. 30 | 3 | 4314 | 510 | 343 |
+| Lv. 40 | 3 | 5152 | 591 | 410 |
+| Lv. 40 | 4 | 5576 | 639 | 444 |
+| Lv. 50 | 4 | 6413 | 720 | 511 |
+| Lv. 50 | 5 | 6836 | 767 | 545 |
+| Lv. 60 | 5 | 7673 | 849 | 612 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | CRIT Rate +4.8% | CRIT Rate +4.8% |
+| 2 | Base ATK +25 | CRIT Rate +4.8%, Base ATK +25 |
+| 3 | CRIT Rate +4.8% | CRIT Rate +9.6%, Base ATK +25 |
+| 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
+| 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
+| 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
 
 ## Names
 

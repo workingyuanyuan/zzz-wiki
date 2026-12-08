@@ -1,0 +1,118 @@
+---
+title: "主線劇情"
+description: "1.0 至 3.4 版的 30 個主線章節、幕間與篇章，以及 10 篇代理人秘聞。"
+appliesTo: "《絕區零》國際服，3.4 版"
+caveat: "章節編號每季重新起算：第二季第一章接在第一季尾音之後。"
+lastVerified: 2026-12-08
+aliases:
+  - "Main story"
+  - "主线剧情"
+  - "メインストーリー"
+  - "메인 스토리"
+  - "Story chapters"
+  - "劇情章節"
+  - "剧情章节"
+sources:
+  - title: "1.1版本「臥底藍調」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/125244
+  - title: "1.2版本「火獄騎行」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/126054
+  - title: "1.3版本「虛擬殺機」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/126739
+  - title: "1.4版本「星流霆擊」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/127445
+  - title: "1.5版本「閃耀的此刻」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "1.6版本「在被遺忘的廢墟之上」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/154662
+  - title: "1.7版本「將眼淚與過往一同埋葬」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/155604
+  - title: "2.0版本「雲霞同歸處」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/156753
+  - title: "2.1版本「遲吟的浪湧」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/157696
+  - title: "2.2版本更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/159176
+  - title: "2.3版本「可曾記得夢」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/160259
+  - title: "2.4版本「將臨未抵的深淵」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/161086
+  - title: "2.5版本「微光引燈時」更新說明"
+    url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "2.6版本「舊夢的安可曲」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/162561
+  - title: "2.7版本「英雄不死於往昔」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/163253
+  - title: "2.8版本「新·艾利都日落時」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "3.0版本「某個夢遊者的自白」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/164775
+  - title: "3.1版本「漫長的告別」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "3.2版本「她與她的隱秘往事」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "3.3版本「重返天空的旅程」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "3.4版本「長日終盡」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/167559
+---
+
+## 第一季
+
+| 章節 | 標題 | 版本 | 開放條件 |
+| --- | --- | --- | --- |
+| 序章 | 兔與繩 | [1.0 版](/zh-tw/versions/1-0/) | — |
+| 序章·幕間 | — | [1.0 版](/zh-tw/versions/1-0/) | — |
+| 第一章 | 貓的失物 | [1.0 版](/zh-tw/versions/1-0/) | — |
+| 第一章·幕間 | — | [1.0 版](/zh-tw/versions/1-0/) | — |
+| 第二章 | 在空洞的中心呼喚……？ | [1.0 版](/zh-tw/versions/1-0/) | — |
+| 第二章·幕間 | — | [1.0 版](/zh-tw/versions/1-0/) | — |
+| 第二章間章 | 非常任務 | [1.0 版](/zh-tw/versions/1-0/) | — |
+| 第二章間章·幕間 | — | [1.0 版](/zh-tw/versions/1-0/) | — |
+| 第三章 | 危樓夜尋蹤 | [1.0 版](/zh-tw/versions/1-0/) | — |
+| 獨家視界 | 臥底藍調 | [1.1 版](/zh-tw/versions/1-1/) | 完成第一季·第三章「危樓夜尋蹤」 |
+| 第四章 | 火獄騎行 | [1.2 版](/zh-tw/versions/1-2/) | 完成獨家視界「臥底藍調」 |
+| 獨家視界 | 虛擬殺機 | [1.3 版](/zh-tw/versions/1-3/) | 完成「悠然插曲·意外的新顧客」 |
+| 第五章 | 星流霆擊 | [1.4 版](/zh-tw/versions/1-4/) | 完成第一季·第四章「火獄騎行」、獨家視界「虛擬殺機」 |
+| 獨家視界 | 閃耀的此刻 | [1.5 版](/zh-tw/versions/1-5/) | 完成「悠然插曲·金翅雀逃跑計畫」 |
+| 尾音 上 | 將眼淚與過往一同埋葬 上 | [1.6 版](/zh-tw/versions/1-6/) | 完成「悠然插曲·金翅雀逃跑計畫」、獨家視界「閃耀的此刻」 |
+| 尾音 下 | 將眼淚與過往一同埋葬 下 | [1.7 版](/zh-tw/versions/1-7/) | 完成第一季·尾音 上「將眼淚與過往一同埋葬 上」 |
+
+## 第二季
+
+| 章節 | 標題 | 版本 | 開放條件 |
+| --- | --- | --- | --- |
+| 第一章 | 雲霞同歸處 | [2.0 版](/zh-tw/versions/2-0/) | 完成第一季·尾音 下「將眼淚與過往一同埋葬 下」 |
+| 第二章 | 遲吟的浪湧 | [2.1 版](/zh-tw/versions/2-1/) | 完成第二季·第一章「雲霞同歸處」 |
+| 第三章 | 不要溫和地走入那良夜 | [2.2 版](/zh-tw/versions/2-2/) | 完成第二季·第二章「遲吟的浪湧」 |
+| 第四章 | 可曾記得夢 | [2.3 版](/zh-tw/versions/2-3/) | 完成第二季·第三章「不要溫和地走入那良夜」 |
+| 第五章 | 將臨未抵的深淵 | [2.4 版](/zh-tw/versions/2-4/) | 完成第二季·第四章「可曾記得夢」 |
+| 第六章 | 微光引燈時 | [2.5 版](/zh-tw/versions/2-5/) | 完成第二季·第五章「將臨未抵的深淵」 |
+| 間章 | 舊夢的安可曲 | [2.6 版](/zh-tw/versions/2-6/) | 完成第二季·第六章「微光引燈時」 |
+| 尾音 上 | 新·艾利都日落時 上 | [2.7 版](/zh-tw/versions/2-7/) | 完成第二季·間章「舊夢的安可曲」 |
+| 尾音 下 | 新·艾利都日落時 下 | [2.8 版](/zh-tw/versions/2-8/) | 完成第二季·尾音 上「新·艾利都日落時 上」 |
+
+## 第三季
+
+| 章節 | 標題 | 版本 | 開放條件 |
+| --- | --- | --- | --- |
+| 第一章 | 某個夢遊者的自白 | [3.0 版](/zh-tw/versions/3-0/) | 完成第二季·尾音 下「新·艾利都日落時 下」 |
+| 第二章 | 漫長的告別 | [3.1 版](/zh-tw/versions/3-1/) | 完成第三季·第一章「某個夢遊者的自白」 |
+| 第三章 | 她與她的隱秘往事 | [3.2 版](/zh-tw/versions/3-2/) | 完成第三季·第二章「漫長的告別」 |
+| 第四章 | 重返天空的旅程 | [3.3 版](/zh-tw/versions/3-3/) | 完成第三季·第三章「她與她的隱秘往事」 |
+| 第五章 | 長日終盡 | [3.4 版](/zh-tw/versions/3-4/) | 完成第三季·第四章「重返天空的旅程」 |
+
+## 代理人秘聞
+
+| 代理人 | 標題 | 版本 | 開放 | 開放條件 |
+| --- | --- | --- | --- | --- |
+| [青衣](/zh-tw/agents/qingyi/) | 失蹤邦口 | [1.1 版](/zh-tw/versions/1-1/) | 版本更新後（2024-08-14） | 完成第一季·第二章間章「非常任務」 |
+| [柏妮思](/zh-tw/agents/burnice/) | 幸運當頭 | [1.2 版](/zh-tw/versions/1-2/) | 2024-10-16 12:00（伺服器時間） | 完成「悠然插曲·意外的新顧客」 |
+| [萊特](/zh-tw/agents/lighter/) | 無人喝彩之冠 | [1.3 版](/zh-tw/versions/1-3/) | 2024-11-27 12:00（伺服器時間） | 完成「悠然插曲·意外的新顧客」 |
+| [悠真](/zh-tw/agents/harumasa/) | 此地長眠者 | [1.4 版](/zh-tw/versions/1-4/) | 2024-12-30 12:00（伺服器時間） | 完成「悠然插曲·金翅雀逃跑計畫」 |
+| [艾蓮](/zh-tw/agents/ellen/) | 我是艾蓮，在忙，有事留言 | [1.5 版](/zh-tw/versions/1-5/) | 版本更新後（2025-01-22） | 完成第一季·第三章「危樓夜尋蹤」 |
+| [零號·安比](/zh-tw/agents/soldier-0-anby/) | 白銀的復甦 | [1.6 版](/zh-tw/versions/1-6/) | 版本更新後（2025-03-12） | 完成「悠然插曲·金翅雀逃跑計畫」 |
+| [「扳機」](/zh-tw/agents/trigger/) | 目不可及 | [1.6 版](/zh-tw/versions/1-6/) | 2025-04-02 12:00（伺服器時間） | 完成「悠然插曲·意外的新顧客」 |
+| [橘福福](/zh-tw/agents/ju-fufu/) | 《猛虎伏魔傳！》 | [2.0 版](/zh-tw/versions/2-0/) | 2025-06-25 12:00（伺服器時間） | 完成第二季·第一章「雲霞同歸處」 |
+| [「席德」](/zh-tw/agents/seed/) | 花之谷的芙羅拉 | [2.2 版](/zh-tw/versions/2-2/) | 版本更新後（2025-09-04） | 完成第二季·第三章「不要溫和地走入那良夜」 |
+| [盧西婭](/zh-tw/agents/lucia/) | 失夢者奇譚 | [2.3 版](/zh-tw/versions/2-3/) | 版本更新後（2025-10-15） | 完成第二季·第四章「可曾記得夢」 |

@@ -17,6 +17,7 @@ It changes no page and reads the English pages only: the other languages carry t
 | The English text (`sContent`) of every official notice a page cites, published on or after the earliest notice of the newest version | A SHA-256 from the last `--write` | `manifest.json` (`cited`) |
 | The newest commit that touches `store/zzz/` in `EnkaNetwork/API-docs` (GitHub API) | `records/pins.json` | `records/pins.json` |
 | `gacha/list.json` of the official Signal Search details | The channel ids recorded at the last `--write` | `manifest.json` (`gacha`) |
+| The items of the Bangboo channel (gacha type 5001, English edition) | The ids and ranks in `records/bangboo.json` | `records/bangboo.json` |
 | Dates in each page's `caveat` | `lastVerified` and the present (UTC+8; a date without a time counts from the end of the day) | The pages |
 
 A line names a notice id, a channel id, a commit or our pages, never a title: a title can name an agent who is not released, and the report goes into a public issue (`AGENTS.md`).
@@ -35,6 +36,8 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 | `not in the manifest` | A cited notice of the current version has no fingerprint yet | Check that the pages it names agree with it, then `--write` |
 | `new game data` | Enka's store changed after the pinned commit | Follow "New game data" below |
 | `new channel details` | A Signal Search channel opened that the manifest lacks | Fetch the details (`python3 -I pipeline/fetch.py gacha`), compare with `systems/signal-search` (rates, pools, Custom Search candidates, the channels it cites) and update it in every language |
+| `new Bangboo` | The Bangboo channel lists an item id that `records/bangboo.json` lacks | Usually with a new version notice: run the pipeline from step 1 (`fetch.py gacha`, then `build_version_content.py`); a Bangboo no notice adds keeps the version "—" |
+| `Bangboo rank changed`, `Bangboo left the channel` | The channel's item differs from the record | Fetch the details, run `build_version_content.py` and `build_pages.py`, and check `bangboo` in every language |
 | `caveat date passed` | A date in a caveat was in the future when the page was verified and is past now | Update the caveat and the sentences that name it in every language |
 | `note: new notice` | Any other new notice: events, maintenance of a tool, guidelines | Nothing is due; `--write` records it as known |
 

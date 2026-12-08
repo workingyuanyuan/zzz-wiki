@@ -21,6 +21,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167559
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -37,6 +39,8 @@ sources:
 | Faction | Unknown Realm |
 | Signature W-Engine | [Iridescent Starsong](/w-engines/) |
 | Added in | [Version 3.4](/versions/3-4/) |
+| Obtained | Exclusive Channels (limited), free from an event in version 3.4 |
+| Outfits | [Cosmic Beat](/outfits/) |
 | English voice | Alice Himora / Song vocals: Chevy |
 | Japanese voice | Nazuka Kaori / Song vocals: Chevy |
 | Chinese voice | 钱琛 / 歌：Chevy |
@@ -44,7 +48,7 @@ sources:
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -57,6 +61,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 96 | 96 |
 | Anomaly Proficiency | 95 | 95 |
 | Base Energy Regen | 1.2 | 1.2 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 704 | 108 | 57 |
+| Lv. 10 | 0 | 1563 | 165 | 126 |
+| Lv. 10 | 1 | 2046 | 204 | 165 |
+| Lv. 20 | 1 | 3001 | 267 | 242 |
+| Lv. 20 | 2 | 3484 | 305 | 281 |
+| Lv. 30 | 2 | 4440 | 369 | 358 |
+| Lv. 30 | 3 | 4923 | 408 | 397 |
+| Lv. 40 | 3 | 5878 | 471 | 474 |
+| Lv. 40 | 4 | 6361 | 509 | 513 |
+| Lv. 50 | 4 | 7316 | 573 | 590 |
+| Lv. 50 | 5 | 7799 | 612 | 629 |
+| Lv. 60 | 5 | 8754 | 675 | 706 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | Percent HP +6% | Percent HP +6% |
+| 2 | Base ATK +25 | Percent HP +6%, Base ATK +25 |
+| 3 | Percent HP +6% | Percent HP +12%, Base ATK +25 |
+| 4 | Base ATK +25 | Percent HP +12%, Base ATK +50 |
+| 5 | Percent HP +6% | Percent HP +18%, Base ATK +50 |
+| 6 | Base ATK +25 | Percent HP +18%, Base ATK +75 |
 
 ## Signal Search channels
 

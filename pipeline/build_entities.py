@@ -6,10 +6,16 @@ files, the official site's character and faction lists and records/released.json
 Only released entries are written (AGENTS.md). Base stats follow Enka's formula
 (docs/zzz/api.md, Formulas, Agent Stats): base + growth x (level - 1) / 10000 + promotion
 bonus + core skill bonus, each part floored. Level 60 means promotion 6 and core skill F (6).
+An agent's `by_promotion` holds Base HP, ATK and DEF at the first and last level of each
+promotion without core skill enhancements, and `core` what each of the six enhancements adds
+(the store's values are cumulative). A W-Engine's `lv60` is its base ATK and advanced stat at
+level 60 after the fifth modification, by the Approximate W-Engine formula of the same document,
+floored; the script stops when cache/enka/<commit>/api.md no longer gives these formulas.
 """
 
 import json
 import math
+from decimal import Decimal
 import re
 import sys
 from pathlib import Path
@@ -51,7 +57,49 @@ def stat(av: dict, pid: str, level: int, promotion: int, core: int) -> int | Non
     return base + growth + promo + core_v
 
 
+# docs/zzz/api.md, Formulas, Approximate, W-Engine: the two lines the Lv. 60 values follow.
+W_MAIN = "MainStat.PropertyValue * (1 + 0.1568166666666667 * Level + 0.8922 * BreakLevel)"
+W_SECONDARY = "SecondaryStat.PropertyValue * (1 + 0.3 * BreakLevel)"
+# Steel Cushion (14102), the worked example of the same document: 684 ATK and 2400 (CRIT Rate 24%).
+W_EXAMPLE = (14102, 684, 2400)
+# Promotion steps: (level, promotion). Promotion n holds levels 10(n-1) to 10n; promotion 1 adds nothing.
+PROMOTION_ROWS = [(1, 1), (10, 1), (10, 2), (20, 2), (20, 3), (30, 3), (30, 4), (40, 4), (40, 5), (50, 5), (50, 6), (60, 6)]
+BASE_STATS = {"hp": "11101", "atk": "12101", "def": "13101"}
+
+
+def w_engine_lv60(w: dict, level: int = 60, modification: int = 5) -> tuple[int, int]:
+    """Base ATK and advanced stat by the Approximate formula, floored (decimal arithmetic, so that
+    a product that is a whole number is not floored one below by binary rounding)."""
+    main = Decimal(w["MainStat"]["PropertyValue"]) * (1 + Decimal("0.1568166666666667") * level + Decimal("0.8922") * modification)
+    sec = Decimal(w["SecondaryStat"]["PropertyValue"]) * (1 + Decimal("0.3") * modification)
+    return math.floor(main), math.floor(sec)
+
+
+def by_promotion(av: dict) -> list[dict]:
+    rows = []
+    for level, promo in PROMOTION_ROWS:
+        row = {"level": level, "promotion": promo}
+        for s, pid in BASE_STATS.items():
+            row[s] = stat(av, pid, level, promo, 0)
+        rows.append(row)
+    return rows
+
+
+def core_steps(av: dict) -> list[dict]:
+    """What each of the six core skill enhancements adds, and the running total (store values)."""
+    cep = av.get("CoreEnhancementProps") or []
+    out = []
+    for i in range(1, len(cep)):
+        out.append({"step": i, "adds": {p: v - cep[i - 1].get(p, 0) for p, v in cep[i].items()},
+                    "total": dict(cep[i])})
+    return out
+
+
 def main() -> int:
+    api = (ENKA / "api.md").read_text(encoding="utf-8")
+    for line in (W_MAIN, W_SECONDARY):
+        if line not in api:
+            sys.exit(f"docs/zzz/api.md at the pin no longer gives: {line}")
     locs = load(ENKA / "locs.json")
     avatars = load(ENKA / "avatars.json")
     weapons = load(ENKA / "weapons.json")
@@ -144,9 +192,18 @@ def main() -> int:
             "voice": vas,
             "signature_w_engine": int(weapon) if ("w-engine", weapon) in rel else None,
             "stats": {"lv1": lv(1, 0, 0), "lv60": lv(60, 6, 6)},
+            "by_promotion": by_promotion(av),
+            "core": core_steps(av),
             "release": {k2: r[k2] for k2 in ("version", "date", "clock", "notice")},
             "art": art,
         })
+    for a in agents:
+        # The table by promotion and the core skill steps add up to the Lv. 1 and Lv. 60 rows.
+        first, last = a["by_promotion"][0], a["by_promotion"][-1]
+        total = a["core"][-1]["total"] if a["core"] else {}
+        for s_, pid in BASE_STATS.items():
+            if first[s_] != a["stats"]["lv1"][s_] or last[s_] + total.get(pid, 0) != a["stats"]["lv60"][s_]:
+                sys.exit(f"{a['name']['en']}: {s_} by promotion does not add up to the Lv. 1 / Lv. 60 values")
     agents.sort(key=lambda a: (tuple(int(x) for x in a["release"]["version"].split(".")), a["release"]["date"] or "", a["id"]))
 
     sig = {a["signature_w_engine"]: a["id"] for a in agents if a["signature_w_engine"]}
@@ -162,10 +219,15 @@ def main() -> int:
             "specialty": w["ProfessionType"],
             "base_atk": w["MainStat"]["PropertyValue"],
             "secondary": {"property": w["SecondaryStat"]["PropertyId"], "value": w["SecondaryStat"]["PropertyValue"]},
+            "lv60": dict(zip(("base_atk", "secondary"), w_engine_lv60(w))),
             "signature_of": sig.get(int(k)),
             "release": {k2: r[k2] for k2 in ("version", "date", "clock", "notice")},
         })
     wengines.sort(key=lambda w: ("SAB".index(w["rarity"]), w["id"]))
+    wid, atk, sec = W_EXAMPLE
+    if w_engine_lv60(weapons[str(wid)]) != (atk, sec):
+        sys.exit(f"W-Engine {wid}: the formula gives {w_engine_lv60(weapons[str(wid)])}, the document's example {(atk, sec)}")
+    print(f"W-Engine {wid} at Lv. 60, modification 5: ATK {atk}, advanced stat {sec} (the document's example)")
 
     discs = []
     for k, s in equips["Suits"].items():

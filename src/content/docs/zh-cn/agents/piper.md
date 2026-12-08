@@ -23,20 +23,24 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126046
   - title: "「砺世澄沧」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/127414
-  - title: "1.7版本限时频道（上期）"
+  - title: "1.7版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/155563
-  - title: "2.1版本限时频道（上期）"
+  - title: "2.1版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/157675
-  - title: "2.3版本限时频道（上期）"
+  - title: "2.3版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/160175
-  - title: "2.7版本限时频道（上期）"
+  - title: "2.7版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/163213
-  - title: "3.0版本限时频道（上期）"
+  - title: "3.0版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/164735
-  - title: "3.1版本限时频道"
+  - title: "3.1版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
+  - title: "官方调频详情 热门卡司（2026-12-08 读取）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
 
 ![派派，官方立绘](/art/agents/piper.webp)
@@ -52,6 +56,7 @@ sources:
 | 全名 | 派派·韦尔 |
 | 专属音擎 | [轰鸣座驾](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
+| 取得方式 | 「热门卡司」常驻频段、独家频段 |
 | 英语配音 | Suzie Yeung |
 | 日语配音 | 石见舞菜香 |
 | 中文配音 | 吴哲茹 |
@@ -59,7 +64,7 @@ sources:
 
 ## 基础属性
 
-60 级数值为突破 6 次、核心技强化 6 次，不含音擎与驱动盘。
+60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
 
 | 属性 | Lv.1 | Lv.60 |
 | --- | --- | --- |
@@ -73,9 +78,41 @@ sources:
 | 异常精通 | 118 | 118 |
 | 基础能量自动回复 | 1.2 | 1.56 |
 
-## 调频频道
+## 各突破阶段属性
 
-| 频道 | 版本 | 概率提升 | 开始 | 结束 |
+不含核心技强化的基础生命值、攻击力与防御力。每次突破都在同一等级提升属性。
+
+| 等级 | 突破次数 | 基础生命值 | 基础攻击力 | 基础防御力 |
+| --- | --- | --- | --- | --- |
+| Lv.1 | 0 | 561 | 109 | 49 |
+| Lv.10 | 0 | 1246 | 166 | 109 |
+| Lv.10 | 1 | 1631 | 205 | 143 |
+| Lv.20 | 1 | 2392 | 270 | 210 |
+| Lv.20 | 2 | 2777 | 309 | 244 |
+| Lv.30 | 2 | 3538 | 373 | 310 |
+| Lv.30 | 3 | 3923 | 412 | 343 |
+| Lv.40 | 3 | 4684 | 476 | 410 |
+| Lv.40 | 4 | 5069 | 515 | 444 |
+| Lv.50 | 4 | 5830 | 580 | 511 |
+| Lv.50 | 5 | 6215 | 619 | 545 |
+| Lv.60 | 5 | 6976 | 683 | 612 |
+
+## 核心技强化
+
+六次强化各提升一项属性；累计为该次强化后的加成总和。
+
+| 强化 | 提升 | 累计 |
+| --- | --- | --- |
+| 1 | 基础能量自动回复 +0.12 | 基础能量自动回复 +0.12 |
+| 2 | 基础攻击力 +25 | 基础能量自动回复 +0.12、基础攻击力 +25 |
+| 3 | 基础能量自动回复 +0.12 | 基础能量自动回复 +0.24、基础攻击力 +25 |
+| 4 | 基础攻击力 +25 | 基础能量自动回复 +0.24、基础攻击力 +50 |
+| 5 | 基础能量自动回复 +0.12 | 基础能量自动回复 +0.36、基础攻击力 +50 |
+| 6 | 基础攻击力 +25 | 基础能量自动回复 +0.36、基础攻击力 +75 |
+
+## 调频频段
+
+| 频段 | 版本 | 概率提升 | 开始 | 结束 |
 | --- | --- | --- | --- | --- |
 | 荣焰桂冠 | [1.2 版](/zh-cn/versions/1-2/) | A 级 | 1.2 版本更新后（2024-09-25） | 2024-10-16 11:59（服务器时间） |
 | 砺世澄沧 | [1.4 版](/zh-cn/versions/1-4/) | A 级 | 1.4 版本更新后（2024-12-18） | 2025-01-21 14:59（服务器时间） |

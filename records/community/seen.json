@@ -2,12 +2,1927 @@
  "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
  "seen": [
   {
+   "id": "BV1wkYs64ELz",
+   "published": "2026-09-09",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】克拉蕾0-6画毕业面板！暴击防御需要多少？驱动盘配装？技能加点？",
+   "reason": "one guide per agent: 梦轩dada's full 克拉蕾 guide BV1q3Ys6mEYi taken for the same version"
+  },
+  {
+   "id": "BV1wkYs6tEiN",
+   "published": "2026-09-09",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】克拉蕾-喂饭级入门手法攻略！boss实战手法演示解说！",
+   "reason": "one guide per agent: 梦轩dada's full 克拉蕾 guide BV1q3Ys6mEYi (build, teams, rotation, Mindscape Cinema) taken for the same version"
+  },
+  {
+   "id": "BV1U9ag6ZECA",
+   "published": "2026-09-25",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】洛克茜角色攻略！技能机制|配队|驱动盘|音擎|毕业面板|影画抽取推荐",
+   "reason": "published before 洛克茜 was released (channel from 2026-09-30 12:00 server time): played before release"
+  },
+  {
+   "id": "BV1iLaX6REsK",
+   "published": "2026-09-30",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】洛克茜0-6画毕业面板！暴击到底需要多少？驱动盘配装？技能加点？",
+   "reason": "published 2026-09-30 10:00 UTC+8, before 洛克茜's channel opened (12:00 server time): played before release"
+  },
+  {
+   "id": "BV1d9JQ6dE1C",
+   "published": "2026-10-16",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】菲欧妮强度实测和影画抽取推荐！0+1还是1+0？到底比柏妮思强多少？",
+   "reason": "published before version 3.3 was released (2026-10-21 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1e7JQ6HExq",
+   "published": "2026-10-16",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】菲欧妮0-6画毕业面板！驱动盘带蓝调还是谶羽？技能加点？异常掌控精通？",
+   "reason": "published before version 3.3 was released (2026-10-21 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1B5nz6ZEwd",
+   "published": "2026-10-21",
+   "decided": "2026-12-08 20:25",
+   "creator": "花如昨",
+   "title": "出人意料的是 塞维利安想吃满核心技被动 目前最佳的队友是洛克茜",
+   "reason": "published before 赛维里安 was released (channel from 2026-11-11 12:00 server time): played before release"
+  },
+  {
+   "id": "BV1FNnv6JEjq",
+   "published": "2026-10-21",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】菲欧妮喂饭级入门手法攻略！技能机制-配队推荐！",
+   "reason": "one guide per agent: 梦轩dada's full 菲欧妮 guide BV1jGnv6yEww taken for the same version"
+  },
+  {
+   "id": "BV1pBnv6dEXT",
+   "published": "2026-10-21",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】菲欧妮0-6画毕业面板！驱动盘搭配？精通？攻击要多少？",
+   "reason": "one guide per agent: 梦轩dada's full 菲欧妮 guide BV1jGnv6yEww taken for the same version"
+  },
+  {
+   "id": "BV1NNWj6EEeP",
+   "published": "2026-11-11",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】赛维里安0-6画毕业面板！驱动盘？暴击率？暴伤？技能加点？",
+   "reason": "one guide per agent: 梦轩dada's full 赛维里安 guide BV1hPW166E6a taken for the same version"
+  },
+  {
+   "id": "BV1Z3WG6dEnk",
+   "published": "2026-11-11",
+   "decided": "2026-12-08 20:25",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】赛维里安0-6画角色攻略！角色技能机制/音擎/配队推荐/影画抽取建议！11还是21？",
+   "reason": "published 2026-11-11 09:30 UTC+8, before 赛维里安's channel opened (12:00 server time): played before release"
+  },
+  {
    "id": "BV1Cu1ezPE19",
    "published": "2026-12-01",
    "decided": "2026-12-08 14:39",
    "creator": "毕加丶",
    "title": "",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release, not on 3.4 live servers"
+  },
+  {
+   "id": "BV1GxLQ63EdZ",
+   "published": "2026-06-17",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】佩洛伊斯-喂饭级入门手法攻略！boss实战手法解说！",
+   "reason": "one guide per agent: 梦轩dada's full 佩洛伊斯 guide BV1amLD6TECo taken (published later the same day, same version)"
+  },
+  {
+   "id": "BV1V4LQ66EcP",
+   "published": "2026-06-17",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】佩洛伊斯毕业面板！驱动盘选择？百暴面板暴击率？技能加点？",
+   "reason": "one guide per agent: 梦轩dada's full 佩洛伊斯 guide BV1amLD6TECo taken (published later the same day, same version)"
+  },
+  {
+   "id": "BV1gzjT6mEab",
+   "published": "2026-06-16",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】佩洛伊斯全方位角色攻略！技能机制|配队|驱动盘|音擎|毕业面板|影画介绍",
+   "reason": "published before 佩洛伊斯 was released (3.0 update 2026-06-17 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1G4LQ66EqW",
+   "published": "2026-06-17",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】维琳娜-喂饭级入门手法攻略！boss实战手法解说！",
+   "reason": "one guide per agent: 梦轩dada's full 维琳娜 guide BV1ZEL969E1o taken (published later the same day, same version)"
+  },
+  {
+   "id": "BV1a4LQ66E1P",
+   "published": "2026-06-17",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】维琳娜0-6画毕业面板！全异常角色配队推荐！驱动盘属性选择？精通？有效词条？",
+   "reason": "one guide per agent: 梦轩dada's full 维琳娜 guide BV1ZEL969E1o taken (published later the same day, same version)"
+  },
+  {
+   "id": "BV1sGEy6mEQG",
+   "published": "2026-06-12",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】维琳娜全方位角色攻略！技能机制|配队|驱动盘|音擎|毕业面板|影画抽取推荐",
+   "reason": "published before 维琳娜 was released (channel from 2026-06-17 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1wGJq6bEew",
+   "published": "2026-10-21",
+   "decided": "2026-12-08 23:00",
+   "creator": "灵泉laiy",
+   "title": "【绝区零/完全解析】维琳娜复刻抽取建议 超详细攻略指南",
+   "reason": "rerun guide by a small channel (about 7,700 followers); 梦轩dada's full guide BV1ZEL969E1o kept as the guide ordinary players use"
+  },
+  {
+   "id": "BV18jp366Efn",
+   "published": "2026-10-11",
+   "decided": "2026-12-08 23:00",
+   "creator": "男巫30",
+   "title": "3.3维琳娜复刻攻略及抽取建议",
+   "reason": "rerun guide by a small channel (about 3,300 followers), published before 3.3; 梦轩dada's full guide BV1ZEL969E1o kept"
+  },
+  {
+   "id": "BV1w3Mh61EjT",
+   "published": "2026-07-08",
+   "decided": "2026-12-08 23:00",
+   "creator": "梦轩dada",
+   "title": "【绝区零】佩洛伊斯专辅？诺姆值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料  3.0诺姆攻略",
+   "reason": "newer re-review of 诺姆 by a sizeable creator taken: 粥粥的终极理解 BV12d436mEmD (3.3)"
+  },
+  {
+   "id": "BV1RYpZ6LE2r",
+   "published": "2026-10-13",
+   "decided": "2026-12-08 23:00",
+   "creator": "男巫30",
+   "title": "3.3诺姆复刻攻略及抽取建议",
+   "reason": "one guide per agent: 粥粥的终极理解's newer 诺姆 guide BV12d436mEmD taken; this channel is small (about 3,300 followers)"
+  },
+  {
+   "id": "BV1J6Ma6yETa",
+   "published": "2026-07-08",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】诺姆-喂饭级入门手法攻略！boss实战手法演示解说！",
+   "reason": "one guide per agent: 粥粥的终极理解's newer 诺姆 guide BV12d436mEmD taken"
+  },
+  {
+   "id": "BV1vFMt6xEDL",
+   "published": "2026-07-08",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】诺姆0-6画毕业面板！驱动盘属性选择！",
+   "reason": "one guide per agent: 粥粥的终极理解's newer 诺姆 guide BV12d436mEmD taken"
+  },
+  {
+   "id": "BV1inTp6kEaL",
+   "published": "2026-07-03",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】诺姆全方位角色攻略！技能机制|配队|驱动盘|音擎|毕业面板|影画抽取推荐",
+   "reason": "published before 诺姆 was released (channel from 2026-07-08 12:00 server time): played before release"
+  },
+  {
+   "id": "BV1T63B6SEyM",
+   "published": "2026-07-29",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】蕾米埃尔丹-喂饭级入门手法攻略！boss实战手法演示解说！",
+   "reason": "one guide per agent: 梦轩dada's full 蕾米埃尔 guide BV1U3326rEh5 taken (published later the same day, same version)"
+  },
+  {
+   "id": "BV1Dr3k6eE7G",
+   "published": "2026-07-29",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】蕾米埃尔毕业面板！攻击力4000！精通？驱动盘配装？技能加点？",
+   "reason": "one guide per agent: 梦轩dada's full 蕾米埃尔 guide BV1U3326rEh5 taken (published later the same day, same version)"
+  },
+  {
+   "id": "BV151gh6uE7Z",
+   "published": "2026-07-24",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】蕾米埃尔丹0-6画毕业面板！驱动盘配装？技能加点？",
+   "reason": "published before 蕾米埃尔 was released (channel from 2026-07-29 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1Rsga6rE96",
+   "published": "2026-07-24",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】蕾米埃尔丹全方位角色攻略！技能机制|基础手法|配队推荐|毕业面板|驱动盘？",
+   "reason": "published before 蕾米埃尔 was released (channel from 2026-07-29 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1oN3T6GEHx",
+   "published": "2026-07-25",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】蕾米埃尔丹0-6画影画介绍及抽取建议！抽11还是21？",
+   "reason": "published before 蕾米埃尔 was released (channel from 2026-07-29 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1AZ856REwc",
+   "published": "2026-08-19",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】希格莉德0-6画毕业面板！暴击暴伤需要多少？驱动盘音擎配装？技能加点？",
+   "reason": "one guide per agent: 梦轩dada's full 希格莉德 guide BV1dZ876HEN7 taken (published later the same day, same version)"
+  },
+  {
+   "id": "BV1ou8L6jEiD",
+   "published": "2026-08-19",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】希格莉德-喂饭级入门手法攻略！boss实战手法演示解说！",
+   "reason": "one guide per agent: 梦轩dada's full 希格莉德 guide BV1dZ876HEN7 taken (published later the same day, same version)"
+  },
+  {
+   "id": "BV1mCgF6uEW7",
+   "published": "2026-08-14",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】01希格莉德绝境危局强袭！实战演示！双马尾马娘大姐姐！！！",
+   "reason": "published before 希格莉德 was released (channel from 2026-08-19 12:00 server time): played before release"
+  },
+  {
+   "id": "BV1q2t26vEVy",
+   "published": "2026-09-09",
+   "decided": "2026-12-08 23:00",
+   "creator": "灵泉laiy",
+   "title": "【绝区零/完全解析】南宫羽复刻抽取建议 超详细攻略指南",
+   "reason": "rerun guide by a small channel (about 7,700 followers); 梦轩dada's full guide BV1BXQqBAEdz kept as the guide ordinary players use"
+  },
+  {
+   "id": "BV1Mt4Q6FEZH",
+   "published": "2026-08-30",
+   "decided": "2026-12-08 23:00",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】谁才是雅的未来最佳队友？精通雅？还是雅南柚？南宫复刻到底抽不抽？",
+   "reason": "about 雅's teams and pull planning, not a guide to 南宫羽; 梦轩dada's full guide BV1BXQqBAEdz kept"
+  },
+  {
+   "id": "BV1Ssa86JExr",
+   "published": "2026-09-30",
+   "decided": "2026-12-08 23:00",
+   "creator": "灵泉laiy",
+   "title": "【绝区零/完全解析】普罗米娅复刻抽取建议 超详细攻略指南",
+   "reason": "rerun guide by a small channel (about 7,700 followers); 梦轩dada's full guide BV1k1RWB3Em2 kept as the guide ordinary players use"
+  },
+  {
+   "id": "BV1QQ416EEKG",
+   "published": "2026-08-30",
+   "decided": "2026-12-08 23:00",
+   "creator": "男巫30",
+   "title": "3.2普罗米娅复刻攻略及抽取建议",
+   "reason": "rerun guide by a small channel (about 3,300 followers); 梦轩dada's full guide BV1k1RWB3Em2 kept"
+  },
+  {
+   "id": "BV1G9TNzTEsM",
+   "published": "2025-06-06",
+   "decided": "2026-12-09",
+   "creator": "梦轩dada",
+   "title": "【绝区零】顶级T0？真人权降临！仪玄保姆级攻略！配队&养成全面分析角色教学！配装 驱动盘 音擎 武器 养成材料 2.0 版本卡池 老玩家回归必看",
+   "reason": "one guide per agent: 粥粥的终极理解's 仪玄 rerun guide BV1wkzfBTEfg (2026-01-31, 2.5) is newer, by a creator with about 578,000 followers"
+  },
+  {
+   "id": "BV1GZTnzSEyE",
+   "published": "2025-06-05",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】仪玄喂饭级攻略！没有橘福福强度够吗？",
+   "reason": "published 2025-06-05, before 仪玄 was released (2.0 update 2025-06-06 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1ZE7wzfE2v",
+   "published": "2025-05-31",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】仪玄全方位角色攻略！机制手法|驱动盘音擎|配队|强度评价|影画抽取建议|毕业面板推荐！",
+   "reason": "published before 仪玄 was released (2.0 update 2025-06-06 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1kB7Dz3EjZ",
+   "published": "2025-06-02",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】仪玄0-6影画伤害提升，抽取建议及实战手法攻略！各影画输出手法一样吗？",
+   "reason": "published before 仪玄 was released (2.0 update 2025-06-06 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1SETNzcEh6",
+   "published": "2025-06-06",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】仪玄毕业面板推荐！0+1？1+1？2+1？6+1？驱动盘|音擎|技能养成",
+   "reason": "one guide per agent: 粥粥的终极理解's newer 仪玄 rerun guide BV1wkzfBTEfg taken"
+  },
+  {
+   "id": "BV1N2MyzuErt",
+   "published": "2025-06-14",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】仪玄毕业面板推荐！喂饭级精讲！0+1？1+1？2+1？6+5？驱动盘|音擎|养成，选以太还是选生命值？",
+   "reason": "one guide per agent: 粥粥的终极理解's newer 仪玄 rerun guide BV1wkzfBTEfg taken"
+  },
+  {
+   "id": "BV1xnTNzfECY",
+   "published": "2025-06-06",
+   "decided": "2026-12-09",
+   "creator": "阿尘杂货铺",
+   "title": "【绝区零】可以脸滚键盘，但不推荐！仪玄全面攻略：输出逻辑，手法思路，配队玩法，双连携教程，与雅的区别，培养抽取建议「阿尘攻略铺」",
+   "reason": "one guide per agent: 粥粥的终极理解's newer 仪玄 rerun guide BV1wkzfBTEfg taken"
+  },
+  {
+   "id": "BV12Ucvz8EYR",
+   "published": "2026-02-12",
+   "decided": "2026-12-09",
+   "creator": "清澈不是澈",
+   "title": "【卫非地杂谈】仪玄复刻，不推荐补二命，没队友直接跳。作为仪玄老吃家，谈谈现版本仪玄的强度和二命的幽默之处",
+   "reason": "a small channel's rerun opinion (about 28,000 views), not a full guide; 粥粥的终极理解's 仪玄 rerun guide BV1wkzfBTEfg taken"
+  },
+  {
+   "id": "BV1Fx7kz7EWe",
+   "published": "2025-06-02",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】潘引壶喂饭级攻略！值得养吗？0画毕业指南！",
+   "reason": "published 2025-06-02, before 潘引壶 was released (2.0 update 2025-06-06 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1uFTKzAEQa",
+   "published": "2025-06-06",
+   "decided": "2026-12-09",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】潘引壶：音擎/驱动盘/配队讲解",
+   "reason": "one guide per agent: 打游戏的老二's later 潘引壶 guide BV1maTazKE4J (2025-06-09, larger channel) taken"
+  },
+  {
+   "id": "BV17RTVzBE6n",
+   "published": "2025-06-07",
+   "decided": "2026-12-09",
+   "creator": "请叫我952七",
+   "title": "【绝区零】平民仪玄潘引壶实战测评，最佳第三人是谁？师傅真的好香啊！",
+   "reason": "a team test of 仪玄 and 潘引壶, not a 潘引壶 guide; 打游戏的老二's guide BV1maTazKE4J taken"
+  },
+  {
+   "id": "BV1TqK8zwE6p",
+   "published": "2025-06-24",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】橘福福喂饭级攻略！对仪玄提升大吗？悠真，伊芙琳...搭配橘福福如何？",
+   "reason": "published 2025-06-24, before 橘福福 was released (banner 2025-06-25 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV172KczaEhp",
+   "published": "2025-06-20",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】橘福福全方位角色攻略！机制定位|实战手法|配装配队|强度评价|影画抽取建议|毕业面板",
+   "reason": "published before 橘福福 was released (banner 2025-06-25 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1zYK7zLEvx",
+   "published": "2025-06-25",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】橘福福毕业面板推荐！0+0？1+0？1+1？6+1？驱动盘|音擎|技能养成",
+   "reason": "one guide per agent: 梦轩dada's full 橘福福 guide BV1NuK3zBE9A taken (same day, same version)"
+  },
+  {
+   "id": "BV1DNxTzpEah",
+   "published": "2025-10-05",
+   "decided": "2026-12-09",
+   "creator": "毕加丶",
+   "title": "【橘福福2.3】复刻攻略！怎么补强？有哪些配队？怎么玩？怎么养？仪玄/卢西娅/伊德海莉/伊芙琳/席德奥菲丝等",
+   "reason": "a rerun guide by a channel of about 105,000 followers; 梦轩dada's full launch guide BV1NuK3zBE9A (about 1.8 million followers) kept"
+  },
+  {
+   "id": "BV1uju6zTEVx",
+   "published": "2025-07-15",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】浮波柚叶喂饭级攻略！异常队新晋之神！雅，柳，简，薇薇安，柏妮思都能搭配~",
+   "reason": "published 2025-07-15, before 柚叶 was released (2.1 update 2025-07-16 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1fKGMzeE3N",
+   "published": "2025-07-10",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】浮波柚叶全方位角色攻略！异常队人权辅助！机制定位|配队|驱动盘|音擎|毕业面板|影画抽取建议",
+   "reason": "published before 柚叶 was released (2.1 update 2025-07-16 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1HSuxz7E5L",
+   "published": "2025-07-16",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】浮波柚叶毕业面板推荐！0+0？1+0？1+1？6+1？驱动盘|音擎|技能养成",
+   "reason": "one guide per agent: 梦轩dada's full 柚叶 guide BV1D3u4zAE7n taken (same day, same version)"
+  },
+  {
+   "id": "BV1WwACzQEYf",
+   "published": "2026-02-27",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零爱芮版本】柚叶复刻攻略！还值得补金吗？",
+   "reason": "its teams include 爱芮, who was released 2026-03-04 12:00 UTC+8, after this video: played before release; 梦轩dada's 柚叶 guide BV1D3u4zAE7n taken"
+  },
+  {
+   "id": "BV15EgD6bEn2",
+   "published": "2026-07-23",
+   "decided": "2026-12-09",
+   "creator": "男巫30",
+   "title": "3.1柚叶复刻攻略及抽取建议",
+   "reason": "a small channel's rerun guide (about 3,300 followers); 梦轩dada's 柚叶 guide BV1D3u4zAE7n kept"
+  },
+  {
+   "id": "BV1jotuzVE87",
+   "published": "2025-08-05",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】爱丽丝喂饭级攻略！都可以和谁组队？效果如何？",
+   "reason": "published 2025-08-05, before 爱丽丝 was released (banner 2025-08-06 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1Ar8kznECi",
+   "published": "2025-07-31",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】爱丽丝全方位角色攻略！物理异常大C！机制定位|配队|驱动盘|音擎|毕业面板|影画抽取建议！",
+   "reason": "published before 爱丽丝 was released (banner 2025-08-06 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1FbtMzCETG",
+   "published": "2025-08-04",
+   "decided": "2026-12-09",
+   "creator": "赫箩的苹果",
+   "title": "【绝区零】物理异常大C，机制比肩雅？爱丽丝角色测评攻略~",
+   "reason": "published 2025-08-04, before 爱丽丝 was released (banner 2025-08-06 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1Yf49zdEVc",
+   "published": "2025-08-06",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】爱丽丝毕业面板推荐！0+1？1+1？2+1？6+1？驱动盘|音擎|技能养成",
+   "reason": "one guide per agent: 梦轩dada's full 爱丽丝 guide BV1wStnzmEJy taken (same day, same version)"
+  },
+  {
+   "id": "BV1ADaBz1EuH",
+   "published": "2025-09-04",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】席德喂饭级攻略！我的强攻队友们：大安比，伊芙琳，猫又，11号，悠真，艾莲，朱鸢，比利~",
+   "reason": "one guide per agent: 梦轩dada's full 「席德」 guide BV1TPa6zREvF taken (same day, same version)"
+  },
+  {
+   "id": "BV1UFa6z4EHo",
+   "published": "2025-09-04",
+   "decided": "2026-12-09",
+   "creator": "贪欲九头蛇_",
+   "title": "【绝区零】双C核心 席德 超详细养成攻略教学",
+   "reason": "one guide per agent: 梦轩dada's full 「席德」 guide BV1TPa6zREvF taken (same day, same version)"
+  },
+  {
+   "id": "BV1NHDpBNEsN",
+   "published": "2026-04-10",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】席德喂饭级攻略！有了希希芙后怎么玩？",
+   "reason": "built on 希希芙, who was released 2026-04-15 12:00 UTC+8, after this video: played before release"
+  },
+  {
+   "id": "BV1k5hezfEaQ",
+   "published": "2025-08-30",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】席德全方位角色攻略！开辟双C新玩法！机制定位|配队|驱动盘|音擎|毕业面板|影画抽取建议！",
+   "reason": "published 2025-08-30, before 「席德」 was released (2.2 update 2025-09-04 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1NiaCz8E7m",
+   "published": "2025-09-04",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】席德毕业面板推荐！0+6画？驱动盘|音擎|技能养成",
+   "reason": "one guide per agent: 梦轩dada's full 「席德」 guide BV1TPa6zREvF taken (same day, same version)"
+  },
+  {
+   "id": "BV1iXwgzyEBo",
+   "published": "2026-03-16",
+   "decided": "2026-12-09",
+   "creator": "男巫30",
+   "title": "2.7席德复刻抽取建议及攻略",
+   "reason": "a small channel's rerun guide (about 3,300 followers); 梦轩dada's 「席德」 guide BV1TPa6zREvF kept"
+  },
+  {
+   "id": "BV1GoWGzKEdB",
+   "published": "2025-09-20",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】奥菲丝&鬼火喂饭级攻略！千万别玩成大安比专拐！",
+   "reason": "published 2025-09-20, before 奥菲丝&「鬼火」 was released (banner 2025-09-24 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1a3WMznEe6",
+   "published": "2025-09-19",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】奥菲丝全方位角色攻略！追击队新成员！机制定位|配队|驱动盘|音擎|毕业面板|影画抽取建议！",
+   "reason": "published before 奥菲丝&「鬼火」 was released (banner 2025-09-24 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1QeWuzWEyn",
+   "published": "2025-09-19",
+   "decided": "2026-12-09",
+   "creator": "渴望力量的胖ci君",
+   "title": "奥菲丝值得抽吗？！强绑追击队？席德副C！？绝区零2.2版本创作服角色攻略测评/音擎/驱动盘/影画/配队",
+   "reason": "recorded on the creator test server before 奥菲丝&「鬼火」 was released (banner 2025-09-24 12:00 UTC+8)"
+  },
+  {
+   "id": "BV1iPJSzaEWs",
+   "published": "2025-09-24",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】奥菲丝毕业面板推荐！0-6画？驱动盘|音擎|毕业面板|技能养成",
+   "reason": "one guide per agent: 梦轩dada's full 奥菲丝&「鬼火」 guide BV1PeJQzDEVS taken (same day, same version)"
+  },
+  {
+   "id": "BV16151zJEma",
+   "published": "2025-04-22",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】薇薇安喂饭级攻略！雅柳简谁是最佳队友？",
+   "reason": "published 2025-04-22, before 薇薇安 was released (1.7 update 2025-04-23 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1YrLTzaELc",
+   "published": "2025-04-21",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】薇薇安角色攻略！怎么玩怎么配队？抽取建议？驱动盘|音擎|配队",
+   "reason": "published 2025-04-21, before 薇薇安 was released (1.7 update 2025-04-23 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV17S5RzBERW",
+   "published": "2025-04-23",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】薇薇安毕业面板推荐！0+0,0+1,1画，2画，6画？武器音擎-驱动盘选择？",
+   "reason": "one guide per agent: 梦轩dada's full 薇薇安 guide BV1gN5dztEnC taken (same day, same version)"
+  },
+  {
+   "id": "BV1CCxQzNELk",
+   "published": "2025-10-07",
+   "decided": "2026-12-09",
+   "creator": "毕加丶",
+   "title": "【派派薇薇安2.3】抽取规划~怎么补强？抽了怎么养？怎么玩？全方面介绍薇薇安养成配装配队实战~复刻攻略",
+   "reason": "a rerun guide by a channel of about 105,000 followers; 梦轩dada's full launch guide BV1gN5dztEnC (about 1.8 million followers) kept"
+  },
+  {
+   "id": "BV1p7WezGEzS",
+   "published": "2025-10-16",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】薇薇安复刻抽取攻略！180抽怎么抽？薇薇安还值得抽取吗？",
+   "reason": "rerun pull planning, not a full guide; 梦轩dada's 薇薇安 guide BV1gN5dztEnC kept"
+  },
+  {
+   "id": "BV11YrABQERN",
+   "published": "2026-01-09",
+   "decided": "2026-12-09",
+   "creator": "小糖人-超自然行动组",
+   "title": "薇薇安单通噩梦最全教学",
+   "reason": "a solo tutorial for one mode, not a full guide; 梦轩dada's 薇薇安 guide BV1gN5dztEnC kept"
+  },
+  {
+   "id": "BV17XE7z1EQo",
+   "published": "2025-05-13",
+   "decided": "2026-12-09",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】大数字之神！雨果喂饭级攻略！没莱特怎么玩？差多少？",
+   "reason": "published 2025-05-13, before 雨果 was released (banner 2025-05-14 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1p7EvzYEWe",
+   "published": "2025-05-14",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】雨果毕业面板推荐！0+1，1画，2画，6画？驱动盘|音擎如何选择？",
+   "reason": "published 2025-05-14 11:20, before 雨果 was released (banner 2025-05-14 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV195EwzxEfH",
+   "published": "2025-05-14",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】雨果0-6影画实测和抽取建议！超核爆大C！2画战神！配队测试！",
+   "reason": "published 2025-05-14 08:00, before 雨果 was released (banner 2025-05-14 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1n45GzWEAt",
+   "published": "2025-05-09",
+   "decided": "2026-12-09",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】雨果角色攻略！怎么玩？怎么配队？抽取建议？音擎|驱动盘|影画|机制手法|全方位介绍",
+   "reason": "published 2025-05-09, before 雨果 was released (banner 2025-05-14 12:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1aJ3C6BEYw",
+   "published": "2026-07-29",
+   "decided": "2026-12-09",
+   "creator": "T0级黑雨果流量大王",
+   "title": "【雨果招生办】3.1雨果最新攻略/带什么驱动盘/音擎/配队",
+   "reason": "a small channel's guide (about 1,400 followers); 梦轩dada's 雨果 guide BV1RJEBzZENd kept"
+  },
+  {
+   "id": "BV1ft4azqETN",
+   "published": "2025-10-15",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】狛野真斗全方位角色攻略！平民四星战神！！机制定位|配队|驱动盘|音擎|毕业面板|影画抽取建议",
+   "reason": "one guide per agent: 猫冬MT's 狛野真斗 guide BV11pWbzYEeL (2.3, live server, full build card) taken; this one was published 2 hours after release, likely recorded before it"
+  },
+  {
+   "id": "BV16u4vz7Ekn",
+   "published": "2025-10-15",
+   "creator": "渴望力量的胖ci君",
+   "title": "真斗值得练吗？！命破主C？跟仪玄差多少！？能当火C吗？绝区零2.3版本创作服狛野真斗角色攻略测评/音擎/驱动盘/影画/配队",
+   "reason": "recorded on the test server (创作服, says the title)"
+  },
+  {
+   "id": "BV1pr4cztEMS",
+   "published": "2025-10-11",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】真斗喂饭级攻略！被低估的4星主C！",
+   "reason": "published before 真斗 was released (2025-10-15 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV14MTM6sEQu",
+   "published": "2026-07-03",
+   "creator": "灵泉laiy",
+   "title": "【绝区零/完全解析】命破主C 狛野真斗 超详细攻略指南",
+   "reason": "a later re-review, but by a small channel (about 7,700 followers); 猫冬MT's guide BV11pWbzYEeL taken"
+  },
+  {
+   "id": "BV1AgWrzcEbp",
+   "published": "2025-10-17",
+   "creator": "模七余三",
+   "title": "【绝区零】狛野真斗 全方位解析｜万一有什么麻烦，就站在我身后吧！｜ 技能机制/意象影画/音擎驱动盘/阵容搭配/抽取培养建议",
+   "reason": "one guide per agent: 猫冬MT's BV11pWbzYEeL taken (same version, larger channel)"
+  },
+  {
+   "id": "BV1NZ4ezdEyQ",
+   "published": "2025-10-15",
+   "creator": "梦轩dada",
+   "title": "【绝区零】跳过or必抽？命破体系核心！卢西娅保姆级攻略！配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 2.3版本卡池",
+   "reason": "an older version (2.3): 粥粥的终极理解's re-review BV1v7RvBFEyP for 2.8 taken"
+  },
+  {
+   "id": "BV1TP48zjE5n",
+   "published": "2025-10-15",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】卢西娅喂饭级攻略！让仪玄队提高30%+！",
+   "reason": "an older version (2.3): the same creator's 2.8 re-review BV1v7RvBFEyP taken"
+  },
+  {
+   "id": "BV11o4ezxEqb",
+   "published": "2025-10-15",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】卢西娅：音擎/驱动盘/配队讲解",
+   "reason": "an older version (2.3): 粥粥的终极理解's 2.8 re-review BV1v7RvBFEyP taken"
+  },
+  {
+   "id": "BV1GVonBpEX5",
+   "published": "2026-04-25",
+   "creator": "男巫30",
+   "title": "2.8卢西娅复刻攻略及抽取建议",
+   "reason": "published in 2.7, older than the 2.8 re-review BV1v7RvBFEyP taken; small channel (about 3,300 followers)"
+  },
+  {
+   "id": "BV1wCyZBLEjG",
+   "published": "2025-11-03",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】伊德海莉喂饭级攻略！哪些玩家值得抽？",
+   "reason": "published before 伊德海莉 was released (channel from 2025-11-05 12:00 server time): played before release"
+  },
+  {
+   "id": "BV1zw1NBxEf1",
+   "published": "2025-10-31",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】伊德海莉全方位角色攻略！全新命破烧血大C！机制定位|配队|驱动盘|音擎|毕业面板|影画抽取建议！",
+   "reason": "published before 伊德海莉 was released: played before release"
+  },
+  {
+   "id": "BV1641JBvEi8",
+   "published": "2025-11-05",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】伊德海莉毕业面板推荐！0+1？1+1？2+1？6+1？驱动盘|音擎|毕业面板|技能养成",
+   "reason": "published at 12:00, the instant the channel opened, and one guide per agent: 梦轩dada's BV1tr1sBhEoZ taken"
+  },
+  {
+   "id": "BV1dH1pBiE9E",
+   "published": "2025-11-05",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】伊德海莉：音擎/驱动盘/配队讲解",
+   "reason": "one guide per agent: 梦轩dada's BV1tr1sBhEoZ taken for the same version"
+  },
+  {
+   "id": "BV1yW836nECu",
+   "published": "2026-08-18",
+   "creator": "总要再见一面",
+   "title": "绝区零3.1下半复刻卡池琉音抽取建议，依旧专武词条断档第一",
+   "reason": "a 3.1 re-review of pull advice only: its frames show browser pages and Mindscape text, no build, team or rotation; 梦轩dada's full guide BV15yUhBeEHM taken"
+  },
+  {
+   "id": "BV1X3gW6EE1p",
+   "published": "2026-08-13",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】琉音/柚叶/悠真还值得抽吗？如何补金？",
+   "reason": "pull advice on three agents in 3:41 (description: 本体/影画/专武抽取建议), no build, team or rotation; 梦轩dada's full guide BV15yUhBeEHM taken"
+  },
+  {
+   "id": "BV1VwKs66EgQ",
+   "published": "2026-07-21",
+   "creator": "男巫30",
+   "title": "3.1琉音复刻攻略及抽取建议",
+   "reason": "small channel (about 3,300 followers) though widely viewed; 梦轩dada's guide BV15yUhBeEHM taken"
+  },
+  {
+   "id": "BV1m5UkBXE1f",
+   "published": "2025-11-25",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】琉音喂饭级攻略！哪些玩家值得抽？",
+   "reason": "published before 琉音 was released (2025-11-26 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1EYUbBPErY",
+   "published": "2025-11-26",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】琉音暴击毕业面板推荐！驱动盘|音擎|毕业面板|技能养成",
+   "reason": "one guide per agent: 梦轩dada's BV15yUhBeEHM taken for the same version"
+  },
+  {
+   "id": "BV1QmUbBXE3N",
+   "published": "2025-11-26",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】琉音：音擎/驱动盘/配队讲解",
+   "reason": "one guide per agent: 梦轩dada's BV15yUhBeEHM taken for the same version"
+  },
+  {
+   "id": "BV1zK8L6JEPJ",
+   "published": "2026-08-19",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】3.1不歪池怎么抽？琉音抽不抽？柚叶-悠真还需要吗？",
+   "reason": "pull planning across a banner, not a guide on 琉音"
+  },
+  {
+   "id": "BV1fhm1B1EHM",
+   "published": "2025-12-15",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】般岳强吗？三步上手般岳的喂饭级攻略！",
+   "reason": "published before 般岳 was released (channel from 2025-12-17 12:00 server time): played before release"
+  },
+  {
+   "id": "BV1iWqtBcEpL",
+   "published": "2025-12-16",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】般岳全方位角色攻略！机制定位|配队|驱动盘|音擎|毕业面板|影画抽取建议！",
+   "reason": "published before 般岳 was released: played before release"
+  },
+  {
+   "id": "BV1RumBB2EuU",
+   "published": "2025-12-15",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】般岳·入门手法/音擎/驱动盘/配队讲解",
+   "reason": "published before 般岳 was released: played before release"
+  },
+  {
+   "id": "BV1ACqGBAEEq",
+   "published": "2025-12-17",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】般岳0-6画毕业面板推荐-驱动盘|音擎|毕业面板|技能养成",
+   "reason": "one guide per agent: 梦轩dada's BV1FTqGBoE2A taken for the same version"
+  },
+  {
+   "id": "BV1ggBYBuEj8",
+   "published": "2025-12-26",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】照喂饭级攻略！千万别玩成叶瞬光专拐",
+   "reason": "published before 照 was released (2025-12-30 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1wAvaB5EF9",
+   "published": "2025-12-30",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】照：音擎/驱动盘/配队讲解",
+   "reason": "one guide per agent: 梦轩dada's BV1xVvhBmEFE taken for the same version"
+  },
+  {
+   "id": "BV1MNvbBjEno",
+   "published": "2025-12-30",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】叶瞬光/照0-6画毕业面板推荐-驱动盘|音擎|毕业面板|技能养成",
+   "reason": "one guide per agent: 梦轩dada's guides BV1xVvhBmEFE and BV1iDv8BYE6n taken for the same version"
+  },
+  {
+   "id": "BV1vmvtBoEXA",
+   "published": "2025-12-30",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】叶瞬光/照喂饭级入门手法攻略！",
+   "reason": "one guide per agent: 梦轩dada's guides BV1xVvhBmEFE and BV1iDv8BYE6n taken for the same version"
+  },
+  {
+   "id": "BV1oqv2BjEqg",
+   "published": "2025-12-29",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】叶瞬光喂饭级攻略！没有琉音也很强！",
+   "reason": "published before 叶瞬光 was released (2025-12-30 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1rXBoBoEv1",
+   "published": "2025-12-26",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】叶瞬光角色攻略！技能机制|输出手法|配队配装|驱动盘|音擎|毕业面板|影画抽取建议！",
+   "reason": "published before 叶瞬光 was released: played before release"
+  },
+  {
+   "id": "BV1TQvYB8ESm",
+   "published": "2025-12-31",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】叶瞬光平民战神队！光照妮手把手教程！",
+   "reason": "one team tutorial in the same version (2.5); 梦轩dada's full guide BV1iDv8BYE6n taken"
+  },
+  {
+   "id": "BV1cCv8BuEwZ",
+   "published": "2025-12-30",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】叶瞬光：音擎/驱动盘/配队讲解",
+   "reason": "one guide per agent: 梦轩dada's BV1iDv8BYE6n taken for the same version"
+  },
+  {
+   "id": "BV1Mhjy6UEfb",
+   "published": "2026-06-23",
+   "creator": "阿阿扎克",
+   "title": "绝区零3.0叶瞬光复刻毕业面板一条讲清楚！",
+   "reason": "a 3.0 build summary by a small channel (about 11,000 followers), a contest entry (攻略征集作品); 梦轩dada's full guide BV1iDv8BYE6n taken"
+  },
+  {
+   "id": "BV1xjjF6JEVS",
+   "published": "2026-06-18",
+   "creator": "花期太短-",
+   "title": "叶瞬光复刻归来 她仍是新老手抽取级最高的顶级战力！",
+   "reason": "small channel (about 8,200 followers); 梦轩dada's full guide BV1iDv8BYE6n taken"
+  },
+  {
+   "id": "BV1VTEz62EVN",
+   "published": "2026-06-12",
+   "creator": "男巫30",
+   "title": "叶瞬光3.0复刻攻略及抽取建议",
+   "reason": "titled for 3.0 but published before 3.0 went live (2026-06-17); small channel (about 3,300 followers)"
+  },
+  {
+   "id": "BV1fyFrzYE9P",
+   "published": "2026-02-06",
+   "creator": "梦轩dada",
+   "title": "【绝区零】虚狩专辅！提升一般？但要抽？千夏保姆级攻略！配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 2.6 版本卡池",
+   "reason": "an older version (2.6): 粥粥的终极理解's 3.0 re-review BV1o6Tv67EsD taken"
+  },
+  {
+   "id": "BV19qffBMEqa",
+   "published": "2026-02-05",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】千夏喂饭级攻略！除了叶瞬光！艾莲，悠真，伊芙琳，11号，大安比，席德都能搭！",
+   "reason": "published before 千夏 was released (2026-02-06 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1dSFzzHE1j",
+   "published": "2026-02-06",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】千夏：音擎/驱动盘/配队讲解",
+   "reason": "an older version (2.6): the 3.0 re-review BV1o6Tv67EsD taken"
+  },
+  {
+   "id": "BV1ibF6zRE6E",
+   "published": "2026-02-06",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】千夏0-6画毕业面板！驱动盘配装，2件套回能还是攻击？音擎下位选择？",
+   "reason": "an older version (2.6): the 3.0 re-review BV1o6Tv67EsD taken"
+  },
+  {
+   "id": "BV1ndFPzhEBE",
+   "published": "2026-02-02",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】千夏的全方位角色测评，机制定位|配队|驱动盘|音擎|毕业面板|影画抽取建议！",
+   "reason": "published before 千夏 was released: played before release"
+  },
+  {
+   "id": "BV1vPAZz2Eey",
+   "published": "2026-03-04",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】爱芮喂饭级攻略！没有千夏怎么办？",
+   "reason": "published at 10:00, before 爱芮's channel opened (2026-03-04 12:00 server time): played before release"
+  },
+  {
+   "id": "BV1L5PwzxEoJ",
+   "published": "2026-03-04",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】爱芮0-6画毕业面板！驱动盘带法厄同还是流光咏叹？武器下位选择！影画抽取推荐！",
+   "reason": "published at 11:55, before 爱芮's channel opened at 12:00: played before release"
+  },
+  {
+   "id": "BV1HGA1zXEiW",
+   "published": "2026-02-27",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】爱芮的全方位角色测评，机制手法|配队|驱动盘|音擎|毕业面板|影画抽取建议！",
+   "reason": "published before 爱芮 was released: played before release"
+  },
+  {
+   "id": "BV1TzPKzREXF",
+   "published": "2026-03-04",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】爱芮喂饭级入门手法攻略！奶奶看了都会！",
+   "reason": "one guide per agent: 梦轩dada's BV1URPNzREDf taken for the same version"
+  },
+  {
+   "id": "BV1bUPvz3ELB",
+   "published": "2026-03-04",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】爱芮：音擎/驱动盘/配队讲解",
+   "reason": "one guide per agent: 梦轩dada's BV1URPNzREDf taken for the same version"
+  },
+  {
+   "id": "BV1DuDgY5ECz",
+   "published": "2024-11-06",
+   "reason": "Older launch guide (1.3) for yanagi; 粥粥的终极理解's 2.1 re-review (BV13atwz7EDH) taken",
+   "creator": "梦轩dada",
+   "title": "【绝区零】雷系战神？紊乱大C！月城柳保姆级攻略！配队&手法全面分析角色教学！配装 驱动盘 引擎 武器 养成材料 1.3版本卡池"
+  },
+  {
+   "id": "BV1bPDKYAEMW",
+   "published": "2024-11-06",
+   "reason": "Older (1.3) guide for yanagi by the same creator, whose 2.1 re-review was taken",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】看了秒上手！月城柳 0~6画攻略及测评"
+  },
+  {
+   "id": "BV1mWD5YHEU2",
+   "published": "2024-11-06",
+   "reason": "Older version (1.3) for yanagi; a newer guide was taken",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】月城柳角色测评！能C能辅的全能角色！0-6影画抽取建议/音擎/驱动盘/配队"
+  },
+  {
+   "id": "BV1RPD2YWE2q",
+   "published": "2024-11-07",
+   "reason": "Two-minute build card from version 1.3 for yanagi; 粥粥的终极理解's 2.1 re-review taken",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】月城柳毕业面板推荐！0+0,0+1,1+1,2+1？驱动盘选择？"
+  },
+  {
+   "id": "BV1kpUXYUEma",
+   "published": "2024-11-22",
+   "reason": "Published before lighter's release (banner 2024-11-27 12:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】莱特喂饭级攻略！"
+  },
+  {
+   "id": "BV1hbB9YTEFj",
+   "published": "2024-11-27",
+   "reason": "One guide per agent: 梦轩dada's lighter guide of the same version taken",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】莱特角色全方面测评！极致冰火拐，拐力超越青衣大帝！/抽取建议/驱动盘音擎推荐！"
+  },
+  {
+   "id": "BV1AaBfY6E8W",
+   "published": "2024-11-28",
+   "reason": "Three-minute build card; one guide per agent: 梦轩dada's lighter guide of the same version taken",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】莱特毕业面板推荐！0+0/0+1/1+1？驱动盘和音擎如何选？"
+  },
+  {
+   "id": "BV1fPJMznEYk",
+   "published": "2025-05-18",
+   "reason": "Pull comparison with 橘福福 and 仪玄, not released until 2.0 (2025-06-06)",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】莱特和橘福福那个厉害？到底应该怎么选？仪玄队友是谁？"
+  },
+  {
+   "id": "BV1b2knYnEtw",
+   "published": "2024-12-18",
+   "reason": "Older launch guide (1.4) for miyabi; the same creator's 2.1 rerun guide taken",
+   "creator": "梦轩dada",
+   "title": "【绝区零】数值怪？天花板角色？星见雅保姆级攻略！配队&手法全面分析角色教学！配装 驱动盘 引擎 武器 养成材料 1.4版本卡池"
+  },
+  {
+   "id": "BV1gyu1zpEoK",
+   "published": "2025-07-18",
+   "reason": "Same version (2.1) as 梦轩dada's miyabi rerun guide, taken; smaller channel",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】星见雅最新复刻攻略！/补强/配队/驱动盘/毕业面板养成攻略！"
+  },
+  {
+   "id": "BV1mtQdBAEhD",
+   "published": "2026-03-23",
+   "reason": "Team guide with 南宫羽, published before 南宫羽's release (2.7, 2026-03-24 06:00 UTC+8)",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】雅南柚全新阵容详解！最简单的三蓄一大，手法流程及驱动盘配装攻略！"
+  },
+  {
+   "id": "BV12PtR6KErG",
+   "published": "2026-09-03",
+   "reason": "Livestream account review, not a guide",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】精通雅小姐怎么玩？怎么养？什么情况适合？老袜直播看号实况！"
+  },
+  {
+   "id": "BV1BmrfYgERg",
+   "published": "2024-12-18",
+   "reason": "Older launch guide (1.4) for harumasa; 粥粥的终极理解's 2.6 guide after the adjustment taken",
+   "creator": "梦轩dada",
+   "title": "【绝区零】免费5星值不值得练？浅羽悠真保姆级攻略！配队&手法全面分析角色教学！配装 驱动盘 引擎 武器 养成材料 1.4版本卡池"
+  },
+  {
+   "id": "BV1fPB7YmEF5",
+   "published": "2024-12-15",
+   "reason": "Published before harumasa's release (2024-12-18 06:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】浅羽悠真攻略！由浅入深挖掘他的价值"
+  },
+  {
+   "id": "BV1cbkmYmEko",
+   "published": "2024-12-20",
+   "reason": "Older version (1.4) for harumasa; a newer guide was taken",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】浅羽悠真角色玩法攻略，机制，用法，配队，配装及抽取建议！！"
+  },
+  {
+   "id": "BV11XFhz7Ejc",
+   "published": "2026-02-06",
+   "reason": "Recorded on the creator test server (创作体验服)",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【浅羽悠真潜能激发】加强后的悠真值得练了吗？数值补强的背后全是汗水与努力啊！【绝区零创作体验服】"
+  },
+  {
+   "id": "BV1TdwxeEEpP",
+   "published": "2025-01-21",
+   "reason": "Published before astra-yao's release (2025-01-22 06:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】耀嘉音喂饭级攻略！千万别玩成雅的专拐！"
+  },
+  {
+   "id": "BV1fUwVeeEtj",
+   "published": "2025-01-17",
+   "reason": "Published before astra-yao's release (2025-01-22 06:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】耀嘉音的机制，迟早在移动端封神！"
+  },
+  {
+   "id": "BV1ioq2BnERS",
+   "published": "2025-12-21",
+   "reason": "Pull planning only, not a build and play guide",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】2.5版本抽卡规划最终版！3选1定向复刻池怎么选?耀嘉音到底抽不抽？"
+  },
+  {
+   "id": "BV1iazGB4EgE",
+   "published": "2026-01-21",
+   "reason": "Pull planning only, not a build and play guide",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】定向复刻三选一不歪池：嘉音，爱丽丝，安比，到底怎么选？抽那个？"
+  },
+  {
+   "id": "BV1xuN6eoEyD",
+   "published": "2025-02-12",
+   "reason": "Published at evelyn's release instant (banner 2025-02-12 12:00 UTC+8), so recorded before release; 老袜不是老袜's BV1VERFYAEi9 (1.5) taken",
+   "creator": "梦轩dada",
+   "title": "【绝区零】重铸火C荣光！她有毒点吗？伊芙琳保姆级攻略！配队&养成全面分析角色教学！配装 驱动盘 音擎 武器 养成材料 1.5版本卡池"
+  },
+  {
+   "id": "BV1nMNoeYEB3",
+   "published": "2025-02-11",
+   "reason": "Published before evelyn's release (banner 2025-02-12 12:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】伊芙琳喂饭级攻略！强度如何？操作难吗？值得抽吗？"
+  },
+  {
+   "id": "BV1a1y3z7Eib",
+   "published": "2026-11-22",
+   "reason": "Choice of a reward, not a guide on one agent",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】累计充值三选一自选推荐！柚叶/橘福福/伊芙琳/卡芙卡专武怎么选?"
+  },
+  {
+   "id": "BV1XnRpYFEL6",
+   "published": "2025-03-09",
+   "reason": "Published before pulchra's release (2025-03-12 06:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】波可娜喂饭级攻略！0-6命分别能搭配谁？安比 猫又 艾莲...？"
+  },
+  {
+   "id": "BV1WWRNYNERo",
+   "published": "2025-03-07",
+   "reason": "Published before pulchra's release (2025-03-12 06:00 UTC+8)",
+   "creator": "小琨爱小蛊",
+   "title": "【绝区零】波可娜0~6命保姆级攻略：在后台也能打击破！扳机的下位替代。实战操作手法细节/音擎/驱动盘/配队 详解。"
+  },
+  {
+   "id": "BV13s98Y2Emn",
+   "published": "2025-03-03",
+   "reason": "Published before pulchra's release (2025-03-12 06:00 UTC+8)",
+   "creator": "毕加丶",
+   "title": "【1.6前瞻解析】波可娜全面攻略！人人都有！优缺点/机制拆解/体系构建/配装预知/平民规划/武器音擎/驱动盘/配队"
+  },
+  {
+   "id": "BV1ZPQpYFEwb",
+   "published": "2025-03-12",
+   "reason": "One guide per agent: 龙四爷攻略组's later review of the same version (larger channel) taken for pulchra; 梦轩dada's taken for soldier-0-anby",
+   "creator": "快乐的逆熵熵",
+   "title": "【大安比&波可娜】双人超详细攻略！这两个女人配合起来太恐怖，全新追击体系来临！配队/音擎/驱动盘/抽取建议/养成指南"
+  },
+  {
+   "id": "BV1shQVYDERJ",
+   "published": "2025-03-12",
+   "reason": "Five-minute overview of two agents; a fuller guide of the same version taken",
+   "creator": "邦布帮",
+   "title": "【绝区零】1.6版本零号安比&波可娜详细攻略！最熟悉的陌生人？"
+  },
+  {
+   "id": "BV1QAR5YzEdA",
+   "published": "2025-03-11",
+   "reason": "Published before soldier-0-anby's release (2025-03-12 06:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】不带击破也挺强！？零号·安比喂饭级攻略！"
+  },
+  {
+   "id": "BV1r8RNYFEQB",
+   "published": "2025-03-07",
+   "reason": "Published before soldier-0-anby's release (2025-03-12 06:00 UTC+8)",
+   "creator": "小琨爱小蛊",
+   "title": "【绝区零】零号安比0~6命保姆级攻略：全新追击体系，顶级强攻！实战操作手法细节/音擎/驱动盘/配队 详解。"
+  },
+  {
+   "id": "BV1VARxYuErx",
+   "published": "2025-03-09",
+   "reason": "Published before soldier-0-anby's release (2025-03-12 06:00 UTC+8)",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】零号安比角色测评攻略！机制剖析，配队，影画，强度分析！全新追击体系前景如何？好不好玩？"
+  },
+  {
+   "id": "BV1kbxCzkENe",
+   "published": "2025-10-10",
+   "reason": "Guide to the adjusted agent published in 2.2, before the adjustment went live with 2.3 (2025-10-15): pre-release build",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】加强后怎么玩？有多强？大安比最新攻略！"
+  },
+  {
+   "id": "BV15S46zxEN8",
+   "published": "2025-10-16",
+   "reason": "A play run, not a guide",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】大安比加强后首战！献丑了！"
+  },
+  {
+   "id": "BV1vBZHYzE32",
+   "published": "2025-04-01",
+   "reason": "Published before trigger's release (banner 2025-04-02 12:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】扳机喂饭级攻略！哪些玩家值得抽？刚需专武吗？"
+  },
+  {
+   "id": "BV1VUZvYgE5h",
+   "published": "2025-03-30",
+   "reason": "Published before trigger's release (banner 2025-04-02 12:00 UTC+8)",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】扳机-角色精简总结！抽不抽？怎么抽？怎么配?--袜师傅攻略"
+  },
+  {
+   "id": "BV1SWfwY3EUa",
+   "published": "2025-04-02",
+   "reason": "Published 11:46, before trigger's banner opened (2025-04-02 12:00 UTC+8)",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】扳机毕业面板推荐！0+0,0+1,2+1,6+1？武器音擎-驱动盘选择？"
+  },
+  {
+   "id": "BV1ErRDYJEVZ",
+   "published": "2025-04-05",
+   "reason": "One guide per agent: 梦轩dada's full trigger guide of the same version taken",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】扳机驱动盘究竟怎么带？6号位攻击还是冲击？"
+  },
+  {
+   "id": "BV1hi421a75M",
+   "published": "2024-08-15",
+   "reason": "Same-version (1.1) guide for qingyi published a day after 梦轩dada's launch guide (BV1mW421X727), which was taken; one guide per agent",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】全网最清晰的青衣攻略——从入门到入土 （公测最终版可放心食用）"
+  },
+  {
+   "id": "BV1bm42137Ba",
+   "published": "2024-08-15",
+   "reason": "Same-version (1.1) review of qingyi; 梦轩dada's launch guide (BV1mW421X727) taken; one guide per agent",
+   "creator": "龙四爷攻略组",
+   "title": "青衣全面测评"
+  },
+  {
+   "id": "BV1ar421M7at",
+   "published": "2024-08-14",
+   "reason": "Same-version (1.1) guide for qingyi; 梦轩dada's launch guide (BV1mW421X727) taken; one guide per agent",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】青衣：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1Fb421J7Tg",
+   "published": "2024-08-13",
+   "reason": "Published before qingyi's release (2024-08-14 06:00 UTC+8): a preview",
+   "creator": "龙四爷攻略组",
+   "title": "青衣测评预告及有问必答第二期"
+  },
+  {
+   "id": "BV1wbPQeSEyN",
+   "published": "2025-02-03",
+   "reason": "Pull comparison of qingyi with 「扳机」, who was not released at publication (released 2025-04-02)",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】青衣复刻怎么选？青衣好？还是扳机好？怎么配队？影画和专武优先级？"
+  },
+  {
+   "id": "BV1g4421S7Gg",
+   "published": "2024-08-14",
+   "reason": "Same-version (1.1) guide for qingyi; 梦轩dada's launch guide (BV1mW421X727) taken; one guide per agent",
+   "creator": "阿牛不能吃",
+   "title": "【绝区零1.1】最猛的“衣”来了，青衣详细测评攻略，独立乘区+聚怪，击破中的最强通用辅助！机制教学，配装配队详解"
+  },
+  {
+   "id": "BV1pU3B65EFT",
+   "published": "2026-07-29",
+   "reason": "Recorded on the 创作体验服 test server (its subtitle at 0:14 says so)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】最佳入坑时机？2周年简起飞啦！简·杜喂饭级攻略！"
+  },
+  {
+   "id": "BV1hAgb6FEdt",
+   "published": "2026-07-24",
+   "reason": "Recorded on the 创作体验服 test server (title)",
+   "creator": "毕加丶",
+   "title": "【简3.1潜能觉醒】丹最佳平民队友？怎么选最划算？丹维琳娜三号位其他异常表现如何？爱芮/爱丽丝/派派/柏妮思/普罗米娅/配队对比【绝区零创作体验服】"
+  },
+  {
+   "id": "BV1eogt6PEd6",
+   "published": "2026-07-24",
+   "reason": "Recorded on the 创作体验服 test server (title)",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【简·杜潜能激发】我将杀穿3.0！作为绝区零的传奇喝汤王，简玩家是不是有点太爽了？【绝区零创作体验服】"
+  },
+  {
+   "id": "BV1Li421r7Kx",
+   "published": "2024-08-30",
+   "reason": "Published before jane's release (2024-09-04 12:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】论文级简·杜攻略，100W核爆真能打！"
+  },
+  {
+   "id": "BV12RHfedENi",
+   "published": "2024-09-04",
+   "reason": "Same-version (1.1) guide for jane; 梦轩dada's launch guide (BV133HhepERr) taken; one guide per agent",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】简：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1vipgeBE72",
+   "published": "2024-09-05",
+   "reason": "Same-version (1.1) review of jane and seth together; 梦轩dada's jane guide and 猫冬MT's seth guide taken; one guide per agent",
+   "creator": "龙四爷攻略组",
+   "title": "简和赛斯全面测评"
+  },
+  {
+   "id": "BV1riHheKENt",
+   "published": "2024-09-04",
+   "reason": "Published 40 minutes after jane's channel opened (2024-09-04 12:00 UTC+8): recorded before release",
+   "creator": "阿牛不能吃",
+   "title": "【绝区零1.1】最佳队友到底是谁？简·杜详细测评攻略，平民离核弹大数字最近的一次！"
+  },
+  {
+   "id": "BV1JK3p6oEUM",
+   "published": "2026-07-30",
+   "reason": "A 3.1 rotation showcase for jane by a small channel, not a full guide",
+   "creator": "左君的帽子",
+   "title": "01简登顶绝境！！！3万分公式化轴，赌上我对鼠鼠的所有理解！！"
+  },
+  {
+   "id": "BV1gb421E7ze",
+   "published": "2024-09-03",
+   "reason": "Published before seth's release (2024-09-04 12:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】简玩家必看！赛斯攻略详尽版"
+  },
+  {
+   "id": "BV1PnpceZEX2",
+   "published": "2024-09-04",
+   "reason": "Same-version (1.1) guide for seth, earlier than 猫冬MT's (BV16xpgeLEWt), which was taken; one guide per agent",
+   "creator": "午觉已到",
+   "title": "最强精通拐！赛斯抽到即毕业攻略！平民玩家怎么养最强？【绝区零】输出手法配队推荐配装音擎驱动盘邦布推荐关键影画核心技能加点 适配人群强度抽取优先级抽取建议天赋强化"
+  },
+  {
+   "id": "BV1NMHRekE6T",
+   "published": "2024-09-07",
+   "reason": "Short same-version (1.1) build note on seth by a smaller channel; 猫冬MT's full guide (BV16xpgeLEWt) taken",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】魔功弹刀流赛斯|驱动盘|配队|玩法推荐！！"
+  },
+  {
+   "id": "BV1QEshetEx2",
+   "published": "2024-09-24",
+   "reason": "Published before caesar's release (2024-09-25 06:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】凯撒攻略详尽版——这个女人强在哪？"
+  },
+  {
+   "id": "BV1nmtheJEcb",
+   "published": "2024-09-17",
+   "reason": "Published before caesar's release (2024-09-25 06:00 UTC+8)",
+   "creator": "卡特亚",
+   "title": "【绝区零】半步钟离！凯撒综合测评：武器对比+机制解读+驱动盘选择+影画提升，抗打断+大幅加伤+聚怪三位一体"
+  },
+  {
+   "id": "BV1Dq49ehEtk",
+   "published": "2024-09-17",
+   "reason": "Published before caesar's release (2024-09-25 06:00 UTC+8)",
+   "creator": "小琨爱小蛊",
+   "title": "【绝区零】凯撒0~6命保姆级攻略：zzz自己的钟离，护盾+高额增伤！实战操作手法细节/音擎/驱动盘/配队 详细解说，一看就会！"
+  },
+  {
+   "id": "BV1ffsteYEgB",
+   "published": "2024-09-24",
+   "reason": "Published before caesar's release (2024-09-25 06:00 UTC+8)",
+   "creator": "贪欲九头蛇_",
+   "title": "【绝区零】凯撒 超详细养成攻略教学"
+  },
+  {
+   "id": "BV1bFszeCErQ",
+   "published": "2024-09-25",
+   "reason": "Same-version (1.2) guide for caesar; 梦轩dada's launch guide (BV1GXsBeEE37) taken; one guide per agent",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】凯撒：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1QzxLeQEkH",
+   "published": "2024-09-26",
+   "reason": "Same-version (1.2) review of caesar; 梦轩dada's launch guide (BV1GXsBeEE37) taken; one guide per agent",
+   "creator": "龙四爷攻略组",
+   "title": "凯撒全面测评"
+  },
+  {
+   "id": "BV1RLmFYUEWu",
+   "published": "2024-10-16",
+   "reason": "Launch guide (1.2) published 30 minutes after burnice's channel opened (2024-10-16 12:00 UTC+8), so recorded before release; 毕加丶's 2.5 guide (BV1sbrGBjEzh) taken",
+   "creator": "梦轩dada",
+   "title": "【绝区零】强力超模or未来可期？柏妮思保姆级攻略！配队&手法全面分析角色教学！配装 驱动盘 引擎 武器 养成材料 1.3版本卡池 紊乱体系构建"
+  },
+  {
+   "id": "BV1VgQuYUE3W",
+   "published": "2025-03-14",
+   "reason": "1.6 rerun guide for burnice, older than the 2.5 Potential Awakening guide by 毕加丶 (BV1sbrGBjEzh) taken",
+   "creator": "龙四爷攻略组",
+   "title": "柏妮思省流版教学"
+  },
+  {
+   "id": "BV1vFyNYsEtw",
+   "published": "2024-10-17",
+   "reason": "1.2 review of burnice, older than the 2.5 guide by 毕加丶 (BV1sbrGBjEzh) taken",
+   "creator": "龙四爷攻略组",
+   "title": "柏妮思全面测评"
+  },
+  {
+   "id": "BV1oNmTYzEJd",
+   "published": "2024-10-16",
+   "reason": "1.2 guide for burnice, older than the 2.5 guide by 毕加丶 (BV1sbrGBjEzh) taken",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】柏妮思：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV16om7YyEh3",
+   "published": "2024-10-15",
+   "reason": "Published before burnice's release (2024-10-16 12:00 UTC+8)",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】紊乱队核心？柏妮思保姆级攻略~"
+  },
+  {
+   "id": "BV1dRBTBGE5w",
+   "published": "2025-12-26",
+   "reason": "Recorded on the 创作体验服 test server (title)",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【柏妮思潜能激发】你无法想象柏妮思有用不完的能量时有多恐怖！这就是绝区零特有的的牢角色加强吗？【创作体验服】"
+  },
+  {
+   "id": "BV1DQ9JY7EVn",
+   "published": "2025-03-04",
+   "reason": "1.5 guide for burnice, older than the 2.5 guide by 毕加丶 (BV1sbrGBjEzh) taken",
+   "creator": "模七余三",
+   "title": "【绝区零】柏妮思（复刻）全面解说：柏妮思怎么用？抽不抽？技能影画解读/音擎驱动盘/配队和实战演示/抽取建议；伤心的人来杯燃油饮特调"
+  },
+  {
+   "id": "BV1i1421k7XD",
+   "published": "2024-07-04",
+   "reason": "1.0 launch guide for ellen, older than 粥粥的终极理解's 2.3 guide (BV1fgC9B4ErK) taken",
+   "creator": "梦轩dada",
+   "title": "【绝区零】首个限定up！数值与机制兼备？艾莲配装&手法全面分析角色攻略！鲨鱼娘 公测 配队 驱动盘 引擎 武器"
+  },
+  {
+   "id": "BV1aYTLzhEJ7",
+   "published": "2025-06-07",
+   "reason": "2.0 guide for ellen, older than 粥粥的终极理解's 2.3 guide (BV1fgC9B4ErK) taken",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】艾莲2.0重制版"
+  },
+  {
+   "id": "BV155TXzuEgH",
+   "published": "2025-06-08",
+   "reason": "2.0 review of ellen, older than 粥粥的终极理解's 2.3 guide (BV1fgC9B4ErK) taken",
+   "creator": "龙四爷攻略组",
+   "title": "艾莲增强啦！"
+  },
+  {
+   "id": "BV1euTNzTEa5",
+   "published": "2025-06-06",
+   "reason": "2.0 guide for ellen, older than 粥粥的终极理解's 2.3 guide (BV1fgC9B4ErK) taken",
+   "creator": "打游戏的老二",
+   "title": "【绝区零】超多无敌帧，加强艾莲详细攻略"
+  },
+  {
+   "id": "BV1nc7EzjEjj",
+   "published": "2025-05-31",
+   "reason": "Recorded on the 创作体验服 test server (title)",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "这是一期对得起你所有等待的新版艾莲攻略！【绝区零2.0创作体验服】"
+  },
+  {
+   "id": "BV1fTvaB6EfE",
+   "published": "2025-12-30",
+   "reason": "A short 2.5 buff report by a small channel published hours after the update; 粥粥的终极理解's full guide (BV1fgC9B4ErK) taken",
+   "creator": "有一只lobster",
+   "title": "潜能激发！鲨鱼又能蒸了 sp安比&艾莲角色加强报告 鲨琉耀实战演示 |【绝区零小讲堂】"
+  },
+  {
+   "id": "BV1bnfdBpEYf",
+   "published": "2026-02-06",
+   "reason": "Recorded on the 创作体验服 test server (title)",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【莱卡恩潜能激发】狼哥超进化！成为萌新最强万能插件！BOX越差狼哥越香！这就是绝区零的老角色加强吗？【创作体验服】"
+  },
+  {
+   "id": "BV1Ub421n7eT",
+   "published": "2024-07-09",
+   "reason": "1.0 guide for lycaon, older than 毕加丶's 2.6 guide (BV1dVFnzPEMU) taken",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】莱卡恩：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1cqFzzhEc8",
+   "published": "2026-02-06",
+   "reason": "A 2.6 showcase of lycaon by a small channel published hours after the update, not a full guide",
+   "creator": "请叫我952七",
+   "title": "【绝区零】莱卡恩潜能激发实战效果展示，完全是为爱芮而加强的！"
+  },
+  {
+   "id": "BV1vw4m1k78k",
+   "published": "2024-07-24",
+   "reason": "Same-version (1.0) guide for zhu-yuan published about an hour after her channel opened; 梦轩dada's launch guide (BV1BS42197hZ) taken; one guide per agent",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】详尽易懂的朱鸢攻略——公测版放心食用！"
+  },
+  {
+   "id": "BV1mE421w7pe",
+   "published": "2024-07-24",
+   "reason": "Same-version (1.0) guide for zhu-yuan; 梦轩dada's launch guide (BV1BS42197hZ) taken; one guide per agent",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】朱鸢：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1mE4m1R7Zp",
+   "published": "2024-07-25",
+   "reason": "Same-version (1.0) review of zhu-yuan; 梦轩dada's launch guide (BV1BS42197hZ) taken; one guide per agent",
+   "creator": "龙四爷攻略组",
+   "title": "【绝区零】朱鸢全面测评"
+  },
+  {
+   "id": "BV1hz421i7GU",
+   "published": "2024-07-24",
+   "reason": "Short pull note on zhu-yuan, not a full guide",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】朱鸢抽取建议！优先专武还是影画？"
+  },
+  {
+   "id": "BV1zVvfBHE1R",
+   "published": "2026-01-02",
+   "reason": "one guide per agent: 毕加丶's later 「11号」 guide after the 2.5 潜能激发, BV1i2qMBCEvJ (2026-01-07), taken",
+   "creator": "千鹤DD",
+   "title": "【绝区零】史上操作最难角色出现？真正意义上点燃动作之魂的11号加强攻略解析 新配装配队推荐"
+  },
+  {
+   "id": "BV1BRrzBVEqK",
+   "published": "2026-01-13",
+   "reason": "a small channel's guide (about 3,300 followers); 毕加丶's 「11号」 guide BV1i2qMBCEvJ taken",
+   "creator": "莓莓车厘子冰淇淋",
+   "title": "【全网最细】士兵！进来看11号潜能激发最新攻略！！"
+  },
+  {
+   "id": "BV1pUvmBZEWG",
+   "published": "2025-12-29",
+   "reason": "published 2025-12-29, before the 2.5 update (2025-12-30 06:00 UTC+8) that brought this agent's 潜能激发: played before release",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】11号潜能激发加强攻略！！！超进化火刀王！"
+  },
+  {
+   "id": "BV1oQBTB5EsA",
+   "published": "2025-12-26",
+   "reason": "recorded on the creator test server (创作体验服) before the 2.5 潜能激发 of 「11号」",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【11号潜能激发】总提升超50%是什么概念？！这就是绝区零特有的牢角色加强吗？【创作体验服】"
+  },
+  {
+   "id": "BV1Nf421B7Uk",
+   "published": "2024-07-29",
+   "reason": "a 1.0 guide, before the 2.5 潜能激发 of 「11号」; 毕加丶's guide BV1i2qMBCEvJ taken",
+   "creator": "打游戏的老二",
+   "title": "【绝区零】火刀心法，刀刀烈火，11号详细攻略"
+  },
+  {
+   "id": "BV12x4y1t7bX",
+   "published": "2024-07-06",
+   "reason": "a 1.0 guide, before the 2.5 潜能激发 of 「11号」; 毕加丶's guide BV1i2qMBCEvJ taken",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】11号：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1t9B9B8E6y",
+   "published": "2025-12-26",
+   "reason": "recorded on the creator test server (创作体验服) before the 2.5 潜能激发 of 格莉丝",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【格莉丝潜能激发】绝区零新晋雷神！解放配队和电能获取效率之后的格莉丝究竟有多爽？这就是绝区零特有的牢角色加强吗？【创作体验服】"
+  },
+  {
+   "id": "BV1R5ooBbE6n",
+   "published": "2026-04-26",
+   "reason": "a small channel (about 6,700 followers); no full 格莉丝 guide after the 2.5 潜能激发 by a sizeable creator was found",
+   "creator": "请叫我952七",
+   "title": "【绝区零】数值弱？没关系，如今她依旧是常驻S最有价值的代理人！"
+  },
+  {
+   "id": "BV1s4421D7rt",
+   "published": "2024-07-08",
+   "reason": "a 1.0 guide, before the 2.5 潜能激发 of 格莉丝, which changed the agent",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】格莉丝：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1ef421z7e8",
+   "published": "2024-07-05",
+   "reason": "a 1.0 guide, before the 2.5 潜能激发 of 格莉丝, which changed the agent",
+   "creator": "午觉已到",
+   "title": "异常核心！格莉丝抽到即毕业攻略！平民玩家怎么养最强？【绝区零】输出手法配队配装音擎驱动盘邦布开服萌新玩家必看！适配人群开荒强度抽取优先级抽取建议天赋强化影画"
+  },
+  {
+   "id": "BV1qQgt6qExv",
+   "published": "2026-07-24",
+   "reason": "recorded on the creator test server (创作体验服), published 2026-07-24, before the 3.1 潜能激发 of 猫又",
+   "creator": "毕加丶",
+   "title": "【猫又3.1潜能觉醒】瞬光级加强？世一强攻非我莫属？机制讲解/最新配队-猫又琉音丽娜/全员养成配装/武器音擎强度/详细拆解【绝区零创作体验服】"
+  },
+  {
+   "id": "BV1uTgb6tEQP",
+   "published": "2026-07-24",
+   "reason": "recorded on the creator test server (创作体验服) before the 3.1 潜能激发 of 猫又",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【猫又潜能激发】比利！你的改装很好~普罗米娅！你的姿势不错~但现在都~是~我的啦喵！【绝区零创作体验服】"
+  },
+  {
+   "id": "BV1JibD6QERz",
+   "published": "2026-08-16",
+   "reason": "a small channel (about 2,800 followers); no full 猫又 guide after the 3.1 潜能激发 by a sizeable creator was found",
+   "creator": "bored恺",
+   "title": "猫又攻略杂谈——基础篇，猫神加强了，zdjd，我靠真加强了"
+  },
+  {
+   "id": "BV1GT3x69EMa",
+   "published": "2026-07-30",
+   "reason": "a small channel (about 10,000 followers, under 5,000 views); no full 猫又 guide after the 3.1 潜能激发 by a sizeable creator was found",
+   "creator": "晓杰425",
+   "title": "【绝区零3.1】新手开荒必练轮椅-猫又保姆级攻略"
+  },
+  {
+   "id": "BV1qV316nEbr",
+   "published": "2026-07-29",
+   "reason": "a small channel (about 10,000 followers, under 3,000 views); no full 猫又 guide after the 3.1 潜能激发 by a sizeable creator was found",
+   "creator": "晓杰425",
+   "title": "【绝区零3.1】必开潜能推荐-猫又加强后保姆级攻略"
+  },
+  {
+   "id": "BV1uisp65EJG",
+   "published": "2026-11-20",
+   "reason": "a small channel (about 7,700 followers); no full 猫又 guide after the 3.1 潜能激发 by a sizeable creator was found",
+   "creator": "灵泉laiy",
+   "title": "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南"
+  },
+  {
+   "id": "BV1mf421q7yB",
+   "published": "2024-07-20",
+   "reason": "a 1.0 guide, before the 3.1 潜能激发 of 猫又, which changed the agent",
+   "creator": "打游戏的老二",
+   "title": "【绝区零】告别刮刮乐，猫又详细攻略"
+  },
+  {
+   "id": "BV1f1421b7Ei",
+   "published": "2024-07-07",
+   "reason": "a 1.0 guide, before the 3.1 潜能激发 of 猫又, which changed the agent",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】猫又：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1acgb6hEoa",
+   "published": "2026-07-24",
+   "reason": "recorded on the creator test server (创作体验服), published 2026-07-24, before the 3.1 潜能激发 of 丽娜",
+   "creator": "毕加丶",
+   "title": "【丽娜3.1潜能觉醒】强度跃升限定支援级？和妮可/千夏/耀嘉音比呢？维多利亚家政=低金版本答案？【绝区零创作体验服】"
+  },
+  {
+   "id": "BV1x5gb6QEiA",
+   "published": "2026-07-24",
+   "reason": "recorded on the creator test server (创作体验服) before the 3.1 潜能激发 of 丽娜",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【丽娜潜能激发】神来之笔！请看如何只用一个改动，将查无此人变成耀嘉音！【绝区零创作体验服】"
+  },
+  {
+   "id": "BV184316rEEj",
+   "published": "2026-07-29",
+   "reason": "a small channel (about 10,000 followers); no full 丽娜 guide after the 3.1 潜能激发 by a sizeable creator was found",
+   "creator": "晓杰425",
+   "title": "【绝区零3.1】必开潜能推荐-丽娜加强后保姆级攻略"
+  },
+  {
+   "id": "BV1KcyqzVELT",
+   "published": "2026-11-25",
+   "reason": "a talk on basics for new players by a channel of about 73,000 followers, not a full guide; no full 丽娜 guide after the 3.1 潜能激发 by a sizeable creator was found",
+   "creator": "青衫祠",
+   "title": "青度杂谈： 关于丽娜的 一些基础常识 （新人向）"
+  },
+  {
+   "id": "BV1Df2yYPEEK",
+   "published": "2024-10-11",
+   "reason": "a 1.2 guide, before the 3.1 潜能激发 of 丽娜, which changed the agent",
+   "creator": "打游戏的老二",
+   "title": "【绝区零】大雷女仆，丽娜详细攻略"
+  },
+  {
+   "id": "BV1Ux4y1t7mN",
+   "published": "2024-07-13",
+   "reason": "a 1.0 guide, before the 3.1 潜能激发 of 丽娜, which changed the agent",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】丽娜：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1wkYs64EvV",
+   "published": "2026-09-09",
+   "reason": "recorded on the creator test server (its description: 视频素材录制于创作体验服), before the 3.2 潜能激发 of 珂蕾妲 was playable",
+   "creator": "刘小哲tetsu",
+   "title": "【绝区零】克拉蕾/社长加强攻略-全新锋御职业！社长加强成为平民击破战神？ |音擎驱动盘选择|技能详解|阵容搭配|影画提升"
+  },
+  {
+   "id": "BV1ncbF6CE9W",
+   "published": "2026-09-04",
+   "reason": "published 2026-09-04, before the 3.2 update (2026-09-09 06:00 UTC+8) that brought this agent's 潜能激发: played before release",
+   "creator": "毕加丶",
+   "title": "【珂蕾妲潜能觉醒】我是天选，也是唯一！土木老姐强度逆转登顶T1击破！【绝区零社长3.2】"
+  },
+  {
+   "id": "BV1Wwtz6pE6y",
+   "published": "2026-09-04",
+   "reason": "published 2026-09-04, before the 3.2 update (2026-09-09 06:00 UTC+8) that brought this agent's 潜能激发: played before release",
+   "creator": "紫罗兰打烊了",
+   "title": "【绝区零】珂蕾妲加强后，变得更泛用了 | 社长全方位角色攻略：机制/养成配装/配队全解析"
+  },
+  {
+   "id": "BV1AetG62Ecg",
+   "published": "2026-09-04",
+   "reason": "recorded on the creator test server (创作体验服) before the 3.2 潜能激发 of 珂蕾妲",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【珂蕾妲潜能激发】常驻加强完结篇！只要给点拐力就起飞的角色，怎么给了这么多？！【绝区零创作体验服】"
+  },
+  {
+   "id": "BV1mxYs6KEZD",
+   "published": "2026-09-09",
+   "reason": "a team guide with 克拉蕾, published 2026-09-09 12:15, 15 minutes after 克拉蕾's banner opened (12:00 UTC+8): recorded before release",
+   "creator": "蚊香长老",
+   "title": "【绝区零】锋御克拉蕾+珂蕾妲+丽娜全队攻略 失衡六毁伤是我的信条！"
+  },
+  {
+   "id": "BV1v3Ys6mE84",
+   "published": "2026-09-09",
+   "reason": "a small channel (about 400 followers); no full 珂蕾妲 guide after the 3.2 潜能激发 by a sizeable creator was found",
+   "creator": "丝念蛛",
+   "title": "0命珂蕾妲仅弱于琉音8%，现版本最强免费击破"
+  },
+  {
+   "id": "BV1UrYy6ZE3t",
+   "published": "2026-09-14",
+   "reason": "a small channel (about 1,300 followers), a 3-minute video; no full 珂蕾妲 guide after the 3.2 潜能激发 by a sizeable creator was found",
+   "creator": "爱玩游戏的Key君",
+   "title": "三锤不失衡算炸单之人——珂蕾妲保姆级攻略"
+  },
+  {
+   "id": "BV1jxpSeUEWo",
+   "published": "2024-08-19",
+   "reason": "a 1.1 guide, before the 3.2 潜能激发 of 珂蕾妲, which changed the agent",
+   "creator": "打游戏的老二",
+   "title": "【绝区零】小孩姐，珂蕾妲详细攻略"
+  },
+  {
+   "id": "BV1Nz421B7eN",
+   "published": "2024-07-14",
+   "reason": "a 1.0 guide, before the 3.2 潜能激发 of 珂蕾妲, which changed the agent",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】珂蕾妲：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1meAYezE27",
+   "published": "2025-02-19",
+   "reason": "one guide per agent: 毕加丶's newer 妮可 guide BV1ayqwBDEww (2026-01-06, 2.5) taken",
+   "creator": "毕加丶",
+   "title": "【绝区零】妮可强度登顶！为何这么强？超细致攻略解析！优缺点/机制拆解/体系/武器音擎/驱动盘/配队"
+  },
+  {
+   "id": "BV1UW42197MS",
+   "published": "2024-08-06",
+   "reason": "one guide per agent: 毕加丶's newer 妮可 guide BV1ayqwBDEww (2026-01-06, 2.5) taken",
+   "creator": "打游戏的老二",
+   "title": "【绝区零】一炮满异常，妮可详细攻略"
+  },
+  {
+   "id": "BV1Pb421H7MV",
+   "published": "2024-07-13",
+   "reason": "one guide per agent: 毕加丶's newer 妮可 guide BV1ayqwBDEww (2026-01-06, 2.5) taken",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】妮可：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1hFzsYtEaP",
+   "published": "2024-12-01",
+   "reason": "one guide per agent: 毕加丶's newer 苍角 guide BV1LD3wzjEmH (2025-06-30, 2.0) taken",
+   "creator": "毕加丶",
+   "title": "绝区零最值角色｜星见雅最佳队友｜1.6苍角超细致攻略解析｜多种最佳培养方案/机制拆解/体系/武器音擎/驱动盘/配队"
+  },
+  {
+   "id": "BV1gbtnzwE7L",
+   "published": "2025-08-05",
+   "reason": "a one-minute summary, not a full guide; 毕加丶's 苍角 guide BV1LD3wzjEmH taken",
+   "creator": "毕加丶",
+   "title": "【绝区零】挑战全网最短苍角攻略！1分钟简单清晰明了苍角玩法和养成！"
+  },
+  {
+   "id": "BV1hZ421T7AF",
+   "published": "2024-07-09",
+   "reason": "one guide per agent: 毕加丶's newer 苍角 guide BV1LD3wzjEmH (2025-06-30, 2.0) taken",
+   "creator": "打游戏的老二",
+   "title": "【绝区零】冰队专辅苍角，角色详细攻略"
+  },
+  {
+   "id": "BV1NJ4m1M78X",
+   "published": "2024-07-11",
+   "reason": "one guide per agent: 毕加丶's newer 苍角 guide BV1LD3wzjEmH (2025-06-30, 2.0) taken",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】苍角：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1cbCdYCE4b",
+   "published": "2024-10-20",
+   "reason": "tips for one team rather than a full guide; 毕加丶's later 露西 guide BV1k7PoeaEwx (2025-02-04) taken",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】90%玩家不知道的露西6大技巧！柏妮思玩家必看"
+  },
+  {
+   "id": "BV1Uuy5YuEUD",
+   "published": "2024-10-21",
+   "reason": "one guide per agent: 毕加丶's later 露西 guide BV1k7PoeaEwx (2025-02-04) taken",
+   "creator": "JRK伏魔",
+   "title": "【绝区零】露西角色攻略——泛用的长轴全队加攻拐"
+  },
+  {
+   "id": "BV1wi421a7ao",
+   "published": "2024-07-27",
+   "reason": "one guide per agent: 毕加丶's later 露西 guide BV1k7PoeaEwx (2025-02-04) taken",
+   "creator": "打游戏的老二",
+   "title": "【绝区零】棒球妹，露西详细攻略"
+  },
+  {
+   "id": "BV1Uz421q7DL",
+   "published": "2024-07-10",
+   "reason": "one guide per agent: 毕加丶's later 露西 guide BV1k7PoeaEwx (2025-02-04) taken",
+   "creator": "千鹤DD",
+   "title": "【绝区零】露西保姆级攻略教学 目前最通用的副C辅助 触发简单覆盖面广"
+  },
+  {
+   "id": "BV1Cv7q6REdJ",
+   "published": "2026-06-26",
+   "reason": "a small channel's 3-minute video (about 1,000 followers); 粥粥的终极理解's full 派派 guide BV1sPAWeuETZ (about 578,000 followers) kept",
+   "creator": "凉拌丶海蜇皮",
+   "title": "【绝区零攻略】维琳娜最佳驾驶人，别再瞎转圈了，3分钟教你玩懂派派"
+  },
+  {
+   "id": "BV1HM4m117WN",
+   "published": "2024-07-21",
+   "reason": "one guide per agent: 粥粥的终极理解's later 派派 guide BV1sPAWeuETZ (2025-02-20) taken",
+   "creator": "打游戏的老二",
+   "title": "【绝区零】到底谁错了？派派详细攻略"
+  },
+  {
+   "id": "BV1vx4y1t7Pz",
+   "published": "2024-07-09",
+   "reason": "one guide per agent: 粥粥的终极理解's later 派派 guide BV1sPAWeuETZ (2025-02-20) taken",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】派派：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV17Z421T7uq",
+   "published": "2024-07-05",
+   "reason": "one guide per agent: 打游戏的老二's 安比 guide BV1hw4m1a7x2 (same day, later, larger channel) taken",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】安比：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1wLQcYVEEX",
+   "published": "2025-03-14",
+   "reason": "a small channel's guide (about 5,900 followers); 猫冬MT's 可琳 guide BV1aZ421T7cp (about 143,000 followers) taken",
+   "creator": "保时杰です",
+   "title": "『绝区零』小可琳 全新版本 操作手法、角色养成、配队、保姆级！实战讲解攻略！！"
+  },
+  {
+   "id": "BV1NyiueHEA3",
+   "published": "2024-08-02",
+   "reason": "a small channel's guide (about 6,700 followers); 猫冬MT's 本 guide BV1py411B7MQ (about 143,000 followers) taken",
+   "creator": "请叫我952七",
+   "title": "【绝区零】本比格全面攻略，披着防护皮的强攻？本站场速切都可以，培养价值还是很高的！"
+  },
+  {
+   "id": "BV1HhEuzZEP4",
+   "published": "2025-05-11",
+   "reason": "a damage analysis for theorycrafters rather than a guide for ordinary players; 猫冬MT's 比利 guide BV1VS411w7NY taken",
+   "creator": "银河的候鸟123",
+   "title": "比利为何总是不受待见？万字拆解比利“刮痧”的原因，迟到了7个版本的放大镜级解析！"
+  },
+  {
+   "id": "BV11z421z7hZ",
+   "published": "2024-07-12",
+   "reason": "one guide per agent: 打游戏的老二's later 安东 guide BV154421U7w8 (larger channel) taken",
+   "creator": "猫冬MT",
+   "title": "【绝区零攻略图鉴】安东：音擎/驱动盘/配队讲解"
+  },
+  {
+   "id": "BV1ghZoYwEKp",
+   "published": "2025-04-05",
+   "reason": "a team guide (扳机, 耀嘉音, 安东), not a 安东 guide; 打游戏的老二's 安东 guide BV154421U7w8 taken",
+   "creator": "毕加丶",
+   "title": "【绝区零】1.6史无前例T0.5逆天配队！手法讲解！扳机/耀嘉音/安东 | 毕业面板/武器音擎/驱动盘主词条/全面攻略"
+  },
+  {
+   "id": "BV1k6421Z7kw",
+   "published": "2024-07-02",
+   "reason": "published 2024-07-02, before the game's launch (2024-07-04 10:00 UTC+8): played in a test before release",
+   "creator": "梦轩dada",
+   "title": "【绝区零】开服先练谁？五星角色排行榜！三测S级代理人全面分析！新手必看保姆级开荒攻略！格莉丝、艾莲、朱鸢、丽娜、11号、猫又、莱卡恩、珂蕾妲"
+  },
+  {
+   "id": "BV1gM4m127d2",
+   "published": "2024-07-03",
+   "reason": "published 2024-07-03, before the game's launch (2024-07-04 10:00 UTC+8): played in a test before release",
+   "creator": "梦轩dada",
+   "title": "【绝区零】明日开服！四星角色排行榜！谁才是平民战神？三测A级代理人全方位评测攻略！提前做好资源规划！苍角、安比、妮可、本、安东、可琳、比利"
+  },
+  {
+   "id": "BV1eE421N7an",
+   "published": "2024-07-02",
+   "reason": "published 2024-07-02, before the game's launch (2024-07-04 10:00 UTC+8): played in a test before release",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】全角色1分钟攻略（狼哥 珂蕾妲 安比 艾莲 十一号 猫又 可琳 比利 丽娜 苍角 妮可 本 格莉丝 安东）"
   }
  ]
 }

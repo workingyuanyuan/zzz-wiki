@@ -21,8 +21,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162561
   - title: "V3.1 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
+    url: https://zenless.hoyoverse.com/en-us/news/166000
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -39,6 +43,8 @@ sources:
 | Faction | Angels of Delusion |
 | Signature W-Engine | [Angel in the Shell](/w-engines/) |
 | Added in | [Version 2.6](/versions/2-6/) |
+| Obtained | Exclusive Channels (limited) |
+| Outfits | [Discordant Note, Cuteness Loading](/outfits/) |
 | English voice | Rebecca Wang |
 | Japanese voice | Maeda Kaori |
 | Chinese voice | 静宸 |
@@ -46,7 +52,7 @@ sources:
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -59,6 +65,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 115 | 151 |
 | Anomaly Proficiency | 116 | 116 |
 | Base Energy Regen | 1.2 | 1.2 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 623 | 124 | 50 |
+| Lv. 10 | 0 | 1383 | 191 | 110 |
+| Lv. 10 | 1 | 1811 | 235 | 144 |
+| Lv. 20 | 1 | 2657 | 310 | 212 |
+| Lv. 20 | 2 | 3084 | 355 | 246 |
+| Lv. 30 | 2 | 3930 | 430 | 313 |
+| Lv. 30 | 3 | 4358 | 474 | 348 |
+| Lv. 40 | 3 | 5203 | 549 | 416 |
+| Lv. 40 | 4 | 5630 | 593 | 450 |
+| Lv. 50 | 4 | 6476 | 668 | 518 |
+| Lv. 50 | 5 | 6904 | 713 | 552 |
+| Lv. 60 | 5 | 7749 | 788 | 619 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | Anomaly Mastery +12 | Anomaly Mastery +12 |
+| 2 | Base ATK +25 | Anomaly Mastery +12, Base ATK +25 |
+| 3 | Anomaly Mastery +12 | Anomaly Mastery +24, Base ATK +25 |
+| 4 | Base ATK +25 | Anomaly Mastery +24, Base ATK +50 |
+| 5 | Anomaly Mastery +12 | Anomaly Mastery +36, Base ATK +50 |
+| 6 | Base ATK +25 | Anomaly Mastery +36, Base ATK +75 |
 
 ## Signal Search channels
 

@@ -1,0 +1,745 @@
+{
+ "_about": {
+  "source": "Every Bangboo of the Bangboo channel (gacha_type 5001, official Signal Search details read 2026-12-08, five editions), then those a version notice adds outside the channel.",
+  "fields": "id: the channel's origin_item_id (null outside the channel); rank S/A as the channel lists it (items_pet_star_5 / _4); names in five languages; zh_cn: channel (the channel's zh-cn edition) or converted (OpenCC tw2s of the notice's zh-tw name); version and notice: the version notice that adds it, or the launch channel notice 124563 (1.0), or the event notice that gives it away (version from its publish date), else null (no notice dates it); rank null: no source gives it; obtain: channel, event, mode, potential-archive (the Potential Archive store); mode: the permanent mode key in records/version-content.json; potential_archive: the version notices that list it in that store.",
+  "read": "2026-12-08"
+ },
+ "entries": [
+  {
+   "id": 54001,
+   "rank": "S",
+   "names": {
+    "en": "Sharkboo",
+    "zh-tw": "鯊牙布",
+    "zh-cn": "鲨牙布",
+    "ja": "ガブットボンプ",
+    "ko": "샤크부"
+   },
+   "zh_cn": "channel",
+   "version": "1.0",
+   "notice": 124563,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54002,
+   "rank": "S",
+   "names": {
+    "en": "Safety",
+    "zh-tw": "阿全",
+    "zh-cn": "阿全",
+    "ja": "ゴアンゼン",
+    "ko": "세이프티"
+   },
+   "zh_cn": "channel",
+   "version": "1.0",
+   "notice": 124563,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54004,
+   "rank": "S",
+   "names": {
+    "en": "Butler",
+    "zh-tw": "巴特勒",
+    "zh-cn": "巴特勒",
+    "ja": "バトラー",
+    "ko": "버틀러"
+   },
+   "zh_cn": "channel",
+   "version": "1.0",
+   "notice": 124563,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54005,
+   "rank": "S",
+   "names": {
+    "en": "Amillion",
+    "zh-tw": "艾米莉安",
+    "zh-cn": "艾米莉安",
+    "ja": "アミリオン",
+    "ko": "에밀리온"
+   },
+   "zh_cn": "channel",
+   "version": "1.0",
+   "notice": 124563,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54006,
+   "rank": "S",
+   "names": {
+    "en": "Rocketboo",
+    "zh-tw": "飆速布",
+    "zh-cn": "飚速布",
+    "ja": "ハヤスギボンプ",
+    "ko": "날쌘부"
+   },
+   "zh_cn": "channel",
+   "version": "1.0",
+   "notice": 124563,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54008,
+   "rank": "S",
+   "names": {
+    "en": "Plugboo",
+    "zh-tw": "插頭布",
+    "zh-cn": "插头布",
+    "ja": "プラグノボンプ",
+    "ko": "플러그부"
+   },
+   "zh_cn": "channel",
+   "version": "1.0",
+   "notice": 124563,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54009,
+   "rank": "S",
+   "names": {
+    "en": "Resonaboo",
+    "zh-tw": "共鳴布",
+    "zh-cn": "共鸣布",
+    "ja": "レゾナンボンプ",
+    "ko": "공명부"
+   },
+   "zh_cn": "channel",
+   "version": "1.0",
+   "notice": 124563,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54010,
+   "rank": "S",
+   "names": {
+    "en": "Biggest Fan",
+    "zh-tw": "阿飯",
+    "zh-cn": "阿饭",
+    "ja": "コサン",
+    "ko": "팬팬"
+   },
+   "zh_cn": "channel",
+   "version": "2.6",
+   "notice": 162561,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54011,
+   "rank": "S",
+   "names": {
+    "en": "Red Moccus",
+    "zh-tw": "赤紅莫庫斯",
+    "zh-cn": "赤红莫库斯",
+    "ja": "真紅のモックス",
+    "ko": "레드모쿠스"
+   },
+   "zh_cn": "channel",
+   "version": "1.2",
+   "notice": 126054,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54012,
+   "rank": "S",
+   "names": {
+    "en": "Officer Cui",
+    "zh-tw": "阿崔巡查",
+    "zh-cn": "阿崔巡查",
+    "ja": "ツェイ巡査",
+    "ko": "최 순찰대원"
+   },
+   "zh_cn": "channel",
+   "version": "1.1",
+   "notice": 125244,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54013,
+   "rank": "S",
+   "names": {
+    "en": "Bangvolver",
+    "zh-tw": "左輪布",
+    "zh-cn": "左轮布",
+    "ja": "リボルバボンプ",
+    "ko": "리볼버부"
+   },
+   "zh_cn": "channel",
+   "version": "1.0",
+   "notice": 124563,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54014,
+   "rank": "S",
+   "names": {
+    "en": "Agent Gulliver",
+    "zh-tw": "格列佛探員",
+    "zh-cn": "格列佛探员",
+    "ja": "ガリバー隊員",
+    "ko": "걸리버 요원"
+   },
+   "zh_cn": "channel",
+   "version": "1.4",
+   "notice": 127445,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54015,
+   "rank": "S",
+   "names": {
+    "en": "Snap",
+    "zh-tw": "喀嚓仔",
+    "zh-cn": "咔嚓仔",
+    "ja": "カチャコ",
+    "ko": "찰칵이"
+   },
+   "zh_cn": "channel",
+   "version": "1.5",
+   "notice": 129572,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54016,
+   "rank": "S",
+   "names": {
+    "en": "Robin",
+    "zh-tw": "羅賓",
+    "zh-cn": "罗宾",
+    "ja": "ロビン",
+    "ko": "로빈"
+   },
+   "zh_cn": "channel",
+   "version": "1.7",
+   "notice": 155604,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54017,
+   "rank": "S",
+   "names": {
+    "en": "Belion",
+    "zh-tw": "獅耶",
+    "zh-cn": "狮耶",
+    "ja": "オシシ",
+    "ko": "사야"
+   },
+   "zh_cn": "channel",
+   "version": "2.0",
+   "notice": 156753,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54018,
+   "rank": "S",
+   "names": {
+    "en": "Miss Esme",
+    "zh-tw": "艾絲彌小姐",
+    "zh-cn": "艾丝弥小姐",
+    "ja": "ミス・エスメ",
+    "ko": "에스메 양"
+   },
+   "zh_cn": "channel",
+   "version": "2.1",
+   "notice": 157696,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54019,
+   "rank": "S",
+   "names": {
+    "en": "Mercury",
+    "zh-tw": "「墨丘利」",
+    "zh-cn": "「墨丘利」",
+    "ja": "「マーキュリー」",
+    "ko": "「머큐리」"
+   },
+   "zh_cn": "channel",
+   "version": "2.2",
+   "notice": 159176,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54020,
+   "rank": "S",
+   "names": {
+    "en": "Birkblick",
+    "zh-tw": "比克布利克",
+    "zh-cn": "比克布利克",
+    "ja": "ビャークブリック",
+    "ko": "비르크블리크"
+   },
+   "zh_cn": "channel",
+   "version": "2.4",
+   "notice": 161086,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54021,
+   "rank": "S",
+   "names": {
+    "en": "Sprout",
+    "zh-tw": "芽芽",
+    "zh-cn": "芽芽",
+    "ja": "メメ",
+    "ko": "싹싹"
+   },
+   "zh_cn": "channel",
+   "version": "2.5",
+   "notice": 161728,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54022,
+   "rank": "S",
+   "names": {
+    "en": "Ultra Jake",
+    "zh-tw": "超極傑克",
+    "zh-cn": "超极杰克",
+    "ja": "ウルトラネイヴ",
+    "ko": "울트라 제이크"
+   },
+   "zh_cn": "channel",
+   "version": "3.0",
+   "notice": 164775,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54023,
+   "rank": "S",
+   "names": {
+    "en": "Ariel",
+    "zh-tw": "艾瑞兒",
+    "zh-cn": "艾瑞儿",
+    "ja": "アリエル",
+    "ko": "아리엘"
+   },
+   "zh_cn": "channel",
+   "version": "3.1",
+   "notice": 165414,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54024,
+   "rank": "S",
+   "names": {
+    "en": "Sleepwalkerboo",
+    "zh-tw": "夢遊布",
+    "zh-cn": "梦游布",
+    "ja": "ムユウノボンプ",
+    "ko": "몽유부"
+   },
+   "zh_cn": "channel",
+   "version": "3.4",
+   "notice": 167559,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53001,
+   "rank": "A",
+   "names": {
+    "en": "Penguinboo",
+    "zh-tw": "企鵝布",
+    "zh-cn": "企鹅布",
+    "ja": "ペンギンボンプ",
+    "ko": "펭귄부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53003,
+   "rank": "A",
+   "names": {
+    "en": "Exploreboo",
+    "zh-tw": "尋寶布",
+    "zh-cn": "寻宝布",
+    "ja": "タンケンボンプ",
+    "ko": "탐험부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53004,
+   "rank": "A",
+   "names": {
+    "en": "Sumoboo",
+    "zh-tw": "撲擊布",
+    "zh-cn": "扑击布",
+    "ja": "オスモウボンプ",
+    "ko": "스모부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53005,
+   "rank": "A",
+   "names": {
+    "en": "Paperboo",
+    "zh-tw": "紙箱布",
+    "zh-cn": "纸壳布",
+    "ja": "ハコイリボンプ",
+    "ko": "종이부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53006,
+   "rank": "A",
+   "names": {
+    "en": "Bagboo",
+    "zh-tw": "紙袋布",
+    "zh-cn": "纸袋布",
+    "ja": "フクロノボンプ",
+    "ko": "봉투부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53007,
+   "rank": "A",
+   "names": {
+    "en": "Cryboo",
+    "zh-tw": "淚眼布",
+    "zh-cn": "泪眼布",
+    "ja": "ウルリンボンプ",
+    "ko": "울보부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53008,
+   "rank": "A",
+   "names": {
+    "en": "Avocaboo",
+    "zh-tw": "果核布",
+    "zh-cn": "果核布",
+    "ja": "アボカドボンプ",
+    "ko": "아보카부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53009,
+   "rank": "A",
+   "names": {
+    "en": "Boollseye",
+    "zh-tw": "飛鏢布",
+    "zh-cn": "飞靶布",
+    "ja": "ズバットボンプ",
+    "ko": "과녁부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53010,
+   "rank": "A",
+   "names": {
+    "en": "Electroboo",
+    "zh-tw": "電擊布",
+    "zh-cn": "电击布",
+    "ja": "ビリビリボンプ",
+    "ko": "찌릿부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53011,
+   "rank": "A",
+   "names": {
+    "en": "Magnetiboo",
+    "zh-tw": "磁力布",
+    "zh-cn": "磁力布",
+    "ja": "クッツキボンプ",
+    "ko": "자석부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 53013,
+   "rank": "A",
+   "names": {
+    "en": "Baddieboo",
+    "zh-tw": "不良布",
+    "zh-cn": "不良布",
+    "ja": "カチコミボンプ",
+    "ko": "불량부"
+   },
+   "zh_cn": "channel",
+   "version": "1.3",
+   "notice": 126739,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": 54003,
+   "rank": "A",
+   "names": {
+    "en": "Devilboo",
+    "zh-tw": "惡魔布",
+    "zh-cn": "恶魔布",
+    "ja": "アクマデボンプ",
+    "ko": "데빌부"
+   },
+   "zh_cn": "channel",
+   "version": null,
+   "notice": null,
+   "obtain": [
+    "channel"
+   ]
+  },
+  {
+   "id": null,
+   "rank": "A",
+   "names": {
+    "en": "Knightboo",
+    "zh-tw": "騎士布",
+    "zh-cn": "骑士布",
+    "ja": "キシドウボンプ",
+    "ko": "기사부"
+   },
+   "zh_cn": "converted",
+   "version": "1.3",
+   "notice": 126739,
+   "obtain": [
+    "event",
+    "potential-archive"
+   ],
+   "potential_archive": [
+    {
+     "version": "2.5",
+     "notice": 161728
+    }
+   ]
+  },
+  {
+   "id": null,
+   "rank": "A",
+   "names": {
+    "en": "Brawlerboo",
+    "zh-tw": "格鬥布",
+    "zh-cn": "格斗布",
+    "ja": "カクトウボンプ",
+    "ko": "격투부"
+   },
+   "zh_cn": "converted",
+   "version": "1.4",
+   "notice": 127445,
+   "obtain": [
+    "mode"
+   ],
+   "mode": "hollow-zero-lost-void"
+  },
+  {
+   "id": null,
+   "rank": "A",
+   "names": {
+    "en": "Overtimeboo",
+    "zh-tw": "加班布",
+    "zh-cn": "加班布",
+    "ja": "サビザンボンプ",
+    "ko": "야근부"
+   },
+   "zh_cn": "converted",
+   "version": "1.7",
+   "notice": 155604,
+   "obtain": [
+    "event",
+    "potential-archive"
+   ],
+   "potential_archive": [
+    {
+     "version": "3.1",
+     "notice": 165414
+    }
+   ]
+  },
+  {
+   "id": null,
+   "rank": "A",
+   "names": {
+    "en": "Excaliboo",
+    "zh-tw": "聖劍布",
+    "zh-cn": "圣剑布",
+    "ja": "セイケンボンプ",
+    "ko": "엑스칼리부"
+   },
+   "zh_cn": "converted",
+   "version": "2.2",
+   "notice": 159176,
+   "obtain": [
+    "event"
+   ]
+  },
+  {
+   "id": null,
+   "rank": "A",
+   "names": {
+    "en": "Bild N. Boolok",
+    "zh-tw": "樂玩布",
+    "zh-cn": "乐玩布",
+    "ja": "ブロックボンプ",
+    "ko": "블록부"
+   },
+   "zh_cn": "converted",
+   "version": "2.4",
+   "notice": 161086,
+   "obtain": [
+    "event"
+   ]
+  },
+  {
+   "id": null,
+   "rank": "A",
+   "names": {
+    "en": "Booltergeist",
+    "zh-tw": "幽浮布",
+    "zh-cn": "幽浮布",
+    "ja": "ユウレイボンプ",
+    "ko": "유령부"
+   },
+   "zh_cn": "converted",
+   "version": "2.8",
+   "notice": 163836,
+   "obtain": [
+    "event"
+   ]
+  },
+  {
+   "id": null,
+   "rank": "A",
+   "names": {
+    "en": "Pom-Pom",
+    "zh-tw": "「帕姆」",
+    "zh-cn": "「帕姆」",
+    "ja": "パム",
+    "ko": "「폼폼」"
+   },
+   "zh_cn": "converted",
+   "version": "3.4",
+   "notice": 167559,
+   "obtain": [
+    "event"
+   ]
+  },
+  {
+   "id": null,
+   "rank": null,
+   "names": {
+    "en": "Luckyboo",
+    "zh-tw": "招財布",
+    "zh-cn": "招财布",
+    "ja": "オマネキボンプ",
+    "ko": "럭키부"
+   },
+   "zh_cn": "converted",
+   "version": "1.0",
+   "notice": 124779,
+   "obtain": [
+    "event",
+    "potential-archive"
+   ],
+   "potential_archive": [
+    {
+     "version": "2.5",
+     "notice": 161728
+    }
+   ]
+  }
+ ]
+}

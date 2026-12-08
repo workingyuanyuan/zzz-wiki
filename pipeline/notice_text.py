@@ -78,6 +78,31 @@ def version_update(nid: int | str) -> dict:
     return out
 
 
+# The Battle Pass (麗都城募) W-Engine choice: the one line of a version notice that lists the W-Engines
+# the Great Builder's Certificate (偉大建設者憑證) offers, one to choose. Per edition: a phrase only that
+# line holds, the word after which the names follow, and how a name is written.
+PASS_LINE = {
+    "zh-tw": ("「偉大建設者」", "音擎", r"\[([^\[\]]+)\]"),
+    "en-us": ("Great Builder's Certificate", "W-Engines:", None),  # comma-separated, ends with "."
+    "ja-jp": ("「偉大なる建設者の証」", "音動機", r"「([^「」]+)」"),
+    "ko-kr": ("「위대한 건설자」", "W-엔진", r"\[([^\[\]]+)\]"),
+}
+
+
+def pass_w_engines(nid: int | str, edition: str = "zh-tw") -> list[str]:
+    """The W-Engines a version notice lists as the Great Builder's Certificate choices, in its order."""
+    key, after, name = PASS_LINE[edition]
+    lines = [l for l in text(nid, edition).split("\n") if key in l and after in l]
+    if len(lines) > 1:
+        raise ValueError(f"notice {nid} ({edition}): {len(lines)} Battle Pass W-Engine lines")
+    if not lines:
+        return []
+    part = lines[0].rsplit(after, 1)[1]
+    if name is None:
+        return [n.strip().rstrip(".").strip() for n in part.split(",")]
+    return re.findall(name, part)
+
+
 def _entries(line: str) -> tuple[list, list]:
     """S and A entries named in one featured line, each once, in order."""
     def uniq(items):

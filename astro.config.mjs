@@ -50,23 +50,23 @@ export default defineConfig({
 					label: 'Agents',
 					translations: { 'zh-TW': '代理人', 'zh-CN': '代理人', ja: 'エージェント', ko: '에이전트' },
 					collapsed: true,
-					items: [{ slug: 'agents' }, ...agentSlugs.map((s) => ({ slug: `agents/${s}` }))],
+					items: [{ slug: 'agents' }, { slug: 'outfits' }, ...agentSlugs.map((s) => ({ slug: `agents/${s}` }))],
 				},
 				{
 					label: 'Gear',
 					translations: { 'zh-TW': '裝備', 'zh-CN': '装备', ja: '装備', ko: '장비' },
-					items: [{ slug: 'w-engines' }, { slug: 'drive-discs' }],
+					items: [{ slug: 'w-engines' }, { slug: 'drive-discs' }, { slug: 'bangboo' }],
 				},
 				{
 					label: 'Versions',
 					translations: { 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },
 					collapsed: true,
-					items: [{ slug: 'versions' }, ...versionSlugs.map((s) => ({ slug: `versions/${s}` }))],
+					items: [{ slug: 'versions' }, { slug: 'story' }, { slug: 'banners' }, { slug: 'modes' }, ...versionSlugs.map((s) => ({ slug: `versions/${s}` }))],
 				},
 				{
 					label: 'Systems',
 					translations: { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
-					items: [{ slug: 'systems/signal-search' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/attributes' }, { slug: 'systems/factions' }],
+					items: [{ slug: 'systems/signal-search' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/combat' }, { slug: 'systems/drive-disc-stats' }, { slug: 'systems/attributes' }, { slug: 'systems/factions' }, { slug: 'glossary' }],
 				},
 				// The community section joins the sidebar once its index page is written.
 				...(existsSync(new URL('./src/content/docs/community/index.md', import.meta.url))

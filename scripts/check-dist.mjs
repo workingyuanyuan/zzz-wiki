@@ -25,8 +25,11 @@
 //     is about the site or the page; the body does not open with a paragraph after the
 //     answer line; every footnote links a listed source; under community/ every judgment names
 //     its source (scripts/check-page-text.mjs).
-// 12. Released only: agent pages and records hold only ids of records/released.json, and no
-//     output names an unreleased agent or W-Engine (when the Enka cache is present).
+// 12. Released only: agent pages and records hold only ids of records/released.json (outfits, agent
+//     stories and stable channel additions of records/version-content.json included), and no output
+//     or record names an unreleased agent or W-Engine (when the Enka cache is present).
+// 13. Simplified game terms: no zh-cn page writes the conversion of a Traditional game term that the
+//     game's zh-cn edition writes otherwise (频道 for 频段, 讯号 for 信号; scripts/to-zh-cn.py GAME_TERMS).
 // 14. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
@@ -430,6 +433,14 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 	for (const a of rec('agents.json')) if (!released.has(`agent:${a.id}`)) fail('records/agents.json', `id ${a.id} is not released`);
 	const weng = rec('w-engines.json');
 	for (const w of Array.isArray(weng) ? weng : weng.entries) if (!released.has(`w-engine:${w.id}`)) fail('records/w-engines.json', `id ${w.id} is not released`);
+	// What the version notices add (pipeline/build_version_content.py): every agent or W-Engine an
+	// outfit, an agent story or a stable channel addition names is released.
+	const content = rec('version-content.json');
+	for (const v of content.versions) {
+		for (const o of v.outfits) if (o.agent != null && !released.has(`agent:${o.agent}`)) fail('records/version-content.json', `${v.version}: outfit of agent ${o.agent}, which is not released`);
+		for (const st of v.agent_stories) if (!released.has(`agent:${st.agent}`)) fail('records/version-content.json', `${v.version}: agent story of agent ${st.agent}, which is not released`);
+		for (const st of v.stable) if (!released.has(`${st.kind}:${st.id}`)) fail('records/version-content.json', `${v.version}: stable channel addition ${st.kind} ${st.id}, which is not released`);
+	}
 	const slugs = new Set(rec('agents.json').map((a) => a.slug));
 	for (const { id } of pages) {
 		const m = /^agents\/(?!index$)([a-z0-9-]+)$/.exec(bareId(id));
@@ -451,13 +462,29 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 			}
 		}
 		const names = [...new Set(unreleased)];
-		const outs = [...llmsTxt.values(), JSON.stringify(indexJson)];
+		const outs = [...llmsTxt.values(), JSON.stringify(indexJson), JSON.stringify(content), JSON.stringify(rec('bangboo.json'))];
 		for (const { id } of pages) outs.push(read(mdPath(id).slice(1)));
 		for (const text of outs) {
 			for (const n of names) if (text.includes(n)) fail('dist', `names an entry that is not released: ${n}`);
 		}
 	} else {
 		console.log(`note: cache/enka/${pin}/ is absent; the unreleased-name check did not run`);
+	}
+}
+
+// 13. Simplified game terms. The zh-cn edition of the Signal Search details writes 独家频段, 常驻频段,
+//     邦布频段 and S级信号 where the conversion of the zh-tw edition gives 频道 and 讯号. Community pages
+//     may name a creator's video channel (频道), so there only the game's compound terms count.
+{
+	const site = [/频道/, /讯号/, /讯源/];
+	const community = [/(独家|常驻|音擎|邦布|限时)频道/, /级讯号/, /讯号(余波|残响)/];
+	for (const { id } of pages) {
+		if (localeOf(id).dir !== 'zh-cn') continue;
+		const text = read(mdPath(id).slice(1));
+		for (const re of bareId(id).startsWith('community/') ? community : site) {
+			const m = re.exec(text);
+			if (m) fail(id, `writes "${m[0]}": the game's zh-cn edition writes 频段 / 信号 (scripts/to-zh-cn.py GAME_TERMS)`);
+		}
 	}
 }
 

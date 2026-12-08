@@ -14,16 +14,26 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
-  - title: "2.0版本限时频道（上期）"
+  - title: "2.0版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "2.0版本「云霞同归处」更新说明"
     url: https://zenless.hoyoverse.com/en-us/news/156753
-  - title: "2.3版本限时频道（下期）"
+  - title: "2.3版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/160694
-  - title: "2.8版本限时频道（下期）"
+  - title: "2.8版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/164330
+  - title: "2.6版本「旧梦的安可曲」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/162561
+  - title: "2.7版本「英雄不死于往昔」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/163253
+  - title: "2.1版本「迟吟的浪涌」更新说明"
+    url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
+  - title: "官方调频详情 热门卡司（2026-12-08 读取）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
 
 ![潘引壶，官方立绘](/art/agents/pan-yinhu.webp)
@@ -38,13 +48,15 @@ sources:
 | 阵营 | 云岿山 |
 | 专属音擎 | [震元奇枢](/zh-cn/w-engines/) |
 | 加入版本 | [2.0 版](/zh-cn/versions/2-0/) |
+| 取得方式 | 「热门卡司」常驻频段（2.1 版起）、独家频段 |
+| 时装 | [馔玉烹金](/zh-cn/outfits/) |
 | 英语配音 | Phillip Sacremento |
 | 日语配音 | 竹内良太 |
 | 韩语配音 | 오건우 |
 
 ## 基础属性
 
-60 级数值为突破 6 次、核心技强化 6 次，不含音擎与驱动盘。
+60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
 
 | 属性 | Lv.1 | Lv.60 |
 | --- | --- | --- |
@@ -58,9 +70,41 @@ sources:
 | 异常精通 | 90 | 90 |
 | 基础能量自动回复 | 1.2 | 1.56 |
 
-## 调频频道
+## 各突破阶段属性
 
-| 频道 | 版本 | 概率提升 | 开始 | 结束 |
+不含核心技强化的基础生命值、攻击力与防御力。每次突破都在同一等级提升属性。
+
+| 等级 | 突破次数 | 基础生命值 | 基础攻击力 | 基础防御力 |
+| --- | --- | --- | --- | --- |
+| Lv.1 | 0 | 680 | 95 | 57 |
+| Lv.10 | 0 | 1510 | 144 | 127 |
+| Lv.10 | 1 | 1976 | 178 | 166 |
+| Lv.20 | 1 | 2898 | 232 | 243 |
+| Lv.20 | 2 | 3365 | 266 | 283 |
+| Lv.30 | 2 | 4287 | 321 | 361 |
+| Lv.30 | 3 | 4753 | 355 | 400 |
+| Lv.40 | 3 | 5676 | 409 | 478 |
+| Lv.40 | 4 | 6143 | 443 | 517 |
+| Lv.50 | 4 | 7065 | 498 | 595 |
+| Lv.50 | 5 | 7531 | 532 | 635 |
+| Lv.60 | 5 | 8453 | 586 | 712 |
+
+## 核心技强化
+
+六次强化各提升一项属性；累计为该次强化后的加成总和。
+
+| 强化 | 提升 | 累计 |
+| --- | --- | --- |
+| 1 | 基础能量自动回复 +0.12 | 基础能量自动回复 +0.12 |
+| 2 | 基础攻击力 +25 | 基础能量自动回复 +0.12、基础攻击力 +25 |
+| 3 | 基础能量自动回复 +0.12 | 基础能量自动回复 +0.24、基础攻击力 +25 |
+| 4 | 基础攻击力 +25 | 基础能量自动回复 +0.24、基础攻击力 +50 |
+| 5 | 基础能量自动回复 +0.12 | 基础能量自动回复 +0.36、基础攻击力 +50 |
+| 6 | 基础攻击力 +25 | 基础能量自动回复 +0.36、基础攻击力 +75 |
+
+## 调频频段
+
+| 频段 | 版本 | 概率提升 | 开始 | 结束 |
 | --- | --- | --- | --- | --- |
 | 独步沧溟 | [2.0 版](/zh-cn/versions/2-0/) | A 级 | 2.0 版本更新后（2025-06-06） | 2025-06-25 11:59（服务器时间） |
 | 千千阙音 | [2.0 版](/zh-cn/versions/2-0/) | A 级 | 2.0 版本更新后（2025-06-06） | 2025-06-25 11:59（服务器时间） |

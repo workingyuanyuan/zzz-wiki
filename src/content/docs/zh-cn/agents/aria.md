@@ -2,7 +2,7 @@
 title: "爱芮"
 description: "爱芮是 S 级以太属性异常代理人，属于妄想天使，2.6 版加入。"
 appliesTo: "《绝区零》国际服，3.4 版"
-caveat: "爱芮是限定 S 级代理人：限定 S 级代理人不会进入「热门卡司」常驻频道。"
+caveat: "爱芮是限定 S 级代理人：限定 S 级代理人不会进入「热门卡司」常驻频段。"
 lastVerified: 2026-12-08
 aliases:
   - "Aria"
@@ -15,14 +15,18 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
-  - title: "2.6版本限时频道（下期）"
+  - title: "2.6版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "2.6版本「旧梦的安可曲」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/162561
-  - title: "3.1版本限时频道"
+  - title: "3.1版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "3.2版本「她与她的隐秘往事」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/166000
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "官方调频详情 热门卡司（2026-12-08 读取）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -39,6 +43,8 @@ sources:
 | 阵营 | 妄想天使 |
 | 专属音擎 | [壳中之灵](/zh-cn/w-engines/) |
 | 加入版本 | [2.6 版](/zh-cn/versions/2-6/) |
+| 取得方式 | 独家频段（限定） |
+| 时装 | [不和谐音、萌力载入中](/zh-cn/outfits/) |
 | 英语配音 | Rebecca Wang |
 | 日语配音 | 前田佳织里 |
 | 中文配音 | 静宸 |
@@ -46,7 +52,7 @@ sources:
 
 ## 基础属性
 
-60 级数值为突破 6 次、核心技强化 6 次，不含音擎与驱动盘。
+60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
 
 | 属性 | Lv.1 | Lv.60 |
 | --- | --- | --- |
@@ -60,9 +66,41 @@ sources:
 | 异常精通 | 116 | 116 |
 | 基础能量自动回复 | 1.2 | 1.2 |
 
-## 调频频道
+## 各突破阶段属性
 
-| 频道 | 版本 | 概率提升 | 开始 | 结束 |
+不含核心技强化的基础生命值、攻击力与防御力。每次突破都在同一等级提升属性。
+
+| 等级 | 突破次数 | 基础生命值 | 基础攻击力 | 基础防御力 |
+| --- | --- | --- | --- | --- |
+| Lv.1 | 0 | 623 | 124 | 50 |
+| Lv.10 | 0 | 1383 | 191 | 110 |
+| Lv.10 | 1 | 1811 | 235 | 144 |
+| Lv.20 | 1 | 2657 | 310 | 212 |
+| Lv.20 | 2 | 3084 | 355 | 246 |
+| Lv.30 | 2 | 3930 | 430 | 313 |
+| Lv.30 | 3 | 4358 | 474 | 348 |
+| Lv.40 | 3 | 5203 | 549 | 416 |
+| Lv.40 | 4 | 5630 | 593 | 450 |
+| Lv.50 | 4 | 6476 | 668 | 518 |
+| Lv.50 | 5 | 6904 | 713 | 552 |
+| Lv.60 | 5 | 7749 | 788 | 619 |
+
+## 核心技强化
+
+六次强化各提升一项属性；累计为该次强化后的加成总和。
+
+| 强化 | 提升 | 累计 |
+| --- | --- | --- |
+| 1 | 异常掌控 +12 | 异常掌控 +12 |
+| 2 | 基础攻击力 +25 | 异常掌控 +12、基础攻击力 +25 |
+| 3 | 异常掌控 +12 | 异常掌控 +24、基础攻击力 +25 |
+| 4 | 基础攻击力 +25 | 异常掌控 +24、基础攻击力 +50 |
+| 5 | 异常掌控 +12 | 异常掌控 +36、基础攻击力 +50 |
+| 6 | 基础攻击力 +25 | 异常掌控 +36、基础攻击力 +75 |
+
+## 调频频段
+
+| 频段 | 版本 | 概率提升 | 开始 | 结束 |
 | --- | --- | --- | --- | --- |
 | 霓色天使 | [2.6 版](/zh-cn/versions/2-6/) | S 级 | 2026-03-04 12:00（服务器时间） | 2026-03-23 14:59（服务器时间） |
 | 霓色天使 | [3.1 版](/zh-cn/versions/3-1/) | S 级 | 3.1 版本更新后（2026-07-29） | 2026-08-19 11:59（服务器时间） |

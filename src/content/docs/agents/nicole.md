@@ -35,8 +35,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "V3.2 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/165979
+  - title: "Version 1.5 \"Astra-nomical Moment\" Update Details"
+    url: https://zenless.hoyoverse.com/en-us/news/129572
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
+  - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
 
 ![Nicole, official character art](/art/agents/nicole.webp)
@@ -52,6 +58,8 @@ sources:
 | Full name | Nicole Demara |
 | Signature W-Engine | [The Vault](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
+| Obtained | Star-Studded Cast (stable channel), Exclusive Channels |
+| Outfits | [Cunning Cutie](/outfits/) |
 | English voice | Nadia Marshall |
 | Japanese voice | Yu Serizawa |
 | Chinese voice | 陈婷婷 |
@@ -59,7 +67,7 @@ sources:
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -72,6 +80,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 90 | 90 |
 | Anomaly Proficiency | 93 | 93 |
 | Base Energy Regen | 1.2 | 1.56 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 655 | 93 | 50 |
+| Lv. 10 | 0 | 1454 | 140 | 111 |
+| Lv. 10 | 1 | 1903 | 173 | 145 |
+| Lv. 20 | 1 | 2792 | 227 | 213 |
+| Lv. 20 | 2 | 3242 | 261 | 248 |
+| Lv. 30 | 2 | 4131 | 314 | 315 |
+| Lv. 30 | 3 | 4580 | 347 | 349 |
+| Lv. 40 | 3 | 5469 | 400 | 417 |
+| Lv. 40 | 4 | 5919 | 433 | 451 |
+| Lv. 50 | 4 | 6808 | 486 | 519 |
+| Lv. 50 | 5 | 7257 | 520 | 554 |
+| Lv. 60 | 5 | 8145 | 574 | 622 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | Base Energy Regen +0.12 | Base Energy Regen +0.12 |
+| 2 | Base ATK +25 | Base Energy Regen +0.12, Base ATK +25 |
+| 3 | Base Energy Regen +0.12 | Base Energy Regen +0.24, Base ATK +25 |
+| 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
+| 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
+| 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
 
 ## Signal Search channels
 

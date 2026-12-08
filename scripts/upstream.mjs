@@ -12,7 +12,7 @@
 // A line names only a notice id, a channel id, a commit or one of our pages: never a title, which
 // can name an entry that is not released (AGENTS.md, Decisions).
 //
-// Five things are watched:
+// Six things are watched:
 //
 //   1. The official announcement list (content API channel 296, Traditional Chinese edition, whose
 //      titles classify a notice as pipeline/list_notices.py does), newest first: a new version or
@@ -24,6 +24,8 @@
 //   4. The official Signal Search details (gacha/list.json): a channel id not in the manifest.
 //   5. Dates in each page's caveat that were in the future when the page was verified and are
 //      past now. This needs no network.
+//   6. The items of the Bangboo channel (gacha type 5001): an id that records/bangboo.json lacks,
+//      holds with another rank, or holds and the channel no longer lists.
 
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
@@ -42,6 +44,7 @@ const LIST_PAGES = 3;
 const PAGE_SIZE = 50;
 const NOTICE_URL = /^https:\/\/zenless\.hoyoverse\.com\/en-us\/news\/(\d+)$/;
 const GACHA = 'https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp';
+const BANGBOO_CHANNEL = 5001;
 const ENKA_COMMITS = 'https://api.github.com/repos/EnkaNetwork/API-docs/commits?path=store/zzz&per_page=1';
 // As pipeline/list_notices.py classifies the Traditional Chinese titles.
 const VERSION_TITLE = /^(\d+\.\d+)版本(「[^」]+」)?更新(公告|說明)$/;
@@ -248,6 +251,25 @@ async function main() {
 		for (const g of gacha) {
 			if (!knownGacha.has(g.id)) differences.push(`new channel details: ${g.id}: channel type ${g.type}, open from ${g.begin} (systems/signal-search)`);
 		}
+	} catch (error) {
+		failures.push(error.message);
+	}
+
+	// 6. The Bangboo channel's items against records/bangboo.json. A line names the item id only.
+	try {
+		const channel = gacha.find((g) => g.type === BANGBOO_CHANNEL);
+		if (!channel) throw new Error(`gacha/list.json: no channel of type ${BANGBOO_CHANNEL}`);
+		const text = await request(`${GACHA}/${channel.id}/en-us.json`);
+		if (text === null) throw new Error(`${channel.id}/en-us.json: 404`);
+		const details = JSON.parse(text);
+		const data = details.data ?? details;
+		const live = new Map([...(data.items_pet_star_5 ?? []).map((i) => [i.origin_item_id, 'S']), ...(data.items_pet_star_4 ?? []).map((i) => [i.origin_item_id, 'A'])]);
+		const recorded = new Map(readJson('records/bangboo.json').entries.filter((b) => b.id != null).map((b) => [b.id, b.rank]));
+		for (const [id, rank] of live) {
+			if (!recorded.has(id)) differences.push(`new Bangboo: ${id}: ${rank}-Rank item of the Bangboo channel, not in records/bangboo.json (bangboo)`);
+			else if (recorded.get(id) !== rank) differences.push(`Bangboo rank changed: ${id}: ${recorded.get(id)} in records/bangboo.json, ${rank} in the channel (bangboo)`);
+		}
+		for (const id of recorded.keys()) if (!live.has(id)) differences.push(`Bangboo left the channel: ${id}: in records/bangboo.json, not in the channel (bangboo)`);
 	} catch (error) {
 		failures.push(error.message);
 	}

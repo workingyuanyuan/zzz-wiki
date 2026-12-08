@@ -24,7 +24,8 @@ DOCS = pathlib.Path(ROOT, 'src', 'content', 'docs')
 # Pages that exist in English, and hand-written pages planned but not yet written.
 PAGES = {str(f.relative_to(DOCS).with_suffix('')) for f in DOCS.rglob('*.md')
          if f.relative_to(DOCS).parts[0] not in ('zh-tw', 'zh-cn', 'ja', 'ko')}
-PAGES |= {'systems/signal-search', 'systems/servers-and-time', 'community/index'}
+PAGES |= {'systems/signal-search', 'systems/servers-and-time', 'community/index',
+          'bangboo', 'story', 'outfits', 'banners', 'modes', 'glossary'}  # written by pipeline/build_pages.py
 MAX_DESC = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}
 
 

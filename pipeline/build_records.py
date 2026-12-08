@@ -6,7 +6,9 @@
 
 Release is read from the official notices only: an entry is released when a banner notice whose
 period has begun features it, or when the version notice that adds it says it is obtained otherwise
-(an event, a login gift) and that version's update has happened. An agent that no version notice
+(an event, a login gift) and that version's update has happened, or when a version notice lists it
+among the Battle Pass's W-Engine choices and that update has happened (version and date unknown when
+no notice adds it by name). An agent that no version notice
 from 1.1 on adds, and that a notice names, was in the game at launch (1.0). Everything else written
 here is filtered by records/released.json (AGENTS.md: unreleased content stays out).
 
@@ -209,6 +211,28 @@ def main(argv: list[str]) -> int:
                 if kind:
                     mark(kind, ident, "1.0", None, None, 0, f"pool:{gday}:{g['gacha_type']}")
 
+    # W-Engines a version notice lists as the choices of the Battle Pass's (麗都城募) Great Builder's
+    # Certificate (偉大建設者憑證), released at that version's update when nothing above released them.
+    # The four editions list the same W-Engines in the same order, each as Enka's strings write it.
+    pass_ids: dict[str, list[str]] = {}
+    for v in versions:
+        ids = []
+        for name in nt.pass_w_engines(v["notice"]):
+            ident = weapon_id(nt.NOTICE_SPELLING.get(name, name))
+            if ident is None:
+                sys.exit(f"notice {v['notice']}: Battle Pass W-Engine {name} matches no W-Engine in Enka's zh-tw strings")
+            ids.append(ident)
+        for l, ed in EDITIONS.items():
+            listed = nt.pass_w_engines(v["notice"], ed)
+            want = [locs[ENKA_LANG[l]][weapons[k]["ItemName"]] for k in ids]
+            if listed != want:
+                sys.exit(f"notice {v['notice']} ({ed}): Battle Pass W-Engines {listed}, Enka's names of the zh-tw list {want}")
+        pass_ids[v["version"]] = ids
+        at = v["update"]["at"]
+        if ids and at and at <= today:
+            for ident in ids:
+                mark("w-engine", ident, None, None, None, v["notice"], "pass")
+
     # The version is the one whose notice adds the entry. Its date is the first banner featuring it
     # that started within that version, or the update itself when it is obtained otherwise; when the
     # archive holds neither, the date is unknown. An entry no notice from 1.1 on adds is from launch (1.0).
@@ -222,6 +246,8 @@ def main(argv: list[str]) -> int:
     span = {ver: (at, vstarts[i + 1][1] if i + 1 < len(vstarts) else "9999") for i, (ver, at) in enumerate(vstarts)}
     for key, r in released.items():
         v = adds.get(key)
+        if r["how"] == "pass" and not v:
+            continue  # in the Battle Pass list only: no notice adds it by name, so version and date are unknown
         ver = v["version"] if v else "1.0"
         lo, hi = span[ver]
         if r["version"] != ver or not (r["date"] and lo[:10] <= r["date"] < hi[:10]):
@@ -259,6 +285,9 @@ def main(argv: list[str]) -> int:
                 if ident and f"{kind}:{ident}" in released:
                     keep.append({"id": int(ident), **e})
             v["new"][key] = keep
+        ids = [int(i) for i in pass_ids.get(v["version"], []) if f"w-engine:{i}" in released]
+        if ids:
+            v["pass_w_engines"] = ids
     banners = [b for b in banners if all(f"agent:{i}" in released for i in b["s_ids"] + b["a_ids"] if b["kind"] == "agent")
                and all(f"w-engine:{i}" in released for i in b["s_ids"] + b["a_ids"] if b["kind"] != "agent")]
 

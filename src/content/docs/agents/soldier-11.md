@@ -21,6 +21,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "Official Signal Search details, Star-Studded Cast (read 2026-12-08)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -37,13 +39,14 @@ sources:
 | Faction | Obol Squad |
 | Signature W-Engine | [The Brimstone](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
+| Obtained | Star-Studded Cast (stable channel) |
 | Japanese voice | Fujii Yukiyo |
 | Chinese voice | 陳雨 |
 | Korean voice | 문유정 |
 
 ## Base stats
 
-Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.
+Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
 
 | Stat | Lv. 1 | Lv. 60 |
 | --- | --- | --- |
@@ -56,6 +59,38 @@ Lv. 60 values are at promotion 6 with all six core skill enhancements, before W-
 | Anomaly Mastery | 94 | 94 |
 | Anomaly Proficiency | 93 | 93 |
 | Base Energy Regen | 1.2 | 1.2 |
+
+## Stats by promotion
+
+Base HP, ATK and DEF without core skill enhancements. Each promotion raises the stats at the same level.
+
+| Level | Promotions | Base HP | Base ATK | Base DEF |
+| --- | --- | --- | --- | --- |
+| Lv. 1 | 0 | 617 | 128 | 49 |
+| Lv. 10 | 0 | 1370 | 197 | 109 |
+| Lv. 10 | 1 | 1793 | 243 | 143 |
+| Lv. 20 | 1 | 2630 | 321 | 210 |
+| Lv. 20 | 2 | 3054 | 366 | 244 |
+| Lv. 30 | 2 | 3891 | 443 | 310 |
+| Lv. 30 | 3 | 4314 | 489 | 343 |
+| Lv. 40 | 3 | 5152 | 567 | 410 |
+| Lv. 40 | 4 | 5576 | 613 | 444 |
+| Lv. 50 | 4 | 6413 | 691 | 511 |
+| Lv. 50 | 5 | 6836 | 736 | 545 |
+| Lv. 60 | 5 | 7673 | 813 | 612 |
+
+## Core skill enhancements
+
+Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
+
+| Enhancement | Adds | Total |
+| --- | --- | --- |
+| 1 | CRIT Rate +4.8% | CRIT Rate +4.8% |
+| 2 | Base ATK +25 | CRIT Rate +4.8%, Base ATK +25 |
+| 3 | CRIT Rate +4.8% | CRIT Rate +9.6%, Base ATK +25 |
+| 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
+| 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
+| 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
 
 ## Signal Search channels
 

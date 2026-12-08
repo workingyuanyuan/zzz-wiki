@@ -2,7 +2,7 @@
 title: "南宫羽"
 description: "南宫羽是 S 级以太属性击破代理人，属于妄想天使，2.7 版加入。"
 appliesTo: "《绝区零》国际服，3.4 版"
-caveat: "南宫羽是限定 S 级代理人：限定 S 级代理人不会进入「热门卡司」常驻频道。"
+caveat: "南宫羽是限定 S 级代理人：限定 S 级代理人不会进入「热门卡司」常驻频段。"
 lastVerified: 2026-12-08
 aliases:
   - "Nangong Yu"
@@ -14,14 +14,18 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
-  - title: "2.7版本限时频道（上期）"
+  - title: "2.7版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/163213
   - title: "2.7版本「英雄不死于往昔」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/163253
-  - title: "3.2版本限时频道（上期）"
+  - title: "3.2版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/165979
+  - title: "3.2版本「她与她的隐秘往事」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/166000
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "官方调频详情 热门卡司（2026-12-08 读取）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -38,6 +42,8 @@ sources:
 | 阵营 | 妄想天使 |
 | 专属音擎 | [霓虹妄想](/zh-cn/w-engines/) |
 | 加入版本 | [2.7 版](/zh-cn/versions/2-7/) |
+| 取得方式 | 独家频段（限定） |
+| 时装 | [狂想缪斯、心动应援中](/zh-cn/outfits/) |
 | 英语配音 | Michelle Marie |
 | 日语配音 | 高尾奏音 |
 | 中文配音 | 杜晴晴 |
@@ -45,7 +51,7 @@ sources:
 
 ## 基础属性
 
-60 级数值为突破 6 次、核心技强化 6 次，不含音擎与驱动盘。
+60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
 
 | 属性 | Lv.1 | Lv.60 |
 | --- | --- | --- |
@@ -59,9 +65,41 @@ sources:
 | 异常精通 | 93 | 93 |
 | 基础能量自动回复 | 1.2 | 1.2 |
 
-## 调频频道
+## 各突破阶段属性
 
-| 频道 | 版本 | 概率提升 | 开始 | 结束 |
+不含核心技强化的基础生命值、攻击力与防御力。每次突破都在同一等级提升属性。
+
+| 等级 | 突破次数 | 基础生命值 | 基础攻击力 | 基础防御力 |
+| --- | --- | --- | --- | --- |
+| Lv.1 | 0 | 673 | 107 | 50 |
+| Lv.10 | 0 | 1495 | 163 | 111 |
+| Lv.10 | 1 | 1957 | 201 | 145 |
+| Lv.20 | 1 | 2871 | 264 | 213 |
+| Lv.20 | 2 | 3333 | 303 | 248 |
+| Lv.30 | 2 | 4246 | 367 | 315 |
+| Lv.30 | 3 | 4708 | 405 | 349 |
+| Lv.40 | 3 | 5622 | 468 | 417 |
+| Lv.40 | 4 | 6084 | 506 | 451 |
+| Lv.50 | 4 | 6998 | 569 | 519 |
+| Lv.50 | 5 | 7460 | 608 | 554 |
+| Lv.60 | 5 | 8373 | 671 | 622 |
+
+## 核心技强化
+
+六次强化各提升一项属性；累计为该次强化后的加成总和。
+
+| 强化 | 提升 | 累计 |
+| --- | --- | --- |
+| 1 | 异常掌控 +12 | 异常掌控 +12 |
+| 2 | 基础攻击力 +25 | 异常掌控 +12、基础攻击力 +25 |
+| 3 | 异常掌控 +12 | 异常掌控 +24、基础攻击力 +25 |
+| 4 | 基础攻击力 +25 | 异常掌控 +24、基础攻击力 +50 |
+| 5 | 异常掌控 +12 | 异常掌控 +36、基础攻击力 +50 |
+| 6 | 基础攻击力 +25 | 异常掌控 +36、基础攻击力 +75 |
+
+## 调频频段
+
+| 频段 | 版本 | 概率提升 | 开始 | 结束 |
 | --- | --- | --- | --- | --- |
 | 视线定格公理 | [2.7 版](/zh-cn/versions/2-7/) | S 级 | 2.7 版本更新后（2026-03-24） | 2026-04-15 11:59（服务器时间） |
 | 视线定格公理 | [3.2 版](/zh-cn/versions/3-2/) | S 级 | 3.2 版本更新后（2026-09-09） | 2026-09-30 11:59（服务器时间） |

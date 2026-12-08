@@ -2,7 +2,7 @@
 title: "柚叶"
 description: "柚叶是 S 级物理属性支援代理人，属于怪啖屋，2.1 版加入。"
 appliesTo: "《绝区零》国际服，3.4 版"
-caveat: "柚叶是限定 S 级代理人：限定 S 级代理人不会进入「热门卡司」常驻频道。"
+caveat: "柚叶是限定 S 级代理人：限定 S 级代理人不会进入「热门卡司」常驻频段。"
 lastVerified: 2026-12-08
 aliases:
   - "Yuzuha"
@@ -18,16 +18,18 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
-  - title: "2.1版本限时频道（上期）"
+  - title: "2.1版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/157675
   - title: "2.1版本「迟吟的浪涌」更新说明"
     url: https://zenless.hoyoverse.com/en-us/news/157696
-  - title: "2.6版本限时频道（下期）"
+  - title: "2.6版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/162981
-  - title: "3.1版本限时频道（下期）"
+  - title: "3.1版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
+  - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
+    url: https://github.com/EnkaNetwork/API-docs/blob/20f2a252183db70a06bcd4efe80e3ec1e4a45492/docs/zzz/api.md
   - title: "官方调频详情 热门卡司（2026-12-08 读取）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json
 ---
@@ -45,6 +47,8 @@ sources:
 | 全名 | 浮波柚叶 |
 | 专属音擎 | [狸法七变化](/zh-cn/w-engines/) |
 | 加入版本 | [2.1 版](/zh-cn/versions/2-1/) |
+| 取得方式 | 独家频段（限定） |
+| 时装 | [晴空化狸](/zh-cn/outfits/) |
 | 英语配音 | anonymous |
 | 日语配音 | 长谷川育美 |
 | 中文配音 | 金娜 |
@@ -52,7 +56,7 @@ sources:
 
 ## 基础属性
 
-60 级数值为突破 6 次、核心技强化 6 次，不含音擎与驱动盘。
+60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
 
 | 属性 | Lv.1 | Lv.60 |
 | --- | --- | --- |
@@ -66,9 +70,41 @@ sources:
 | 异常精通 | 93 | 93 |
 | 基础能量自动回复 | 1.2 | 1.2 |
 
-## 调频频道
+## 各突破阶段属性
 
-| 频道 | 版本 | 概率提升 | 开始 | 结束 |
+不含核心技强化的基础生命值、攻击力与防御力。每次突破都在同一等级提升属性。
+
+| 等级 | 突破次数 | 基础生命值 | 基础攻击力 | 基础防御力 |
+| --- | --- | --- | --- | --- |
+| Lv.1 | 0 | 710 | 109 | 49 |
+| Lv.10 | 0 | 1576 | 166 | 109 |
+| Lv.10 | 1 | 2063 | 205 | 143 |
+| Lv.20 | 1 | 3027 | 270 | 210 |
+| Lv.20 | 2 | 3514 | 309 | 244 |
+| Lv.30 | 2 | 4477 | 373 | 310 |
+| Lv.30 | 3 | 4964 | 412 | 343 |
+| Lv.40 | 3 | 5927 | 476 | 410 |
+| Lv.40 | 4 | 6415 | 515 | 444 |
+| Lv.50 | 4 | 7379 | 579 | 511 |
+| Lv.50 | 5 | 7866 | 618 | 545 |
+| Lv.60 | 5 | 8829 | 683 | 612 |
+
+## 核心技强化
+
+六次强化各提升一项属性；累计为该次强化后的加成总和。
+
+| 强化 | 提升 | 累计 |
+| --- | --- | --- |
+| 1 | 异常掌控 +12 | 异常掌控 +12 |
+| 2 | 基础攻击力 +25 | 异常掌控 +12、基础攻击力 +25 |
+| 3 | 异常掌控 +12 | 异常掌控 +24、基础攻击力 +25 |
+| 4 | 基础攻击力 +25 | 异常掌控 +24、基础攻击力 +50 |
+| 5 | 异常掌控 +12 | 异常掌控 +36、基础攻击力 +50 |
+| 6 | 基础攻击力 +25 | 异常掌控 +36、基础攻击力 +75 |
+
+## 调频频段
+
+| 频段 | 版本 | 概率提升 | 开始 | 结束 |
 | --- | --- | --- | --- | --- |
 | 戏语幽谭 | [2.1 版](/zh-cn/versions/2-1/) | S 级 | 2.1 版本更新后（2025-07-16） | 2025-08-06 11:59（服务器时间） |
 | 戏语幽谭 | [2.6 版](/zh-cn/versions/2-6/) | S 级 | 2026-03-04 12:00（服务器时间） | 2026-03-23 14:59（服务器时间） |
