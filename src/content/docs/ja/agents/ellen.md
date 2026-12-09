@@ -36,6 +36,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "Ver.1.5「輝きのモーメント」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "【ハッピーバースデー、エレン】美味しさ独り占め"
+    url: https://zenless.hoyoverse.com/en-us/news/127842
+  - title: "ハッピーバースデー、エレン｜おシャメの誕生日"
+    url: https://zenless.hoyoverse.com/en-us/news/161815
+  - title: "エレン実戦紹介「制服・ハサミ・サメのしっぽ」 | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/124567
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -55,6 +61,7 @@ sources:
 | 特性 | 強攻 |
 | 陣営 | ヴィクトリア家政 |
 | フルネーム | エレン・ジョー |
+| 誕生日 | 1月4日 |
 | モチーフ音動機 | [ディープシー・ビジター](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -79,6 +86,12 @@ sources:
 >
 > **包みを剥がせば、甘口に**\
 > 棒付きアメをくわえて、少女の思いを胸に抱く
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エレン実戦紹介「制服・ハサミ・サメのしっぽ」 \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=aDjLXFAgsmA) | 2024-07-03 |
 
 ## 基礎ステータス
 

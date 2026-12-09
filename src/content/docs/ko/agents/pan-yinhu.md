@@ -36,6 +36,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163253
   - title: "2.1 버전 「서서히 밀려드는 파도」 업데이트 안내"
     url: https://zenless.hoyoverse.com/en-us/news/157696
+  - title: "생일 축하해, 반인호 | 장수면"
+    url: https://zenless.hoyoverse.com/en-us/news/163875
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -54,6 +56,7 @@ sources:
 | 속성 | 물리 |
 | 특성 | 방어 |
 | 진영 | 운규산 |
+| 생일 | 5월 10일 |
 | 전용 W-엔진 | [진괘를 담은 함](/ko/w-engines/) |
 | 추가 버전 | [2.0 버전](/ko/versions/2-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널(2.1 버전부터), 독점 채널 |

@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "3.1版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "生日快乐赛斯｜见字如面"
+    url: https://zenless.hoyoverse.com/en-us/news/155381
+  - title: "生日快乐赛斯｜只是恰好路过"
+    url: https://zenless.hoyoverse.com/en-us/news/163437
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -63,6 +67,7 @@ sources:
 | 特性 | 防护 |
 | 阵营 | 刑侦特勤组 |
 | 全名 | 赛斯·洛威尔 |
+| 生日 | 4 月 8 日 |
 | 专属音擎 | [维序者-特化型](/zh-cn/w-engines/) |
 | 加入版本 | [1.1 版](/zh-cn/versions/1-1/) |
 | 取得方式 | 「热门卡司」常驻频段、独家频段 |

@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126739
   - title: "V2.1 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/158277
+  - title: "Happy Birthday Yanagi | Keep On Going"
+    url: https://zenless.hoyoverse.com/en-us/news/159563
+  - title: "Happy Birthday Tsukishiro Yanagi 丨 What's Truly Valuable"
+    url: https://zenless.hoyoverse.com/en-us/news/166190
+  - title: "Agent Combat Intel: Tsukishiro Yanagi | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/126652
+  - title: "Tsukishiro Yanagi Character Demo - \"99+ To-Dos\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/126696
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -49,6 +57,7 @@ sources:
 | Specialty | Anomaly |
 | Faction | Section 6 |
 | Full name | Tsukishiro Yanagi |
+| Birthday | September 21 |
 | Signature W-Engine | [Timeweaver](/w-engines/) |
 | Added in | [Version 1.3](/versions/1-3/) |
 | Obtained | Exclusive Channels (limited) |
@@ -72,6 +81,13 @@ sources:
 >
 > "Is today Deputy Chief Tsukishiro's birthday?"\
 > — A new Hollow Special Operations employee who saw Yanagi's desk filled with flowers on Mother's Day
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Tsukishiro Yanagi \| Zenless Zone Zero](https://www.youtube.com/watch?v=9N_o6OwOyd0) | 2024-10-29 |
+| [Tsukishiro Yanagi Character Demo - "99+ To-Dos" \| Zenless Zone Zero](https://www.youtube.com/watch?v=UcjFp9_0flo) | 2024-11-01 |
 
 ## Base stats
 

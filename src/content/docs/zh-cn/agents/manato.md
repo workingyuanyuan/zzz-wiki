@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "2.4版本「将临未抵的深渊」更新说明"
     url: https://zenless.hoyoverse.com/en-us/news/161086
+  - title: "生日快乐狛野真斗｜骗局下的惊喜"
+    url: https://zenless.hoyoverse.com/en-us/news/161816
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -51,6 +53,7 @@ sources:
 | 特性 | 命破 |
 | 阵营 | 怪啖屋 |
 | 全名 | 狛野真斗 |
+| 生日 | 1 月 5 日 |
 | 专属音擎 | [燔火胧夜](/zh-cn/w-engines/) |
 | 加入版本 | [2.3 版](/zh-cn/versions/2-3/) |
 | 取得方式 | 「热门卡司」常驻频段（2.4 版起）、独家频段 |

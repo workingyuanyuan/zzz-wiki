@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "2.8 버전 「뉴: 에리두의 일몰」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "프로미아 캐릭터 플레이 「치명적인 경매품」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/163837
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -68,6 +70,12 @@ sources:
 >
 > 「풀어서 보여라! 네 송곳니와… 본성을 드러내어라! 나의, 『오랜 친구』여」\
 > ——공동 안, 철 가면 아래 날카로운 이빨이 오만한 웃음을 짓는다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [프로미아 캐릭터 플레이 「치명적인 경매품」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=qmH_sWWQyYo) | 2026-05-02 |
 
 ## 기본 스탯
 

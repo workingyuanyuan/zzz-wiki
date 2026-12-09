@@ -29,6 +29,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "3.2 버전 「그녀들의 숨겨진 과거」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "생일 축하해, 수나 | 한여름의 꿈"
+    url: https://zenless.hoyoverse.com/en-us/news/165274
+  - title: "수나 캐릭터 플레이 「꿈을 그리는 샘플」 | 〈젠레스 존 제로〉"
+    url: https://zenless.hoyoverse.com/en-us/news/162478
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -47,6 +51,7 @@ sources:
 | 속성 | 물리 |
 | 특성 | 지원 |
 | 진영 | AOD |
+| 생일 | 7월 18일 |
 | 전용 W-엔진 | [사유로 빚은 노래](/ko/w-engines/) |
 | 추가 버전 | [2.6 버전](/ko/versions/2-6/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -72,6 +77,12 @@ sources:
 >
 > 「수나가 피아노를 치면서 노래할 때면 자연스레 미소가 지어져… 고양이 귀를 억지로 달고 춤 연습을 할 때도 그렇고」\
 > ——천사들이 연습에 몰두하는 동안, 천사들의 「선생님」은 쇼핑 앱을 켰다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [수나 캐릭터 플레이 「꿈을 그리는 샘플」 \| 〈젠레스 존 제로〉](https://www.youtube.com/watch?v=Pd0CKxVz7f8) | 2026-02-02 |
 
 ## 기본 스탯
 

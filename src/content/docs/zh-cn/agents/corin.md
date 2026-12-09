@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "3.2版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "生日快乐可琳｜蛋糕分你一半"
+    url: https://zenless.hoyoverse.com/en-us/news/156653
+  - title: "生日快乐可琳｜居家服务系偶像"
+    url: https://zenless.hoyoverse.com/en-us/news/164403
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -63,6 +67,7 @@ sources:
 | 特性 | 强攻 |
 | 阵营 | 维多利亚居家服务 |
 | 全名 | 可琳·威克斯 |
+| 生日 | 6 月 2 日 |
 | 专属音擎 | [家政员](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段、独家频段 |

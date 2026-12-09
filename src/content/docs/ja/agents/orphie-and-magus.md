@@ -31,6 +31,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159176
   - title: "Ver.2.8期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/164330
+  - title: "ハッピーバースデー、オルペウス＆「鬼火」丨キャンドルに火を！"
+    url: https://zenless.hoyoverse.com/en-us/news/160669
+  - title: "ハッピーバースデー、オルペウス＆「鬼火」｜特別許可"
+    url: https://zenless.hoyoverse.com/en-us/news/167088
+  - title: "オルペウス＆「鬼火」 エキシビション「過熱銃身」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/159622
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -50,6 +56,7 @@ sources:
 | 特性 | 強攻 |
 | 陣営 | オボルス小隊 |
 | フルネーム | オルペウス＆「鬼火」 |
+| 誕生日 | 11月3日 |
 | モチーフ音動機 | [憤怒の銃騒](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.2](/ja/versions/2-2/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -75,6 +82,12 @@ sources:
 >
 > 「冥き河を渡る櫂、今度は自らの手で握りしめるといい」\
 > ――イゾルデ大佐
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [オルペウス＆「鬼火」 エキシビション「過熱銃身」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=buGfCjPLaZc) | 2025-09-23 |
 
 ## 基礎ステータス
 

@@ -24,6 +24,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Unswerving Bullet Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/155216
+  - title: "Happy Birthday Zhu Yuan | Good Planning Leads to Great Surprises"
+    url: https://zenless.hoyoverse.com/en-us/news/125599
+  - title: "Happy Birthday Zhu Yuan | Ordinary, Yet Precious"
+    url: https://zenless.hoyoverse.com/en-us/news/159076
+  - title: "Happy Birthday Zhu Yuan | Tomato Case Study"
+    url: https://zenless.hoyoverse.com/en-us/news/165922
+  - title: "Zhu Yuan Character Demo - \"Captain Overtime!\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/124942
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -42,6 +50,7 @@ sources:
 | Attribute | Ether |
 | Specialty | Attack |
 | Faction | Criminal Investigation Special Response Team |
+| Birthday | September 1 |
 | Signature W-Engine | [Riot Suppressor Mark VI](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Exclusive Channels (limited) |
@@ -62,6 +71,12 @@ sources:
 > — Rookie Patrol Officer\
 > **"It's captain right now, but soon it'll be commissioner\~"**\
 > —Most exceptional night shift worker
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Zhu Yuan Character Demo - "Captain Overtime!" \| Zenless Zone Zero](https://www.youtube.com/watch?v=0JmdwCmuA0I) | 2024-07-23 |
 
 ## Base stats
 

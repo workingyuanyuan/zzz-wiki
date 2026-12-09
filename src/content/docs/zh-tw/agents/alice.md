@@ -34,6 +34,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "2.5版本獨家重映&音擎迴響"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "生日快樂愛麗絲｜夏日待續"
+    url: https://zenless.hoyoverse.com/en-us/news/159068
+  - title: "生日快樂愛麗絲｜浪與兔"
+    url: https://zenless.hoyoverse.com/en-us/news/165920
+  - title: "《絕區零》愛麗絲角色展示｜劍與華爾茲"
+    url: https://zenless.hoyoverse.com/en-us/news/158279
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -53,6 +59,7 @@ sources:
 | 特性 | 異常 |
 | 陣營 | 怪啖屋 |
 | 全名 | 愛麗絲·泰姆菲爾德 |
+| 生日 | 8 月 30 日 |
 | 專屬音擎 | [十方鍛星](/zh-tw/w-engines/) |
 | 加入版本 | [2.1 版](/zh-tw/versions/2-1/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -77,6 +84,12 @@ sources:
 >
 > 「不管多麼不起眼的礦石，只要沾上『輝瓷』這兩個字，就是另一副身價了。所謂的名門，本質上不也是如此嗎？」\
 > ——達米安·布萊克伍德
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》愛麗絲角色展示｜劍與華爾茲](https://www.youtube.com/watch?v=r-nxtSzojSA) | 2025-08-02 |
 
 ## 基礎屬性
 

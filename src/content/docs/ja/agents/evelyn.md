@@ -32,6 +32,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/129572
   - title: "Ver.2.2期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/159564
+  - title: "ハッピーバースデー、イヴリン｜今この時の輝き"
+    url: https://zenless.hoyoverse.com/en-us/news/159992
+  - title: "ハッピーバースデー、イヴリン｜ンナ！おかけになった番号は現在おつなぎできません"
+    url: https://zenless.hoyoverse.com/en-us/news/166553
+  - title: "エージェント戦闘情報：イヴリン | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/129753
+  - title: "イヴリン エキシビション「私の名を以て」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/129782
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -51,6 +59,7 @@ sources:
 | 特性 | 強攻 |
 | 陣営 | スターズ・オブ・リラ |
 | フルネーム | イヴリン・シェヴァリエ |
+| 誕生日 | 10月7日 |
 | モチーフ音動機 | [心弦のノクターン](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.5](/ja/versions/1-5/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -78,6 +87,13 @@ sources:
 > 「ふん…この秘密があれば、『ナイチンゲール』のラストソングに\
 > 休止符を打ってあげられるわ」\
 > ——謎めいたメッセージ
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：イヴリン \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=Hghf1kckEvU) | 2025-02-04 |
+| [イヴリン エキシビション「私の名を以て」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=LbLOZBp4wEY) | 2025-02-07 |
 
 ## 基礎ステータス
 

@@ -28,6 +28,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160259
   - title: "V2.7 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/163213
+  - title: "Happy Birthday Yidhari | A Surprise Update"
+    url: https://zenless.hoyoverse.com/en-us/news/163171
+  - title: "Yidhari Character Demo - \"Self-Directed, Starring Myself\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/160720
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -46,6 +50,7 @@ sources:
 | Attribute | Ice |
 | Specialty | Rupture |
 | Faction | Spook Shack |
+| Birthday | March 19 |
 | Signature W-Engine | [Kraken's Cradle](/w-engines/) |
 | Added in | [Version 2.3](/versions/2-3/) |
 | Obtained | Exclusive Channels (limited) |
@@ -69,6 +74,12 @@ sources:
 >
 > “Every ship's keel is engraved with the path home, and the blood-stained end will ultimately crash upon the shore of departure.”\
 > — A person staring at the horizon, unbothered by the fishy scent carried in by the sea breeze
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Yidhari Character Demo - "Self-Directed, Starring Myself" \| Zenless Zone Zero](https://www.youtube.com/watch?v=_Zo_zbHmOpI) | 2025-11-04 |
 
 ## Base stats
 

@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "V3.1 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "Happy Birthday Seth | As If Face-to-Face"
+    url: https://zenless.hoyoverse.com/en-us/news/155381
+  - title: "Happy Birthday Seth | Just Passing By"
+    url: https://zenless.hoyoverse.com/en-us/news/163437
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -63,6 +67,7 @@ sources:
 | Specialty | Defense |
 | Faction | Criminal Investigation Special Response Team |
 | Full name | Seth Lowell |
+| Birthday | April 8 |
 | Signature W-Engine | [Peacekeeper - Specialized](/w-engines/) |
 | Added in | [Version 1.1](/versions/1-1/) |
 | Obtained | Star-Studded Cast (stable channel), Exclusive Channels |

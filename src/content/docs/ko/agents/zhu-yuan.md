@@ -24,6 +24,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「곧게 발사된 총알」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/155216
+  - title: "주연, 생일 축하해! | 멋진 계획이 만들어 낸 서프라이즈"
+    url: https://zenless.hoyoverse.com/en-us/news/125599
+  - title: "생일 축하해, 주연 | 평범함과 소중함은 같은 것"
+    url: https://zenless.hoyoverse.com/en-us/news/159076
+  - title: "생일 축하해, 주연 | 토마토 공부법"
+    url: https://zenless.hoyoverse.com/en-us/news/165922
+  - title: "주연 캐릭터 플레이 「전천후 치안관, 주연!」 | 〈젠레스 존 제로〉"
+    url: https://zenless.hoyoverse.com/en-us/news/124942
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -42,6 +50,7 @@ sources:
 | 속성 | 에테르 |
 | 특성 | 강공 |
 | 진영 | 형사특수팀 |
+| 생일 | 9월 1일 |
 | 전용 W-엔진 | [서프레서 Ⅵ형](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -62,6 +71,12 @@ sources:
 > ——신입 치안관\
 > **「지금은 대장님이지만 나중엔 국장님이라고 부르게 되겠지\~?」**\
 > ——야간근무 수석
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [주연 캐릭터 플레이 「전천후 치안관, 주연!」 \| 〈젠레스 존 제로〉](https://www.youtube.com/watch?v=VjGAIlePij4) | 2024-07-23 |
 
 ## 기본 스탯
 

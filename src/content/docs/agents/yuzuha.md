@@ -34,6 +34,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "V3.1 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "Happy Birthday Yuzuha | Pumpkin, Blueberry, and Slugs!"
+    url: https://zenless.hoyoverse.com/en-us/news/160667
+  - title: "Happy Birthday, Yuzuha 丨 Golden Windfall"
+    url: https://zenless.hoyoverse.com/en-us/news/167087
+  - title: "Ukinami Yuzuha Character Demo - \"Tanukinception\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/157591
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -53,6 +59,7 @@ sources:
 | Specialty | Support |
 | Faction | Spook Shack |
 | Full name | Ukinami Yuzuha |
+| Birthday | November 2 |
 | Signature W-Engine | [Metanukimorphosis](/w-engines/) |
 | Added in | [Version 2.1](/versions/2-1/) |
 | Obtained | Exclusive Channels (limited) |
@@ -77,6 +84,12 @@ sources:
 >
 > "They can't be allowed to discover... I have to... get as far away from here as possible..."\
 > — A "forgotten" past that's growing clearer
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Ukinami Yuzuha Character Demo - "Tanukinception" \| Zenless Zone Zero](https://www.youtube.com/watch?v=yV8loyeDX_M) | 2025-07-12 |
 
 ## Base stats
 

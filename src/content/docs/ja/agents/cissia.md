@@ -26,6 +26,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "Ver.2.7「英雄は過去に死せず」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/163253
+  - title: "シーシィア エキシビション「容疑者Xの失策」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/163365
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -73,6 +75,12 @@ sources:
 > 「彼女、会うたびに腰を抜かしていて心配になります。\
 > 私は元気な挨拶を心がけているだけなんですが…」\
 > ——朱鳶
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [シーシィア エキシビション「容疑者Xの失策」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=rBgqwLdtX-I) | 2026-04-10 |
 
 ## 基礎ステータス
 

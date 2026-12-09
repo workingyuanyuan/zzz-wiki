@@ -38,6 +38,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "Version 3.1 \"The Long Goodbye\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "Happy Birthday Lucy | Classy Ingredients, Classy Tableware"
+    url: https://zenless.hoyoverse.com/en-us/news/158603
+  - title: "Happy Birthday Lucy | A Hog-Wild Report!"
+    url: https://zenless.hoyoverse.com/en-us/news/165652
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -56,6 +60,7 @@ sources:
 | Attribute | Fire |
 | Specialty | Support |
 | Faction | Sons of Calydon |
+| Birthday | August 14 |
 | Signature W-Engine | [Kaboom the Cannon](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel), Exclusive Channels |

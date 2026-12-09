@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Ver.2.8「新・エリー都の落日」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "プロメイア エキシビション「処刑人に値をつける者は」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/163837
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -72,6 +74,12 @@ sources:
 > 「そいつを外せ。テメェの牙を…本性を、\
 > あいつらに見せてやろうじゃねぇか。なあ、『昔馴染み』さんよ」\
 > ——ホロウにて、マスクの下の鋭い牙が、不遜な嘲笑を浮かべる
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [プロメイア エキシビション「処刑人に値をつける者は」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=cCpcAMX8riE) | 2026-05-02 |
 
 ## 基礎ステータス
 

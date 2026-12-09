@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156753
   - title: "Ver.2.6期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/162496
+  - title: "ハッピーバースデー、儀玄丨日々の味こそ珍味に勝る"
+    url: https://zenless.hoyoverse.com/en-us/news/161237
+  - title: "ハッピーバースデー、儀玄｜一門揃ってのお祝い"
+    url: https://zenless.hoyoverse.com/en-us/news/167598
+  - title: "儀玄 エキシビション「決戦！武道の頂」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/156643
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -46,6 +52,7 @@ sources:
 | 属性 | 玄墨（エーテル） |
 | 特性 | 命破 |
 | 陣営 | 雲嶽山 |
+| 誕生日 | 12月3日 |
 | モチーフ音動機 | [青溟の鳥籠](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.0](/ja/versions/2-0/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -73,6 +80,12 @@ sources:
 > 「あの夜…空の半分が赤く燃え上がるなか、雲嶽山の先生方は\
 > 何も言わず、果てしない闇の中へと身を投じたんだ…」\
 > ——飲茶仙でよく聞く「あの時」の話
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [儀玄 エキシビション「決戦！武道の頂」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=eLDyyX4998I) | 2025-05-30 |
 
 ## 基礎ステータス
 

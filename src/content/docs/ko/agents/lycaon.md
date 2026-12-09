@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "리카온, 생일 축하해! | 〈리카온 씨의 흉상〉"
+    url: https://zenless.hoyoverse.com/en-us/news/126199
+  - title: "생일 축하해 리카온 | 여명이 밝아오기 전"
+    url: https://zenless.hoyoverse.com/en-us/news/159990
+  - title: "생일 축하해, 리카온 | 석양 아래의 파수꾼"
+    url: https://zenless.hoyoverse.com/en-us/news/166536
+  - title: "리카온 캐릭터 플레이 -「늑대의 품격」| 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/123832
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -49,6 +57,7 @@ sources:
 | 특성 | 격파 |
 | 진영 | 빅토리아 하우스키핑 |
 | 전체 이름 | 본 리카온 |
+| 생일 | 10월 4일 |
 | 전용 W-엔진 | [구속된 자](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널 |
@@ -65,6 +74,12 @@ sources:
 > 이성적이면서도 현명하고 신사처럼 우아하며, 조금의 얼룩도 용납하지 않는다.\
 > 누군가를 따르기로 결정하면 그 사람에게 절대적으로 충성한다.\
 > 평소에는 우아하고 이성적이지만 모종의 위험이 닥치면 타고난 야성을 드러낸다.
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [리카온 캐릭터 플레이 -「늑대의 품격」\| 젠레스 존 제로](https://www.youtube.com/watch?v=s-7Ip8bb2Vk) | 2024-05-28 |
 
 ## 기본 스탯
 

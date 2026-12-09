@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "Ver.2.4「遥かなる深淵に臨めども」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/161086
+  - title: "ハッピーバースデー、狛野真斗｜見せかけサプライズ"
+    url: https://zenless.hoyoverse.com/en-us/news/161816
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -50,6 +52,7 @@ sources:
 | 属性 | 炎 |
 | 特性 | 命破 |
 | 陣営 | 怪啖屋 |
+| 誕生日 | 1月5日 |
 | モチーフ音動機 | [燔火の朧夜](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.3](/ja/versions/2-3/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」（Ver.2.4から）、独占チャンネル |

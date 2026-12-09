@@ -42,6 +42,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162496
   - title: "3.2 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "빌리, 생일 축하해! | 기적의 별빛"
+    url: https://zenless.hoyoverse.com/en-us/news/127091
+  - title: "생일 축하해, 빌리 | 진정한 한정판"
+    url: https://zenless.hoyoverse.com/en-us/news/161066
+  - title: "생일 축하해, 빌리 | 스타라이트 빌리(비행 버전)"
+    url: https://zenless.hoyoverse.com/en-us/news/167430
+  - title: "기사 등장! | 〈젠레스 존 제로〉 빌리 캐릭터 플레이"
+    url: https://zenless.hoyoverse.com/en-us/news/113729
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -61,6 +69,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 교활한 토끼굴 |
 | 전체 이름 | 빌리 키드 |
+| 생일 | 11월 25일 |
 | 전용 W-엔진 | [별빛 엔진 레플리카](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |
@@ -78,6 +87,12 @@ sources:
 > 특수촬영물 〈별빛 기사〉의 광팬으로 자신을 별빛 기사라 부를 뿐만 아니라 극중 대사를 입에 달고 산다.\
 > 빌리는 특수 제작한 리볼버 한 쌍을 「아가씨들」이라고 부른다. 옛 친구가 선물한 것 같다.\
 > 못 미더워 보이지만, 진지해지면 어떤 어려움이 닥치든 모두 여유롭게 대처한다.
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [기사 등장! \| 〈젠레스 존 제로〉 빌리 캐릭터 플레이](https://www.youtube.com/watch?v=iAddYTJ956w) | 2023-11-22 |
 
 ## 기본 스탯
 

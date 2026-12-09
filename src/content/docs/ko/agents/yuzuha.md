@@ -34,6 +34,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "3.1 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "생일 축하해, 유즈하 | 호박, 블루베리, 민달팽이!"
+    url: https://zenless.hoyoverse.com/en-us/news/160667
+  - title: "생일 축하해, 유즈하 | 황금색의 축복"
+    url: https://zenless.hoyoverse.com/en-us/news/167087
+  - title: "우키나미 유즈하 캐릭터 플레이 「너구리가 곡할 노릇」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/157591
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -53,6 +59,7 @@ sources:
 | 특성 | 지원 |
 | 진영 | 괴담방 |
 | 전체 이름 | 우키나미 유즈하 |
+| 생일 | 11월 2일 |
 | 전용 W-엔진 | [너구리의 7단 변신](/ko/w-engines/) |
 | 추가 버전 | [2.1 버전](/ko/versions/2-1/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -77,6 +84,12 @@ sources:
 >
 > 「절대 그들에게 들켜선 안 돼… 반드시… 이곳에서 멀리 떨어져야 해…」\
 > ——「망각」 속에서 점점 선명해지는 과거
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [우키나미 유즈하 캐릭터 플레이 「너구리가 곡할 노릇」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=Fng4Si2cLJY) | 2025-07-12 |
 
 ## 기본 스탯
 

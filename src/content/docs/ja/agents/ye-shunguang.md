@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161728
   - title: "Ver.3.0期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/164735
+  - title: "ハッピーバースデー、瞬光｜火入れゆるやか、香りは豊か"
+    url: https://zenless.hoyoverse.com/en-us/news/162223
+  - title: "壁紙配布 | 葉瞬光テーマの壁紙"
+    url: https://zenless.hoyoverse.com/en-us/news/162002
+  - title: "葉瞬光 エキシビション「彼方の残響」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/161736
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -46,6 +52,7 @@ sources:
 | 属性 | 凛刃（物理） |
 | 特性 | 強攻 |
 | 陣営 | 雲嶽山 |
+| 誕生日 | 1月20日 |
 | モチーフ音動機 | [孤光彩雲](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.5](/ja/versions/2-5/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -74,6 +81,12 @@ sources:
 > 「この子の日記、アナタのことがたくさん書いてあるわよ。\
 > 読みたいなら、アタシは秘密にしといてあげてもいいけど？」\
 > ——罠に満ち溢れた危険なささやき
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [葉瞬光 エキシビション「彼方の残響」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=eJBlfglfs-4) | 2025-12-29 |
 
 ## 基礎ステータス
 

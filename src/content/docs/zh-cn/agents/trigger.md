@@ -29,6 +29,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "2.2版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/159104
+  - title: "生日快乐「扳机」｜今天的风是花粉夹心"
+    url: https://zenless.hoyoverse.com/en-us/news/155546
+  - title: "生日快乐「扳机」｜暗中观察"
+    url: https://zenless.hoyoverse.com/en-us/news/163609
+  - title: "《绝区零》「扳机」角色展示｜特别营救"
+    url: https://zenless.hoyoverse.com/en-us/news/155234
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -47,6 +53,7 @@ sources:
 | 属性 | 电 |
 | 特性 | 击破 |
 | 阵营 | 奥波勒斯小队 |
+| 生日 | 4 月 21 日 |
 | 专属音擎 | [索魂影眸](/zh-cn/w-engines/) |
 | 加入版本 | [1.6 版](/zh-cn/versions/1-6/) |
 | 取得方式 | 独家频段（限定） |
@@ -70,6 +77,12 @@ sources:
 >
 > 「20个红豆包在8秒前瞬间售罄，而街头已经难以寻到红豆包的香气，看来…遇到对手了。」\
 > ——月城柳
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》扳机角色展示 \| 特别营救](https://www.youtube.com/watch?v=q-Y0AqzOxQI) | 2025-03-28 |
 
 ## 基础属性
 

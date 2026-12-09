@@ -27,6 +27,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "2.3版本「可曾记得梦」更新说明"
     url: https://zenless.hoyoverse.com/en-us/news/160259
+  - title: "生日快乐卢西娅｜抱紧处理"
+    url: https://zenless.hoyoverse.com/en-us/news/163166
+  - title: "《绝区零》卢西娅角色展示｜鉴定绳网热门以骸"
+    url: https://zenless.hoyoverse.com/en-us/news/160112
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -45,6 +49,7 @@ sources:
 | 属性 | 以太 |
 | 特性 | 支援 |
 | 阵营 | 怪啖屋 |
+| 生日 | 3 月 17 日 |
 | 专属音擎 | [铸梦炉歌](/zh-cn/w-engines/) |
 | 加入版本 | [2.3 版](/zh-cn/versions/2-3/) |
 | 取得方式 | 独家频段（限定） |
@@ -68,6 +73,12 @@ sources:
 >
 > 「你赖皮！！这根本不是星徽骑士的招式啊！」\
 > ——不管搓什么招都被「杜拉罕手刀」格挡掉的公园小孩哥
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》卢西娅角色展示 \| 鉴定绳网热门以骸](https://www.youtube.com/watch?v=rT6FVNzD02E) | 2025-10-10 |
 
 ## 基础属性
 

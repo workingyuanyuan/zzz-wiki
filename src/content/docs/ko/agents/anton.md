@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "3.2 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/165979
+  - title: "생일 축하해, 앤톤 | 업계 최고!"
+    url: https://zenless.hoyoverse.com/en-us/news/155704
+  - title: "생일 축하해, 앤톤 丨 호의는 거절하기 힘든 법"
+    url: https://zenless.hoyoverse.com/en-us/news/163817
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -63,6 +67,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 벨로보그 중공업 |
 | 전체 이름 | 앤톤 이바노프 |
+| 생일 | 5월 2일 |
 | 전용 W-엔진 | [굴착기-붉은 축](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |

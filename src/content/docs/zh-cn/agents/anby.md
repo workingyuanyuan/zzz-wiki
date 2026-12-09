@@ -39,6 +39,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159104
   - title: "2.5版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/161695
+  - title: "生日快乐安比｜食髓知味"
+    url: https://zenless.hoyoverse.com/en-us/news/154418
+  - title: "生日快乐安比｜零号·生日礼物"
+    url: https://zenless.hoyoverse.com/en-us/news/162670
+  - title: "雷霆光影｜《绝区零》安比角色展示"
+    url: https://zenless.hoyoverse.com/en-us/news/114224
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -58,6 +64,7 @@ sources:
 | 特性 | 击破 |
 | 阵营 | 狡兔屋 |
 | 全名 | 安比·德玛拉 |
+| 生日 | 2 月 20 日 |
 | 专属音擎 | [德玛拉电池Ⅱ型](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段、独家频段 |
@@ -74,6 +81,12 @@ sources:
 > 性格沉着冷静，战斗风格异常干练高效，像是经历过常年的训练。\
 > 在一次意外中，被妮可「捡」回了「狡兔屋」，从此对她产生了如同雏鸟情结般的感情依赖。\
 > 平时最喜欢干的事情是看电影，但由于某些常识的缺乏，似乎……总是会把故事当真。
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [雷霆光影 \| 《绝区零》安比角色展示](https://www.youtube.com/watch?v=Y2HTc9JZvwc) | 2023-12-29 |
 
 ## 基础属性
 

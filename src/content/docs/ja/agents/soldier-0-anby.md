@@ -29,6 +29,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "Ver.2.5独占再上映＆音動機再奏"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "0号・アンビー エキシビション「第ゼロ適格者」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/154611
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -75,6 +77,12 @@ sources:
 > 「私の絶望も、渇望も…あなたが私に視線を落とした瞬間、\
 > 生まれた『呪い』よ。断ち斬って…くれる？」\
 > ——命？うつろな殻？はたまた、明けない夜のため息
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [0号・アンビー エキシビション「第ゼロ適格者」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=bxrjrJRZi38) | 2025-03-07 |
 
 ## 基礎ステータス
 

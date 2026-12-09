@@ -36,6 +36,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "Version 1.5 \"Astra-nomical Moment\" Update Details"
     url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "Happy Birthday Ellen | Exclusive Delicacy"
+    url: https://zenless.hoyoverse.com/en-us/news/127842
+  - title: "Happy Birthday Ellen | Nom Nom Shark's Birthday Bash"
+    url: https://zenless.hoyoverse.com/en-us/news/161815
+  - title: "Ellen Character Demo - \"Uniform, Shark Tail, Scissors\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/124567
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -55,6 +61,7 @@ sources:
 | Specialty | Attack |
 | Faction | Victoria Housekeeping Co. |
 | Full name | Ellen Joe |
+| Birthday | January 4 |
 | Signature W-Engine | [Deep Sea Visitor](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Exclusive Channels (limited) |
@@ -79,6 +86,12 @@ sources:
 >
 > **Unleash Sweet Delight, Unwrap and Indulge**\
 > Savoring the lollipop and concealing her true thoughts.
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Ellen Character Demo - "Uniform, Shark Tail, Scissors" \| Zenless Zone Zero](https://www.youtube.com/watch?v=iOW8XhUce38) | 2024-07-03 |
 
 ## Base stats
 

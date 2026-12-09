@@ -34,6 +34,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "Ver.3.1期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "ハッピーバースデー、柚葉｜パンプキン、ブルーベリー、ドッキリナメクジ！"
+    url: https://zenless.hoyoverse.com/en-us/news/160667
+  - title: "ハッピーバースデー、柚葉｜大当たりからの大当たり"
+    url: https://zenless.hoyoverse.com/en-us/news/167087
+  - title: "浮波柚葉エキシビション「狸のなせる業」 | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/157591
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -52,6 +58,7 @@ sources:
 | 属性 | 物理 |
 | 特性 | 支援 |
 | 陣営 | 怪啖屋 |
+| 誕生日 | 11月2日 |
 | モチーフ音動機 | [狸の七変化](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.1](/ja/versions/2-1/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -79,6 +86,12 @@ sources:
 >
 > 「やつらに見つからないよう…できるだけ遠くへ行くんだ…」\
 > ——「忘却」の中でより鮮明になる過去
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [浮波柚葉エキシビション「狸のなせる業」 \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=_i8DIN0zyZo) | 2025-07-12 |
 
 ## 基礎ステータス
 

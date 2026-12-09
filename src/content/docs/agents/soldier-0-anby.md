@@ -29,6 +29,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "Version 2.5 Exclusive Rescreening & W-Engine Reverberation"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "Soldier 0 - Anby Character Demo - \"Candidate Zero\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/154611
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -70,6 +72,12 @@ sources:
 >
 > "My despair and longing are merely a curse born from the moment your gaze fell upon me. You... You will break it, won't you?"\
 > —Is it life? A hollow shell? Or merely a sigh in the eternal night?
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Soldier 0 - Anby Character Demo - "Candidate Zero" \| Zenless Zone Zero](https://www.youtube.com/watch?v=IyK2g9DFlls) | 2025-03-07 |
 
 ## Base stats
 

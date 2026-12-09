@@ -36,6 +36,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155563
   - title: "2.5版本「微光引燈時」更新說明"
     url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "生日快樂簡｜在偽裝和偽裝之間"
+    url: https://zenless.hoyoverse.com/en-us/news/154349
+  - title: "生日快樂簡｜面具之下"
+    url: https://zenless.hoyoverse.com/en-us/news/162669
+  - title: "《絕區零》代理人戰鬥情報：簡"
+    url: https://zenless.hoyoverse.com/en-us/news/125556
+  - title: "《絕區零》簡角色展示｜致命審訊"
+    url: https://zenless.hoyoverse.com/en-us/news/125671
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -55,6 +63,7 @@ sources:
 | 特性 | 異常 |
 | 陣營 | 刑偵特勤組 |
 | 全名 | 簡·杜 |
+| 生日 | 2 月 16 日 |
 | 專屬音擎 | [淬鋒鉗刺](/zh-tw/w-engines/) |
 | 加入版本 | [1.1 版](/zh-tw/versions/1-1/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -79,6 +88,13 @@ sources:
 >
 > 「治安巡查大人，聽說\~你在找我？」\
 > ——新晉治安巡查面前這位自稱「艾瑪」的……人？
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》代理人戰鬥情報：簡](https://www.youtube.com/watch?v=0tt_yxI0Bkg) | 2024-08-27 |
+| [《絕區零》簡角色展示｜致命審訊](https://www.youtube.com/watch?v=-uJQNbGQlEU) | 2024-09-03 |
 
 ## 基礎屬性
 

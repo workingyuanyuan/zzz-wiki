@@ -30,6 +30,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "3.2 버전 「그녀들의 숨겨진 과거」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "생일 축하해, 남궁우 | 오직 하나뿐인 1등 상"
+    url: https://zenless.hoyoverse.com/en-us/news/166496
+  - title: "남궁우 캐릭터 플레이 「풀 콤보 엔젤」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/163204
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -48,6 +52,7 @@ sources:
 | 속성 | 에테르 |
 | 특성 | 격파 |
 | 진영 | AOD |
+| 생일 | 9월 29일 |
 | 전용 W-엔진 | [네온사인 망상](/ko/w-engines/) |
 | 추가 버전 | [2.7 버전](/ko/versions/2-7/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -72,6 +77,12 @@ sources:
 >
 > 「가장 큰 고민? 『두 멤버를 통제하는 방법』이겠지… 가장 큰 즐거움? 조금 전에 말했잖아\~」\
 > ——「AOD」에서는 모두가 각자의 역할을 맡고 있고, 그녀는 그 역할을 정하는 사람이다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [남궁우 캐릭터 플레이 「풀 콤보 엔젤」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=vCqtSELyB1I) | 2026-03-20 |
 
 ## 기본 스탯
 

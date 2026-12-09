@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「热门卡司」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "生日快乐丽娜｜优雅进行曲"
+    url: https://zenless.hoyoverse.com/en-us/news/126026
+  - title: "生日快乐丽娜｜不可阻挡"
+    url: https://zenless.hoyoverse.com/en-us/news/159606
+  - title: "生日快乐丽娜｜回归基本功"
+    url: https://zenless.hoyoverse.com/en-us/news/166194
+  - title: "《绝区零》丽娜角色展示｜访客安全守则"
+    url: https://zenless.hoyoverse.com/en-us/news/124213
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -49,6 +57,7 @@ sources:
 | 特性 | 支援 |
 | 阵营 | 维多利亚居家服务 |
 | 全名 | 亚历山德丽娜 |
+| 生日 | 9 月 23 日 |
 | 专属音擎 | [啜泣摇篮](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段 |
@@ -73,6 +82,12 @@ sources:
 >
 > **「沉默悲怆奏鸣曲」**\
 > 看到丽娜走进厨房时，很多人脑中会响起的配乐。
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》丽娜角色展示 \| 访客安全守则](https://www.youtube.com/watch?v=vUEUNAzts-0) | 2024-06-21 |
 
 ## 基础属性
 

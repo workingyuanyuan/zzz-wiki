@@ -29,6 +29,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "2.5 버전 독점 재개봉 & W-엔진의 메아리"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "0호·엔비 캐릭터 플레이 「제0 적격자」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/154611
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -71,6 +73,12 @@ sources:
 >
 > 「저의 절망과 갈망은, 당신의 눈길 한 번으로 태어난 『저주』일 뿐입니다. 그러니 당신이… 끊어내 주실 거죠?」\
 > ——생명일까, 빈껍데기일까? 아니면 기나긴 밤의 한숨일까?
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [0호·엔비 캐릭터 플레이 「제0 적격자」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=raPhUgXfsqo) | 2025-03-07 |
 
 ## 기본 스탯
 

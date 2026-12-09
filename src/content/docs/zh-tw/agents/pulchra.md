@@ -43,6 +43,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "1.7版本「將眼淚與過往一同埋葬」更新說明"
     url: https://zenless.hoyoverse.com/en-us/news/155604
+  - title: "生日快樂波可娜｜尾巴不是用來……"
+    url: https://zenless.hoyoverse.com/en-us/news/157103
+  - title: "生日快樂波可娜｜貓攝教學"
+    url: https://zenless.hoyoverse.com/en-us/news/164895
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -62,6 +66,7 @@ sources:
 | 特性 | 擊破 |
 | 陣營 | 卡呂冬之子 |
 | 全名 | 波可娜·費雷尼 |
+| 生日 | 6 月 19 日 |
 | 專屬音擎 | [裁紙刀](/zh-tw/w-engines/) |
 | 加入版本 | [1.6 版](/zh-tw/versions/1-6/) |
 | 取得方式 | 「熱門卡司」常駐頻道（1.7 版起）、獨家頻道 |

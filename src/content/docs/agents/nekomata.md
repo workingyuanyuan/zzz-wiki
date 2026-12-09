@@ -29,6 +29,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "Happy Birthday Nekomata | Plenty of Fish in Your Bowl"
+    url: https://zenless.hoyoverse.com/en-us/news/158027
+  - title: "Happy Birthday Nekomata 丨 A Gift of Known Origins"
+    url: https://zenless.hoyoverse.com/en-us/news/165427
+  - title: "An Offer You Can't Refuse | Zenless Zone Zero Nekomata Character Demo"
+    url: https://zenless.hoyoverse.com/en-us/news/122977
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -48,6 +54,7 @@ sources:
 | Specialty | Attack |
 | Faction | Cunning Hares AKA Gentle House |
 | Full name | Nekomiya Mana |
+| Birthday | July 30 |
 | Signature W-Engine | [Steel Cushion](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel) |
@@ -65,6 +72,12 @@ sources:
 > Athletic and daring, no Hollow is too dangerous for her.\
 > "Cats love fish" is actually an incorrect stereotype. But Nekomata does love fish...\
 > She's seen a lot of cat-astrophy and "curiosity killed the cat" moments, and seen many a secret that can't be told.
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [An Offer You Can't Refuse \| Zenless Zone Zero Nekomata Character Demo](https://www.youtube.com/watch?v=Q2jboOEMt9I) | 2024-03-22 |
 
 ## Base stats
 

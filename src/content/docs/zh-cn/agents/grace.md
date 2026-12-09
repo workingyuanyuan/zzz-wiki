@@ -30,6 +30,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「热门卡司」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "生日快乐格莉丝｜最优先事项"
+    url: https://zenless.hoyoverse.com/en-us/news/155479
+  - title: "生日快乐格莉丝｜自己拆开"
+    url: https://zenless.hoyoverse.com/en-us/news/163528
+  - title: "《绝区零》格莉丝角色展示｜怦然「芯」动"
+    url: https://zenless.hoyoverse.com/en-us/news/124144
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -49,6 +55,7 @@ sources:
 | 特性 | 异常 |
 | 阵营 | 白祇重工 |
 | 全名 | 格莉丝·霍华德 |
+| 生日 | 4 月 14 日 |
 | 专属音擎 | [嵌合编译器](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段 |
@@ -73,6 +80,12 @@ sources:
 >
 > 而且非常理性，机油小声嘀咕着：\
 > 她的字典里可没有「少许」「适中」，都是精确的「毫升」。
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》格莉丝角色展示 \| 怦然「芯」动](https://www.youtube.com/watch?v=tpHEWFnS1jQ) | 2024-06-17 |
 
 ## 基础属性
 

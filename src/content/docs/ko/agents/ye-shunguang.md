@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161728
   - title: "3.0 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/164735
+  - title: "생일 축하해, 빛나 | 천천히 기다리면 더 향긋해지는 법"
+    url: https://zenless.hoyoverse.com/en-us/news/162223
+  - title: "배경화면 공유 | 엽빛나 테마 배경화면"
+    url: https://zenless.hoyoverse.com/en-us/news/162002
+  - title: "엽빛나 캐릭터 플레이 「저편의 빛」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/161736
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -46,6 +52,7 @@ sources:
 | 속성 | 서슬 (물리) |
 | 특성 | 강공 |
 | 진영 | 운규산 |
+| 생일 | 1월 20일 |
 | 전용 W-엔진 | [구름을 헤친 빛](/ko/w-engines/) |
 | 추가 버전 | [2.5 버전](/ko/versions/2-5/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -70,6 +77,12 @@ sources:
 >
 > 「그 애의 일기장에 너에 대한 이야기가 많던데… 보고 싶어? 비밀은 지켜줄게\~」\
 > ——함정으로 가득 찬 위험한 속삭임
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [엽빛나 캐릭터 플레이 「저편의 빛」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=G0wc63vYgnE) | 2025-12-29 |
 
 ## 기본 스탯
 

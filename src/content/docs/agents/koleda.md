@@ -29,6 +29,10 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "Happy Birthday Koleda | An Adult's Flair"
+    url: https://zenless.hoyoverse.com/en-us/news/158539
+  - title: "Happy Birthday Koleda | Construction Site Afternoon Tea"
+    url: https://zenless.hoyoverse.com/en-us/news/165612
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -48,6 +52,7 @@ sources:
 | Specialty | Stun |
 | Faction | Belobog Heavy Industries |
 | Full name | Koleda Belobog |
+| Birthday | August 10 |
 | Signature W-Engine | [Hellfire Gears](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel) |

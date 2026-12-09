@@ -28,6 +28,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160259
   - title: "Ver.2.7期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/163213
+  - title: "ハッピーバースデー、イドリー丨今日の更新はサプライズ"
+    url: https://zenless.hoyoverse.com/en-us/news/163171
+  - title: "イドリー エキシビション 「自作自演」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/160720
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -46,6 +50,7 @@ sources:
 | 属性 | 氷 |
 | 特性 | 命破 |
 | 陣営 | 怪啖屋 |
+| 誕生日 | 3月19日 |
 | モチーフ音動機 | [セイレーンクレードル](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.3](/ja/versions/2-3/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -73,6 +78,12 @@ sources:
 > 「すべての竜骨には、帰り道が刻まれている。\
 > 血に染まった船首はやがて、船出した岸へと打ち付けられるだろう」\
 > ――生臭い海風を意に介さず、水平線を見つめる人物
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [イドリー エキシビション 「自作自演」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=begsPfi50BY) | 2025-11-04 |
 
 ## 基礎ステータス
 

@@ -25,6 +25,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "2.5版本「微光引灯时」更新说明"
     url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "生日快乐照｜根本没有这种蛋糕"
+    url: https://zenless.hoyoverse.com/en-us/news/166760
+  - title: "《绝区零》照角色展示｜兔兔解忧室"
+    url: https://zenless.hoyoverse.com/en-us/news/161782
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -43,6 +47,7 @@ sources:
 | 属性 | 冰 |
 | 特性 | 防护 |
 | 阵营 | 坎卜斯黑枝 |
+| 生日 | 10 月 14 日 |
 | 专属音擎 | [半糖雪兔](/zh-cn/w-engines/) |
 | 加入版本 | [2.5 版](/zh-cn/versions/2-5/) |
 | 取得方式 | 独家频段（限定） |
@@ -66,6 +71,12 @@ sources:
 >
 > 「人不过是大小有别的砝码，若没有足够的重量，又怎敢要求天平向你倾斜？」\
 > ——那片泥沼向来信奉「公平」
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》照角色展示 \| 兔兔解忧室](https://www.youtube.com/watch?v=35fRoOYhE6Y) | 2025-12-30 |
 
 ## 基础属性
 

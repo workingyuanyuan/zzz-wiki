@@ -31,6 +31,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "3.2 버전 「그녀들의 숨겨진 과거」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "생일 축하해, 아리아 | 깜짝 코너"
+    url: https://zenless.hoyoverse.com/en-us/news/164610
+  - title: "아리아 캐릭터 플레이 「서곡: 기계의 소원」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/162972
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -49,6 +53,7 @@ sources:
 | 속성 | 에테르 |
 | 특성 | 이상 |
 | 진영 | AOD |
+| 생일 | 6월 7일 |
 | 전용 W-엔진 | [껍데기 속 영혼](/ko/w-engines/) |
 | 추가 버전 | [2.6 버전](/ko/versions/2-6/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -73,6 +78,12 @@ sources:
 >
 > 「엄마! 방금 공동에서 엄청 예쁜 언니가… 춤추고 노래하면서 날 구해줬어!」\
 > ——에테리얼은 노래를 좋아하지 않지만, 다행히 아리아는 「물리적」으로 상대할 수 있는 것 같다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [아리아 캐릭터 플레이 「서곡: 기계의 소원」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=XKceT_Iu7Ic) | 2026-03-01 |
 
 ## 기본 스탯
 

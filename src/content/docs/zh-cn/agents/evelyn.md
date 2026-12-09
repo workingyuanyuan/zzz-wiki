@@ -32,6 +32,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/129572
   - title: "2.2版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/159564
+  - title: "生日快乐伊芙琳｜此刻的闪耀"
+    url: https://zenless.hoyoverse.com/en-us/news/159992
+  - title: "生日快乐伊芙琳｜嗯呢！您呼叫的使用者暂时无法接通"
+    url: https://zenless.hoyoverse.com/en-us/news/166553
+  - title: "《绝区零》代理人战斗情报：伊芙琳"
+    url: https://zenless.hoyoverse.com/en-us/news/129753
+  - title: "《绝区零》伊芙琳角色展示｜以我之名"
+    url: https://zenless.hoyoverse.com/en-us/news/129782
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -51,6 +59,7 @@ sources:
 | 特性 | 强攻 |
 | 阵营 | 天琴座 |
 | 全名 | 伊芙琳·舒瓦利耶 |
+| 生日 | 10 月 7 日 |
 | 专属音擎 | [心弦夜响](/zh-cn/w-engines/) |
 | 加入版本 | [1.5 版](/zh-cn/versions/1-5/) |
 | 取得方式 | 独家频段（限定） |
@@ -74,6 +83,13 @@ sources:
 >
 > 「哼，不如就用这个秘密来给那只夜莺的绝唱画上休止符吧。」\
 > ——一段语焉不详的神秘留言
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》代理人战斗情报：伊芙琳](https://www.youtube.com/watch?v=vWUt1ihuhJg) | 2025-02-04 |
+| [《绝区零》伊芙琳角色展示 \| 以我之名](https://www.youtube.com/watch?v=9FQ3sTp3fdU) | 2025-02-07 |
 
 ## 基础属性
 

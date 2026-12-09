@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "2.8版本「新·艾利都日落時」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "《絕區零》星徽·比利角色展示｜騎士登場！(典藏版）"
+    url: https://zenless.hoyoverse.com/en-us/news/164316
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -68,6 +70,12 @@ sources:
 >
 > 「你以為星徽騎士，只誕生於被選中的名字之中嗎？你錯了，只要在黑暗面前仍懷抱勇氣——星徽，便會回應你的呼喚！」\
 > ——《星徽騎士》第二季第七集
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》星徽·比利角色展示｜騎士登場！(典藏版）](https://www.youtube.com/watch?v=Hx3VI9c8vW4) | 2026-05-22 |
 
 ## 基礎屬性
 

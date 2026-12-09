@@ -42,6 +42,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162496
   - title: "V3.2 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "Happy Birthday Billy | Miracle Starlight"
+    url: https://zenless.hoyoverse.com/en-us/news/127091
+  - title: "Happy Birthday Billy | True Limited Edition"
+    url: https://zenless.hoyoverse.com/en-us/news/161066
+  - title: "Happy Birthday Billy | Starlight - Billy (Aerial Ver.)"
+    url: https://zenless.hoyoverse.com/en-us/news/167430
+  - title: "It's Showtime! | Zenless Zone Zero Billy Character Demo"
+    url: https://zenless.hoyoverse.com/en-us/news/113729
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -61,6 +69,7 @@ sources:
 | Specialty | Attack |
 | Faction | Cunning Hares AKA Gentle House |
 | Full name | Billy Kid |
+| Birthday | November 25 |
 | Signature W-Engine | [Starlight Engine Replica](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel), Exclusive Channels |
@@ -78,6 +87,12 @@ sources:
 > He's an avid fan of the Starlight Knight show, not only referring to himself as one of the Starlight Knights, but repeating many classic lines from the show.\
 > Refers to his pair of special custom-made high-caliber revolvers as "ladies." They appear to have been a gift from an old friend.\
 > He may look unreliable, but once he gets serious Billy can take on any challenge.
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [It's Showtime! \| Zenless Zone Zero Billy Character Demo](https://www.youtube.com/watch?v=WaPLKuWWahg) | 2023-11-22 |
 
 ## Base stats
 

@@ -29,6 +29,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "Ver.2.2期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/159104
+  - title: "ハッピーバースデー、「トリガー」｜今日の風は花の香り"
+    url: https://zenless.hoyoverse.com/en-us/news/155546
+  - title: "ハッピーバースデー、「トリガー」｜こっそり観察中"
+    url: https://zenless.hoyoverse.com/en-us/news/163609
+  - title: "「トリガー」 エキシビション「スペシャルレスキュー」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/155234
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -47,6 +53,7 @@ sources:
 | 属性 | 電気 |
 | 特性 | 撃破 |
 | 陣営 | オボルス小隊 |
+| 誕生日 | 4月21日 |
 | モチーフ音動機 | [奪魂の瞑目](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.6](/ja/versions/1-6/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -75,6 +82,12 @@ sources:
 > 「20個のあんぱんが8秒前に売り切れ？なのに、通りにはもう\
 > あんぱんの気配がない…手強いライバルが現れたようですね」\
 > ——月城柳
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [「トリガー」 エキシビション「スペシャルレスキュー」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=BKr2dbz_B78) | 2025-03-28 |
 
 ## 基礎ステータス
 

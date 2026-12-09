@@ -25,6 +25,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "2.5 버전 「밤을 비추는 불씨가 되어」 업데이트 안내"
     url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "생일 축하해 자오 | 이런 케이크는 없어"
+    url: https://zenless.hoyoverse.com/en-us/news/166760
+  - title: "자오 캐릭터 플레이 「토끼 아가씨의 고민 상담소」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/161782
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -43,6 +47,7 @@ sources:
 | 속성 | 얼음 |
 | 특성 | 방어 |
 | 진영 | 크람푸스의 검은 가지 |
+| 생일 | 10월 14일 |
 | 전용 W-엔진 | [당도 50% 눈토끼](/ko/w-engines/) |
 | 추가 버전 | [2.5 버전](/ko/versions/2-5/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -66,6 +71,12 @@ sources:
 >
 > 「인간은 크기가 다른 추에 불과해. 충분한 무게를 가지고 있지 않다면, 저울이 네 쪽으로 기울 리 없잖아?」\
 > ——언제나 「공평함」을 신봉하는, 그 늪
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [자오 캐릭터 플레이 「토끼 아가씨의 고민 상담소」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=UwNCIb8rnM8) | 2025-12-30 |
 
 ## 기본 스탯
 

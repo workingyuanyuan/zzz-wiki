@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "3.1 버전 기간 한정 채널"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "생일 축하해, 세스 | 편지에 담긴 마음"
+    url: https://zenless.hoyoverse.com/en-us/news/155381
+  - title: "생일 축하해, 세스 | 그냥 지나가는 길에"
+    url: https://zenless.hoyoverse.com/en-us/news/163437
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -63,6 +67,7 @@ sources:
 | 특성 | 방어 |
 | 진영 | 형사특수팀 |
 | 전체 이름 | 세스 로웰 |
+| 생일 | 4월 8일 |
 | 전용 W-엔진 | [평화 수호자-특화형](/ko/w-engines/) |
 | 추가 버전 | [1.1 버전](/ko/versions/1-1/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |

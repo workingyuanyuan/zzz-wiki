@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126739
   - title: "2.1版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/158277
+  - title: "生日快乐柳｜步履不停"
+    url: https://zenless.hoyoverse.com/en-us/news/159563
+  - title: "生日快乐月城柳｜真正的贵重物品"
+    url: https://zenless.hoyoverse.com/en-us/news/166190
+  - title: "《绝区零》代理人战斗情报：月城柳"
+    url: https://zenless.hoyoverse.com/en-us/news/126652
+  - title: "《绝区零》月城柳角色展示｜待办事项 99+"
+    url: https://zenless.hoyoverse.com/en-us/news/126696
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -49,6 +57,7 @@ sources:
 | 特性 | 异常 |
 | 阵营 | 对空六课 |
 | 全名 | 月城柳 |
+| 生日 | 9 月 21 日 |
 | 专属音擎 | [时流贤者](/zh-cn/w-engines/) |
 | 加入版本 | [1.3 版](/zh-cn/versions/1-3/) |
 | 取得方式 | 独家频段（限定） |
@@ -72,6 +81,13 @@ sources:
 >
 > 「今天是月城副课长的生日吗？」\
 > ——母亲节当天看到柳桌上摆满鲜花的新晋对空部人员
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》代理人战斗情报：月城柳](https://www.youtube.com/watch?v=9N_o6OwOyd0) | 2024-10-29 |
+| [《绝区零》月城柳角色展示 \| 待办事项 99+](https://www.youtube.com/watch?v=UcjFp9_0flo) | 2024-11-01 |
 
 ## 基础属性
 

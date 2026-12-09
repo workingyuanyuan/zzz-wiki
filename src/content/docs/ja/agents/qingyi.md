@@ -27,6 +27,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125244
   - title: "「青氷が如き清白」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/129809
+  - title: "【ハッピーバースデー、青衣】嬉しい誤算"
+    url: https://zenless.hoyoverse.com/en-us/news/127769
+  - title: "ハッピーバースデー、青衣丨釣りの趣"
+    url: https://zenless.hoyoverse.com/en-us/news/161809
+  - title: "エージェント戦闘情報：青衣 | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/125137
+  - title: "青衣実戦紹介「青童と白老」 | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/125185
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -45,6 +53,7 @@ sources:
 | 属性 | 電気 |
 | 特性 | 撃破 |
 | 陣営 | 特務捜査班 |
+| 誕生日 | 1月1日 |
 | モチーフ音動機 | [玉壺青氷](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.1](/ja/versions/1-1/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -68,6 +77,13 @@ sources:
 >
 > 「どうやらあなた様は公理だけでなく、時務もよく識られているようですね」\
 > ——とある武侠映画のセリフから引用
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：青衣 \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=ipm6EdFcvPU) | 2024-08-06 |
+| [青衣実戦紹介「青童と白老」 \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=U-a0a-sijOQ) | 2024-08-10 |
 
 ## 基礎ステータス
 

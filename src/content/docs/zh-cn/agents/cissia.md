@@ -26,6 +26,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "2.7版本「英雄不死于往昔」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/163253
+  - title: "《绝区零》希希芙角色展示｜嫌疑人X的失责"
+    url: https://zenless.hoyoverse.com/en-us/news/163365
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -67,6 +69,12 @@ sources:
 >
 > 「她总是一见到我就腿软…难道是我向她打招呼的声音太大了吗？」\
 > ——朱鸢
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》希希芙角色展示 \| 嫌疑人X的失责](https://www.youtube.com/watch?v=7FbKuJv0e1I) | 2026-04-10 |
 
 ## 基础属性
 

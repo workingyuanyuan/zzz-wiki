@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "Version 2.8 \"New: Eridan Sunset\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "Starlight - Billy Character Demo - \"It's Showtime! (Deluxe Edition)\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/164316
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -68,6 +70,12 @@ sources:
 >
 > "You think Starlight Knights are only born from the chosen few? Wrong. As long as you hold courage in the face of darkness, the starlight shall answer your call!"\
 > — "Starlight Knight" Season 2, Episode 7
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Starlight - Billy Character Demo - "It's Showtime! (Deluxe Edition)" \| Zenless Zone Zero](https://www.youtube.com/watch?v=a_ibBjQh6Xc) | 2026-05-22 |
 
 ## Base stats
 

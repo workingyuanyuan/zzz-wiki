@@ -36,6 +36,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155563
   - title: "2.5版本「微光引灯时」更新说明"
     url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "生日快乐简｜在伪装和伪装之间"
+    url: https://zenless.hoyoverse.com/en-us/news/154349
+  - title: "生日快乐简｜面具之下"
+    url: https://zenless.hoyoverse.com/en-us/news/162669
+  - title: "《绝区零》代理人战斗情报：简"
+    url: https://zenless.hoyoverse.com/en-us/news/125556
+  - title: "《绝区零》简角色展示｜致命审讯"
+    url: https://zenless.hoyoverse.com/en-us/news/125671
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -55,6 +63,7 @@ sources:
 | 特性 | 异常 |
 | 阵营 | 刑侦特勤组 |
 | 全名 | 简·杜 |
+| 生日 | 2 月 16 日 |
 | 专属音擎 | [淬锋钳刺](/zh-cn/w-engines/) |
 | 加入版本 | [1.1 版](/zh-cn/versions/1-1/) |
 | 取得方式 | 独家频段（限定） |
@@ -79,6 +88,13 @@ sources:
 >
 > 「治安巡查大人，听说\~你在找我？」\
 > ——新晋治安巡查面前这位自称叫「艾玛」的…人？
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》代理人战斗情报：简](https://www.youtube.com/watch?v=K8GwFd3rSSU) | 2024-08-27 |
+| [《绝区零》简角色展示｜致命审讯](https://www.youtube.com/watch?v=5WCl2mtL4eE) | 2024-09-03 |
 
 ## 基础属性
 

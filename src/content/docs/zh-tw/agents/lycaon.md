@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「熱門卡司」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "生日快樂萊卡恩｜《萊卡恩先生半身像》"
+    url: https://zenless.hoyoverse.com/en-us/news/126199
+  - title: "生日快樂萊卡恩｜在黎明破曉前"
+    url: https://zenless.hoyoverse.com/en-us/news/159990
+  - title: "生日快樂萊卡恩｜夕陽下的守望"
+    url: https://zenless.hoyoverse.com/en-us/news/166536
+  - title: "《絕區零》萊卡恩角色展示丨狼質彬彬"
+    url: https://zenless.hoyoverse.com/en-us/news/123832
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -49,6 +57,7 @@ sources:
 | 特性 | 擊破 |
 | 陣營 | 維多利亞居家服務 |
 | 全名 | 馮·萊卡恩 |
+| 生日 | 10 月 4 日 |
 | 專屬音擎 | [拘縛者](/zh-tw/w-engines/) |
 | 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
 | 取得方式 | 「熱門卡司」常駐頻道 |
@@ -65,6 +74,12 @@ sources:
 > 理性又明智，優雅如紳士，容不得一點污漬。\
 > 認定自己跟隨的人之後，會向其獻上絕對的忠誠。\
 > 雖然表面上優雅理性，但面對某些危險時會流露出與生俱來的野性。
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》萊卡恩角色展示丨狼質彬彬](https://www.youtube.com/watch?v=EAiVcuzeQIY) | 2024-05-28 |
 
 ## 基礎屬性
 

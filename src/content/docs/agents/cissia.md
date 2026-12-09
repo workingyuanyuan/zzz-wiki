@@ -26,6 +26,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "Version 2.7 \"Champions Never Fall to the Past\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/163253
+  - title: "Cissia Character Demo - \"The Dereliction of Suspect X\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/163365
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -67,6 +69,12 @@ sources:
 >
 > "Her legs always give out the moment she sees me... Could it be that I'm greeting her too loudly?"\
 > — Zhu Yuan
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Cissia Character Demo - "The Dereliction of Suspect X" \| Zenless Zone Zero](https://www.youtube.com/watch?v=7FbKuJv0e1I) | 2026-04-10 |
 
 ## Base stats
 

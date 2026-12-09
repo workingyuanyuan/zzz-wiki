@@ -32,6 +32,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/129572
   - title: "V2.2 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/159564
+  - title: "Happy Birthday Evelyn | Your Moment to Shine"
+    url: https://zenless.hoyoverse.com/en-us/news/159992
+  - title: "Happy Birthday Evelyn 丨 The User You Are Trying to Reach Is Currently Unavailable, Ehn-Neh!"
+    url: https://zenless.hoyoverse.com/en-us/news/166553
+  - title: "Agent Combat Intel: Evelyn | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/129753
+  - title: "Evelyn Character Demo - \"In My Name\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/129782
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -51,6 +59,7 @@ sources:
 | Specialty | Attack |
 | Faction | Stars of Lyra |
 | Full name | Evelyn Chevalier |
+| Birthday | October 7 |
 | Signature W-Engine | [Heartstring Nocturne](/w-engines/) |
 | Added in | [Version 1.5](/versions/1-5/) |
 | Obtained | Exclusive Channels (limited) |
@@ -74,6 +83,13 @@ sources:
 >
 > "Hmph, how about using this secret to put a rest to that nightingale's swan song?"\
 > —A cryptic voice message from an unknown sender
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Evelyn \| Zenless Zone Zero](https://www.youtube.com/watch?v=vWUt1ihuhJg) | 2025-02-04 |
+| [Evelyn Character Demo - "In My Name" \| Zenless Zone Zero](https://www.youtube.com/watch?v=9FQ3sTp3fdU) | 2025-02-07 |
 
 ## Base stats
 

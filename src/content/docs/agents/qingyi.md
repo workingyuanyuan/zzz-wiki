@@ -27,6 +27,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125244
   - title: "Untainted Jade Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/129809
+  - title: "Happy Birthday Qingyi | Unexpected Twist"
+    url: https://zenless.hoyoverse.com/en-us/news/127769
+  - title: "Happy Birthday Qingyi | Gathering of Anglers"
+    url: https://zenless.hoyoverse.com/en-us/news/161809
+  - title: "Agent Combat Intel: Qingyi | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/125137
+  - title: "Qingyi Character Demo - \"Youthful Appearance, Old Soul\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/125185
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -45,6 +53,7 @@ sources:
 | Attribute | Electric |
 | Specialty | Stun |
 | Faction | Criminal Investigation Special Response Team |
+| Birthday | January 1 |
 | Signature W-Engine | [Ice-Jade Teapot](/w-engines/) |
 | Added in | [Version 1.1](/versions/1-1/) |
 | Obtained | Exclusive Channels (limited) |
@@ -68,6 +77,13 @@ sources:
 >
 > "It seems, Master, that you are well-versed in not only principles but also current affairs."\
 > — Quote from a historical martial arts movie
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Qingyi \| Zenless Zone Zero](https://www.youtube.com/watch?v=JxLDHWq9sAc) | 2024-08-06 |
+| [Qingyi Character Demo - "Youthful Appearance, Old Soul" \| Zenless Zone Zero](https://www.youtube.com/watch?v=AO-QnJ-NvKA) | 2024-08-10 |
 
 ## Base stats
 

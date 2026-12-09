@@ -31,6 +31,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159176
   - title: "2.8版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/164330
+  - title: "生日快樂奧菲絲&「鬼火」｜蠟燭燃起來！"
+    url: https://zenless.hoyoverse.com/en-us/news/160669
+  - title: "生日快樂奧菲絲&「鬼火」｜特批"
+    url: https://zenless.hoyoverse.com/en-us/news/167088
+  - title: "《絕區零》奧菲絲&「鬼火」角色展示｜槍管過熱"
+    url: https://zenless.hoyoverse.com/en-us/news/159622
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -49,6 +55,7 @@ sources:
 | 屬性 | 火 |
 | 特性 | 強攻 |
 | 陣營 | 奧波勒斯小隊 |
+| 生日 | 11 月 3 日 |
 | 專屬音擎 | [囂槍喧焰](/zh-tw/w-engines/) |
 | 加入版本 | [2.2 版](/zh-tw/versions/2-2/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -72,6 +79,12 @@ sources:
 >
 > 「渡過冥河的船櫓，這一次握在自己手中吧。」\
 > ——伊瑟爾德上校
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》奧菲絲&「鬼火」角色展示｜槍管過熱](https://www.youtube.com/watch?v=rUc76E4JEqA) | 2025-09-23 |
 
 ## 基礎屬性
 

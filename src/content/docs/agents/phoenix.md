@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166926
   - title: "Version 3.3 \"Journey to the Sky\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "Happy Birthday, Phoenix 丨 Prevention is Better than Revival"
+    url: https://zenless.hoyoverse.com/en-us/news/167083
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -51,6 +53,7 @@ sources:
 | Specialty | Anomaly |
 | Faction | Krampus Compliance Authority |
 | Full name | Phoenix Reffaella |
+| Birthday | October 31 |
 | Signature W-Engine | [Plume of Rebirth](/w-engines/) |
 | Added in | [Version 3.3](/versions/3-3/) |
 | Obtained | Exclusive Channels (limited) |

@@ -14,10 +14,11 @@ It changes no page and reads the English pages only: the other languages carry t
 | Watched | Compared with | Kept in |
 | --- | --- | --- |
 | The announcement list of the content API (channel 296, Traditional Chinese edition, 50 a page, at most three pages), newest first, until a page with no unknown notice newer than the oldest recorded | The notices the pages cite, those in `records/notices.json` and those read at the last `--write` | `manifest.json` (`notices`) |
-| The English text (`sContent`) of every official notice a page cites, published on or after the earliest notice of the newest version | A SHA-256 from the last `--write` | `manifest.json` (`cited`) |
+| The English text (`sContent`) of every official notice a page cites (not the news posts of the row below), published on or after the earliest notice of the newest version | A SHA-256 from the last `--write` | `manifest.json` (`cited`) |
 | The newest commit that touches `store/zzz/` in `EnkaNetwork/API-docs` (GitHub API) | `records/pins.json` | `records/pins.json` |
 | `gacha/list.json` of the official Signal Search details | The channel ids recorded at the last `--write` | `manifest.json` (`gacha`) |
 | The items of the Bangboo channel (gacha type 5001, English edition) | The ids and ranks in `records/bangboo.json` | `records/bangboo.json` |
+| The newest 100 posts of the news channel (channel 295, English edition) | The birthday and video posts `records/agents.json` cites | `records/agents.json` (`birthday`, `videos`) |
 | The character list of the content API (channel 287) in five editions (`en-us`, `zh-tw`, `zh-cn`, `ja-jp`, `ko-kr`) | Each agent's introduction and line in `records/agents.json` | `records/agents.json` (`intro`) |
 | Dates in each page's `caveat` | `lastVerified` and the present (UTC+8; a date without a time counts from the end of the day) | The pages |
 
@@ -40,6 +41,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 | `new Bangboo` | The Bangboo channel lists an item id that `records/bangboo.json` lacks | Usually with a new version notice: run the pipeline from step 1 (`fetch.py gacha`, then `build_version_content.py`); a Bangboo no notice adds keeps the version "—" |
 | `Bangboo rank changed`, `Bangboo left the channel` | The channel's item differs from the record | Fetch the details, run `build_version_content.py` and `build_pages.py`, and check `bangboo` in every language |
 | `introduction changed`, `introduction gone` | An agent's introduction or line in that edition differs from the record, or the list no longer holds the agent | `python3 -I pipeline/fetch.py official`, then `build_entities.py`, `build_pages.py`, `to-zh-cn.py`; the agent page quotes the new text |
+| `new agent post` | A "Happy Birthday", Character Demo or Agent Combat Intel post of a released agent that the record lacks | `python3 -I pipeline/fetch.py official`, then `build_entities.py`, `build_pages.py`, `to-zh-cn.py`: the agent page gains the birthday or the video in every language |
 | `caveat date passed` | A date in a caveat was in the future when the page was verified and is past now | Update the caveat and the sentences that name it in every language |
 | `note: new notice` | Any other new notice: events, maintenance of a tool, guidelines | Nothing is due; `--write` records it as known |
 

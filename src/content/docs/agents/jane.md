@@ -36,6 +36,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155563
   - title: "Version 2.5 \"To Be Fuel for the Night\" Update Details"
     url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "Happy Birthday Jane | Between Pretenses"
+    url: https://zenless.hoyoverse.com/en-us/news/154349
+  - title: "Happy Birthday Jane | Beneath the Mask"
+    url: https://zenless.hoyoverse.com/en-us/news/162669
+  - title: "Agent Combat Intel: Jane | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/125556
+  - title: "Jane Character Demo - \"Deadly Interrogation\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/125671
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -55,6 +63,7 @@ sources:
 | Specialty | Anomaly |
 | Faction | Criminal Investigation Special Response Team |
 | Full name | Jane Doe |
+| Birthday | February 16 |
 | Signature W-Engine | [Sharpened Stinger](/w-engines/) |
 | Added in | [Version 1.1](/versions/1-1/) |
 | Obtained | Exclusive Channels (limited) |
@@ -79,6 +88,13 @@ sources:
 >
 > "Hey Officer, heard you're looking for me?"\
 > — The person... standing in front of the Rookie Patrol Officer who calls herself "Emma"?
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Jane \| Zenless Zone Zero](https://www.youtube.com/watch?v=K8GwFd3rSSU) | 2024-08-27 |
+| [Jane Character Demo - "Deadly Interrogation" \| Zenless Zone Zero](https://www.youtube.com/watch?v=5WCl2mtL4eE) | 2024-09-03 |
 
 ## Base stats
 

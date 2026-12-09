@@ -28,6 +28,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "3.1 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "생일 축하해, 다이아린 | 복실이의 날"
+    url: https://zenless.hoyoverse.com/en-us/news/164361
+  - title: "다이아린 캐릭터 플레이 「아무 말 답장 잔치」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/161079
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -46,6 +50,7 @@ sources:
 | 속성 | 물리 |
 | 특성 | 격파 |
 | 진영 | 크람푸스의 검은 가지 |
+| 생일 | 5월 28일 |
 | 전용 W-엔진 | [지난밤의 전화](/ko/w-engines/) |
 | 추가 버전 | [2.4 버전](/ko/versions/2-4/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -69,6 +74,12 @@ sources:
 >
 > 「조금만 더… 반드시 살아서… 살아서 돌아가야만…」\
 > ——시간 저편에서 들려온 죽은 자의 말은 사라진 적이 없다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [다이아린 캐릭터 플레이 「아무 말 답장 잔치」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=LHUtuae-9_o) | 2025-11-25 |
 
 ## 기본 스탯
 

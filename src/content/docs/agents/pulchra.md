@@ -43,6 +43,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "Version 1.7 \"Bury Your Tears With the Past\" Update Details"
     url: https://zenless.hoyoverse.com/en-us/news/155604
+  - title: "Happy Birthday Pulchra | That's Not What Tails Are For..."
+    url: https://zenless.hoyoverse.com/en-us/news/157103
+  - title: "Happy Birthday Pulchra 丨 Cat Photography Tutorial"
+    url: https://zenless.hoyoverse.com/en-us/news/164895
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -62,6 +66,7 @@ sources:
 | Specialty | Stun |
 | Faction | Sons of Calydon |
 | Full name | Pulchra Fellini |
+| Birthday | June 19 |
 | Signature W-Engine | [Box Cutter](/w-engines/) |
 | Added in | [Version 1.6](/versions/1-6/) |
 | Obtained | Star-Studded Cast (stable channel) from version 1.7, Exclusive Channels |

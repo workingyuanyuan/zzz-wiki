@@ -28,6 +28,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126054
   - title: "Born to Burn Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/154646
+  - title: "Happy Birthday Burnice | Made With Caramel and Tumbleweed"
+    url: https://zenless.hoyoverse.com/en-us/news/156019
+  - title: "Happy Birthday Burnice | To: OuterRingFuelGod"
+    url: https://zenless.hoyoverse.com/en-us/news/164293
+  - title: "Agent Combat Intel: Burnice | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/126294
+  - title: "Burnice Character Demo - \"A Burnice Special for the Brokenhearted\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/126407
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -46,6 +54,7 @@ sources:
 | Attribute | Fire |
 | Specialty | Anomaly |
 | Faction | Sons of Calydon |
+| Birthday | May 23 |
 | Signature W-Engine | [Flamemaker Shaker](/w-engines/) |
 | Added in | [Version 1.2](/versions/1-2/) |
 | Obtained | Exclusive Channels (limited) |
@@ -69,6 +78,13 @@ sources:
 >
 > "Hahaha! Excellent! Burnice's drinks never disappoint!"\
 > — Caesar King
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Burnice \| Zenless Zone Zero](https://www.youtube.com/watch?v=dvuV365VO6Q) | 2024-10-08 |
+| [Burnice Character Demo - "A Burnice Special for the Brokenhearted" \| Zenless Zone Zero](https://www.youtube.com/watch?v=0NQPMTJ9rh0) | 2024-10-15 |
 
 ## Base stats
 

@@ -34,6 +34,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126054
   - title: "2.0 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/157218
+  - title: "생일 축하해, 카이사르 | 장밋빛 속지"
+    url: https://zenless.hoyoverse.com/en-us/news/154736
+  - title: "생일 축하해, 카이사르 | 황야의 꽃"
+    url: https://zenless.hoyoverse.com/en-us/news/163150
+  - title: "에이전트 전투 정보: 카이사르 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/125984
+  - title: "카이사르 캐릭터 플레이 「칼리돈의 라이딩」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/126012
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -53,6 +61,7 @@ sources:
 | 특성 | 방어 |
 | 진영 | 칼리돈의 자손 |
 | 전체 이름 | 카이사르 킹 |
+| 생일 | 3월 16일 |
 | 전용 W-엔진 | [저돌적인 송곳니](/ko/w-engines/) |
 | 추가 버전 | [1.2 버전](/ko/versions/1-2/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -76,6 +85,13 @@ sources:
 >
 > 「어?」\
 > ——카이사르의 새끼손가락에 부딪혀 박살 난 탁자 다리(만약 말을 할 수 있다면 말이다)
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 카이사르 \| 젠레스 존 제로](https://www.youtube.com/watch?v=FAGX3_lDvVM) | 2024-09-17 |
+| [카이사르 캐릭터 플레이 「칼리돈의 라이딩」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=naPWlGOTaPA) | 2024-09-20 |
 
 ## 기본 스탯
 

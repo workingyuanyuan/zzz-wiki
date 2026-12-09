@@ -29,6 +29,10 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "생일 축하해, 콜레다 | 어른다운 모습"
+    url: https://zenless.hoyoverse.com/en-us/news/158539
+  - title: "생일 축하해, 콜레다 | 공사장에서의 애프터눈 티"
+    url: https://zenless.hoyoverse.com/en-us/news/165612
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -48,6 +52,7 @@ sources:
 | 특성 | 격파 |
 | 진영 | 벨로보그 중공업 |
 | 전체 이름 | 콜레다 벨로보그 |
+| 생일 | 8월 10일 |
 | 전용 W-엔진 | [헬파이어 기어](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널 |

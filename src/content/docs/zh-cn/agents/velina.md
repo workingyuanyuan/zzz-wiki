@@ -34,6 +34,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "3.3版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/166926
+  - title: "生日快乐维琳娜｜尽享片刻安闲"
+    url: https://zenless.hoyoverse.com/en-us/news/166193
+  - title: "《绝区零》维琳娜角色展示｜茶会一如既往"
+    url: https://zenless.hoyoverse.com/en-us/news/164714
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -53,6 +57,7 @@ sources:
 | 特性 | 异常 |
 | 阵营 | 外务筹策局 |
 | 全名 | 维琳娜·艾嘉德 |
+| 生日 | 9 月 22 日 |
 | 专属音擎 | [琳琅鎏心](/zh-cn/w-engines/) |
 | 加入版本 | [3.0 版](/zh-cn/versions/3-0/) |
 | 取得方式 | 独家频段（限定） |
@@ -77,6 +82,12 @@ sources:
 >
 > 「嗡呢…嗡呢…（下一个就轮到我了…银发魔女…不要过来…天使大人…救救我…）」\
 > ——休眠中的邦布市民，逻辑核心中似乎产生了数据乱流
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》维琳娜角色展示 \| 茶会一如既往](https://www.youtube.com/watch?v=XwRh8mviOKA) | 2026-06-12 |
 
 ## 基础属性
 

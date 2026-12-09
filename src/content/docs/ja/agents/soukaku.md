@@ -34,6 +34,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "Ver.3.1期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "【ハッピーバースデー、蒼角】美味しいもので元気いっぱい"
+    url: https://zenless.hoyoverse.com/en-us/news/129605
+  - title: "ハッピーバースデー、蒼角｜甘じょっぱエーキューキカン"
+    url: https://zenless.hoyoverse.com/en-us/news/162249
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -52,6 +56,7 @@ sources:
 | 属性 | 氷 |
 | 特性 | 支援 |
 | 陣営 | 対ホロウ6課 |
+| 誕生日 | 1月23日 |
 | モチーフ音動機 | [恥じらう悪面](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |

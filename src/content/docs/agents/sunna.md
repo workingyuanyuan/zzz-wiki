@@ -29,6 +29,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "Happy Birthday Sunna | Midsummer Delusions"
+    url: https://zenless.hoyoverse.com/en-us/news/165274
+  - title: "Sunna Character Demo - \"Sampling Dreams\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/162478
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -47,6 +51,7 @@ sources:
 | Attribute | Physical |
 | Specialty | Support |
 | Faction | Angels of Delusion |
+| Birthday | July 18 |
 | Signature W-Engine | [Thoughtbop](/w-engines/) |
 | Added in | [Version 2.6](/versions/2-6/) |
 | Obtained | Exclusive Channels (limited) |
@@ -71,6 +76,12 @@ sources:
 >
 > "When Sunna sings while playing the piano, you can't help but smile... Same goes for when she's practicing her dance steps or being forced to wear cat ear headsets."\
 > — Their teacher opening up a shopping app while the Angels were immersed in their rehearsals
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Sunna Character Demo - "Sampling Dreams" \| Zenless Zone Zero](https://www.youtube.com/watch?v=06G8YgOrXTw) | 2026-02-02 |
 
 ## Base stats
 

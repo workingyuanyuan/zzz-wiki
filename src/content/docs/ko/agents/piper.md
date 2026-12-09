@@ -43,6 +43,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "3.1 버전 기간 한정 채널"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "생일 축하해, 파이퍼! | 오래오래 살라고?"
+    url: https://zenless.hoyoverse.com/en-us/news/126534
+  - title: "생일 축하해, 파이퍼 | 운수 대통"
+    url: https://zenless.hoyoverse.com/en-us/news/160421
+  - title: "생일 축하해 파이퍼 | 선셋 드라이브"
+    url: https://zenless.hoyoverse.com/en-us/news/166966
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -62,6 +68,7 @@ sources:
 | 특성 | 이상 |
 | 진영 | 칼리돈의 자손 |
 | 전체 이름 | 파이퍼 휠 |
+| 생일 | 10월 21일 |
 | 전용 W-엔진 | [뛰뛰빵빵](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |

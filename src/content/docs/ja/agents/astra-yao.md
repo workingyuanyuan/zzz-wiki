@@ -31,6 +31,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "Ver.2.5独占再上映＆音動機再奏"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "【ハッピーバースデー、アストラ】今日のよき日が何度も巡ってきますように"
+    url: https://zenless.hoyoverse.com/en-us/news/129676
+  - title: "ハッピーバースデー、アストラ｜一番幸せな歌を歌おう"
+    url: https://zenless.hoyoverse.com/en-us/news/162456
+  - title: "エージェント戦闘情報：アストラ | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/127981
+  - title: "アストラ エキシビション「エリーの休日」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/129561
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -50,6 +58,7 @@ sources:
 | 特性 | 支援 |
 | 陣営 | スターズ・オブ・リラ |
 | フルネーム | アストラ・ヤオ |
+| 誕生日 | 1月31日 |
 | モチーフ音動機 | [優美のヴァニティ](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.5](/ja/versions/1-5/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -79,6 +88,13 @@ sources:
 > 「まだ分からないのか？新エリー都は資本に牛耳られてるんだ！\
 > ただのマッチ棒に火をつけて、唯一の太陽だと言い張れるような連中にな！」\
 > ——インターノットで物議を醸している、1000件のレスがついたスレッド
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：アストラ \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=cDFsrGOD6pQ) | 2025-01-14 |
+| [アストラ エキシビション「エリーの休日」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=D3pEG9x1kEE) | 2025-01-21 |
 
 ## 基礎ステータス
 

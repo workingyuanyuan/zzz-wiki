@@ -271,7 +271,57 @@
     "line": "目标确认，开始行动。",
     "html": "<p style=\"white-space: pre-wrap;\">从不谈起自己的故事，仿佛没有过去，是个谜一般的少女。<br>性格沉着冷静，战斗风格异常干练高效，像是经历过常年的训练。<br>在一次意外中，被妮可「捡」回了「狡兔屋」，从此对她产生了如同雏鸟情结般的感情依赖。<br>平时最喜欢干的事情是看电影，但由于某些常识的缺乏，似乎……总是会把故事当真。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 2,
+   "day": 20,
+   "posts": [
+    {
+     "id": 154418,
+     "date": "2025-02-20",
+     "title": {
+      "en": "Happy Birthday Anby | A Single Bite Is All It Takes",
+      "zh-tw": "生日快樂安比｜食髓知味",
+      "zh-cn": "生日快乐安比丨食髓知味",
+      "ja": "【ハッピーバースデー、アンビー】一度食べたら…",
+      "ko": "생일 축하해, 엔비 | 또 먹고 싶은 맛"
+     }
+    },
+    {
+     "id": 162670,
+     "date": "2026-02-20",
+     "title": {
+      "en": "Happy Birthday Anby | Birthday Present Zero - Anby",
+      "zh-tw": "生日快樂安比｜零號·生日禮物",
+      "zh-cn": "生日快乐安比丨零号 · 生日礼物",
+      "ja": "ハッピーバースデー、アンビー丨0号・誕生日プレゼント",
+      "ko": "생일 축하해, 엔비 | 0호·생일 선물"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 114224,
+    "kind": "demo",
+    "date": "2023-12-29",
+    "title": {
+     "en": "Thunderbolt Silhouette | Zenless Zone Zero Anby Character Demo",
+     "zh-tw": "雷霆光影｜《絕區零》安比角色展示",
+     "zh-cn": "雷霆光影 | 《绝区零》安比角色展示",
+     "ja": "キネマティック・サンダー|『ゼンレスゾーンゼロ』アンビー実戦紹介",
+     "ko": "천둥의 빛과 그림자 | 엔비 캐릭터 플레이"
+    },
+    "youtube": {
+     "en": "Y2HTc9JZvwc",
+     "zh-tw": "55X2sQI5PFE",
+     "zh-cn": "Y2HTc9JZvwc",
+     "ja": "rHsRaNeRFrI",
+     "ko": "PXaowGDA_2Y"
+    }
+   }
+  ]
  },
  {
   "id": 1031,
@@ -545,7 +595,68 @@
     "line": "明智之选！<br/>不过提前说好，我出场费可不低哦！",
     "html": "<p style=\"white-space: pre-wrap;\">万能事务所「狡兔屋」的老大，承接各种空洞调查相关的委托。</p><p style=\"white-space: pre-wrap;\">在新艾利都街头摸爬滚打多年的「老江湖」，在同行间享有「狡兔有三窟，妮可三百窟」的「美誉」。</p><p style=\"white-space: pre-wrap;\">因其圆滑狡黠、黑白通吃的作风，也被很多委托人拉入了黑名单。</p><p style=\"white-space: pre-wrap;\">喜欢钱，理财能力却离奇的差，导致「狡兔屋」常年在赤字边缘徘徊，还背了不少债务。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 11,
+   "day": 11,
+   "posts": [
+    {
+     "id": 126858,
+     "date": "2024-11-11",
+     "title": {
+      "en": "Happy Birthday Nicole | Quick Win",
+      "zh-tw": "生日快樂妮可｜勢若脫兔",
+      "zh-cn": "生日快乐妮可丨势若脱兔",
+      "ja": "ハッピーバースデー、ニコ｜脱兎の如く",
+      "ko": "니콜, 생일 축하해! | 날쌘 토끼처럼"
+     }
+    },
+    {
+     "id": 160823,
+     "date": "2025-11-11",
+     "title": {
+      "en": "Happy Birthday Nicole | The Moon and Six Dennies",
+      "zh-tw": "生日快樂妮可｜月亮與六丁尼",
+      "zh-cn": "生日快乐妮可丨月亮与六丁尼",
+      "ja": "ハッピーバースデー、ニコ｜月と六ディニー",
+      "ko": "생일 축하해, 니콜 | 달과 6데니"
+     }
+    },
+    {
+     "id": 167305,
+     "date": "2026-11-11",
+     "title": {
+      "en": "Happy Birthday, Nicole | Recycling Old Appliances",
+      "zh-tw": "生日快樂妮可｜家電回收去哪裡",
+      "zh-cn": "生日快乐妮可丨家电回收去哪里",
+      "ja": "ハッピーバースデー、ニコ｜家電回収のご相談",
+      "ko": "니콜, 생일 축하해 | 폐가전 수거는 어디로"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 113831,
+    "kind": "demo",
+    "date": "2023-12-01",
+    "title": {
+     "en": "When Business Comes Knocking | Zenless Zone Zero Nicole Character Demo",
+     "zh-tw": "當生意來敲門｜《絕區零》妮可角色展示",
+     "zh-cn": "当生意来敲门 | 《绝区零》妮可角色展示",
+     "ja": "ビジネスのちから | 『ゼンレスゾーンゼロ』ニコ実戦紹介",
+     "ko": "넝쿨째 굴러온 일감 | 〈젠레스 존 제로〉 니콜 캐릭터 플레이"
+    },
+    "youtube": {
+     "en": "BA5eUSejUiQ",
+     "zh-tw": "0yeCG-74xBY",
+     "zh-cn": "BA5eUSejUiQ",
+     "ja": "FljgTqV8X9w",
+     "ko": "qR4UeairoR8"
+    }
+   }
+  ]
  },
  {
   "id": 1061,
@@ -819,7 +930,37 @@
     "line": "我、我这样的人……真的可以吗？",
     "html": "<p style=\"white-space: pre-wrap; line-height: 1.2;\"><strong><span style=\"font-size:15px\">无论是不是家政工作，只要交给她就没问题！</span></strong></p><p style=\"white-space: pre-wrap; line-height: 1.2;\"><span style=\"font-size:13px\">（唉、唉唉？可、可琳并没有这么厉害！）</span></p><p style=\"white-space: pre-wrap; min-height: 1.5em; line-height: 1.2;\"></p><p style=\"white-space: pre-wrap; line-height: 1.2;\"><strong><span style=\"font-size:15px\">乖巧听话、认真负责，不惧任何脏活与累活！</span></strong></p><p style=\"white-space: pre-wrap; line-height: 1.2;\"><span style=\"font-size:13px\">（请、请等一下！可琳并不是这样的！）</span></p><p style=\"white-space: pre-wrap; min-height: 1.5em; line-height: 1.2;\"></p><p style=\"white-space: pre-wrap; line-height: 1.2;\"><strong><span style=\"font-size:15px\">永不会让合作者受拖累，任何事接手就会负责到底！</span></strong></p><p style=\"white-space: pre-wrap; line-height: 1.2;\"><span style=\"font-size:13px\">（拜托了，请好好听可琳说话！这些夸大的宣传会让顾客误会的！）</span></p><p style=\"white-space: pre-wrap; min-height: 1.5em; line-height: 1.2;\"></p><p style=\"white-space: pre-wrap; line-height: 1.2;\"><strong><span style=\"font-size:15px\">可琳，她是可以在市场上找到的最好的选择！</span></strong></p><p style=\"white-space: pre-wrap; line-height: 1.2;\"><span style=\"font-size:13px\">（呜呜，请、请不要把这份报道发出去！这不是真正的可琳！）</span></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 6,
+   "day": 2,
+   "posts": [
+    {
+     "id": 156653,
+     "date": "2025-06-02",
+     "title": {
+      "en": "Happy Birthday Corin | Sharing Cake",
+      "zh-tw": "生日快樂可琳｜蛋糕分你一半",
+      "zh-cn": "生日快乐可琳丨蛋糕分你一半",
+      "ja": "【ハッピーバースデー、カリン】ケーキを半分こ",
+      "ko": "생일 축하해 코린 | 케이크 반쪽을 나눠드릴게요"
+     }
+    },
+    {
+     "id": 164403,
+     "date": "2026-06-02",
+     "title": {
+      "en": "Happy Birthday Corin | Housekeeping Idol",
+      "zh-tw": "生日快樂可琳｜居家服務系偶像",
+      "zh-cn": "生日快乐可琳丨家政系偶像",
+      "ja": "ハッピーバースデー、カリン｜メイド系アイドル",
+      "ko": "생일 축하해, 코린 | 하우스키핑 아이돌"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1081,
@@ -1093,7 +1234,68 @@
     "line": "星徽骑士可是不会输的<br>哈——哈哈哈！",
     "html": "<p style=\"white-space: pre-wrap;\">造型帅气倜傥，个性吊儿郎当的智能机械人。<br>是特摄剧《星徽骑士》的狂热粉丝，不仅自称星徽骑士，还把剧中台词常挂嘴边。<br>手持一对特殊定制的高威力左轮枪，比利称其为「姑娘们」，似乎是故人所赠。<br>虽然看似一副不靠谱的样子，一旦认真起来，比利可以游刃有余地应对任何挑战。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 11,
+   "day": 25,
+   "posts": [
+    {
+     "id": 127091,
+     "date": "2024-11-25",
+     "title": {
+      "en": "Happy Birthday Billy | Miracle Starlight",
+      "zh-tw": "生日快樂比利｜奇蹟星徽",
+      "zh-cn": "生日快乐比利丨奇迹星徽",
+      "ja": "【ハッピーバースデー、ビリー】ミラクルスターライト",
+      "ko": "빌리, 생일 축하해! | 기적의 별빛"
+     }
+    },
+    {
+     "id": 161066,
+     "date": "2025-11-25",
+     "title": {
+      "en": "Happy Birthday Billy | True Limited Edition",
+      "zh-tw": "生日快樂比利｜真正的限量款",
+      "zh-cn": "生日快乐比利丨真正的限量款",
+      "ja": "ハッピーバースデー、ビリー｜正真正銘、限定品",
+      "ko": "생일 축하해, 빌리 | 진정한 한정판"
+     }
+    },
+    {
+     "id": 167430,
+     "date": "2026-11-25",
+     "title": {
+      "en": "Happy Birthday Billy | Starlight - Billy (Aerial Ver.)",
+      "zh-tw": "生日快樂比利｜星徽比利·空中型",
+      "zh-cn": "生日快乐比利丨星徽比利·空中型",
+      "ja": "ハッピーバースデー、ビリー｜スターライト・ビリー・エアリアル",
+      "ko": "생일 축하해, 빌리 | 스타라이트 빌리(비행 버전)"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 113729,
+    "kind": "demo",
+    "date": "2023-11-22",
+    "title": {
+     "en": "It's Showtime! | Zenless Zone Zero Billy Character Demo",
+     "zh-tw": "騎士登場！｜《絕區零》比利角色展示",
+     "zh-cn": "骑士登场！|《绝区零》比利角色展示",
+     "ja": "イッツ・ショータイム！|『ゼンレスゾーンゼロ』ビリー実戦紹介",
+     "ko": "기사 등장! | 〈젠레스 존 제로〉 빌리 캐릭터 플레이"
+    },
+    "youtube": {
+     "en": "WaPLKuWWahg",
+     "zh-tw": "0vgHpe50BvQ",
+     "zh-cn": "WaPLKuWWahg",
+     "ja": "VAdc58euHaQ",
+     "ko": "iAddYTJ956w"
+    }
+   }
+  ]
  },
  {
   "id": 1121,
@@ -1367,7 +1569,37 @@
     "line": "我喜欢算术，但这不妨碍我一巴掌拍碎歹徒。",
     "html": "<p style=\"white-space: pre-wrap;\"><strong>强横的身体，敦厚的灵魂</strong></p><p style=\"white-space: pre-wrap;\">巴掌力量足以拍碎骨头，但这巴掌目前拍得最多的东西是计算器按钮。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>鱼与熊掌可以兼得</strong></p><p style=\"white-space: pre-wrap;\">进可提棒战歹徒，退可安坐算财务……再来罐鱼子酱慰劳一下就更好了。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>匠心毛茸茸</strong></p><p style=\"white-space: pre-wrap;\">对数字天生敏感，做账认真仔细，甚至能背下办公室的58本账簿。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>伯乐识熊之恩</strong></p><p style=\"white-space: pre-wrap;\">入职1年321天后被珂蕾妲提拔为财务负责人，从此忠心追随。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 12,
+   "day": 23,
+   "posts": [
+    {
+     "id": 127527,
+     "date": "2024-12-23",
+     "title": {
+      "en": "Happy Birthday, Ben | Set a Small Goal",
+      "zh-tw": "生日快樂本｜定個小目標",
+      "zh-cn": "生日快乐本丨定个小目标",
+      "ja": "【ハッピーバースデー、ベン】小さな目標を立てよう",
+      "ko": "생일 축하해, 벤 | 작은 목표를 정하자"
+     }
+    },
+    {
+     "id": 161613,
+     "date": "2025-12-23",
+     "title": {
+      "en": "Happy Birthday Ben | Refining a Style",
+      "zh-tw": "生日快樂本｜沉澱一套打法",
+      "zh-cn": "生日快乐本丨沉淀一套打法",
+      "ja": "ハッピーバースデー、ベン｜これで勝ち確だな！",
+      "ko": "생일 축하해, 벤 | 효과 좋은 홍보법"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1151,
@@ -1641,7 +1873,37 @@
     "line": "有贵客登门，就让本小姐来招待吧！",
     "html": "<p style=\"white-space: pre-wrap;\">「年轻人的精神真好啊~」</p><p style=\"white-space: pre-wrap;\">——派派·韦尔</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「很有品味！但是她看得上的特调，没点小钱还真搞不出来哈哈哈。」</p><p style=\"white-space: pre-wrap;\">——一位热情的调饮师</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「有远见的父母，懂得通过以下几种方法给孩子成长的自由。」</p><p style=\"white-space: pre-wrap;\">——《别让亲子关系成为伴生空洞》节选</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「如有知其下落者请与我们联系，必有重！重！重酬！」</p><p style=\"white-space: pre-wrap;\">——黄金时段的寻人启事广告</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 8,
+   "day": 14,
+   "posts": [
+    {
+     "id": 158603,
+     "date": "2025-08-14",
+     "title": {
+      "en": "Happy Birthday Lucy | Classy Ingredients, Classy Tableware",
+      "zh-tw": "生日快樂露西｜食材不基礎，器皿也不基礎",
+      "zh-cn": "生日快乐露西丨食材不基础，器皿也不基础",
+      "ja": "ハッピーバースデー、ルーシー｜食材から器まで心を込めて",
+      "ko": "생일 축하해, 루시 | 특별하고 유별난"
+     }
+    },
+    {
+     "id": 165652,
+     "date": "2026-08-14",
+     "title": {
+      "en": "Happy Birthday Lucy | A Hog-Wild Report!",
+      "zh-tw": "生日快樂露西｜豬豬報告！",
+      "zh-cn": "生日快乐露西丨猪猪报告！",
+      "ja": "ハッピーバースデー、ルーシー｜イノシシから、報告！",
+      "ko": "생일 축하해, 루시 | 꿀꿀! 보고합니다!"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1241,
@@ -1915,7 +2177,68 @@
     "line": "都市秩序部刑侦组下属分队长朱鸢，随时待命。",
     "html": "<p style=\"white-space: pre-wrap; line-height: 2;\"><strong>「我那个优秀的女儿啊，去菜市场都想带着！」</strong></p><p style=\"white-space: pre-wrap; line-height: 2;\">——选自妈妈的第148条语音</p><p style=\"white-space: pre-wrap; line-height: 2;\"><strong>「精益求精者，患在不变。」</strong></p><p style=\"white-space: pre-wrap; line-height: 2;\">——宛如后辈的前辈</p><p style=\"white-space: pre-wrap; line-height: 2;\"><strong>「队长搞不定的毛茸茸，统统交给我！」</strong></p><p style=\"white-space: pre-wrap; line-height: 2;\">——新晋治安巡查</p><p style=\"white-space: pre-wrap; line-height: 2;\"><strong>「现在叫队长，以后可是要叫局长哦~」</strong></p><p style=\"white-space: pre-wrap; line-height: 2;\">——夜班首席担当 </p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 9,
+   "day": 1,
+   "posts": [
+    {
+     "id": 125599,
+     "date": "2024-09-01",
+     "title": {
+      "en": "Happy Birthday Zhu Yuan | Good Planning Leads to Great Surprises",
+      "zh-tw": "生日快樂朱鳶｜好的計劃允許驚喜發生",
+      "zh-cn": "生日快乐朱鸢丨好的计划允许惊喜发生",
+      "ja": "【ハッピーバースデー、朱鳶】 サプライズにも対応できてこその計画",
+      "ko": "주연, 생일 축하해! | 멋진 계획이 만들어 낸 서프라이즈"
+     }
+    },
+    {
+     "id": 159076,
+     "date": "2025-09-01",
+     "title": {
+      "en": "Happy Birthday Zhu Yuan | Ordinary, Yet Precious",
+      "zh-tw": "生日快樂朱鳶｜平凡和珍貴相同",
+      "zh-cn": "生日快乐朱鸢丨平凡和珍贵相同",
+      "ja": "ハッピーバースデー、朱鳶｜平凡という尊さ",
+      "ko": "생일 축하해, 주연 | 평범함과 소중함은 같은 것"
+     }
+    },
+    {
+     "id": 165922,
+     "date": "2026-09-01",
+     "title": {
+      "en": "Happy Birthday Zhu Yuan | Tomato Case Study",
+      "zh-tw": "生日快樂朱鳶｜番茄學習法",
+      "zh-cn": "生日快乐朱鸢丨番茄学习法",
+      "ja": "ハッピーバースデー、朱鳶｜トマトの教え",
+      "ko": "생일 축하해, 주연 | 토마토 공부법"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 124942,
+    "kind": "demo",
+    "date": "2024-07-23",
+    "title": {
+     "en": "Zhu Yuan Character Demo - \"Captain Overtime!\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》朱鳶角色展示｜全天候·朱鳶長官！",
+     "zh-cn": "《绝区零》朱鸢角色展示 | 全天候·朱鸢长官！",
+     "ja": "朱鳶実戦紹介「全天候型・朱鳶長官！」 | 『ゼンレスゾーンゼロ』",
+     "ko": "주연 캐릭터 플레이 「전천후 치안관, 주연!」 | 〈젠레스 존 제로〉"
+    },
+    "youtube": {
+     "en": "0JmdwCmuA0I",
+     "zh-tw": "m6jZr1T0Bww",
+     "zh-cn": "0JmdwCmuA0I",
+     "ja": "0hRsW7TOaZ0",
+     "ko": "VjGAIlePij4"
+    }
+   }
+  ]
  },
  {
   "id": 1281,
@@ -2189,7 +2512,48 @@
     "line": "要载你一程吗？记得系好安全带哦。",
     "html": "<p style=\"white-space: pre-wrap;\">「本小姐不明白彩票有什么好买的？输赢完全不由自己控制不是吗？」</p><p style=\"white-space: pre-wrap;\">——露西亚娜·奥克希斯·提奥多·德·蒙特夫</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「她的业余生活和她爱看的黑白报纸们一样缤纷多彩。」</p><p style=\"white-space: pre-wrap;\">——一位晕血？的佣兵</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「字字珠玑，篇篇加精，是一个真的懂车爱车的好大哥！」</p><p style=\"white-space: pre-wrap;\">——某车迷论坛管理员</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「挺…突然的。」</p><p style=\"white-space: pre-wrap;\">——惊魂未定的「大钢牙」乘客</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 10,
+   "day": 21,
+   "posts": [
+    {
+     "id": 126534,
+     "date": "2024-10-21",
+     "title": {
+      "en": "Happy Birthday Piper | Warmest Wishes for Longevity?",
+      "zh-tw": "生日快樂派派｜壽比南山？",
+      "zh-cn": "生日快乐派派丨寿比南山？",
+      "ja": "【ハッピーバースデー、パイパー】 美意延年？",
+      "ko": "생일 축하해, 파이퍼! | 오래오래 살라고?"
+     }
+    },
+    {
+     "id": 160421,
+     "date": "2025-10-21",
+     "title": {
+      "en": "Happy Birthday Piper | Fortune Favors the Elderly",
+      "zh-tw": "生日快樂派派｜福如東海",
+      "zh-cn": "生日快乐派派丨福如东海",
+      "ja": "ハッピーバースデー、パイパー｜まさかの大当たり",
+      "ko": "생일 축하해, 파이퍼 | 운수 대통"
+     }
+    },
+    {
+     "id": 166966,
+     "date": "2026-10-21",
+     "title": {
+      "en": "Happy Birthday Piper 丨 Sunset Cruising",
+      "zh-tw": "生日快樂派派｜落日飛車",
+      "zh-cn": "生日快乐派派丨落日飞车",
+      "ja": "ハッピーバースデー、パイパー｜サンセット・ドリフト",
+      "ko": "생일 축하해 파이퍼 | 선셋 드라이브"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1021,
@@ -2463,7 +2827,57 @@
     "line": "最好吃的青花鱼，<br>永远是还没吃到的那一条~",
     "html": "<p style=\"white-space: pre-wrap;\">活泼调皮会耍坏，你的钱包她也爱。（没开玩笑，她真的爱）</p><p style=\"white-space: pre-wrap;\">身手矫健，行事大胆。再危险的空洞也敢往里钻。</p><p style=\"white-space: pre-wrap;\">「猫爱吃鱼」其实是一种不正确的刻板印象。但猫又确实爱吃鱼。</p><p style=\"white-space: pre-wrap;\">经历过许多「好奇心害死猫」的瞬间，也见识过不少不能说的秘密。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 7,
+   "day": 30,
+   "posts": [
+    {
+     "id": 158027,
+     "date": "2025-07-30",
+     "title": {
+      "en": "Happy Birthday Nekomata | Plenty of Fish in Your Bowl",
+      "zh-tw": "生日快樂貓又｜綽綽有魚",
+      "zh-cn": "生日快乐猫又丨绰绰有鱼",
+      "ja": "ハッピーバースデー、猫又｜特盛、海の幸！",
+      "ko": "생일 축하해요 네코마타 | 물고기가 넘쳐나"
+     }
+    },
+    {
+     "id": 165427,
+     "date": "2026-07-30",
+     "title": {
+      "en": "Happy Birthday Nekomata 丨 A Gift of Known Origins",
+      "zh-tw": "生日快樂貓又｜來源明確的禮物",
+      "zh-cn": "生日快乐猫又丨来源明确的礼物",
+      "ja": "ハッピーバースデー、猫又丨それはまぎれもなくあいつからの",
+      "ko": "생일 축하해, 네코마타 | 출처가 확실한 선물"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 122977,
+    "kind": "demo",
+    "date": "2024-03-22",
+    "title": {
+     "en": "An Offer You Can't Refuse | Zenless Zone Zero Nekomata Character Demo",
+     "zh-tw": "無法拒絕的條件｜《絕區零》貓又角色展示",
+     "zh-cn": "无法拒绝的条件丨《绝区零》猫又角色展示",
+     "ja": "断れないオファー丨『ゼンレスゾーンゼロ』猫又実戦紹介",
+     "ko": "거절할 수 없는 제안 | 〈젠레스 존 제로〉 네코마타 캐릭터 플레이"
+    },
+    "youtube": {
+     "en": "Q2jboOEMt9I",
+     "zh-tw": "cJzdDyzfif0",
+     "zh-cn": "Q2jboOEMt9I",
+     "ja": "mazdo2MHxN4",
+     "ko": "cKnv9b5emb4"
+    }
+   }
+  ]
  },
  {
   "id": 1041,
@@ -2737,7 +3151,57 @@
     "line": "我不关心你去了哪里，但无论如何，请给我留下命令。",
     "html": "<p style=\"white-space: pre-wrap;\">令行禁止，忠于使命的士兵楷模...至少11号是这么要求自己的。</p><p style=\"white-space: pre-wrap;\">武器不需要情绪，只要切实地执行命令…至少11号是这么告诫自己的。</p><p style=\"white-space: pre-wrap;\">不论遭遇何种强敌，都只需要点火、举剑、迎击…至少11号一直是这么做的。</p><p style=\"white-space: pre-wrap;\">软弱已随名字一起舍弃，只留下了坚定的内心…至少11号是这么认为的。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 3,
+   "day": 21,
+   "posts": [
+    {
+     "id": 155068,
+     "date": "2025-03-21",
+     "title": {
+      "en": "Happy Birthday Soldier 11 | Seven Apertures Scorching Wind",
+      "zh-tw": "生日快樂「11號」｜七竅焚風",
+      "zh-cn": "生日快乐「11号」丨七窍焚风",
+      "ja": "【ハッピーバースデー、「11号」】吹きあがる熱気",
+      "ko": "생일 축하해, 「11호」 | 솟구치는 화기"
+     }
+    },
+    {
+     "id": 163205,
+     "date": "2026-03-21",
+     "title": {
+      "en": "Happy Birthday Soldier 11 | Up, up, down, down! Left, right, left, right! Attack, attack!",
+      "zh-tw": "生日快樂「11號」｜上上下下！左右左右！攻擊攻擊！",
+      "zh-cn": "生日快乐「11号」丨上上下下！左右左右！攻击攻击！",
+      "ja": "ハッピーバースデー、「11号」｜上、上、下、下、左、右、左、右、攻、撃！",
+      "ko": "생일 축하해, 「11호」 | ↑ ↑ ↓ ↓ ← → ← → 공격!"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 124271,
+    "kind": "demo",
+    "date": "2024-06-26",
+    "title": {
+     "en": "Soldier 11 Character Demo - \"Achievements Completion Rate... 100%\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》「11號」角色展示｜成就達成率……100%",
+     "zh-cn": "《绝区零》11号角色展示 | 成就达成率......100%",
+     "ja": "「11号」実戦紹介「実績達成率...100%」丨ゼンレスゾーンゼロ",
+     "ko": "11호 캐릭터 플레이 -「업적 달성률……100%」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "cdjl01vqjEQ",
+     "zh-tw": "t6DUVbscESc",
+     "zh-cn": "cdjl01vqjEQ",
+     "ja": "GCHON8B9rIk",
+     "ko": "NkSU7O9s8eA"
+    }
+   }
+  ]
  },
  {
   "id": 1101,
@@ -3011,7 +3475,37 @@
     "line": "我就是白祇重工的社长，珂蕾妲。",
     "html": "<p style=\"white-space: pre-wrap;\"><strong>可爱娇小，但是战力「凶恶」</strong></p><p style=\"white-space: pre-wrap;\">个头小小是事实，但能把重工锤挥舞出花也是事实。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>「凶恶」少女，但是是社长</strong></p><p style=\"white-space: pre-wrap;\">白祇重工的头儿，年纪轻轻的掌舵人。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>是社长，但是身先士卒</strong></p><p style=\"white-space: pre-wrap;\">比起坐镇管理，更喜欢投入到一线工作中，十分卖力。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>身先士卒，但是本性可爱</strong></p><p style=\"white-space: pre-wrap;\">强撑的成熟终究掩盖不了偶尔流露的童真，率领众人的同时也被众人呵护。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 8,
+   "day": 10,
+   "posts": [
+    {
+     "id": 158539,
+     "date": "2025-08-10",
+     "title": {
+      "en": "Happy Birthday Koleda | An Adult's Flair",
+      "zh-tw": "生日快樂珂蕾妲｜大人的樣子",
+      "zh-cn": "生日快乐珂蕾妲丨大人的样子",
+      "ja": "ハッピーバースデー、クレタ｜大人の振る舞い",
+      "ko": "생일 축하해, 콜레다 | 어른다운 모습"
+     }
+    },
+    {
+     "id": 165612,
+     "date": "2026-08-10",
+     "title": {
+      "en": "Happy Birthday Koleda | Construction Site Afternoon Tea",
+      "zh-tw": "生日快樂珂蕾妲｜工地下午茶",
+      "zh-cn": "生日快乐珂蕾妲丨工地下午茶",
+      "ja": "ハッピーバースデー、クレタ丨現場のアフタヌーンティー",
+      "ko": "생일 축하해, 콜레다 | 공사장에서의 애프터눈 티"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1111,
@@ -3285,7 +3779,37 @@
     "line": "有搞不定的活儿？让我来！",
     "html": "<p style=\"white-space: pre-wrap;\"><strong>热心工作，带队大哥</strong></p><p style=\"white-space: pre-wrap;\">白祇重工干部之一，工程现场负责人，随时整装待发。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>血气方刚，中流砥柱</strong></p><p style=\"white-space: pre-wrap;\">全身的90%都由“干劲”组成，遇到困难，迎难而上型。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>好心肠，不说破</strong></p><p style=\"white-space: pre-wrap;\">刀子嘴豆腐心，遇到需要帮助的人很难说“不”。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>汉大心实，光明磊落</strong></p><p style=\"white-space: pre-wrap;\">为人坦荡无心事，很少见他心烦意乱。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 5,
+   "day": 2,
+   "posts": [
+    {
+     "id": 155704,
+     "date": "2025-05-02",
+     "title": {
+      "en": "Happy Birthday Anton | Industry Recognition!",
+      "zh-tw": "生日快樂安東｜行業表彰！",
+      "zh-cn": "生日快乐安东丨行业表彰！",
+      "ja": "ハッピーバースデー、アンドー丨業界のチャンピオン！",
+      "ko": "생일 축하해, 앤톤 | 업계 최고!"
+     }
+    },
+    {
+     "id": 163817,
+     "date": "2026-05-02",
+     "title": {
+      "en": "Happy Birthday Anton | Undeniable Passion",
+      "zh-tw": "生日快樂安東｜盛情難卻",
+      "zh-cn": "生日快乐安东丨盛情难却",
+      "ja": "ハッピーバースデー、アンドー｜無下にはできない厚意",
+      "ko": "생일 축하해, 앤톤 丨 호의는 거절하기 힘든 법"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1131,
@@ -3559,7 +4083,37 @@
     "line": "只要能一直吃饱肚子，<br>苍角就已经很幸福啦~",
     "html": "<p style=\"white-space: pre-wrap;\"><strong>小苍角，战力强</strong></p><p style=\"white-space: pre-wrap;\">既是对空六课的队员，也是「财产」。敢小看她的敌人已消失不见。物理上。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>不挑食也不费粮</strong></p><p style=\"white-space: pre-wrap;\">爱吃，如果看到敌人浪费食物会很生气。物理上。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>生僻词，不会讲</strong></p><p style=\"white-space: pre-wrap;\">因为一些原因似乎受过的教育比较少，常常念错字，因此还闹过一些可爱的笑话。物理上。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>赤子之心显纯良</strong></p><p style=\"white-space: pre-wrap;\">虽然只是个尚不成熟的孩子，但能如皇帝的新衣里那位孩童般发现朴素的真理。物理上。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 1,
+   "day": 23,
+   "posts": [
+    {
+     "id": 129605,
+     "date": "2025-01-23",
+     "title": {
+      "en": "Happy Birthday, Soukaku | Food Lifts Your Spirits",
+      "zh-tw": "生日快樂蒼角｜食至八九",
+      "zh-cn": "生日快乐苍角丨食至八九",
+      "ja": "【ハッピーバースデー、蒼角】美味しいもので元気いっぱい",
+      "ko": "생일 축하해, 소우카쿠 | 「새로먹자」"
+     }
+    },
+    {
+     "id": 162249,
+     "date": "2026-01-23",
+     "title": {
+      "en": "Happy Birthday Soukaku | A Sweet & Salty Perpetual Cycle",
+      "zh-tw": "生日快樂蒼角｜甜鹹永動",
+      "zh-cn": "生日快乐苍角丨甜咸永动",
+      "ja": "ハッピーバースデー、蒼角｜甘じょっぱエーキューキカン",
+      "ko": "생일 축하해, 소우카쿠 | 단짠단짠 무한동력"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1141,
@@ -3833,7 +4387,68 @@
     "line": "执事莱卡恩，感谢您的指名。",
     "html": "<p style=\"white-space: pre-wrap;\">不管什么事都能妥善解决，是顾客最信赖的执事，是团队最坚实的后盾。</p><p style=\"white-space: pre-wrap;\">理性又明智，优雅如绅士，容不得一点污渍。</p><p style=\"white-space: pre-wrap;\">认定自己跟随的人之后，会向ta献上绝对的忠诚。</p><p style=\"white-space: pre-wrap;\">虽然表面上优雅理性，但面对某些危险时会流露出与生俱来的野性。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 10,
+   "day": 4,
+   "posts": [
+    {
+     "id": 126199,
+     "date": "2024-10-04",
+     "title": {
+      "en": "Happy Birthday, Lycaon | \"Mr. Lycaon's Portrait\"",
+      "zh-tw": "生日快樂萊卡恩｜《萊卡恩先生半身像》",
+      "zh-cn": "生日快乐莱卡恩丨《莱卡恩先生半身像》",
+      "ja": "【ハッピーバースデー、ライカン】 『ライカンさんの半身像』",
+      "ko": "리카온, 생일 축하해! | 〈리카온 씨의 흉상〉"
+     }
+    },
+    {
+     "id": 159990,
+     "date": "2025-10-04",
+     "title": {
+      "en": "Happy Birthday Lycaon | Before the Day Ends",
+      "zh-tw": "生日快樂萊卡恩｜在黎明破曉前",
+      "zh-cn": "生日快乐莱卡恩丨在黎明破晓前",
+      "ja": "ハッピーバースデー、ライカン丨夜明け前に",
+      "ko": "생일 축하해 리카온 | 여명이 밝아오기 전"
+     }
+    },
+    {
+     "id": 166536,
+     "date": "2026-10-04",
+     "title": {
+      "en": "Happy Birthday Lycaon | Vigil at Sunset",
+      "zh-tw": "生日快樂萊卡恩｜夕陽下的守望",
+      "zh-cn": "生日快乐莱卡恩丨夕阳下的守望",
+      "ja": "ハッピーバースデー、ライカン｜夕暮れの見守り",
+      "ko": "생일 축하해, 리카온 | 석양 아래의 파수꾼"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 123832,
+    "kind": "demo",
+    "date": "2024-05-28",
+    "title": {
+     "en": "Lycaon Character Demo - \"Wolfishly Charming\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》萊卡恩角色展示丨狼質彬彬",
+     "zh-cn": "《绝区零》莱卡恩角色展示丨狼质彬彬",
+     "ja": "ライカン実戦紹介「狼心誠意」丨ゼンレスゾーンゼロ",
+     "ko": "리카온 캐릭터 플레이 -「늑대의 품격」| 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "8OqyvAXbgiQ",
+     "zh-tw": "EAiVcuzeQIY",
+     "zh-cn": "8OqyvAXbgiQ",
+     "ja": "p3wBmCjyJWQ",
+     "ko": "s-7Ip8bb2Vk"
+    }
+   }
+  ]
  },
  {
   "id": 1181,
@@ -4107,7 +4722,57 @@
     "line": "这冷峻硬朗的线条，真美啊……<br>忍不住想拆开来看看呢。",
     "html": "<p style=\"white-space: pre-wrap; line-height: 2;\">你说格莉丝？扳手抢着答道：</p><p style=\"white-space: pre-wrap;\">噢，她可是我遇到第一个会对我按摩的好心人。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">她真的好温柔，螺丝紧接着补充： </p><p style=\"white-space: pre-wrap;\">比起被拧到严丝合缝，我更喜欢她的恰到好处。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">齿轮这时也加入了进来：</p><p style=\"white-space: pre-wrap;\">她聪明的大脑简直就像啮合传动一样性感美丽！</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">而且非常理性，机油小声嘀咕着：</p><p style=\"white-space: pre-wrap;\">她的字典里可没有「少许」「适中」，都是精确的「毫升」。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 4,
+   "day": 14,
+   "posts": [
+    {
+     "id": 155479,
+     "date": "2025-04-14",
+     "title": {
+      "en": "Happy Birthday Grace | Top Priority",
+      "zh-tw": "生日快樂格莉絲｜最優先事項",
+      "zh-cn": "生日快乐格莉丝丨最优先事项",
+      "ja": "【ハッピーバースデー、グレース】最優先事項",
+      "ko": "생일 축하해, 그레이스 | 최우선 과제"
+     }
+    },
+    {
+     "id": 163528,
+     "date": "2026-04-14",
+     "title": {
+      "en": "Happy Birthday Grace | DIY Disassembly",
+      "zh-tw": "生日快樂格莉絲｜自己拆開",
+      "zh-cn": "生日快乐格莉丝丨自己拆开",
+      "ja": "ハッピーバースデー、グレース丨自分の手でバラしてく",
+      "ko": "생일 축하해, 그레이스 | 직접 분해하기"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 124144,
+    "kind": "demo",
+    "date": "2024-06-17",
+    "title": {
+     "en": "Grace Character Demo - \"Mech Mania\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》格莉絲角色展示｜怦然「芯」動",
+     "zh-cn": "《绝区零》格莉丝角色展示 | 怦然「芯」动",
+     "ja": "グレース実戦紹介「胸の『メカ』鳴り」 | 『ゼンレスゾーンゼロ』",
+     "ko": "그레이스 캐릭터 플레이 -「기계를 향해 뛰는 심장」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "tpHEWFnS1jQ",
+     "zh-tw": "tFz2YxjXdmA",
+     "zh-cn": "tpHEWFnS1jQ",
+     "ja": "_ielYZ64Zxk",
+     "ko": "b7uacmcbrJg"
+    }
+   }
+  ]
  },
  {
   "id": 1191,
@@ -4381,7 +5046,57 @@
     "line": "啊，又是麻烦的委托…果然该换个班表。",
     "html": "<p style=\"white-space: pre-wrap;\"><strong>三言两语，简单一点</strong></p><p style=\"white-space: pre-wrap;\">麻烦的事情在这里可行不通，一切从简。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>劳逸结合，轻松一点</strong></p><p style=\"white-space: pre-wrap;\">适时休息，当然是为了工作…的时候少点心烦。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>全神贯注，小心一点</strong></p><p style=\"white-space: pre-wrap;\">怕她不认真，也怕她过于认真，好在受苦的是敌人。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>剥开糖纸，甜蜜一点</strong></p><p style=\"white-space: pre-wrap;\">把棒棒糖叼在嘴里，把少女的心思藏在怀里。</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 1,
+   "day": 4,
+   "posts": [
+    {
+     "id": 127842,
+     "date": "2025-01-04",
+     "title": {
+      "en": "Happy Birthday Ellen | Exclusive Delicacy",
+      "zh-tw": "生日快樂艾蓮｜獨家美味",
+      "zh-cn": "生日快乐艾莲丨独家美味",
+      "ja": "【ハッピーバースデー、エレン】美味しさ独り占め",
+      "ko": "생일 축하해, 엘렌 | 독보적인 맛"
+     }
+    },
+    {
+     "id": 161815,
+     "date": "2026-01-04",
+     "title": {
+      "en": "Happy Birthday Ellen | Nom Nom Shark's Birthday Bash",
+      "zh-tw": "生日快樂艾蓮｜圓鯊鯊慶生記",
+      "zh-cn": "生日快乐艾莲丨圆鲨鲨庆生记",
+      "ja": "ハッピーバースデー、エレン｜おシャメの誕生日",
+      "ko": "생일 축하해, 엘렌 | 뚠뚠 상어의 생일 파티"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 124567,
+    "kind": "demo",
+    "date": "2024-07-03",
+    "title": {
+     "en": "Ellen Character Demo - \"Uniform, Shark Tail, Scissors\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》艾蓮角色展示｜制服、剪刀、鯊魚尾",
+     "zh-cn": "《绝区零》艾莲角色展示 | 制服·剪刀·鲨鱼尾",
+     "ja": "エレン実戦紹介「制服・ハサミ・サメのしっぽ」 | 『ゼンレスゾーンゼロ』",
+     "ko": "엘렌 캐릭터 플레이 -「유니폼·가위·상어 꼬리」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "iOW8XhUce38",
+     "zh-tw": "yix9axPLxVY",
+     "zh-cn": "iOW8XhUce38",
+     "ja": "aDjLXFAgsmA",
+     "ko": "0I4nDRxlmrs"
+    }
+   }
+  ]
  },
  {
   "id": 1211,
@@ -4655,7 +5370,68 @@
     "line": "您就是这次的主人吗？<br/>维多利亚家政丽娜，为您服务。",
     "html": "<p style=\"white-space: pre-wrap;\"><strong>「仲夏夜之梦舞曲」</strong></p><p style=\"white-space: pre-wrap;\">精致柔和的曼妙旋律，在丽娜身上自然而然地流淌。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>「命运交织协奏曲」</strong></p><p style=\"white-space: pre-wrap;\">玩偶们演绎的附加乐章，最好竖起所有耳朵听。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>「新新世界交响曲」</strong></p><p style=\"white-space: pre-wrap;\">激昂有力却不失优雅，揍人也是一如既往地美丽。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"><strong>「沉默悲怆奏鸣曲」</strong></p><p style=\"white-space: pre-wrap;\">看到丽娜走进厨房时，很多人脑中会响起的配乐。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 9,
+   "day": 23,
+   "posts": [
+    {
+     "id": 126026,
+     "date": "2024-09-23",
+     "title": {
+      "en": "Happy Birthday, Rina | Graceful Sonata",
+      "zh-tw": "生日快樂麗娜｜優雅進行曲",
+      "zh-cn": "生日快乐丽娜丨优雅进行曲",
+      "ja": "【ハッピーバースデー、リナ】 優雅な行進曲",
+      "ko": "리나, 생일 축하해! | 우아한 행진곡"
+     }
+    },
+    {
+     "id": 159606,
+     "date": "2025-09-23",
+     "title": {
+      "en": "Happy Birthday Rina | Unstoppable",
+      "zh-tw": "生日快樂麗娜｜不可阻擋",
+      "zh-cn": "生日快乐丽娜丨不可阻挡",
+      "ja": "ハッピーバースデー、リナ｜誰にも止められない",
+      "ko": "생일 축하해, 리나 | 아무도 그녀를 막을 수 없다"
+     }
+    },
+    {
+     "id": 166194,
+     "date": "2026-09-23",
+     "title": {
+      "en": "Happy Birthday Rina 丨 Back to Basics",
+      "zh-tw": "生日快樂麗娜｜回歸基本功",
+      "zh-cn": "生日快乐丽娜丨回归基本功",
+      "ja": "ハッピーバースデー、リナ丨基本に立ち返って",
+      "ko": "생일 축하해, 리나 | 기본기부터 다시"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 124213,
+    "kind": "demo",
+    "date": "2024-06-21",
+    "title": {
+     "en": "Rina Character Demo - \"Rules for Wanderers Lost\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》麗娜角色展示｜訪客安全守則",
+     "zh-cn": "《绝区零》丽娜角色展示 | 访客安全守则",
+     "ja": "リナ実戦紹介「訪問客ご安全の手引き」丨ゼンレスゾーンゼロ",
+     "ko": "리나 캐릭터 플레이 「방문객 안전 수칙」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "vUEUNAzts-0",
+     "zh-tw": "qoEzbJ8G35I",
+     "zh-cn": "vUEUNAzts-0",
+     "ja": "b61JiFX7YPo",
+     "ko": "lOziXeSnbWg"
+    }
+   }
+  ]
  },
  {
   "id": 1251,
@@ -4929,7 +5705,76 @@
     "line": "邂逅相遇，适我愿兮。",
     "html": "<p style=\"white-space: pre-wrap;\">「前辈的从容是需要靠丰富的人生智慧堆砌的！」</p><p style=\"white-space: pre-wrap;\">——朱鸢</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「青衣前辈吗？坐在那里哦。那缕灼热的水汽，是她的狼烟。」</p><p style=\"white-space: pre-wrap;\">——治安局实习巡查员</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「谢谢！是我丢的手…表。您…舔这一下也是在流程内的吗？」</p><p style=\"white-space: pre-wrap;\">——带着失而复得喜悦？的民众</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「如此看来，阁下真是，既知公理，也识时务。」</p><p style=\"white-space: pre-wrap;\">——一部古装武侠电影</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 1,
+   "day": 1,
+   "posts": [
+    {
+     "id": 127769,
+     "date": "2025-01-01",
+     "title": {
+      "en": "Happy Birthday Qingyi | Unexpected Twist",
+      "zh-tw": "生日快樂青衣｜柳暗花明",
+      "zh-cn": "生日快乐青衣丨柳暗花明",
+      "ja": "【ハッピーバースデー、青衣】嬉しい誤算",
+      "ko": "생일 축하해, 청의 | 뜻밖의 전개"
+     }
+    },
+    {
+     "id": 161809,
+     "date": "2026-01-01",
+     "title": {
+      "en": "Happy Birthday Qingyi | Gathering of Anglers",
+      "zh-tw": "生日快樂青衣｜垂綸雅集",
+      "zh-cn": "生日快乐青衣丨垂纶雅集",
+      "ja": "ハッピーバースデー、青衣丨釣りの趣",
+      "ko": "생일 축하해, 청의 | 우아하게 드리운 낚싯줄"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 125137,
+    "kind": "combat",
+    "date": "2024-08-06",
+    "title": {
+     "en": "Agent Combat Intel: Qingyi | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：青衣",
+     "zh-cn": "《绝区零》代理人战斗情报：青衣",
+     "ja": "エージェント戦闘情報：青衣 | 『ゼンレスゾーンゼロ』",
+     "ko": "에이전트 전투 정보: 청의 〈젠레스 존 제로〉"
+    },
+    "youtube": {
+     "en": "JxLDHWq9sAc",
+     "zh-tw": "bdqltjc7cwk",
+     "zh-cn": "JxLDHWq9sAc",
+     "ja": "ipm6EdFcvPU",
+     "ko": "th5RHQbbzi0"
+    }
+   },
+   {
+    "id": 125185,
+    "kind": "demo",
+    "date": "2024-08-10",
+    "title": {
+     "en": "Qingyi Character Demo - \"Youthful Appearance, Old Soul\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》青衣角色展示 | 青童與白叟",
+     "zh-cn": "《绝区零》青衣角色展示 | 青童与白叟",
+     "ja": "青衣実戦紹介「青童と白老」 | 『ゼンレスゾーンゼロ』",
+     "ko": "청의 캐릭터 플레이 「푸릇한 자태와 성숙한 영혼」 | 〈젠레스 존 제로〉"
+    },
+    "youtube": {
+     "en": "AO-QnJ-NvKA",
+     "zh-tw": "VSg-Mi5jqWk",
+     "zh-cn": "AO-QnJ-NvKA",
+     "ja": "U-a0a-sijOQ",
+     "ko": "e-J1-BnRVSs"
+    }
+   }
+  ]
  },
  {
   "id": 1261,
@@ -5203,7 +6048,76 @@
     "line": "哎呀，上次是上次嘛！这次我说的是真的哦，相信我吧~",
     "html": "<p style=\"white-space: pre-wrap;\">「弗兰克啊…确实是个不可多得的绅士，连吃泡面都很优雅。」</p><p style=\"white-space: pre-wrap;\">——勉强接受调查的富家千金</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「安妮可是我们的最佳员工！大家不爱的夜班她都主动承担。」</p><p style=\"white-space: pre-wrap;\">——爽快接受调查的便利店老板</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「我们这儿有一百个凯莉。忙着呢，要找人自己来找。」</p><p style=\"white-space: pre-wrap;\">——新晋治安巡查手机里的一则语音回复</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「治安巡查大人，听说~你在找我？」</p><p style=\"white-space: pre-wrap;\">——新晋治安巡查面前这位自称叫「艾玛」的…人？</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 2,
+   "day": 16,
+   "posts": [
+    {
+     "id": 154349,
+     "date": "2025-02-16",
+     "title": {
+      "en": "Happy Birthday Jane | Between Pretenses",
+      "zh-tw": "生日快樂簡｜在偽裝和偽裝之間",
+      "zh-cn": "生日快乐简丨在伪装和伪装之间",
+      "ja": "【ハッピーバースデー、ジェーン】偽装の合間に",
+      "ko": "생일 축하해, 제인 | 위장의 틈 사이에서"
+     }
+    },
+    {
+     "id": 162669,
+     "date": "2026-02-16",
+     "title": {
+      "en": "Happy Birthday Jane | Beneath the Mask",
+      "zh-tw": "生日快樂簡｜面具之下",
+      "zh-cn": "生日快乐简丨面具之下",
+      "ja": "ハッピーバースデー、ジェーン丨仮面の下には",
+      "ko": "생일 축하해, 제인 | 마스크 아래"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 125556,
+    "kind": "combat",
+    "date": "2024-08-27",
+    "title": {
+     "en": "Agent Combat Intel: Jane | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：簡",
+     "zh-cn": "《绝区零》代理人战斗情报：简",
+     "ja": "エージェント戦闘情報：ジェーン | 『ゼンレスゾーンゼロ』",
+     "ko": "에이전트 전투 정보: 제인 〈젠레스 존 제로〉"
+    },
+    "youtube": {
+     "en": "K8GwFd3rSSU",
+     "zh-tw": "0tt_yxI0Bkg",
+     "zh-cn": "K8GwFd3rSSU",
+     "ja": "zLZcEIHBX38",
+     "ko": "OwsUCrzfKZ0"
+    }
+   },
+   {
+    "id": 125671,
+    "kind": "demo",
+    "date": "2024-09-03",
+    "title": {
+     "en": "Jane Character Demo - \"Deadly Interrogation\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》簡角色展示｜致命審訊",
+     "zh-cn": "《绝区零》简角色展示｜致命审讯",
+     "ja": "ジェーン実戦紹介「アブない取り調べ」｜ゼンレスゾーンゼロ",
+     "ko": "제인 캐릭터 플레이 「치명적인 심문」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "5WCl2mtL4eE",
+     "zh-tw": "-uJQNbGQlEU",
+     "zh-cn": "5WCl2mtL4eE",
+     "ja": "HHwVbBYvd7g",
+     "ko": "xkWuPAM5BJM"
+    }
+   }
+  ]
  },
  {
   "id": 1271,
@@ -5477,7 +6391,37 @@
     "line": "队长，逮捕犯人就交给我吧！",
     "html": "<p style=\"white-space: pre-wrap;\">「还需要一些时间，我相信赛斯有一天可以独当一面。」</p><p style=\"white-space: pre-wrap;\">——朱鸢</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「路漫漫其修远兮。」</p><p style=\"white-space: pre-wrap;\">——一名「捕快」</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「在咬牙不哭这件事上，小家伙也是一样努力呢~」</p><p style=\"white-space: pre-wrap;\">——一位「罪犯」？</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「啊…你不知道吗？他可是出了名的关系户…」</p><p style=\"white-space: pre-wrap;\">——一些模糊而又刺眼的身影</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 4,
+   "day": 8,
+   "posts": [
+    {
+     "id": 155381,
+     "date": "2025-04-08",
+     "title": {
+      "en": "Happy Birthday Seth | As If Face-to-Face",
+      "zh-tw": "生日快樂賽斯｜見字如面",
+      "zh-cn": "生日快乐赛斯丨见字如面",
+      "ja": "【ハッピーバースデー、セス】手紙に込められた想い",
+      "ko": "생일 축하해, 세스 | 편지에 담긴 마음"
+     }
+    },
+    {
+     "id": 163437,
+     "date": "2026-04-08",
+     "title": {
+      "en": "Happy Birthday Seth | Just Passing By",
+      "zh-tw": "生日快樂賽斯｜只是恰好路過",
+      "zh-cn": "生日快乐赛斯丨只是恰好路过",
+      "ja": "ハッピーバースデー、セス丨ちょうど通りかかっただけ",
+      "ko": "생일 축하해, 세스 | 그냥 지나가는 길에"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1071,
@@ -5751,7 +6695,76 @@
     "line": "我就是凯撒，卡吕冬之子的老大。",
     "html": "<p style=\"white-space: pre-wrap;\">「人如其名，脑子跟沙拉一样简单。」</p><p style=\"white-space: pre-wrap;\">——露西亚娜·奥克希斯·提奥多·德·蒙特夫</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「大姐头！！！介绍一下，这位是妮可老…呃…这位是安比！」</p><p style=\"white-space: pre-wrap;\">——比利·奇德</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「她在等待一场加冕的烈火，我相信她会比她父亲做得更好。」</p><p style=\"white-space: pre-wrap;\">——大老爹</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「啊？」</p><p style=\"white-space: pre-wrap;\">——不小心被凯撒的小拇指撞碎的桌腿如果能开口说话</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 3,
+   "day": 16,
+   "posts": [
+    {
+     "id": 154736,
+     "date": "2025-03-16",
+     "title": {
+      "en": "Happy Birthday Caesar | Pink Pages",
+      "zh-tw": "生日快樂凱撒｜玫瑰色的內頁",
+      "zh-cn": "生日快乐凯撒丨玫瑰色的内页",
+      "ja": "【ハッピーバースデー、シーザー】バラ色のページ",
+      "ko": "생일 축하해, 카이사르 | 장밋빛 속지"
+     }
+    },
+    {
+     "id": 163150,
+     "date": "2026-03-16",
+     "title": {
+      "en": "Happy Birthday Caesar | Desert Blossom",
+      "zh-tw": "生日快樂凱撒｜荒嶺之花",
+      "zh-cn": "生日快乐凯撒丨荒岭之花",
+      "ja": "ハッピーバースデー、シーザー｜荒嶺の花",
+      "ko": "생일 축하해, 카이사르 | 황야의 꽃"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 125984,
+    "kind": "combat",
+    "date": "2024-09-17",
+    "title": {
+     "en": "Agent Combat Intel: Caesar | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：凱撒",
+     "zh-cn": "《绝区零》代理人战斗情报：凯撒",
+     "ja": "エージェント戦闘情報：シーザー | 『ゼンレスゾーンゼロ』",
+     "ko": "에이전트 전투 정보: 카이사르 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "NihInQv5Iyk",
+     "zh-tw": "y-0khQ56WNs",
+     "zh-cn": "NihInQv5Iyk",
+     "ja": "dExBAuFYKL0",
+     "ko": "FAGX3_lDvVM"
+    }
+   },
+   {
+    "id": 126012,
+    "kind": "demo",
+    "date": "2024-09-20",
+    "title": {
+     "en": "Caesar Character Demo - \"Calydon's Ride\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》凱撒角色展示｜卡呂冬的騎行",
+     "zh-cn": "《绝区零》凯撒角色展示 | 卡吕冬的骑行",
+     "ja": "シーザー実戦紹介「カリュドーンの騎行」｜ゼンレスゾーンゼロ",
+     "ko": "카이사르 캐릭터 플레이 「칼리돈의 라이딩」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "d17pewXhrI8",
+     "zh-tw": "L3k5WDiMOCM",
+     "zh-cn": "d17pewXhrI8",
+     "ja": "biuXi_x7-WA",
+     "ko": "naPWlGOTaPA"
+    }
+   }
+  ]
  },
  {
   "id": 1171,
@@ -6025,7 +7038,76 @@
     "line": "「你看起来不太热烈呢，要『燃』一下吗~」",
     "html": "<p style=\"white-space: pre-wrap;\">「柏妮思！你离大钢牙的油箱远一点！」</p><p style=\"white-space: pre-wrap;\">——派派·韦尔</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「是个自来熟的家伙，以骸来了都得先陪她喝两杯再走。」</p><p style=\"white-space: pre-wrap;\">——莱特</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「是我的错觉吗？柏妮思每次来了之后，小猪们都变得更…红了？」</p><p style=\"white-space: pre-wrap;\">——露西亚娜·奥克希斯·提奥多·德·蒙特夫</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「哈哈哈！痛快！柏妮思的特调从不让人失望。」</p><p style=\"white-space: pre-wrap;\">——凯撒·金</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 5,
+   "day": 23,
+   "posts": [
+    {
+     "id": 156019,
+     "date": "2025-05-23",
+     "title": {
+      "en": "Happy Birthday Burnice | Made With Caramel and Tumbleweed",
+      "zh-tw": "生日快樂柏妮思｜原料是焦糖和風滾草",
+      "zh-cn": "生日快乐柏妮思丨原料是焦糖和风滚草",
+      "ja": "ハッピーバースデー、バーニス丨材料はキャラメルとタンブルウィード",
+      "ko": "생일 축하해 버니스 | 원료는 캐러멜과 회전초"
+     }
+    },
+    {
+     "id": 164293,
+     "date": "2026-05-23",
+     "title": {
+      "en": "Happy Birthday Burnice | To: OuterRingFuelGod",
+      "zh-tw": "生日快樂柏妮思｜To：外環掌管燃油的神",
+      "zh-cn": "生日快乐柏妮思丨To：外环掌管燃油的神",
+      "ja": "ハッピーバースデー、バーニス｜To：燃料を司る郊外のネ申",
+      "ko": "생일 축하해, 버니스 | To: 외환선 퓨엘의 신"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 126294,
+    "kind": "combat",
+    "date": "2024-10-08",
+    "title": {
+     "en": "Agent Combat Intel: Burnice | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：柏妮思",
+     "zh-cn": "《绝区零》代理人战斗情报：柏妮思",
+     "ja": "エージェント戦闘情報：バーニス | 『ゼンレスゾーンゼロ』",
+     "ko": "에이전트 전투 정보: 버니스 | 〈젠레스 존 제로〉"
+    },
+    "youtube": {
+     "en": "dvuV365VO6Q",
+     "zh-tw": "vU_pcuDqQ5E",
+     "zh-cn": "dvuV365VO6Q",
+     "ja": "8_xscpj8M74",
+     "ko": "_c4IBHL2ALs"
+    }
+   },
+   {
+    "id": 126407,
+    "kind": "demo",
+    "date": "2024-10-15",
+    "title": {
+     "en": "Burnice Character Demo - \"A Burnice Special for the Brokenhearted\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》柏妮思角色展示｜傷心的人來杯特調",
+     "zh-cn": "《绝区零》柏妮思角色展示 | 伤心的人来杯特调",
+     "ja": "バーニス エキシビション「傷心を癒すスペシャルドリンク」｜ゼンレスゾーンゼロ",
+     "ko": "버니스 캐릭터 플레이 「한 잔은 슬퍼하는 너를 위하여」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "0NQPMTJ9rh0",
+     "zh-tw": "OYg23QQqW1E",
+     "zh-cn": "0NQPMTJ9rh0",
+     "ja": "8-che_oqcuw",
+     "ko": "9MYREocNUBA"
+    }
+   }
+  ]
  },
  {
   "id": 1221,
@@ -6299,7 +7381,76 @@
     "line": "对空六课副课长月城柳，向您问好。",
     "html": "<p style=\"white-space: pre-wrap;\">「红豆包有这么好吃吗？柳姐让我把她那份便当吃了，自己又去吃红豆包了。」</p><p style=\"white-space: pre-wrap;\">——苍角</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「真是拿月城没办法，她的字典里压根没有『睁一只眼闭一只眼』吧。」</p><p style=\"white-space: pre-wrap;\">——浅羽悠真</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「柳，报告真的只能课长来写吗…什么，申请修改这个制度也要写报告？」</p><p style=\"white-space: pre-wrap;\">——星见雅</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「今天是月城副课长的生日吗？」</p><p style=\"white-space: pre-wrap;\">——母亲节当天看到柳桌上摆满鲜花的新晋对空部人员</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 9,
+   "day": 21,
+   "posts": [
+    {
+     "id": 159563,
+     "date": "2025-09-21",
+     "title": {
+      "en": "Happy Birthday Yanagi | Keep On Going",
+      "zh-tw": "生日快樂柳｜步履不停",
+      "zh-cn": "生日快乐柳丨步履不停",
+      "ja": "ハッピーバースデー、柳丨弛まぬ歩みを",
+      "ko": "생일 축하해, 야나기 | 멈추지 않는 발걸음"
+     }
+    },
+    {
+     "id": 166190,
+     "date": "2026-09-21",
+     "title": {
+      "en": "Happy Birthday Tsukishiro Yanagi 丨 What's Truly Valuable",
+      "zh-tw": "生日快樂月城柳｜真正的貴重物品",
+      "zh-cn": "生日快乐月城柳丨真正的贵重物品",
+      "ja": "ハッピーバースデー、月城柳丨本当の貴重品",
+      "ko": "생일 축하해, 츠키시로 야나기 | 진정한 귀중품"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 126652,
+    "kind": "combat",
+    "date": "2024-10-29",
+    "title": {
+     "en": "Agent Combat Intel: Tsukishiro Yanagi | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：月城柳",
+     "zh-cn": "《绝区零》代理人战斗情报：月城柳",
+     "ja": "エージェント戦闘情報：月城柳 | ゼンレスゾーンゼロ",
+     "ko": "에이전트 전투 정보: 츠키시로 야나기 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "9N_o6OwOyd0",
+     "zh-tw": "pfJwTZ0e6QU",
+     "zh-cn": "9N_o6OwOyd0",
+     "ja": "r2oVM9ErJTM",
+     "ko": "-wyOoXRCx4A"
+    }
+   },
+   {
+    "id": 126696,
+    "kind": "demo",
+    "date": "2024-11-01",
+    "title": {
+     "en": "Tsukishiro Yanagi Character Demo - \"99+ To-Dos\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》月城柳角色展示｜待辦事項 99+",
+     "zh-cn": "《绝区零》月城柳角色展示 | 待办事项 99+",
+     "ja": "月城柳 エキシビション「ToDoリスト +99」｜ゼンレスゾーンゼロ",
+     "ko": "츠키시로 야나기 캐릭터 플레이 「처리 대기 사항 99+」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "UcjFp9_0flo",
+     "zh-tw": "BAaJ9mmCXL8",
+     "zh-cn": "UcjFp9_0flo",
+     "ja": "LKA14yJf4XM",
+     "ko": "-z5uy50_LGY"
+    }
+   }
+  ]
  },
  {
   "id": 1161,
@@ -6573,7 +7724,76 @@
     "line": "有人想要挑战一下常胜冠军吗？",
     "html": "<p style=\"white-space: pre-wrap;\">「本小姐认可他的战无不胜，可不是因为输给过他！」</p><p style=\"white-space: pre-wrap;\">——露西亚娜·奥克希斯·提奥多·德·蒙特夫</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「压倒性的实力在外环可以解决很多问题，但并非所有。」</p><p style=\"white-space: pre-wrap;\">——大老爹</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「很不妙的『红围巾』，和传闻中的一样扎眼。」</p><p style=\"white-space: pre-wrap;\">——某位来自外环的打手</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「即使没有欢呼和掌声，他也是一位真正的冠军。」</p><p style=\"white-space: pre-wrap;\">——一位退役的雇佣兵</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 12,
+   "day": 27,
+   "posts": [
+    {
+     "id": 127618,
+     "date": "2024-12-27",
+     "title": {
+      "en": "Happy Birthday, Lighter | Drinking Alone Under the Moon",
+      "zh-tw": "生日快樂萊特｜月下獨酌",
+      "zh-cn": "生日快乐莱特丨月下独酌",
+      "ja": "【ハッピーバースデー、ライト】月下独酌",
+      "ko": "생일 축하해, 라이터 | 달빛 아래서 한 잔"
+     }
+    },
+    {
+     "id": 161689,
+     "date": "2025-12-27",
+     "title": {
+      "en": "Happy Birthday Lighter | Cheesetopia Champ",
+      "zh-tw": "生日快樂萊特｜芝心冠軍",
+      "zh-cn": "生日快乐莱特丨芝心冠军",
+      "ja": "ハッピバースデー、ライト｜チーズinチャンピオン",
+      "ko": "생일 축하해, 라이터 | 치즈 챔피언"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 127003,
+    "kind": "combat",
+    "date": "2024-11-19",
+    "title": {
+     "en": "Agent Combat Intel: Lighter | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：萊特",
+     "zh-cn": "《绝区零》代理人战斗情报：莱特",
+     "ja": "エージェント戦闘情報：ライト | ゼンレスゾーンゼロ",
+     "ko": "에이전트 전투 정보: 라이터 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "Gk9HAZvxeWE",
+     "zh-tw": "LxCBS2hmoeo",
+     "zh-cn": "Gk9HAZvxeWE",
+     "ja": "IZZ4WlUrB2M",
+     "ko": "aAgUymh_8rs"
+    }
+   },
+   {
+    "id": 127085,
+    "kind": "demo",
+    "date": "2024-11-22",
+    "title": {
+     "en": "Lighter Character Demo - \"TKO\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》萊特角色展示｜TKO",
+     "zh-cn": "《绝区零》莱特角色展示 | TKO",
+     "ja": "ライト エキシビション「テクニカルノックアウト」 | ゼンレスゾーンゼロ",
+     "ko": "라이터 캐릭터 플레이 「TKO」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "wKByj5l5HKQ",
+     "zh-tw": "Zpq7KkeAbc8",
+     "zh-cn": "wKByj5l5HKQ",
+     "ja": "A5XzswSZHDI",
+     "ko": "uHXbS0ZtDBM"
+    }
+   }
+  ]
  },
  {
   "id": 1091,
@@ -6847,7 +8067,76 @@
     "line": "秩序，不可破。",
     "html": "<p style=\"white-space: pre-wrap;\">「呼~幸好选到个好上司，这个班勉强还能上。」</p><p style=\"white-space: pre-wrap;\">——浅羽悠真</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「她讲话乍听是有点难懂，但也没传说中那么夸张…总之，你见到她就明白了。」</p><p style=\"white-space: pre-wrap;\">——朱鸢</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「这是头儿进行『通过吃蜜瓜制品判断蜜瓜含量的修行』的第几天了？」</p><p style=\"white-space: pre-wrap;\">——宣称自己已经忘记蜜瓜是什么味道的苍角</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「真的太谢谢您了长官，您身后这位是呃…眼睛希人？」</p><p style=\"white-space: pre-wrap;\">——在空洞中从雅的手下获救的幸存平民</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 6,
+   "day": 19,
+   "posts": [
+    {
+     "id": 157102,
+     "date": "2025-06-19",
+     "title": {
+      "en": "Happy Birthday Miyabi丨Frost in Early Summer",
+      "zh-tw": "生日快樂雅｜於初夏成霜",
+      "zh-cn": "生日快乐雅丨于初夏成霜",
+      "ja": "ハッピーバースデー、雅丨霜降る初夏",
+      "ko": "생일 축하해, 미야비 | 초여름에 내린 서리"
+     }
+    },
+    {
+     "id": 164894,
+     "date": "2026-06-19",
+     "title": {
+      "en": "Happy Birthday Miyabi 丨 Peak Training",
+      "zh-tw": "生日快樂雅｜今日「高人」",
+      "zh-cn": "生日快乐雅丨今日「高人」",
+      "ja": "ハッピーバースデー、雅丨主役は席も耳も高く",
+      "ko": "생일 축하해, 미야비 | 오늘의 「고수」"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 127292,
+    "kind": "combat",
+    "date": "2024-12-06",
+    "title": {
+     "en": "Agent Combat Intel: Hoshimi Miyabi | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：星見雅",
+     "zh-cn": "《绝区零》代理人战斗情报：星见雅",
+     "ja": "エージェント戦闘情報：星見雅 | ゼンレスゾーンゼロ",
+     "ko": "에이전트 전투 정보: 호시미 미야비 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "HY4gBFsGpkI",
+     "zh-tw": "Xwzh-fM00hc",
+     "zh-cn": "HY4gBFsGpkI",
+     "ja": "QIkDhq_8XSI",
+     "ko": "WRazskguXkE"
+    }
+   },
+   {
+    "id": 127464,
+    "kind": "demo",
+    "date": "2024-12-18",
+    "title": {
+     "en": "Hoshimi Miyabi Character Demo - \"Everlasting Training\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》星見雅角色展示｜無盡修行",
+     "zh-cn": "《绝区零》星见雅角色展示 | 无尽修行",
+     "ja": "星見雅 エキシビション「修行に涯て無し」 | ゼンレスゾーンゼロ",
+     "ko": "호시미 미야비 캐릭터 플레이 「끝없는 수행」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "vw63hN_9scA",
+     "zh-tw": "eTwW2cQtRcw",
+     "zh-cn": "vw63hN_9scA",
+     "ja": "9WS6qNPjIe0",
+     "ko": "EKPCHvdcg5M"
+    }
+   }
+  ]
  },
  {
   "id": 1201,
@@ -7121,7 +8410,76 @@
     "line": "很高兴认识你，除非你是来叫我加班的。",
     "html": "<p style=\"white-space: pre-wrap;\">「他远比表现得更强大，像是红椒鸡汤面伪装成了一杯半糖的茶奶。」</p><p style=\"white-space: pre-wrap;\">——星见雅</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「悠真他每次喝咖啡都把糖包丢一边！但没关系，苍角统统拿下~」</p><p style=\"white-space: pre-wrap;\">——苍角</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「天才？我看不过是个隔岸观火的胆小鬼。」</p><p style=\"white-space: pre-wrap;\">——正在骂骂咧咧的悠真「前同事」</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「小时候的他对一切事情都有十足的干劲！哎，要不是师父他…」</p><p style=\"white-space: pre-wrap;\">——悠真的师兄？</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 7,
+   "day": 19,
+   "posts": [
+    {
+     "id": 157751,
+     "date": "2025-07-19",
+     "title": {
+      "en": "Happy Birthday Harumasa丨Hard(ly) Work(ing)",
+      "zh-tw": "生日快樂悠真｜開工沒有回頭見",
+      "zh-cn": "生日快乐悠真丨开工没有回头见",
+      "ja": "ハッピーバースデー、悠真丨まさかの深夜残業？",
+      "ko": "생일 축하해 하루마사 | 노동에 「나중」은 없는 법"
+     }
+    },
+    {
+     "id": 165287,
+     "date": "2026-07-19",
+     "title": {
+      "en": "Happy Birthday Asaba Harumasa | Special Mission",
+      "zh-tw": "生日快樂淺羽悠真｜特勤任務",
+      "zh-cn": "生日快乐浅羽悠真丨特勤任务",
+      "ja": "ハッピーバースデー、浅羽悠真丨特別任務",
+      "ko": "생일 축하해, 아사바 하루마사 | 특별 임무"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 127297,
+    "kind": "combat",
+    "date": "2024-12-06",
+    "title": {
+     "en": "Agent Combat Intel: Asaba Harumasa | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：淺羽悠真",
+     "zh-cn": "《绝区零》代理人战斗情报：浅羽悠真",
+     "ja": "エージェント戦闘情報：浅羽悠真 | ゼンレスゾーンゼロ",
+     "ko": "에이전트 전투 정보: 아사바 하루마사 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "QYOF3zWVW_I",
+     "zh-tw": "qLrfFwvsNlE",
+     "zh-cn": "QYOF3zWVW_I",
+     "ja": "sjMs9ATP_wo",
+     "ko": "ygD1AE07v6c"
+    }
+   },
+   {
+    "id": 127319,
+    "kind": "demo",
+    "date": "2024-12-10",
+    "title": {
+     "en": "Asaba Harumasa Character Demo - \"When the Crows Perch\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》淺羽悠真角色展示｜烏鴉停落之日",
+     "zh-cn": "《绝区零》浅羽悠真角色展示 | 乌鸦停落之日",
+     "ja": "浅羽悠真 エキシビション「カラスが止まった日」 | ゼンレスゾーンゼロ",
+     "ko": "아사바 하루마사 캐릭터 플레이 | 「까마귀가 멈춘 날」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "_3rq5fpGt0o",
+     "zh-tw": "BisCcxfCNYo",
+     "zh-cn": "_3rq5fpGt0o",
+     "ja": "ScVu2fD_1QI",
+     "ko": "_zFR8-MxWi4"
+    }
+   }
+  ]
  },
  {
   "id": 1311,
@@ -7395,7 +8753,76 @@
     "line": "接下来的歌，献给这个世界！",
     "html": "<p style=\"white-space: pre-wrap;\">「小姐，你该起床了，我们马上就要迟到——好，那就再睡一分钟。说好了喔。」</p><p style=\"white-space: pre-wrap;\">——伊芙琳·舒瓦利耶</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「女王大人，是丽都最闪亮的星辰！是拥有满分感染力歌声的音乐帝王！」</p><p style=\"white-space: pre-wrap;\">——一位谈及偶像激动不已的智能机器人</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「根据主人的指示，使用Fairy购票将会被界定为用超能力做坏事，因为人类无法在82毫秒内按下购票键。」</p><p style=\"white-space: pre-wrap;\">——回忆起抢购耀嘉音演唱会门票经历的Fairy</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\"> 「还不明白吗？在资本只手遮天的丽都，他们随便划开一根火柴，都能宣称这是唯一的太阳！」</p><p style=\"white-space: pre-wrap;\">——绳网论坛中一篇有千条留言的争议贴文</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 1,
+   "day": 31,
+   "posts": [
+    {
+     "id": 129676,
+     "date": "2025-01-31",
+     "title": {
+      "en": "Happy Birthday Astra | May This Joy Last Year After Year",
+      "zh-tw": "生日快樂嘉音｜年年都有今日",
+      "zh-cn": "生日快乐嘉音丨年年都有今日",
+      "ja": "【ハッピーバースデー、アストラ】今日のよき日が何度も巡ってきますように",
+      "ko": "생일 축하해, 아스트라 | 매일이 오늘만 같기를"
+     }
+    },
+    {
+     "id": 162456,
+     "date": "2026-01-31",
+     "title": {
+      "en": "Happy Birthday Astra | Singing the Happiest Melody",
+      "zh-tw": "生日快樂嘉音｜唱最幸福的歌",
+      "zh-cn": "生日快乐嘉音丨唱最幸福的歌",
+      "ja": "ハッピーバースデー、アストラ｜一番幸せな歌を歌おう",
+      "ko": "생일 축하해, 아스트라 | 가장 행복한 노래를 불러"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 127981,
+    "kind": "combat",
+    "date": "2025-01-14",
+    "title": {
+     "en": "Agent Combat Intel: Astra Yao | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：耀嘉音",
+     "zh-cn": "《绝区零》代理人战斗情报：耀嘉音",
+     "ja": "エージェント戦闘情報：アストラ | 『ゼンレスゾーンゼロ』",
+     "ko": "에이전트 전투 정보: 아스트라 야오 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "dFBqxmRtXdw",
+     "zh-tw": "z2QQojqq44A",
+     "zh-cn": "dFBqxmRtXdw",
+     "ja": "cDFsrGOD6pQ",
+     "ko": "zIWjgF4BUJs"
+    }
+   },
+   {
+    "id": 129561,
+    "kind": "demo",
+    "date": "2025-01-21",
+    "title": {
+     "en": "Astra Yao Character Demo - \"Ridu Holidays\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》耀嘉音角色展示｜麗都假日",
+     "zh-cn": "《绝区零》耀嘉音角色展示 | 丽都假日",
+     "ja": "アストラ エキシビション「エリーの休日」 | ゼンレスゾーンゼロ",
+     "ko": "아스트라 야오 캐릭터 플레이 「리두의 휴일」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "Tmd0cDFN-I4",
+     "zh-tw": "_D7BcVRYONw",
+     "zh-cn": "Tmd0cDFN-I4",
+     "ja": "D3pEG9x1kEE",
+     "ko": "OgY8LJTlktU"
+    }
+   }
+  ]
  },
  {
   "id": 1321,
@@ -7669,7 +9096,76 @@
     "line": "「现在是小姐的私人时间，不接受任何形式的采访。」",
     "html": "<p style=\"white-space: pre-wrap;\">「好敏锐哦，伊芙成为经纪人之前到底是做什么工作的…侦探？治安官？」</p><p style=\"white-space: pre-wrap;\">——指望靠夸夸和撒娇就能得到答案的耀嘉音</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「据理力争似猛兽般寸步不让，杀伐果断如疾风不落人口舌。有这么个经纪人铺路，这钱真是活该她挣。」</p><p style=\"white-space: pre-wrap;\">——在商业谈判中落入下风的资方代表</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「女王大人！看这里！看这里！等等…这个姐姐也好美…她也是明星吗？」</p><p style=\"white-space: pre-wrap;\">——首次参与耀嘉音线下活动应援的入门粉丝</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「哼，不如就用这个秘密来给那只夜莺的绝唱画上休止符吧。」</p><p style=\"white-space: pre-wrap;\">——一段语焉不详的神秘留言</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 10,
+   "day": 7,
+   "posts": [
+    {
+     "id": 159992,
+     "date": "2025-10-07",
+     "title": {
+      "en": "Happy Birthday Evelyn | Your Moment to Shine",
+      "zh-tw": "生日快樂伊芙琳｜此刻的閃耀",
+      "zh-cn": "生日快乐伊芙琳丨此刻的闪耀",
+      "ja": "ハッピーバースデー、イヴリン｜今この時の輝き",
+      "ko": "생일 축하해 이블린 | 이 순간의 반짝임"
+     }
+    },
+    {
+     "id": 166553,
+     "date": "2026-10-07",
+     "title": {
+      "en": "Happy Birthday Evelyn 丨 The User You Are Trying to Reach Is Currently Unavailable, Ehn-Neh!",
+      "zh-tw": "生日快樂伊芙琳｜嗯呢！您呼叫的使用者暫時無法接通",
+      "zh-cn": "生日快乐伊芙琳丨嗯呢！您呼叫的用户暂时无法接通",
+      "ja": "ハッピーバースデー、イヴリン｜ンナ！おかけになった番号は現在おつなぎできません",
+      "ko": "생일 축하해, 이블린 | 웅나! 지금 거신 번호는 연결이 되지 않습니다"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 129753,
+    "kind": "combat",
+    "date": "2025-02-04",
+    "title": {
+     "en": "Agent Combat Intel: Evelyn | Zenless Zone Zero",
+     "zh-tw": "《絕區零》代理人戰鬥情報：伊芙琳",
+     "zh-cn": "《绝区零》代理人战斗情报：伊芙琳",
+     "ja": "エージェント戦闘情報：イヴリン | 『ゼンレスゾーンゼロ』",
+     "ko": "에이전트 전투 정보: 이블린 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "vWUt1ihuhJg",
+     "zh-tw": "WkcdJ72OSRk",
+     "zh-cn": "vWUt1ihuhJg",
+     "ja": "Hghf1kckEvU",
+     "ko": "09H_kNBnarA"
+    }
+   },
+   {
+    "id": 129782,
+    "kind": "demo",
+    "date": "2025-02-07",
+    "title": {
+     "en": "Evelyn Character Demo - \"In My Name\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》伊芙琳角色展示｜以我之名",
+     "zh-cn": "《绝区零》伊芙琳角色展示 | 以我之名",
+     "ja": "イヴリン エキシビション「私の名を以て」 | ゼンレスゾーンゼロ",
+     "ko": "이블린 캐릭터 플레이 「나의 이름으로」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "9FQ3sTp3fdU",
+     "zh-tw": "X9G0bqiBiYs",
+     "zh-cn": "9FQ3sTp3fdU",
+     "ja": "LbLOZBp4wEY",
+     "ko": "-oAWQ9htOxA"
+    }
+   }
+  ]
  },
  {
   "id": 1351,
@@ -7943,7 +9439,37 @@
     "line": "「我只对赢家忠诚，而赢家，永远是我。」",
     "html": "<p style=\"white-space: pre-wrap;\">「即便我们结下过梁子，但现在都过去了，身为霸主嘛，就是要…化肉干为金箔！」</p><p style=\"white-space: pre-wrap;\">——凯撒·金</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「加入我们也就罢了，你这个浑身是毛的家伙要是敢用本小姐的洗发水…噢~差点忘了，你们猫希人连澡都不喜欢洗。」</p><p style=\"white-space: pre-wrap;\">——露西亚娜·奥克希斯·提奥多·德·蒙特夫</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「警惕波可娜！她忘恩负义、阴险狡诈而且忘恩负义！除非迫不得已，不然我可不想跟她沾上关系。」</p><p style=\"white-space: pre-wrap;\">——巴罗姆</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「轻度灼伤。专家建议：尾大，无需多炎。」</p><p style=\"white-space: pre-wrap;\">——一张外环破旧诊所内被揉烂的诊单</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 6,
+   "day": 19,
+   "posts": [
+    {
+     "id": 157103,
+     "date": "2025-06-19",
+     "title": {
+      "en": "Happy Birthday Pulchra | That's Not What Tails Are For...",
+      "zh-tw": "生日快樂波可娜｜尾巴不是用來……",
+      "zh-cn": "生日快乐波可娜丨尾巴可不是用来…",
+      "ja": "ハッピーバースデー、プルクラ｜尻尾はそういう扱いをするものじゃ…",
+      "ko": "생일 축하해, 펄크라 | 꼬리는 그렇게 쓰는 게…"
+     }
+    },
+    {
+     "id": 164895,
+     "date": "2026-06-19",
+     "title": {
+      "en": "Happy Birthday Pulchra 丨 Cat Photography Tutorial",
+      "zh-tw": "生日快樂波可娜｜貓攝教學",
+      "zh-cn": "生日快乐波可娜丨猫摄教程",
+      "ja": "ハッピーバースデー、プルクラ丨ネコちゃん激写テクニック",
+      "ko": "생일 축하해, 펄크라 | 고양이 촬영 강좌"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1381,
@@ -8217,7 +9743,29 @@
     "line": "「大战前重新整装待发。嗯，是很经典的电影桥段。」",
     "html": "<p style=\"white-space: pre-wrap; text-align: justify;\">「怎么说呢…现在看到安比换回这身行头，思绪好乱。记忆的潮水像装满丁尼的扑满被砸开一样，用安比的话说，好像叫…蒙太奇？」</p><p style=\"white-space: pre-wrap; text-align: justify;\">——妮可·德玛拉</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap; text-align: justify;\">「不期待拥戴和赞美，刀刃上全然没有对血的渴望，哪怕是『恨』也无妨吗？」</p><p style=\"white-space: pre-wrap; text-align: justify;\">——「扳机」</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap; text-align: justify;\">「六分街也不算大，她和那位爱吃辣的女孩从来没遇到过吗？！」</p><p style=\"white-space: pre-wrap; text-align: justify;\">——乔普师傅</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap; text-align: justify;\">「我的绝望和渴望不过是一场因你降下视线而生的诅咒，你…会斩断的吧。」</p><p style=\"white-space: pre-wrap; text-align: justify;\">——是生命？是躯壳？还是永夜里的一声叹息？</p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": [
+   {
+    "id": 154611,
+    "kind": "demo",
+    "date": "2025-03-07",
+    "title": {
+     "en": "Soldier 0 - Anby Character Demo - \"Candidate Zero\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》零號·安比角色展示｜第零適格者",
+     "zh-cn": "《绝区零》零号·安比角色展示 | 第零适格者",
+     "ja": "0号・アンビー エキシビション「第ゼロ適格者」 | ゼンレスゾーンゼロ",
+     "ko": "0호·엔비 캐릭터 플레이 「제0 적격자」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "IyK2g9DFlls",
+     "zh-tw": "oQkyLwYOo14",
+     "zh-cn": "IyK2g9DFlls",
+     "ja": "bxrjrJRZi38",
+     "ko": "raPhUgXfsqo"
+    }
+   }
+  ]
  },
  {
   "id": 1361,
@@ -8491,7 +10039,57 @@
     "line": "「我，看到你了。」",
     "html": "<p style=\"white-space: pre-wrap;\">「她不怎么提起过去的事…但我绝对相信她的意志、能力、直觉以及打理宿舍的能力。」</p><p style=\"white-space: pre-wrap;\">——「11号」</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「好动听的口琴声…不对，这附近没人啊？有、有鬼？！」</p><p style=\"white-space: pre-wrap;\">——丝毫没发现附近草垛里趴着个人的防卫军士兵</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「正因深知苦海尽头并无彼岸，所以我等撑桨渡河之举，才是存在的证明。」</p><p style=\"white-space: pre-wrap;\">——某个曾被标注阵亡之人的合成音</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「20个红豆包在8秒前瞬间售罄，而街头已经难以寻到红豆包的香气，看来…遇到对手了。」</p><p style=\"white-space: pre-wrap;\">——月城柳</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 4,
+   "day": 21,
+   "posts": [
+    {
+     "id": 155546,
+     "date": "2025-04-21",
+     "title": {
+      "en": "Happy Birthday Trigger | Pollen Filled Breeze",
+      "zh-tw": "生日快樂「扳機」｜今天的風是花粉夾心",
+      "zh-cn": "生日快乐「扳机」丨今天的风是花粉夹心",
+      "ja": "ハッピーバースデー、「トリガー」｜今日の風は花の香り",
+      "ko": "생일 축하해, 「트리거」 | 오늘의 바람은 꽃향기를 싣고"
+     }
+    },
+    {
+     "id": 163609,
+     "date": "2026-04-21",
+     "title": {
+      "en": "Happy Birthday Trigger | Silent Observer",
+      "zh-tw": "生日快樂「扳機」｜暗中觀察",
+      "zh-cn": "生日快乐「扳机」丨暗中观察",
+      "ja": "ハッピーバースデー、「トリガー」｜こっそり観察中",
+      "ko": "생일 축하해, 「트리거」 | 몰래 관찰하기"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 155234,
+    "kind": "demo",
+    "date": "2025-03-28",
+    "title": {
+     "en": "Trigger Character Demo - \"Special Rescue\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》「扳機」角色展示｜特別營救",
+     "zh-cn": "《绝区零》扳机角色展示 | 特别营救",
+     "ja": "「トリガー」 エキシビション「スペシャルレスキュー」 | ゼンレスゾーンゼロ",
+     "ko": "「트리거」 캐릭터 플레이 「특별 구출 작전」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "q-Y0AqzOxQI",
+     "zh-tw": "RdFxX6aXw-A",
+     "zh-cn": "q-Y0AqzOxQI",
+     "ja": "BKr2dbz_B78",
+     "ko": "goZXHJvw4Po"
+    }
+   }
+  ]
  },
  {
   "id": 1331,
@@ -8765,7 +10363,46 @@
     "line": "「不要关上窗，飞鸟会衔来爱意，衔走死亡。」",
     "html": "<p style=\"white-space: pre-wrap;\">「这个逃脱装置是薇薇安制作的，很精巧吧？我教她的。」</p><p style=\"white-space: pre-wrap;\">——雨果</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「我的好几份工作都是薇薇安介绍的！她一天最多能打五份工，是我的前辈呢！」</p><p style=\"white-space: pre-wrap;\">——丝琪</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「那个法厄同忠粉最近没有在绳网上发疯狂示爱贴，我都有点不习惯了…」</p><p style=\"white-space: pre-wrap;\">——一位不知名的绳网用户</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">嗯呢！嗯呢嗯呢！（不管捡到什么东西她都会送来治安局呢！哪怕是飞丢的气球，她也会送来！）</p><p style=\"white-space: pre-wrap;\">——光映广场治安布</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 4,
+   "day": 10,
+   "posts": [
+    {
+     "id": 163441,
+     "date": "2026-04-10",
+     "title": {
+      "en": "Happy Birthday Vivian | Everlasting Voyage",
+      "zh-tw": "生日快樂薇薇安｜船一直划",
+      "zh-cn": "生日快乐薇薇安丨船一直划",
+      "ja": "ハッピーバースデー、ビビアン | 船は一途にひたすらに",
+      "ko": "생일 축하해, 비비안 | 계속 나아가는 배"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 155580,
+    "kind": "demo",
+    "date": "2025-04-22",
+    "title": {
+     "en": "Vivian Character Demo - \"Love Like a Bouquet\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》薇薇安角色展示｜花束般的眷戀",
+     "zh-cn": "《绝区零》薇薇安角色展示 | 花束般的眷恋",
+     "ja": "ビビアン エキシビション「花束のように愛慕して」 | ゼンレスゾーンゼロ",
+     "ko": "비비안 캐릭터 플레이 「꽃다발 같은 동경」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "Mr2Uuba41nI",
+     "zh-tw": "nxxIwrUC_PE",
+     "zh-cn": "Mr2Uuba41nI",
+     "ja": "hN8NSPmcJSc",
+     "ko": "rWh8nDIkt6o"
+    }
+   }
+  ]
  },
  {
   "id": 1291,
@@ -9039,7 +10676,57 @@
     "line": "「亲爱的朋友，我必如雪崩再来。」",
     "html": "<p style=\"white-space: pre-wrap;\">「正因身处这个饱经灾难的时代，我才更加无法认可他眼中的『正义』。用利爪剜去的恶瘤最终只会留下名为仇恨的疤。」</p><p style=\"white-space: pre-wrap;\">——莱卡恩</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「血脉是比利益更结实的锁链，也正因如此，我对你的卑鄙和阴险非常放心。」</p><p style=\"white-space: pre-wrap;\">——一位匿名的贵族人士</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「慈善晚会？实际上不过是那些道貌岸然的家伙暗通款曲的手段罢了。罪犯？反舌鸟难道不该是英雄吗！」</p><p style=\"white-space: pre-wrap;\">——又一起藏品失窃案新闻下方的高赞评论</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「认识假币，防范假币。爱护丁尼，人人有责。」</p><p style=\"white-space: pre-wrap;\">——新艾利都治安局提醒您</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 8,
+   "day": 20,
+   "posts": [
+    {
+     "id": 158859,
+     "date": "2025-08-20",
+     "title": {
+      "en": "Happy Birthday, Hugo 丨 Hiding in Plain Sight",
+      "zh-tw": "生日快樂雨果｜這麼大的鑽石……",
+      "zh-cn": "生日快乐雨果丨这么大的钻石…",
+      "ja": "ハッピーバースデー、ヒューゴ丨輝き放つダイヤモンド",
+      "ko": "생일 축하해, 휴고 | 이렇게 큰 다이아몬드를…"
+     }
+    },
+    {
+     "id": 165798,
+     "date": "2026-08-20",
+     "title": {
+      "en": "Happy Birthday Hugo | Moonlit Decisions",
+      "zh-tw": "生日快樂雨果｜月色的決定",
+      "zh-cn": "生日快乐雨果丨月色的决定",
+      "ja": "ハッピーバースデー、ヒューゴ丨月下の決断",
+      "ko": "생일 축하해, 휴고 | 달빛의 결정"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 155814,
+    "kind": "demo",
+    "date": "2025-05-09",
+    "title": {
+     "en": "Hugo Character Demo - \"Leading Man of the Apocalypse\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》雨果角色展示｜末日領銜主犯",
+     "zh-cn": "《绝区零》雨果角色展示 | 末日领衔主犯",
+     "ja": "ヒューゴ エキシビション「終末の首謀者」 | ゼンレスゾーンゼロ",
+     "ko": "휴고 캐릭터 플레이 「종말의 주모자」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "yWbFXxzHxk8",
+     "zh-tw": "ENU-zRDfNeg",
+     "zh-cn": "yWbFXxzHxk8",
+     "ja": "BtPVxkHoYTA",
+     "ko": "n161UP01GPw"
+    }
+   }
+  ]
  },
  {
   "id": 1371,
@@ -9313,7 +11000,57 @@
     "line": "「既入山门，那些俗务繁礼便留在山下吧。」",
     "html": "<p style=\"white-space: pre-wrap;\">「也许孤独对像师傅这样的强者来说并不是问题…每每想到这件事，我总有说不上来的沮丧。」</p><p style=\"white-space: pre-wrap;\">——橘福福</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「青溟鸟的眼神，有时候和师父一模一样！虽然不知道是谁在模仿谁……但，还是挺传神的。」</p><p style=\"white-space: pre-wrap;\">——潘引壶</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「比起被师父用那样的眼神再看一眼，我宁愿被自己亲手画的符驱散…」</p><p style=\"white-space: pre-wrap;\">——画出的符未能得到仪玄评价的云岿山弟子</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「那夜，天火烧红半边云呐，云岿山的师父们沉默无言，走入了那无边无尽的黑夜里…」</p><p style=\"white-space: pre-wrap;\">——在饮茶仙总能听到关于「那时」的故事</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 12,
+   "day": 3,
+   "posts": [
+    {
+     "id": 161237,
+     "date": "2025-12-03",
+     "title": {
+      "en": "Happy Birthday Yixuan 丨 Simple Vegetables Triumph Any Delicacies",
+      "zh-tw": "生日快樂儀玄｜園蔬愈珍饈",
+      "zh-cn": "生日快乐仪玄丨园蔬愈珍馐",
+      "ja": "ハッピーバースデー、儀玄丨日々の味こそ珍味に勝る",
+      "ko": "생일 축하해, 의현 | 소박한 만찬"
+     }
+    },
+    {
+     "id": 167598,
+     "date": "2026-12-03",
+     "title": {
+      "en": "Happy Birthday, Yixuan | Sect-Wide Celebration",
+      "zh-tw": "生日快樂儀玄｜師門同慶",
+      "zh-cn": "生日快乐仪玄丨师门同庆",
+      "ja": "ハッピーバースデー、儀玄｜一門揃ってのお祝い",
+      "ko": "생일 축하해, 의현 | 제자들과 함께하는 생일"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 156643,
+    "kind": "demo",
+    "date": "2025-05-30",
+    "title": {
+     "en": "Yixuan Character Demo - \"Martial Summit Showdown\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》儀玄角色展示｜決戰武道之巔",
+     "zh-cn": "《绝区零》仪玄角色展示 | 决战武道之巅",
+     "ja": "儀玄 エキシビション「決戦！武道の頂」 | ゼンレスゾーンゼロ",
+     "ko": "의현 캐릭터 플레이 「결전, 무도의 정상」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "ffubdFPFlS8",
+     "zh-tw": "uGbnfOXdb3c",
+     "zh-cn": "ffubdFPFlS8",
+     "ja": "eLDyyX4998I",
+     "ko": "WYrm2RTe7Ww"
+    }
+   }
+  ]
  },
  {
   "id": 1421,
@@ -9587,7 +11324,26 @@
     "line": "「草木尚知食尘饮露，修炼术法断不可饿着肚子呀。」",
     "html": "<p style=\"white-space: pre-wrap;\">「『是故意的，为了师姐的营养均衡！』，这是我听过潘师弟除了讲价以外，音量最大的一句话。」</p><p style=\"white-space: pre-wrap;\">——指着碗里满满的西兰花并质问「是故意的，还是不小心？」的橘福福</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「引壶，总是很有干劲，就是有时偏执了点。有次他以为捡到了燕窝，福福劝了他半个时辰，才相信是青溟鸟打盹时嘴巴漏了水。」</p><p style=\"white-space: pre-wrap;\">——仪玄</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「气满不思食，若是腹中总装着五味，那这修炼之路不就如同揣着石臼登天梯？沉得很呐。」</p><p style=\"white-space: pre-wrap;\">——叶释渊</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「免费卖他一头蒜我还得倒赔一根葱。劝不了这位师父收了他的神通，只求他别把攻略传到众口论坛中！」</p><p style=\"white-space: pre-wrap;\">——正在做各式促销活动的卫非地新店店长抱怨道</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 5,
+   "day": 10,
+   "posts": [
+    {
+     "id": 163875,
+     "date": "2026-05-10",
+     "title": {
+      "en": "Happy Birthday Pan Yinhu | Long Noodles, Long Life",
+      "zh-tw": "生日快樂潘引壺｜長麵百歲",
+      "zh-cn": "生日快乐潘引壶丨长面百岁",
+      "ja": "ハッピーバースデー、潘引壺丨麺長ければ命も長し",
+      "ko": "생일 축하해, 반인호 | 장수면"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1391,
@@ -9861,7 +11617,46 @@
     "line": "「云岿山上有猛虎，仗义行侠好威风！」",
     "html": "<p style=\"white-space: pre-wrap;\">「她的话我都听吗？或许吧，『超可怕大老虎』的话谁敢不从呢。」</p><p style=\"white-space: pre-wrap;\">——仪玄</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「饿了就跟师哥说，师哥给你下面条。但千万别去拿福福师姐的零食吃，千万不要啊！」</p><p style=\"white-space: pre-wrap;\">——潘引壶</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「总有一位同族要成为另一位的初乳，这才是成王路上的第一道斑纹。」</p><p style=\"white-space: pre-wrap;\">——他舌上的倒刺已皆是血骨</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「遛虎不牵虎，等于虎遛虎！！诶？这么说好像也没错？」</p><p style=\"white-space: pre-wrap;\">——被暴走中的『虎威』波及的坚硬…希人？</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 1,
+   "day": 6,
+   "posts": [
+    {
+     "id": 161817,
+     "date": "2026-01-06",
+     "title": {
+      "en": "Happy Birthday Ju Fufu | Be Nice to Your Seniors",
+      "zh-tw": "生日快樂橘福福｜對師姐好點",
+      "zh-cn": "生日快乐橘福福丨对师姐好点",
+      "ja": "ハッピーバースデー、橘福福｜姉弟子さんに優しく",
+      "ko": "생일 축하해, 귤복복 | 사저한테 잘해주기"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 157209,
+    "kind": "demo",
+    "date": "2025-06-20",
+    "title": {
+     "en": "Ju Fufu Character Demo - \"Heroic Roar of the Tiger\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》橘福福角色展示｜絕世豪虎",
+     "zh-cn": "《绝区零》橘福福角色展示 | 绝世豪虎",
+     "ja": "橘福福 エキシビション「絶世にして猛き虎」 | ゼンレスゾーンゼロ",
+     "ko": "귤복복 캐릭터 플레이「절세맹호」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "DDl9QwUtLGg",
+     "zh-tw": "BAhrDymyutQ",
+     "zh-cn": "DDl9QwUtLGg",
+     "ja": "PzvF1WBLibs",
+     "ko": "Ws1pKw0tvxY"
+    }
+   }
+  ]
  },
  {
   "id": 1411,
@@ -10135,7 +11930,57 @@
     "line": "「觉得自己霉运缠身吗，那不妨问问…狸猫的建议吧？」",
     "html": "<p style=\"white-space: pre-wrap;\">「喝柚叶递过来的东西要小心一点，某段时间，她请我的可乐全都被换成了蔬菜汁。但她没有恶意，因为那段时间我的确没钱吃蔬菜了。」</p><p style=\"white-space: pre-wrap;\">——狛野真斗</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「一年后，要不是我亲眼看到她指使那只狸猫，我恐怕真会一辈子都以为是触怒了狸猫大仙，才被降下了诅咒呢！」</p><p style=\"white-space: pre-wrap;\">——某位改邪归正的小贩</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「宝荣叔有一群很懂事的孩子呢，尤其是那个柚叶，能说会道的，店里生意也没少帮忙。宝荣叔也是好人有好报啊…」</p><p style=\"white-space: pre-wrap;\">——澄辉坪居民委员会副主任</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「绝不能被他们发现…必须…离这里越远越好…」</p><p style=\"white-space: pre-wrap;\">——在「遗忘」中愈加清晰的过去</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 11,
+   "day": 2,
+   "posts": [
+    {
+     "id": 160667,
+     "date": "2025-11-02",
+     "title": {
+      "en": "Happy Birthday Yuzuha | Pumpkin, Blueberry, and Slugs!",
+      "zh-tw": "生日快樂柚葉｜南瓜、藍莓、鼻涕蟲！",
+      "zh-cn": "生日快乐柚叶丨南瓜、蓝莓、鼻涕虫！",
+      "ja": "ハッピーバースデー、柚葉｜パンプキン、ブルーベリー、ドッキリナメクジ！",
+      "ko": "생일 축하해, 유즈하 | 호박, 블루베리, 민달팽이!"
+     }
+    },
+    {
+     "id": 167087,
+     "date": "2026-11-02",
+     "title": {
+      "en": "Happy Birthday, Yuzuha 丨 Golden Windfall",
+      "zh-tw": "生日快樂柚葉｜接連金",
+      "zh-cn": "生日快乐柚叶丨接连金",
+      "ja": "ハッピーバースデー、柚葉｜大当たりからの大当たり",
+      "ko": "생일 축하해, 유즈하 | 황금색의 축복"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 157591,
+    "kind": "demo",
+    "date": "2025-07-12",
+    "title": {
+     "en": "Ukinami Yuzuha Character Demo - \"Tanukinception\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》浮波柚葉角色展示｜鬼使狸差",
+     "zh-cn": "《绝区零》浮波柚叶角色展示 | 鬼使狸差",
+     "ja": "浮波柚葉エキシビション「狸のなせる業」 | 『ゼンレスゾーンゼロ』",
+     "ko": "우키나미 유즈하 캐릭터 플레이 「너구리가 곡할 노릇」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "yV8loyeDX_M",
+     "zh-tw": "9S9faacDLYo",
+     "zh-cn": "yV8loyeDX_M",
+     "ja": "_i8DIN0zyZo",
+     "ko": "Fng4Si2cLJY"
+    }
+   }
+  ]
  },
  {
   "id": 1401,
@@ -10409,7 +12254,57 @@
     "line": "「这…这种程度的挑战，泰姆菲尔德家族的后人才不会退缩！」",
     "html": "<p style=\"white-space: pre-wrap;\">「我还以为贵族的善良都是源于丁尼太多的天真，但你和他们不同…你的善良是天生的，当然，天真也是。」</p><p style=\"white-space: pre-wrap;\">——浮波柚叶</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「『蒙特夫小姐…要不要尝试下对称的双马尾呢？我们家的女仆对此很有一手。』，这是爱丽丝鼓起勇气对我说的第一句话。」</p><p style=\"white-space: pre-wrap;\">——陷入回忆的露西</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「连那些艰涩的以太科学都能学会的小姐，怎么就是看不懂价签呢…」</p><p style=\"white-space: pre-wrap;\">——泰姆菲尔德家的女仆总叹气</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「不管多么不起眼的矿石，只要沾上『辉瓷』二字，就是另一副身价了。所谓的名门，本质上不也是如此吗？」</p><p style=\"white-space: pre-wrap;\">——达米安·布莱克伍德</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 8,
+   "day": 30,
+   "posts": [
+    {
+     "id": 159068,
+     "date": "2025-08-30",
+     "title": {
+      "en": "Happy Birthday Alice | Continuation of Summer",
+      "zh-tw": "生日快樂愛麗絲｜夏日待續",
+      "zh-cn": "生日快乐爱丽丝丨夏日待续",
+      "ja": "ハッピーバースデー、アリス｜夏の続き",
+      "ko": "생일 축하해, 앨리스 | 여름의 끝자락"
+     }
+    },
+    {
+     "id": 165920,
+     "date": "2026-08-30",
+     "title": {
+      "en": "Happy Birthday Alice | Bunny on the Waves",
+      "zh-tw": "生日快樂愛麗絲｜浪與兔",
+      "zh-cn": "生日快乐爱丽丝丨浪与兔",
+      "ja": "ハッピーバースデー、アリス｜波と兎",
+      "ko": "생일 축하해, 앨리스 | 파도와 토끼"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 158279,
+    "kind": "demo",
+    "date": "2025-08-02",
+    "title": {
+     "en": "Alice Character Demo - \"Sword and Waltz\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》愛麗絲角色展示｜劍與華爾茲",
+     "zh-cn": "《绝区零》爱丽丝角色展示 | 剑与华尔兹",
+     "ja": "アリス エキシビション「剣とワルツ」 | ゼンレスゾーンゼロ",
+     "ko": "앨리스 캐릭터 플레이 「검과 왈츠」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "Fp7tFxXMoRM",
+     "zh-tw": "r-nxtSzojSA",
+     "zh-cn": "Fp7tFxXMoRM",
+     "ja": "El0GKaGBNyc",
+     "ko": "XtbkNuGlRus"
+    }
+   }
+  ]
  },
  {
   "id": 1461,
@@ -10683,7 +12578,57 @@
     "line": "「绳匠…是『同类』呢。就像四叶草和油菜花。」",
     "html": "<p style=\"white-space: pre-wrap;\">「找不到她时，可以去狭窄密闭的地方或者机械仓库看看…但最近为了不跟人接触，她好像开始在空洞里搭『安全屋』了。」</p><p style=\"white-space: pre-wrap;\">——「扳机」</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「…喂，是我。啊？『席德』又撞断了这次联合作战指挥官的肋骨？但生擒了全身粉碎性骨折的叛军首脑？这两件事还是同时发生的？」</p><p style=\"white-space: pre-wrap;\">——接到电话后对事件过程百思不得其解的「鬼火」</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「嗯↘呐↗！（系个又俊儿又会同俺缩邦布语的人类，奏是介个口音也忒重了点馁，听不太懂嘞！）」</p><p style=\"white-space: pre-wrap;\">——外地布</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「来历不明、充满危险气息的冷血怪物…『老席德』，她真的值得你付出性命来守护吗？」</p><p style=\"white-space: pre-wrap;\">——女人凝视着手中早已泛黄的体检报告单</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 11,
+   "day": 22,
+   "posts": [
+    {
+     "id": 160970,
+     "date": "2025-11-22",
+     "title": {
+      "en": "Happy Birthday Seed | When Flowers Bloom",
+      "zh-tw": "生日快樂「席德」｜花開半時",
+      "zh-cn": "生日快乐「席德」丨花开半时",
+      "ja": "ハッピーバースデー、「シード」丨花咲くいまこの時を",
+      "ko": "생일 축하해, 「시드」 | 꽃이 피는 도중에"
+     }
+    },
+    {
+     "id": 167412,
+     "date": "2026-11-22",
+     "title": {
+      "en": "Happy Birthday Seed | One More!",
+      "zh-tw": "生日快樂「席德」｜再來一次！",
+      "zh-cn": "生日快乐「席德」丨再来一次！",
+      "ja": "ハッピーバースデー、「シード」｜もういっぽん！",
+      "ko": "생일 축하해, 「시드」 | 하나 더!"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 159126,
+    "kind": "demo",
+    "date": "2025-09-01",
+    "title": {
+     "en": "Seed Character Demo - \"White Scooter Demon\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》「席德」角色展示｜白色惡魔",
+     "zh-cn": "《绝区零》席德角色展示 | 白色恶魔",
+     "ja": "「シード」 エキシビション「白い悪霊」 | ゼンレスゾーンゼロ",
+     "ko": "「시드 」 캐릭터 플레이 「하얀 악마」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "yVudzVUiBBQ",
+     "zh-tw": "Y8vsAGwvThM",
+     "zh-cn": "yVudzVUiBBQ",
+     "ja": "pqOJai2C7S0",
+     "ko": "GJjp9p8pr2g"
+    }
+   }
+  ]
  },
  {
   "id": 1301,
@@ -10957,7 +12902,57 @@
     "line": "「战术对策：歼灭-四！」「是！『鬼火』队长！」",
     "html": "<p style=\"white-space: pre-wrap;\">「队长很清楚自己在做什么，情绪的灰霾不会蒙住她的枪口。哪怕有这样的瞬间…奥菲丝也总能帮她一把。」</p><p style=\"white-space: pre-wrap;\">——「11号」</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「这位客人，很抱歉，我们店没法替您的尾巴做保养~还有，她也不可以在这里说脏话哦。」</p><p style=\"white-space: pre-wrap;\">——彼佛斯美容美发沙龙店员</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「父母要做守望的灯塔，而非掌舵的船长。」</p><p style=\"white-space: pre-wrap;\">——《别让亲子关系成为伴生空洞》节选2</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「渡过冥河的船橹，这一次握在自己手中吧。」</p><p style=\"white-space: pre-wrap;\">——伊瑟尔德上校</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 11,
+   "day": 3,
+   "posts": [
+    {
+     "id": 160669,
+     "date": "2025-11-03",
+     "title": {
+      "en": "Happy Birthday Orphie & Magus | Setting the Candles Ablaze",
+      "zh-tw": "生日快樂奧菲絲&「鬼火」｜蠟燭燃起來！",
+      "zh-cn": "生日快乐奥菲丝&「鬼火」丨蜡烛燃起来！",
+      "ja": "ハッピーバースデー、オルペウス＆「鬼火」丨キャンドルに火を！",
+      "ko": "생일 축하해, 오피 & 「도깨비불」 | 촛불에 불을 붙이자!"
+     }
+    },
+    {
+     "id": 167088,
+     "date": "2026-11-03",
+     "title": {
+      "en": "Happy Birthday Orphie & Magus 丨 Special Approval",
+      "zh-tw": "生日快樂奧菲絲&「鬼火」｜特批",
+      "zh-cn": "生日快乐奥菲丝&「鬼火」丨特批",
+      "ja": "ハッピーバースデー、オルペウス＆「鬼火」｜特別許可",
+      "ko": "생일 축하해, 오피 & 「도깨비불」 | 특별 승인"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 159622,
+    "kind": "demo",
+    "date": "2025-09-23",
+    "title": {
+     "en": "Orphie & Magus Character Demo - \"Overheated Barrel\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》奧菲絲&「鬼火」角色展示｜槍管過熱",
+     "zh-cn": "《绝区零》奥菲丝&「鬼火」角色展示 | 枪管过热",
+     "ja": "オルペウス＆「鬼火」 エキシビション「過熱銃身」 | ゼンレスゾーンゼロ",
+     "ko": "오피 & 「도깨비불」 캐릭터 플레이 「과열된 총열」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "jaxcn1kja9Y",
+     "zh-tw": "rUc76E4JEqA",
+     "zh-cn": "jaxcn1kja9Y",
+     "ja": "buGfCjPLaZc",
+     "ko": "pDLCDVIVjG0"
+    }
+   }
+  ]
  },
  {
   "id": 1441,
@@ -11231,7 +13226,26 @@
     "line": "「万一有什么麻烦，就站到我身后吧。」",
     "html": "<p style=\"white-space: pre-wrap;\">「你这家伙怎么就上了！要调查规则怪谈的第一步，难道不是先听完规则吗？！」</p><p style=\"white-space: pre-wrap;\">——才交代完七分之三条注意事项的浮波柚叶</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「是十分惊喜的口感！狛野先生，感谢你让我知道了用泡面也能做出如此美味的料理~」</p><p style=\"white-space: pre-wrap;\">——爱丽丝</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「是员工折扣？还是积分抵扣？难道说这小子对摊贩们施了什么术法！！」</p><p style=\"white-space: pre-wrap;\">——在菜市场砍价后意外得知自己并非最低出价的潘引壶</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「还不明白吗，我们之间的差距。我能纯粹地为了『狛野真斗』挥剑，而你不能。」</p><p style=\"white-space: pre-wrap;\">——迷雾中折射的「梦」</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 1,
+   "day": 5,
+   "posts": [
+    {
+     "id": 161816,
+     "date": "2026-01-05",
+     "title": {
+      "en": "Happy Birthday Komano Manato | Surprise Behind the Scam",
+      "zh-tw": "生日快樂狛野真斗｜騙局下的驚喜",
+      "zh-cn": "生日快乐狛野真斗丨骗局下的惊喜",
+      "ja": "ハッピーバースデー、狛野真斗｜見せかけサプライズ",
+      "ko": "생일 축하해, 코마노 마나토 | 짓궂은 서프라이즈"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1451,
@@ -11505,7 +13519,46 @@
     "line": "「想听以骸的故事吗？听一个吧~听了我们就是朋友，听两个就是好朋友！」",
     "html": "<p style=\"white-space: pre-wrap;\">「在和她见面之前，我也总会怀疑…自己是不是在和穴居于空洞里的精灵聊天呢~」</p><p style=\"white-space: pre-wrap;\">——伊德海莉</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「不管是故事还是恶作剧，想要引人入胜，少不了作者的信念感。而她坚定的笔触，甚至可以把怪谈梦呓变得像新闻报道一般真实有力！」</p><p style=\"white-space: pre-wrap;\">——浮波柚叶</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「等等！让我梳理下！首先，你说你既不是鬼也不是罪犯。其次，你说蹲在录像店的空调外机上是必要的安保行动？！」</p><p style=\"white-space: pre-wrap;\">——在深夜的六分街执行巡逻任务的杰兰特</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「你赖皮！！这根本不是星徽骑士的招式啊！」</p><p style=\"white-space: pre-wrap;\">——不管搓什么招都被「杜拉罕手刀」格挡掉的公园小孩哥</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 3,
+   "day": 17,
+   "posts": [
+    {
+     "id": 163166,
+     "date": "2026-03-17",
+     "title": {
+      "en": "Happy Birthday Lucia | Tight Embrace",
+      "zh-tw": "生日快樂盧西婭｜抱緊處理",
+      "zh-cn": "生日快乐卢西娅丨抱紧处理",
+      "ja": "ハッピーバースデー、リュシア｜ぎゅーってしてあげる！",
+      "ko": "생일 축하해, 루시아 | 꼭 안아줄게"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 160112,
+    "kind": "demo",
+    "date": "2025-10-10",
+    "title": {
+     "en": "Lucia Character Demo - \"Identifying Popular Ethereals on Inter-Knot\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》盧西婭角色展示｜鑑定繩網熱門以骸",
+     "zh-cn": "《绝区零》卢西娅角色展示 | 鉴定绳网热门以骸",
+     "ja": "リュシア エキシビション「話題のエーテリアスを解説！」 | ゼンレスゾーンゼロ",
+     "ko": "루시아 캐릭터 플레이 「로프넷 인기 에테리얼 감정」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "rT6FVNzD02E",
+     "zh-tw": "TjY6D07dy0c",
+     "zh-cn": "rT6FVNzD02E",
+     "ja": "G5tW5IGjjk0",
+     "ko": "isYwc9YtwR4"
+    }
+   }
+  ]
  },
  {
   "id": 1051,
@@ -11779,7 +13832,46 @@
     "line": "「真希望所有的故事都没有结局，那样我就有了不停翻页的勇气。」",
     "html": "<p style=\"white-space: pre-wrap;\">「太阳底下没有新鲜事了吗？你再找她打听打听看呢？」</p><p style=\"white-space: pre-wrap;\">——浮波柚叶</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「别看她说话慢悠悠的，打字聊天的时候速度可快了，能同时和群里不同的三拨人聊得火热！」</p><p style=\"white-space: pre-wrap;\">——卢西娅</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「某天晚上的怪谈大会，她突然说『我在空洞里看到过小时候的你哦。』说实话，头一回听怪谈听得冷汗直流。」</p><p style=\"white-space: pre-wrap;\">——狛野真斗</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「每道龙骨都已刻上归途，沾了血的那头终究会砸向启程的岸。」</p><p style=\"white-space: pre-wrap;\">——带鱼腥味的风推不开盯着海平线的人</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 3,
+   "day": 19,
+   "posts": [
+    {
+     "id": 163171,
+     "date": "2026-03-19",
+     "title": {
+      "en": "Happy Birthday Yidhari | A Surprise Update",
+      "zh-tw": "生日快樂伊德海莉｜驚喜加更",
+      "zh-cn": "生日快乐伊德海莉丨惊喜加更",
+      "ja": "ハッピーバースデー、イドリー丨今日の更新はサプライズ",
+      "ko": "생일 축하해, 이드하리 | 깜짝 업데이트"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 160720,
+    "kind": "demo",
+    "date": "2025-11-04",
+    "title": {
+     "en": "Yidhari Character Demo - \"Self-Directed, Starring Myself\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》伊德海莉角色展示｜自導自演",
+     "zh-cn": "《绝区零》伊德海莉角色展示 | 自导自演",
+     "ja": "イドリー エキシビション 「自作自演」 | ゼンレスゾーンゼロ",
+     "ko": "이드하리 캐릭터 플레이 「자작극」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "_Zo_zbHmOpI",
+     "zh-tw": "WypyXGvULdw",
+     "zh-cn": "_Zo_zbHmOpI",
+     "ja": "begsPfi50BY",
+     "ko": "mJoEh3ZkABo"
+    }
+   }
+  ]
  },
  {
   "id": 1481,
@@ -12053,7 +14145,46 @@
     "line": "「投诉？别生气呀～」「考虑到您气色不好，刚才那是特地为您准备的『红温』服务呢~」",
     "html": "<p style=\"white-space: pre-wrap;\">「他们总说你『小嘴淬毒』是何缘故，可是最近暑气侵体，排毒不畅所致？」</p><p style=\"white-space: pre-wrap;\">——匆忙带来几味药方的般岳</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「作为后辈，你逾矩了，请把手从我的耳朵上拿开。或者…再重新考虑下我开的条件呢~」</p><p style=\"white-space: pre-wrap;\">——只见兔希人话锋一转</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「感谢客服『Dialyn』推荐的『战神畅聊话费包』，现在总算可以继续我的第28次投诉，她的精心推荐给了我继续客诉TOPS的底气。」</p><p style=\"white-space: pre-wrap;\">——爱来自澄辉坪</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「还差一点…一定要活着…活着回去…」</p><p style=\"white-space: pre-wrap;\">——时间那头传来的亡语未曾消融</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 5,
+   "day": 28,
+   "posts": [
+    {
+     "id": 164361,
+     "date": "2026-05-28",
+     "title": {
+      "en": "Happy Birthday Dialyn | Fluff and Fur Day",
+      "zh-tw": "生日快樂琉音｜毛茸茸之日",
+      "zh-cn": "生日快乐琉音丨毛茸茸之日",
+      "ja": "ハッピーバースデー、ダイアリン｜モフモフな一日",
+      "ko": "생일 축하해, 다이아린 | 복실이의 날"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 161079,
+    "kind": "demo",
+    "date": "2025-11-25",
+    "title": {
+     "en": "Dialyn Character Demo - \"Read & Replied Randomly\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》琉音角色展示｜已讀亂回",
+     "zh-cn": "《绝区零》琉音角色展示 | 已读乱回",
+     "ja": "ダイアリン エキシビション「返事はテキトー」 | ゼンレスゾーンゼロ",
+     "ko": "다이아린 캐릭터 플레이 「아무 말 답장 잔치」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "e0LoXFGJjSU",
+     "zh-tw": "Bdcbl0-8mwI",
+     "zh-cn": "e0LoXFGJjSU",
+     "ja": "2NKK6Mg27XI",
+     "ko": "LHUtuae-9_o"
+    }
+   }
+  ]
  },
  {
   "id": 1471,
@@ -12327,7 +14458,46 @@
     "line": "「我所护佑之地，岂容尔等邪祟踏足！」",
     "html": "<p style=\"white-space: pre-wrap;\">「我们的心跳、呼吸、饥饿感，不也是写在血肉中的『算法』么？…我相信他，因为行动的回应，是有温度的。」</p><p style=\"white-space: pre-wrap;\">——叶瞬光</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「那天我正在观内洒扫，路过的般岳师父说我发力不实、神意涣散，突然出手——咔嚓一下，很快啊。」</p><p style=\"white-space: pre-wrap;\">——已接受道歉的橘福福</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「他就这么『勿，勿！』地叫着，配合他那张看不出什么表情的脸，乍一听，还以为他哭了呢。噢！忘记拍下来了。」</p><p style=\"white-space: pre-wrap;\">——曾企图给般岳「植毛」的琉音</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「…未来你的选择，可以是你存在于世，拥有一颗『心』的最好宣言。」</p><p style=\"white-space: pre-wrap;\">——「新生」之时隐隐绰绰的低语</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 7,
+   "day": 24,
+   "posts": [
+    {
+     "id": 165347,
+     "date": "2026-07-24",
+     "title": {
+      "en": "Happy Birthday Banyue | Eradicate Evil, Cultivate Good",
+      "zh-tw": "生日快樂般岳｜斷惡修善",
+      "zh-cn": "生日快乐般岳丨断恶修善",
+      "ja": "ハッピーバースデー、盤岳丨悪を断ち善を修めよ",
+      "ko": "생일 축하해, 반악 | 악을 끊고 선을 닦다"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 161522,
+    "kind": "demo",
+    "date": "2025-12-16",
+    "title": {
+     "en": "Banyue Character Demo - \"Martial Arts Review\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》般岳角色展示｜武道審查",
+     "zh-cn": "《绝区零》般岳角色展示 | 武道审查",
+     "ja": "盤岳 エキシビション「武道審査」 | ゼンレスゾーンゼロ",
+     "ko": "반악 캐릭터 플레이「무도 심사」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "HUymJ5QYCAk",
+     "zh-tw": "FVJV1etAqhA",
+     "zh-cn": "HUymJ5QYCAk",
+     "ja": "sPvoLeIlZAk",
+     "ko": "0UVZRIHDCPw"
+    }
+   }
+  ]
  },
  {
   "id": 1341,
@@ -12601,7 +14771,46 @@
     "line": "「既然来了，不妨和我做个交易？」",
     "html": "<p style=\"white-space: pre-wrap;\">「『不败神话』？哈哈哈，我看前辈她只是一根筋而已，犯不着用这么土的称号给她的兔牙镶金吧。」</p><p style=\"white-space: pre-wrap;\">——琉音</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「哪怕事情有所转机，却也远远没到能松一口气的时候。算我走运，她开出的价码，凭我的本事，还勉强够数…」</p><p style=\"white-space: pre-wrap;\">——达米安·布莱克伍德</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「青椒炒肉去肉…番茄炒蛋走蛋？红豆姐，这个订单可怎么是好啊！」</p><p style=\"white-space: pre-wrap;\">——饮茶仙的实习生哪见过这个</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「人不过是大小有别的砝码，若没有足够的重量，又怎敢要求天平向你倾斜？」</p><p style=\"white-space: pre-wrap;\">——那片泥沼向来信奉「公平」</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 10,
+   "day": 14,
+   "posts": [
+    {
+     "id": 166760,
+     "date": "2026-10-14",
+     "title": {
+      "en": "Happy Birthday Zhao 丨 This Kind of Cake Doesn't Exist",
+      "zh-tw": "生日快樂照｜根本沒有這種蛋糕",
+      "zh-cn": "生日快乐照丨根本没有这种蛋糕",
+      "ja": "ハッピーバースデー、照｜こんなケーキあり？",
+      "ko": "생일 축하해 자오 | 이런 케이크는 없어"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 161782,
+    "kind": "demo",
+    "date": "2025-12-30",
+    "title": {
+     "en": "Zhao Character Demo - \"Bunny Therapy\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》照角色展示｜兔兔解憂室",
+     "zh-cn": "《绝区零》照角色展示 | 兔兔解忧室",
+     "ja": "照 エキシビション「うさうさ相談室」 | ゼンレスゾーンゼロ",
+     "ko": "자오 캐릭터 플레이 「토끼 아가씨의 고민 상담소」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "35fRoOYhE6Y",
+     "zh-tw": "CBWFkqr55f4",
+     "zh-cn": "35fRoOYhE6Y",
+     "ja": "BSKG5nhlj5s",
+     "ko": "UwNCIb8rnM8"
+    }
+   }
+  ]
  },
  {
   "id": 1431,
@@ -12875,7 +15084,56 @@
     "line": "「我愿执剑，碎尽万般因果。」",
     "html": "<p style=\"white-space: pre-wrap;\">「今天是师妹出关的日子，闭关清苦，自然是得好好补补！大娘，难得今儿买这么多，那应季的蔬果再送我点呗。」</p><p style=\"white-space: pre-wrap;\">——起大早逛菜市的潘引壶</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「天资和术法相似，最是容易教人管中窥豹，却难察其下暗涌。那孩子单薄的肩头，不知早已承载了多少无人知晓的砥砺。」</p><p style=\"white-space: pre-wrap;\">——仪玄</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「我的妹妹总是这样…把他人的安危看得比自己更加重要。」</p><p style=\"white-space: pre-wrap;\">——叶释渊</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「她的日记里可有不少关于你的事喔…想看吗？我会帮你保密的~」</p><p style=\"white-space: pre-wrap;\">——危险的耳语布满陷阱</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 1,
+   "day": 20,
+   "posts": [
+    {
+     "id": 162223,
+     "date": "2026-01-20",
+     "title": {
+      "en": "Happy Birthday Xiao'Guang | A Slow and Steady Flavor",
+      "zh-tw": "生日快樂小光｜火慢一分，香多一分",
+      "zh-cn": "生日快乐小光丨火慢一分，香多一分",
+      "ja": "ハッピーバースデー、瞬光｜火入れゆるやか、香りは豊か",
+      "ko": "생일 축하해, 빛나 | 천천히 기다리면 더 향긋해지는 법"
+     }
+    }
+   ],
+   "alias_post": {
+    "id": 162002,
+    "date": "2026-01-08",
+    "title": {
+     "en": "Wallpaper Sharing | Ye Shunguang Themed Wallpapers",
+     "zh-tw": "桌布分享｜葉瞬光主題桌布",
+     "zh-cn": "壁纸分享 | 叶瞬光主题壁纸",
+     "ja": "壁紙配布 | 葉瞬光テーマの壁紙",
+     "ko": "배경화면 공유 | 엽빛나 테마 배경화면"
+    }
+   }
+  },
+  "videos": [
+   {
+    "id": 161736,
+    "kind": "demo",
+    "date": "2025-12-29",
+    "title": {
+     "en": "Ye Shunguang Character Demo - \"Light-Year Phenomenon\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》葉瞬光角色展示｜光年效應",
+     "zh-cn": "《绝区零》叶瞬光角色展示 | 光年效应",
+     "ja": "葉瞬光 エキシビション「彼方の残響」 | ゼンレスゾーンゼロ",
+     "ko": "엽빛나 캐릭터 플레이 「저편의 빛」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "D_MtaEZRy3E",
+     "zh-tw": "SmFC-J3UzbI",
+     "zh-cn": "D_MtaEZRy3E",
+     "ja": "eJBlfglfs-4",
+     "ko": "G0wc63vYgnE"
+    }
+   }
+  ]
  },
  {
   "id": 1491,
@@ -13149,7 +15407,46 @@
     "line": "「啊啊啊！好、好紧张…好想找条地缝——把所有观众都捶进去！」",
     "html": "<p style=\"white-space: pre-wrap;\">「别着急，我来给你补充『偶！像！能！量！』」</p><p style=\"white-space: pre-wrap;\">——跑步赶到的南宫偷偷把刚买的冰饮料贴在了千夏的胳膊上</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「啊？泡泡它…应该很幸福吧？毕竟每次出场都那么有干劲…比刚写完歌的千夏精神多了。」</p><p style=\"white-space: pre-wrap;\">——被突然问及「我的电子宠物小猫幸福吗」的爱芮</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「有人吗？这个月练习室的租金还没交噢…哈，我看到灯开着了！有人吗——」</p><p style=\"white-space: pre-wrap;\">——而门内的少女已进入了谱曲的心流之中</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「千夏弹着琴唱歌的时候，会让人情不自禁地露出微笑…练舞和被迫戴猫耳头饰的时候也是。」</p><p style=\"white-space: pre-wrap;\">——趁着天使们沉浸在排练中，她们的「老师」打开了购物软件</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 7,
+   "day": 18,
+   "posts": [
+    {
+     "id": 165274,
+     "date": "2026-07-18",
+     "title": {
+      "en": "Happy Birthday Sunna | Midsummer Delusions",
+      "zh-tw": "生日快樂千夏｜仲夏之夢",
+      "zh-cn": "生日快乐千夏丨仲夏之梦",
+      "ja": "ハッピーバースデー、千夏｜Summer Dreaming Angel",
+      "ko": "생일 축하해, 수나 | 한여름의 꿈"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 162478,
+    "kind": "demo",
+    "date": "2026-02-02",
+    "title": {
+     "en": "Sunna Character Demo - \"Sampling Dreams\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》千夏角色展示｜築夢取樣",
+     "zh-cn": "《绝区零》千夏角色展示丨筑梦采样",
+     "ja": "千夏 エキシビション「夢を描くサンプル」｜ゼンレスゾーンゼロ",
+     "ko": "수나 캐릭터 플레이 「꿈을 그리는 샘플」 | 〈젠레스 존 제로〉"
+    },
+    "youtube": {
+     "en": "06G8YgOrXTw",
+     "zh-tw": "oyonmosiXFA",
+     "zh-cn": "06G8YgOrXTw",
+     "ja": "FJ0HD6RC6PY",
+     "ko": "Pd0CKxVz7f8"
+    }
+   }
+  ]
  },
  {
   "id": 1501,
@@ -13423,7 +15720,46 @@
     "line": "「熬夜写歌不辛苦！光是想到…我写的谱子能被爱芮的歌声演绎，就感觉自己还能再写100首！」",
     "html": "<p style=\"white-space: pre-wrap;\">「熬夜写歌不辛苦！光是想到…我写的谱子能被爱芮的歌声演绎，就感觉自己还能再写100首！」</p><p style=\"white-space: pre-wrap;\">——千夏在凌晨的粉丝群里互动</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「千夏快拿手机！随便播一首瑟汐大人或者薇斯珀姐姐的歌！！」</p><p style=\"white-space: pre-wrap;\">——面对疲惫的爱芮，南宫自有妙招</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「说是组合里的主唱，却能连续完成这么长时间的舞蹈——她真的不是构造体假扮的吗？」</p><p style=\"white-space: pre-wrap;\">——光是应援就已经累到大喘气的听众无意间说出了什么</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「妈妈！刚刚在空洞里，是一个特别漂亮的姐姐…唱着歌跳着舞地救了我！」</p><p style=\"white-space: pre-wrap;\">——以骸不爱听歌，好在爱芮也略懂一些「硬」功夫</p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 6,
+   "day": 7,
+   "posts": [
+    {
+     "id": 164610,
+     "date": "2026-06-07",
+     "title": {
+      "en": "Happy Birthday Aria｜Surprise Segment",
+      "zh-tw": "生日快樂愛芮｜驚喜環節",
+      "zh-cn": "生日快乐爱芮丨惊喜环节",
+      "ja": "ハッピーバースデー、アリア丨サプライズ企画",
+      "ko": "생일 축하해, 아리아 | 깜짝 코너"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 162972,
+    "kind": "demo",
+    "date": "2026-03-01",
+    "title": {
+     "en": "Aria Character Demo - \"Prelude: Mechanical Desire\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》愛芮角色展示｜序曲：機芯綺願",
+     "zh-cn": "《绝区零》爱芮角色展示 | 序曲：机芯绮愿",
+     "ja": "アリア エキシビション「プロローグ：叶うかなキカイのネガイ」 | ゼンレスゾーンゼロ",
+     "ko": "아리아 캐릭터 플레이 「서곡: 기계의 소원」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "eFaQVb4mneE",
+     "zh-tw": "thinHxfbs5k",
+     "zh-cn": "eFaQVb4mneE",
+     "ja": "WLDpf47Cr-0",
+     "ko": "XKceT_Iu7Ic"
+    }
+   }
+  ]
  },
  {
   "id": 1511,
@@ -13697,7 +16033,46 @@
     "line": "「接下来，是只有乖孩子才能拥有的惩、罚、时、间——哇哦，你好像已经开始期待了？」",
     "html": "<p style=\"white-space: pre-wrap;\">「噗——小羽！你、你这哪里是哭，分明是五官在表演啦！」</p><p style=\"white-space: pre-wrap;\">——手指上的辣椒酱可以她潸然泪下，也可以让队友破涕为笑</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「南、南宫！这个舞步…难道…对人类来说很简单吗？！我才不相信！」</p><p style=\"white-space: pre-wrap;\">——在从从容容的天才面前，哪怕是构造体也显得匆匆忙忙</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「好羡慕小南宫啊…熬夜的时候，羽毛不会掉下来、光环也不会——这才是真正的『作为创作者的优势』吧？」</p><p style=\"white-space: pre-wrap;\">——组合内唯一一组「真实」的光环和羽毛，连声乐老师都为之感慨</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「我最大的烦恼？应该是『如何约束两位队友』吧…最大的乐趣吗？刚才也说过了哦~」</p><p style=\"white-space: pre-wrap;\">——在「妄想天使」，大家都有自己的分工，而她是决定分工的人</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 9,
+   "day": 29,
+   "posts": [
+    {
+     "id": 166496,
+     "date": "2026-09-29",
+     "title": {
+      "en": "Happy Birthday Nangong Yu 丨 One-of-a-Kind Grand Prize",
+      "zh-tw": "生日快樂南宮羽｜絕無僅有的大獎",
+      "zh-cn": "生日快乐南宫羽丨绝无仅有的大奖",
+      "ja": "ハッピーバースデー、南宮羽｜オンリーワンの一等賞",
+      "ko": "생일 축하해, 남궁우 | 오직 하나뿐인 1등 상"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 163204,
+    "kind": "demo",
+    "date": "2026-03-20",
+    "title": {
+     "en": "Nangong Yu Character Demo - \"Full-Combo Angel\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》南宮羽角色展示｜全連全良天使",
+     "zh-cn": "《绝区零》南宫羽角色展示 | 全连全良天使",
+     "ja": "南宮羽 エキシビション「オールパーフェクト・エンジェル」 | ゼンレスゾーンゼロ",
+     "ko": "남궁우 캐릭터 플레이 「풀 콤보 엔젤」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "01YuCEPTK8c",
+     "zh-tw": "lW7ATkqn-5E",
+     "zh-cn": "01YuCEPTK8c",
+     "ja": "aTS5xPu_H5Q",
+     "ko": "vCqtSELyB1I"
+    }
+   }
+  ]
  },
  {
   "id": 1521,
@@ -13971,7 +16346,29 @@
     "line": "「你们说的『爱』和『责任』可真复杂。我只知道——喜欢的，就咬住不放~」",
     "html": "<p style=\"white-space: pre-wrap;\">「谁是治安局的？你说的是我？求求你，别说这种鬼故事！」</p><p style=\"white-space: pre-wrap;\">——被问起她成为案件专员的经过时</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「她这个月的报销款项是…3面橱窗玻璃、1辆旧能源轿车、还有…27碗蛋包饭？别多问，转至长官的个人账户即可，这些案件专员的花费从来不走公账，也不需要理由。」</p><p style=\"white-space: pre-wrap;\">——都市秩序部的财务核算专员正在告知新来的同事</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「对她的合作评价吗？大概是绝对不会把饭分给别人吃的，自私又可爱的『同事』吧~」</p><p style=\"white-space: pre-wrap;\">——简</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「她总是一见到我就腿软…难道是我向她打招呼的声音太大了吗？」</p><p style=\"white-space: pre-wrap;\">——朱鸢</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": [
+   {
+    "id": 163365,
+    "kind": "demo",
+    "date": "2026-04-10",
+    "title": {
+     "en": "Cissia Character Demo - \"The Dereliction of Suspect X\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》希希芙角色展示｜嫌疑人X的失責",
+     "zh-cn": "《绝区零》希希芙角色展示 | 嫌疑人X的失责",
+     "ja": "シーシィア エキシビション「容疑者Xの失策」 | ゼンレスゾーンゼロ",
+     "ko": "시시아 캐릭터 플레이 「용의자 X의 실책」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "7FbKuJv0e1I",
+     "zh-tw": "ZF6GU_A0s3c",
+     "zh-cn": "7FbKuJv0e1I",
+     "ja": "rBgqwLdtX-I",
+     "ko": "Qc3ZX6adJa8"
+    }
+   }
+  ]
  },
  {
   "id": 1541,
@@ -14245,7 +16642,29 @@
     "line": "「我早已做好折断的准备了。」",
     "html": "<p style=\"white-space: pre-wrap;\">「不行不行，绝对不行！那可是座不能接近的冰山，再不赶紧逃走就要出事了…喂！停，我的小命可是很宝贵的！」</p><p style=\"white-space: pre-wrap;\">——希希芙</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「一个秘密，也许她并没有你想象中的那样…呀，差点说漏嘴了，这可不是免费情报。」</p><p style=\"white-space: pre-wrap;\">——照</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「女士，您打算点一杯茶奶吗？…啊？抱、抱歉，我没注意到您、您的手手手…」</p><p style=\"white-space: pre-wrap;\">——例行宣传招牌饮品的可可手忙脚乱地解释</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「解开它吧！向所有人露出你的獠牙，你的本性…我的，『老朋友』。」</p><p style=\"white-space: pre-wrap;\">——空洞里，铁面下的利齿发出狂妄的冷笑</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": [
+   {
+    "id": 163837,
+    "kind": "demo",
+    "date": "2026-05-02",
+    "title": {
+     "en": "Promeia Character Demo - \"Fatal Auction\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》普羅米婭角色展示｜致命拍品",
+     "zh-cn": "《绝区零》普罗米娅角色展示 | 致命拍品",
+     "ja": "プロメイア エキシビション「処刑人に値をつける者は」 | ゼンレスゾーンゼロ",
+     "ko": "프로미아 캐릭터 플레이 「치명적인 경매품」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "pw_-QPXzlSA",
+     "zh-tw": "eXFW_bM3YhE",
+     "zh-cn": "pw_-QPXzlSA",
+     "ja": "cCpcAMX8riE",
+     "ko": "qmH_sWWQyYo"
+    }
+   }
+  ]
  },
  {
   "id": 1531,
@@ -14519,7 +16938,29 @@
     "line": "「只是个路过的——星徽骑士！」",
     "html": "<p style=\"white-space: pre-wrap;\">「啊？比利的新装备？他最近确实常和我提起想预支工资买个大家伙，肯定又是什么限量啦、绝版啦、等身周边之类的，反正别放在狡兔屋的客厅就行。我现在也没空管这个啦，等我搞完手头的大单子再——」</p><p style=\"white-space: pre-wrap;\">——电话那头，妮可断断续续的语音戛然而止</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「他的新形态？算是意料之中吧…不，还是有一点挺出人意料的——他还记得那条红围巾。」</p><p style=\"white-space: pre-wrap;\">——莱特</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「你的意思是，你的新装备可以变出枪，也能变出炮…什么都能变？真的吗？那能变出青花鱼吗？！…果然不行啊，我就知道，没劲。」</p><p style=\"white-space: pre-wrap;\">——猫又给比利的「武备宣讲会」测试反馈打了0分</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「你以为星徽骑士，只诞生于被选中的名字之中吗？你错了，只要在黑暗面前仍怀抱勇气——星徽，便会回应你的呼唤！」</p><p style=\"white-space: pre-wrap;\">——《星徽骑士》第二季第七集</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": [
+   {
+    "id": 164316,
+    "kind": "demo",
+    "date": "2026-05-22",
+    "title": {
+     "en": "Starlight - Billy Character Demo - \"It's Showtime! (Deluxe Edition)\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》星徽·比利角色展示｜騎士登場！(典藏版）",
+     "zh-cn": "《绝区零》星徽·比利角色展示 | 骑士登场！(典藏版）",
+     "ja": "スターライト・ビリー エキシビション「ナイト、光・臨！（コレクターズ版）」｜ゼンレスゾーンゼロ",
+     "ko": "스타라이트·빌리 캐릭터 플레이 「기사 등장! (소장판)」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "a_ibBjQh6Xc",
+     "zh-tw": "Hx3VI9c8vW4",
+     "zh-cn": "a_ibBjQh6Xc",
+     "ja": "3z7P7JCReOE",
+     "ko": "Ud6TIb0Vc5k"
+    }
+   }
+  ]
  },
  {
   "id": 1551,
@@ -14760,7 +17201,9 @@
     "line": "",
     "html": "<p style=\"white-space: pre-wrap;\">攥紧天光淬过的缰绳，</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">被灼伤的事物不曾隐没于皮肤——</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">直到重新踏上被允诺的金车。</p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": []
  },
  {
   "id": 1561,
@@ -15034,7 +17477,46 @@
     "line": "「欢迎来到罗斯凯利法，我是外务筹策局总务官，也是诸位此行的向导——维琳娜·艾嘉德。」",
     "html": "<p style=\"white-space: pre-wrap;\">「要是某件事让我苦恼，尽快处理妥当就好。要是某个人让我苦恼，呵…」</p><p style=\"white-space: pre-wrap;\">——聊到最近烦恼的话题，总务官小姐微笑回应</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「不管是讨厌的文书还是难缠的大人，要是遇到麻烦，就去找她摆平吧，小维可是高性能的！」</p><p style=\"white-space: pre-wrap;\">——导览中的诺姆送上了锦囊一则</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「你说长官？她当然很可靠！不过…要是你捅了什么篓子，还是不要太依赖她为妙。她是可以帮你解决，可是具体的解决方式就…」</p><p style=\"white-space: pre-wrap;\">——外务筹策局的入职培训会上，他们正在交换信息</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「嗡呢…嗡呢…（下一个就轮到我了…银发魔女…不要过来…天使大人…救救我…）」</p><p style=\"white-space: pre-wrap;\">——休眠中的邦布市民，逻辑核心中似乎产生了数据乱流</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 9,
+   "day": 22,
+   "posts": [
+    {
+     "id": 166193,
+     "date": "2026-09-22",
+     "title": {
+      "en": "Happy Birthday Velina | Savoring a Moment of Peace",
+      "zh-tw": "生日快樂維琳娜｜盡享片刻安閒",
+      "zh-cn": "生日快乐维琳娜丨尽享片刻安闲",
+      "ja": "ハッピーバースデー、ヴェリナ丨PEACEFUL MOMENT",
+      "ko": "생일 축하해, 벨리나 | 잠깐의 여유"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": [
+   {
+    "id": 164714,
+    "kind": "demo",
+    "date": "2026-06-12",
+    "title": {
+     "en": "Velina Character Demo - \"A Routine Tea Party\" | Zenless Zone Zero",
+     "zh-tw": "《絕區零》維琳娜角色展示｜茶會一如既往",
+     "zh-cn": "《绝区零》维琳娜角色展示 | 茶会一如既往",
+     "ja": "ヴェリナ エキシビション「お茶会は、いつも通り」｜ゼンレスゾーンゼロ",
+     "ko": "벨리나 캐릭터 플레이 「여느 때와 다름없는 다과회」 | 젠레스 존 제로"
+    },
+    "youtube": {
+     "en": "XwRh8mviOKA",
+     "zh-tw": "RRnpJ2G_aMM",
+     "zh-cn": "XwRh8mviOKA",
+     "ja": "YaRJNVw6cp8",
+     "ko": "s3WF2dKLdKY"
+    }
+   }
+  ]
  },
  {
   "id": 1571,
@@ -15308,7 +17790,26 @@
     "line": "「质量相同的盗洞客和邦布从罗斯凯利法同时坠落，谁会先着地呢~」",
     "html": "<p style=\"white-space: pre-wrap;\">「诺姆，不可以说客人的头发像是『被电磁脉冲扫过的鸟窝』哦。下次你可以说——『您的造型很有生命力』。来，跟我再念一遍。」</p><p style=\"white-space: pre-wrap;\">——维琳娜正在增补《外务筹策局公务礼仪手册》</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「破坏是创造之母，首席技术官小姐常常这么说。这也是我们在走廊处每三十米设置消防设施的原因——为了创造力的充分发挥…应该吧。」</p><p style=\"white-space: pre-wrap;\">——微微发汗的外策局员工</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「嗯呢嗯呢嗯呢！（要是没挡住那些花言巧语，失足掉入她的陷阱之中…）」</p><p style=\"white-space: pre-wrap;\">——语毕，互助会上的诺姆受害布们陷入深深的沉默</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「作战序列B-嗯呢弹幕！作战序列A-隆隆钻头！作战序列Z——你不会想知道的~」</p><p style=\"white-space: pre-wrap;\">——诺姆，正在炫耀自己引以为傲的武器库存</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 7,
+   "day": 26,
+   "posts": [
+    {
+     "id": 165358,
+     "date": "2026-07-26",
+     "title": {
+      "en": "Happy Birthday Norma 丨 Boo Not Disturb!",
+      "zh-tw": "生日快樂諾姆｜千萬布要打擾她！",
+      "zh-cn": "生日快乐诺姆丨千万布要打扰她！",
+      "ja": "ハッピーバースデー、ノルムー丨邪魔しちゃダメンナ！",
+      "ko": "생일 축하해, 노르마 | 절대 「Bang」해하지 마!"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1581,
@@ -15582,7 +18083,9 @@
     "line": "「这么说来，我们是…『共犯』？这听起来要比『舞伴』更让人心跳加速呢~」",
     "html": "<p style=\"white-space: pre-wrap;\">「你可别被那个坏女人蛊惑了！下次遇到她，我、我会带你一起逃跑的！」</p><p style=\"white-space: pre-wrap;\">——希希芙</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「嗯呐呐呐？！！（我可没有看见什么粉头发的可疑女人——噢不，我没有说过她是粉头发！）」</p><p style=\"white-space: pre-wrap;\">——一位有待优化撒谎模块的嗯呢帮成员</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「读到这封信时，不管是你，还是你生活其中的那个世界。都已经，变了模样。」</p><p style=\"white-space: pre-wrap;\">——《吾本如斯》</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「初代虚狩，◼◼◼◼与◼◼◼◼于百年前的高危空洞任务中遭遇不测，双双殉职。此任务相关档案记载现已遗失，故无更多相关细节可考。」</p><p style=\"white-space: pre-wrap;\">——《奇迹之都——艾利都建城史》</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": []
  },
  {
   "id": 1591,
@@ -15856,7 +18359,9 @@
     "line": "「荣光，引领我们前行！」",
     "html": "<p style=\"white-space: pre-wrap;\">「希格莉德做的饼干一点也不输给她祖母，织出的围巾也很有她母亲的味道，至于战斗实力更是比之前所有的德拉叙尔们都要厉害！」</p><p style=\"white-space: pre-wrap;\">——林德薇恩</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「名称：无情击飞布。使命：第一时间击飞希格莉德随时有可能施舍的各种『小玩意儿』。」</p><p style=\"white-space: pre-wrap;\">——诺姆尚未成功的发明报告之一</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「总务次官大人轻挥寒芒，那如猛兽般袭来的空洞应声开裂——刹那间云雨散去，和平的阳光重新洒向罗斯凯利法！」</p><p style=\"white-space: pre-wrap;\">——焦点剧场里的旁白布在希格莉布抬手的几秒内完成了贯口</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「虚狩固然强无敌，但在希格莉德大人面前还差点意思！你见过全力希格莉德吗？在新艾利都战力榜上可是T0级，可惜除了林德薇恩大人，没人亲眼见过…」</p><p style=\"white-space: pre-wrap;\">——空巡局的士兵们，闲暇时的高谈阔论</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": []
  },
  {
   "id": 1611,
@@ -16118,7 +18623,9 @@
     "line": "「就让你们长长见识——辉金前面的『弗林特』三个字，可不是白叫的。」",
     "html": "<p style=\"white-space: pre-wrap;\">「再睡五分钟？好的，这就为您取消议事会议…您改主意了？好的，我马上准备为小姐梳妆。」</p><p style=\"white-space: pre-wrap;\">——洛克茜·伊芙莉塔·普莱斯</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「这批研究项目的经费数额…是大了点，但你完全不用担心，谁让咱们家主大人耳根子软呢！」</p><p style=\"white-space: pre-wrap;\">——弗林特工坊的导师劝导着学徒，他志在必得</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「那位克拉蕾小姐？比起总务官，她更像是…整个罗斯凯利法的大债主吧。」</p><p style=\"white-space: pre-wrap;\">——维琳娜·艾嘉德</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「克拉蕾！紧急——再借我一点点点点辉金就好！负责运输的50只邦布已经在路上了，你直接把货交给他们就行，不用费心招待啦～」</p><p style=\"white-space: pre-wrap;\">——挽昼大人的加急邮件，洛克茜打算等茶会结束了再转交。</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": []
  },
  {
   "id": 1621,
@@ -16392,7 +18899,9 @@
     "line": "「小姐，您说一切都在计划之中…我想其中也一定包括『迷路』这一项。」",
     "html": "<p style=\"white-space: pre-wrap;\">「什么叫『我的另外九个助手去哪了？』…洛克茜一个人就能顶十个！」</p><p style=\"white-space: pre-wrap;\">——克拉蕾·弗林特</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「『最后一次』——第 17 次;『就一点点』——预算的 3.2 倍;『我自有分寸』——存疑。」</p><p style=\"white-space: pre-wrap;\">——洛克茜正在记录克拉蕾的会议发言并备注</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「从左往右，按出版年份排列，同一年按作者姓氏首字母，同一作者按系列编号…请不要自作主张，遇到困难请大喊洛克茜。」</p><p style=\"white-space: pre-wrap;\">——弗林特工坊的书架总是俨然</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「如果你不慎闯入维尔乌姆的深夜，听见了铿然的锤声…莫要东张西望、莫要窃窃私语…」</p><p style=\"white-space: pre-wrap;\">——跛脚乌鸦侦探社特别节目《维尔乌姆奇谭》</p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": []
  },
  {
   "id": 1641,
@@ -16666,7 +19175,26 @@
     "line": "「我叫菲欧妮，黑枝的…算是裁决官吧。站着说话有点累，我能坐下吗？」",
     "html": "<p style=\"white-space: pre-wrap;\">「在黑枝内部——除了老大，没人打得过她。但要是颁发一定『不败神话』这样闪亮的冠冕，又很担心把本就站不稳的菲欧妮哐当砸倒…」</p><p style=\"white-space: pre-wrap;\">——照</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「菲欧妮前辈是很有趣的人，和她出去玩从来都不会扫兴——你说…『意外情况』？开什么玩笑，要和菲欧妮前辈出去玩，当然得带上专门处理意外情况的照前辈~(*╹▽╹*)」</p><p style=\"white-space: pre-wrap;\">——琉音</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「嗯呢~嗯呢嗯嗯！！（这位女士——马路上不让睡觉！！）」</p><p style=\"white-space: pre-wrap;\">——认真巡察布很慌张</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「…根据现存实验数据推断，受试者无法『死亡』；生命体征指标一旦下滑，受试者的躯体便会被动调用富集的以太能，使其进入某种『超越』的状态…」</p><p style=\"white-space: pre-wrap;\">——关于◼◼◼◼◼◼◼的实验报告</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">坎卜斯黑枝</p><p style=\"white-space: pre-wrap;\">枝影所及，判席落座。</p><p style=\"white-space: pre-wrap;\">典范财团联合会</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": {
+   "month": 10,
+   "day": 31,
+   "posts": [
+    {
+     "id": 167083,
+     "date": "2026-10-31",
+     "title": {
+      "en": "Happy Birthday, Phoenix 丨 Prevention is Better than Revival",
+      "zh-tw": "生日快樂菲歐妮｜否極泰來",
+      "zh-cn": "生日快乐菲欧妮丨否极泰来",
+      "ja": "ハッピーバースデー、フィオニー｜苦あれば楽あり",
+      "ko": "생일 축하해, 피닉스 | 소 「잃기 전에」 외양간 고치기"
+     }
+    }
+   ],
+   "alias_post": null
+  },
+  "videos": []
  },
  {
   "id": 1631,
@@ -16940,7 +19468,9 @@
     "line": "「治安局秩序督察，赛维里安·洛威尔。不必寒暄了，现在情况如何？」",
     "html": "<p style=\"white-space: pre-wrap;\">「你们说大魔…呃，洛威尔长官？等、等等…他不在附近吧？你们确定？…好，那我就直说了！我从没见过他笑！他是真正的、真正的、真正的恶魔！」</p><p style=\"white-space: pre-wrap;\">——谨慎观察周围后，说话声越来越小、又陡然大叫起来的希希芙</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「大家都说，『赛维里安·洛威尔长官是所有治安官的榜样』。但我…好吧，虽然听起来有点可笑，但他不是我的榜样。如果『他能按照自己说好的时间回家』？那也不是！」</p><p style=\"white-space: pre-wrap;\">——赛斯</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「黑枝的档案里有他的资料。呃，这会不会有点夸张…我知道要『避免与之发生冲突』，但也不用最大字号、红色字体，加粗标注三次吧？」</p><p style=\"white-space: pre-wrap;\">——菲欧妮</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「长官他…好像会在大家出外勤的时候，给我的番茄和青衣前辈的绿植浇水？虽然我没有证据。我暂时还无法想象和他讨论任何工作以外的问题…」</p><p style=\"white-space: pre-wrap;\">——朱鸢</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": []
  },
  {
   "id": 1601,
@@ -17202,7 +19732,9 @@
     "line": "「『挽昼』——这个名字是世界的期许，也是我们三人并肩的承诺。」",
     "html": "<p style=\"white-space: pre-wrap;\">「那个，你们三个的账，我可记下了…谁说辉金的事了！我是说，你们这么多年藏着秘密不说，就知道逞强，擅自让自己陷入危险的事。等你们顺利解决危机，必须得全须全尾地回来，我是要一一跟你们算账的！」</p><p style=\"white-space: pre-wrap;\">——克拉蕾</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「真像是她会做的事啊…总是沉默着，把苦难留给自己，把希望留给未来。你们当然不是她，但却是她的理想、她的期许、她的爱…所以，需要的时候尽管把我当作老友吧，我很乐意把这份希望送往更高的地方。」</p><p style=\"white-space: pre-wrap;\">——蕾米埃尔</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「每个罗斯凯利法的孩子，都是听着挽昼大人的故事长大的，对挽昼大人的坚信，是一件不需要证明的事。哪怕天空倾毁在眼前，只要挽昼大人们的身影不曾离去，罗斯凯利法就不会坠落。」</p><p style=\"white-space: pre-wrap;\">——一位平凡的罗斯凯利法公民</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「挽昼，你和教授一直都不一样，你一直都能看见，不是吗？」</p><p style=\"white-space: pre-wrap;\">——████████</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
-  }
+  },
+  "birthday": null,
+  "videos": []
  },
  {
   "id": 1661,
@@ -17455,6 +19987,8 @@
    "url": "https://fastcdn.hoyoverse.com/content-v2/nap/166651/01c50fc6948b875b7852ad27612e8e03_8282951897168988080.png",
    "official_id": 166651
   },
-  "intro": null
+  "intro": null,
+  "birthday": null,
+  "videos": []
  }
 ]

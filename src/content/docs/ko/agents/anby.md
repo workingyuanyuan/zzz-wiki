@@ -39,6 +39,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159104
   - title: "2.5 버전 기간 한정 채널"
     url: https://zenless.hoyoverse.com/en-us/news/161695
+  - title: "생일 축하해, 엔비 | 또 먹고 싶은 맛"
+    url: https://zenless.hoyoverse.com/en-us/news/154418
+  - title: "생일 축하해, 엔비 | 0호·생일 선물"
+    url: https://zenless.hoyoverse.com/en-us/news/162670
+  - title: "천둥의 빛과 그림자 | 엔비 캐릭터 플레이"
+    url: https://zenless.hoyoverse.com/en-us/news/114224
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -58,6 +64,7 @@ sources:
 | 특성 | 격파 |
 | 진영 | 교활한 토끼굴 |
 | 전체 이름 | 엔비 데마라 |
+| 생일 | 2월 20일 |
 | 전용 W-엔진 | [데마라 배터리 Ⅱ형](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |
@@ -74,6 +81,12 @@ sources:
 > 침착하고 냉정한 성격에 노련하고 효율적인 전투 스타일은 과거에 오랫동안 훈련을 받은 것만 같다.\
 > 니콜이 우연히 그녀를 「주워」오며 「교활한 토끼굴」 소속이 됐다. 이로 인해 그녀는 새끼 새 같은 감정으로 니콜에게 의지한다.\
 > 평소 영화 보는 걸 좋아하지만, 부족한 상식으로 인해 항상… 영화를 실제로 착각한다.
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [천둥의 빛과 그림자 \| 엔비 캐릭터 플레이](https://www.youtube.com/watch?v=PXaowGDA_2Y) | 2023-12-29 |
 
 ## 기본 스탯
 

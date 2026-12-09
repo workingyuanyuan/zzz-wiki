@@ -38,6 +38,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "2.7版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/163500
+  - title: "生日快乐本｜定个小目标"
+    url: https://zenless.hoyoverse.com/en-us/news/127527
+  - title: "生日快乐本｜沉淀一套打法"
+    url: https://zenless.hoyoverse.com/en-us/news/161613
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -57,6 +61,7 @@ sources:
 | 特性 | 防护 |
 | 阵营 | 白祇重工 |
 | 全名 | 本·比格 |
+| 生日 | 12 月 23 日 |
 | 专属音擎 | [比格气缸](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段、独家频段 |

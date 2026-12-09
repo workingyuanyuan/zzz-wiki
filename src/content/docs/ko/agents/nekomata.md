@@ -29,6 +29,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "생일 축하해요 네코마타 | 물고기가 넘쳐나"
+    url: https://zenless.hoyoverse.com/en-us/news/158027
+  - title: "생일 축하해, 네코마타 | 출처가 확실한 선물"
+    url: https://zenless.hoyoverse.com/en-us/news/165427
+  - title: "거절할 수 없는 제안 | 〈젠레스 존 제로〉 네코마타 캐릭터 플레이"
+    url: https://zenless.hoyoverse.com/en-us/news/122977
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -48,6 +54,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 교활한 토끼굴 |
 | 전체 이름 | 네코미야 마나 |
+| 생일 | 7월 30일 |
 | 전용 W-엔진 | [스틸 쿠션](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널 |
@@ -71,6 +78,12 @@ sources:
 > 좋아한다.\
 > 「호기심이 고양이를 죽이는」 순간을 수차례\
 > 겪었고 말할 수 없는 비밀도 많이 목격했다.
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [거절할 수 없는 제안 \| 〈젠레스 존 제로〉 네코마타 캐릭터 플레이](https://www.youtube.com/watch?v=cKnv9b5emb4) | 2024-03-22 |
 
 ## 기본 스탯
 

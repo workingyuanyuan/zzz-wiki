@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "【ハッピーバースデー、ライカン】 『ライカンさんの半身像』"
+    url: https://zenless.hoyoverse.com/en-us/news/126199
+  - title: "ハッピーバースデー、ライカン丨夜明け前に"
+    url: https://zenless.hoyoverse.com/en-us/news/159990
+  - title: "ハッピーバースデー、ライカン｜夕暮れの見守り"
+    url: https://zenless.hoyoverse.com/en-us/news/166536
+  - title: "ライカン実戦紹介「狼心誠意」丨ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/123832
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -49,6 +57,7 @@ sources:
 | 特性 | 撃破 |
 | 陣営 | ヴィクトリア家政 |
 | フルネーム | フォン・ライカン |
+| 誕生日 | 10月4日 |
 | モチーフ音動機 | [拘縛されし者](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」 |
@@ -66,6 +75,12 @@ sources:
 > 理性的で賢明、紳士の優雅さを備え、一点の「汚れ」も見逃さない。\
 > 己が従うと決めた相手には、絶対の忠誠を示す。\
 > 普段は温厚で落ち着いているが、ある種の危険を前にしたとき、内なる狼の本質が首をもたげる。
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [ライカン実戦紹介「狼心誠意」丨ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=p3wBmCjyJWQ) | 2024-05-28 |
 
 ## 基礎ステータス
 

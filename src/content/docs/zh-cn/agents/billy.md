@@ -42,6 +42,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162496
   - title: "3.2版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "生日快乐比利｜奇迹星徽"
+    url: https://zenless.hoyoverse.com/en-us/news/127091
+  - title: "生日快乐比利｜真正的限量款"
+    url: https://zenless.hoyoverse.com/en-us/news/161066
+  - title: "生日快乐比利｜星徽比利·空中型"
+    url: https://zenless.hoyoverse.com/en-us/news/167430
+  - title: "骑士登场！｜《绝区零》比利角色展示"
+    url: https://zenless.hoyoverse.com/en-us/news/113729
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -61,6 +69,7 @@ sources:
 | 特性 | 强攻 |
 | 阵营 | 狡兔屋 |
 | 全名 | 比利·奇德 |
+| 生日 | 11 月 25 日 |
 | 专属音擎 | [仿制星徽引擎](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段、独家频段 |
@@ -78,6 +87,12 @@ sources:
 > 是特摄剧《星徽骑士》的狂热粉丝，不仅自称星徽骑士，还把剧中台词常挂嘴边。\
 > 手持一对特殊定制的高威力左轮枪，比利称其为「姑娘们」，似乎是故人所赠。\
 > 虽然看似一副不靠谱的样子，一旦认真起来，比利可以游刃有余地应对任何挑战。
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [骑士登场！\|《绝区零》比利角色展示](https://www.youtube.com/watch?v=WaPLKuWWahg) | 2023-11-22 |
 
 ## 基础属性
 

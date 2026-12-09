@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "Ver.2.8「新・エリー都の落日」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "スターライト・ビリー エキシビション「ナイト、光・臨！（コレクターズ版）」｜ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/164316
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -76,6 +78,12 @@ sources:
 > そう思っていないかい？暗闇を前にしても勇気を抱き続ける限り――\
 > スターライトは、君の呼びかけにきっと答えてくれる！」\
 > ——『スターライトナイト』シーズン2 第7話より
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [スターライト・ビリー エキシビション「ナイト、光・臨！（コレクターズ版）」｜ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=3z7P7JCReOE) | 2026-05-22 |
 
 ## 基礎ステータス
 

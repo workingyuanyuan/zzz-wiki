@@ -28,6 +28,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "3.1版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "生日快樂琉音｜毛茸茸之日"
+    url: https://zenless.hoyoverse.com/en-us/news/164361
+  - title: "《絕區零》琉音角色展示｜已讀亂回"
+    url: https://zenless.hoyoverse.com/en-us/news/161079
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +50,7 @@ sources:
 | 屬性 | 物理 |
 | 特性 | 擊破 |
 | 陣營 | 坎卜斯黑枝 |
+| 生日 | 5 月 28 日 |
 | 專屬音擎 | [昨夜來電](/zh-tw/w-engines/) |
 | 加入版本 | [2.4 版](/zh-tw/versions/2-4/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -69,6 +74,12 @@ sources:
 >
 > 「還差一點……一定要活著……活著回去……」\
 > ——時間那頭傳來的亡語未曾消融
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》琉音角色展示｜已讀亂回](https://www.youtube.com/watch?v=Bdcbl0-8mwI) | 2025-11-25 |
 
 ## 基礎屬性
 

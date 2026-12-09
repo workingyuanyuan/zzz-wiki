@@ -29,6 +29,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「热门卡司」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "生日快乐猫又｜绰绰有鱼"
+    url: https://zenless.hoyoverse.com/en-us/news/158027
+  - title: "生日快乐猫又｜来源明确的礼物"
+    url: https://zenless.hoyoverse.com/en-us/news/165427
+  - title: "无法拒绝的条件｜《绝区零》猫又角色展示"
+    url: https://zenless.hoyoverse.com/en-us/news/122977
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -48,6 +54,7 @@ sources:
 | 特性 | 强攻 |
 | 阵营 | 狡兔屋 |
 | 全名 | 猫宫又奈 |
+| 生日 | 7 月 30 日 |
 | 专属音擎 | [钢铁肉垫](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段 |
@@ -65,6 +72,12 @@ sources:
 > 身手矫健，行事大胆。再危险的空洞也敢往里钻。\
 > 「猫爱吃鱼」其实是一种不正确的刻板印象。但猫又确实爱吃鱼。\
 > 经历过许多「好奇心害死猫」的瞬间，也见识过不少不能说的秘密。
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [无法拒绝的条件丨《绝区零》猫又角色展示](https://www.youtube.com/watch?v=Q2jboOEMt9I) | 2024-03-22 |
 
 ## 基础属性
 

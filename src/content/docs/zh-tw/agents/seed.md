@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159176
   - title: "2.7版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/163500
+  - title: "生日快樂「席德」｜花開半時"
+    url: https://zenless.hoyoverse.com/en-us/news/160970
+  - title: "生日快樂「席德」｜再來一次！"
+    url: https://zenless.hoyoverse.com/en-us/news/167412
+  - title: "《絕區零》「席德」角色展示｜白色惡魔"
+    url: https://zenless.hoyoverse.com/en-us/news/159126
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +52,7 @@ sources:
 | 屬性 | 電 |
 | 特性 | 強攻 |
 | 陣營 | 奧波勒斯小隊 |
+| 生日 | 11 月 22 日 |
 | 專屬音擎 | [機巧心種](/zh-tw/w-engines/) |
 | 加入版本 | [2.2 版](/zh-tw/versions/2-2/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -69,6 +76,12 @@ sources:
 >
 > 「來歷不明、充滿危險氣息的冷血怪物……『老席德』，她真的值得你付出性命來守護嗎？」\
 > ——女人凝視著手中早已泛黃的體檢報告單
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》「席德」角色展示｜白色惡魔](https://www.youtube.com/watch?v=Y8vsAGwvThM) | 2025-09-01 |
 
 ## 基礎屬性
 

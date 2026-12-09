@@ -31,6 +31,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159176
   - title: "V2.8 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/164330
+  - title: "Happy Birthday Orphie & Magus | Setting the Candles Ablaze"
+    url: https://zenless.hoyoverse.com/en-us/news/160669
+  - title: "Happy Birthday Orphie & Magus 丨 Special Approval"
+    url: https://zenless.hoyoverse.com/en-us/news/167088
+  - title: "Orphie & Magus Character Demo - \"Overheated Barrel\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/159622
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -49,6 +55,7 @@ sources:
 | Attribute | Fire |
 | Specialty | Attack |
 | Faction | Obol Squad |
+| Birthday | November 3 |
 | Signature W-Engine | [Bellicose Blaze](/w-engines/) |
 | Added in | [Version 2.2](/versions/2-2/) |
 | Obtained | Exclusive Channels (limited) |
@@ -72,6 +79,12 @@ sources:
 >
 > "This time, let's take up the oars and row across the River Styx with our own hands."\
 > — Colonel Isolde
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Orphie & Magus Character Demo - "Overheated Barrel" \| Zenless Zone Zero](https://www.youtube.com/watch?v=jaxcn1kja9Y) | 2025-09-23 |
 
 ## Base stats
 

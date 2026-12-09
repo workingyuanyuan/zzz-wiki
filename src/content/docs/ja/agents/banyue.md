@@ -26,6 +26,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "Ver.2.4「遥かなる深淵に臨めども」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/161086
+  - title: "ハッピーバースデー、盤岳丨悪を断ち善を修めよ"
+    url: https://zenless.hoyoverse.com/en-us/news/165347
+  - title: "盤岳 エキシビション「武道審査」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/161522
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -44,6 +48,7 @@ sources:
 | 属性 | 炎 |
 | 特性 | 命破 |
 | 陣営 | クランプスの黒枝 |
+| 誕生日 | 7月24日 |
 | モチーフ音動機 | [金剛不壊怒髪衝冠](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.4](/ja/versions/2-4/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -71,6 +76,12 @@ sources:
 > 「…この先、君が下す決断は…君がこの世界に存在していること、\
 > また『心』が存在するということの、何よりの宣言となるだろう」\
 > ――「新生」の時、おぼろげな囁き
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [盤岳 エキシビション「武道審査」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=sPvoLeIlZAk) | 2025-12-16 |
 
 ## 基礎ステータス
 

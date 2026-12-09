@@ -24,6 +24,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「直如朱丝绳」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/155216
+  - title: "生日快乐朱鸢｜好的计划允许惊喜发生"
+    url: https://zenless.hoyoverse.com/en-us/news/125599
+  - title: "生日快乐朱鸢｜平凡和珍贵相同"
+    url: https://zenless.hoyoverse.com/en-us/news/159076
+  - title: "生日快乐朱鸢｜番茄学习法"
+    url: https://zenless.hoyoverse.com/en-us/news/165922
+  - title: "《绝区零》朱鸢角色展示｜全天候·朱鸢长官！"
+    url: https://zenless.hoyoverse.com/en-us/news/124942
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -42,6 +50,7 @@ sources:
 | 属性 | 以太 |
 | 特性 | 强攻 |
 | 阵营 | 刑侦特勤组 |
+| 生日 | 9 月 1 日 |
 | 专属音擎 | [防暴者Ⅵ型](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 独家频段（限定） |
@@ -62,6 +71,12 @@ sources:
 > ——新晋治安巡查\
 > **「现在叫队长，以后可是要叫局长哦\~」**\
 > ——夜班首席担当
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》朱鸢角色展示 \| 全天候·朱鸢长官！](https://www.youtube.com/watch?v=0JmdwCmuA0I) | 2024-07-23 |
 
 ## 基础属性
 

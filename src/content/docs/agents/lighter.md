@@ -29,6 +29,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126739
   - title: "V1.7 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/155886
+  - title: "Happy Birthday, Lighter | Drinking Alone Under the Moon"
+    url: https://zenless.hoyoverse.com/en-us/news/127618
+  - title: "Happy Birthday Lighter | Cheesetopia Champ"
+    url: https://zenless.hoyoverse.com/en-us/news/161689
+  - title: "Agent Combat Intel: Lighter | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/127003
+  - title: "Lighter Character Demo - \"TKO\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/127085
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -47,6 +55,7 @@ sources:
 | Attribute | Fire |
 | Specialty | Stun |
 | Faction | Sons of Calydon |
+| Birthday | December 27 |
 | Signature W-Engine | [Blazing Laurel](/w-engines/) |
 | Added in | [Version 1.3](/versions/1-3/) |
 | Obtained | Exclusive Channels (limited) |
@@ -71,6 +80,13 @@ sources:
 >
 > "Even without cheers and applause, he's still a true champion."\
 > — A retired mercenary
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Lighter \| Zenless Zone Zero](https://www.youtube.com/watch?v=Gk9HAZvxeWE) | 2024-11-19 |
+| [Lighter Character Demo - "TKO" \| Zenless Zone Zero](https://www.youtube.com/watch?v=wKByj5l5HKQ) | 2024-11-22 |
 
 ## Base stats
 

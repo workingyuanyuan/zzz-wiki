@@ -34,6 +34,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126054
   - title: "V2.0 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/157218
+  - title: "Happy Birthday Caesar | Pink Pages"
+    url: https://zenless.hoyoverse.com/en-us/news/154736
+  - title: "Happy Birthday Caesar | Desert Blossom"
+    url: https://zenless.hoyoverse.com/en-us/news/163150
+  - title: "Agent Combat Intel: Caesar | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/125984
+  - title: "Caesar Character Demo - \"Calydon's Ride\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/126012
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -53,6 +61,7 @@ sources:
 | Specialty | Defense |
 | Faction | Sons of Calydon |
 | Full name | Caesar King |
+| Birthday | March 16 |
 | Signature W-Engine | [Tusks of Fury](/w-engines/) |
 | Added in | [Version 1.2](/versions/1-2/) |
 | Obtained | Exclusive Channels (limited) |
@@ -76,6 +85,13 @@ sources:
 >
 > "Ah?"\
 > – The table leg that was inadvertently smashed to smithereens by Caesar's pinky toe, if it could speak
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Caesar \| Zenless Zone Zero](https://www.youtube.com/watch?v=NihInQv5Iyk) | 2024-09-17 |
+| [Caesar Character Demo - "Calydon's Ride" \| Zenless Zone Zero](https://www.youtube.com/watch?v=d17pewXhrI8) | 2024-09-20 |
 
 ## Base stats
 

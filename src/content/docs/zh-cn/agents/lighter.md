@@ -29,6 +29,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126739
   - title: "1.7版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/155886
+  - title: "生日快乐莱特｜月下独酌"
+    url: https://zenless.hoyoverse.com/en-us/news/127618
+  - title: "生日快乐莱特｜芝心冠军"
+    url: https://zenless.hoyoverse.com/en-us/news/161689
+  - title: "《绝区零》代理人战斗情报：莱特"
+    url: https://zenless.hoyoverse.com/en-us/news/127003
+  - title: "《绝区零》莱特角色展示｜TKO"
+    url: https://zenless.hoyoverse.com/en-us/news/127085
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -47,6 +55,7 @@ sources:
 | 属性 | 火 |
 | 特性 | 击破 |
 | 阵营 | 卡吕冬之子 |
+| 生日 | 12 月 27 日 |
 | 专属音擎 | [焰心桂冠](/zh-cn/w-engines/) |
 | 加入版本 | [1.3 版](/zh-cn/versions/1-3/) |
 | 取得方式 | 独家频段（限定） |
@@ -70,6 +79,13 @@ sources:
 >
 > 「即使没有欢呼和掌声，他也是一位真正的冠军。」\
 > ——一位退役的雇佣兵
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》代理人战斗情报：莱特](https://www.youtube.com/watch?v=Gk9HAZvxeWE) | 2024-11-19 |
+| [《绝区零》莱特角色展示 \| TKO](https://www.youtube.com/watch?v=wKByj5l5HKQ) | 2024-11-22 |
 
 ## 基础属性
 

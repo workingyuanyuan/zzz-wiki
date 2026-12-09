@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161728
   - title: "3.0版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/164735
+  - title: "生日快乐小光｜火慢一分，香多一分"
+    url: https://zenless.hoyoverse.com/en-us/news/162223
+  - title: "桌布分享｜叶瞬光主题桌布"
+    url: https://zenless.hoyoverse.com/en-us/news/162002
+  - title: "《绝区零》叶瞬光角色展示｜光年效应"
+    url: https://zenless.hoyoverse.com/en-us/news/161736
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +52,7 @@ sources:
 | 属性 | 凛刃（物理） |
 | 特性 | 强攻 |
 | 阵营 | 云岿山 |
+| 生日 | 1 月 20 日 |
 | 专属音擎 | [云霓孤光](/zh-cn/w-engines/) |
 | 加入版本 | [2.5 版](/zh-cn/versions/2-5/) |
 | 取得方式 | 独家频段（限定） |
@@ -70,6 +77,12 @@ sources:
 >
 > 「她的日记里可有不少关于你的事喔…想看吗？我会帮你保密的\~」\
 > ——危险的耳语布满陷阱
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》叶瞬光角色展示 \| 光年效应](https://www.youtube.com/watch?v=D_MtaEZRy3E) | 2025-12-29 |
 
 ## 基础属性
 

@@ -39,6 +39,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159104
   - title: "Ver.2.5期間限定チャンネル"
     url: https://zenless.hoyoverse.com/en-us/news/161695
+  - title: "【ハッピーバースデー、アンビー】一度食べたら…"
+    url: https://zenless.hoyoverse.com/en-us/news/154418
+  - title: "ハッピーバースデー、アンビー丨0号・誕生日プレゼント"
+    url: https://zenless.hoyoverse.com/en-us/news/162670
+  - title: "キネマティック・サンダー|『ゼンレスゾーンゼロ』アンビー実戦紹介"
+    url: https://zenless.hoyoverse.com/en-us/news/114224
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -58,6 +64,7 @@ sources:
 | 特性 | 撃破 |
 | 陣営 | 邪兎屋 |
 | フルネーム | アンビー・デマラ |
+| 誕生日 | 2月20日 |
 | モチーフ音動機 | [デマラ式電池Ⅱ型](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |
@@ -74,6 +81,12 @@ sources:
 > 性格は冷静沈着。長年の訓練を受けてきたかのような、効率的で洗練された戦闘スタイルを持つ。\
 > ひょんなことからニコに「拾われ」、「邪兎屋」の一員となった。それ以降、ニコには刷り込み効果に近い感情を持っている。\
 > 一番の趣味は映画鑑賞。しかし常識に欠けるため、よく物語の内容を本当のことだと信じてしまう傾向にある。
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [キネマティック・サンダー\|『ゼンレスゾーンゼロ』アンビー実戦紹介](https://www.youtube.com/watch?v=rHsRaNeRFrI) | 2023-12-29 |
 
 ## 基礎ステータス
 

@@ -45,6 +45,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "Version 1.5 \"Astra-nomical Moment\" Update Details"
     url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "Happy Birthday Nicole | Quick Win"
+    url: https://zenless.hoyoverse.com/en-us/news/126858
+  - title: "Happy Birthday Nicole | The Moon and Six Dennies"
+    url: https://zenless.hoyoverse.com/en-us/news/160823
+  - title: "Happy Birthday, Nicole | Recycling Old Appliances"
+    url: https://zenless.hoyoverse.com/en-us/news/167305
+  - title: "When Business Comes Knocking | Zenless Zone Zero Nicole Character Demo"
+    url: https://zenless.hoyoverse.com/en-us/news/113831
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -64,6 +72,7 @@ sources:
 | Specialty | Support |
 | Faction | Cunning Hares AKA Gentle House |
 | Full name | Nicole Demara |
+| Birthday | November 11 |
 | Signature W-Engine | [The Vault](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel), Exclusive Channels |
@@ -83,6 +92,12 @@ sources:
 > She's been on the streets for many years, and has a reputation among her peers as being exceedingly cunning.\
 > She's been blacklisted by many clients due to her all-or nothing approach.\
 > She loves money, but is surprisingly bad at managing it, leaving the Cunning Hares constantly on the edge of bankruptcy and owing many debts.
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [When Business Comes Knocking \| Zenless Zone Zero Nicole Character Demo](https://www.youtube.com/watch?v=BA5eUSejUiQ) | 2023-12-01 |
 
 ## Base stats
 

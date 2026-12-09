@@ -42,6 +42,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162496
   - title: "Ver.3.2期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "【ハッピーバースデー、ビリー】ミラクルスターライト"
+    url: https://zenless.hoyoverse.com/en-us/news/127091
+  - title: "ハッピーバースデー、ビリー｜正真正銘、限定品"
+    url: https://zenless.hoyoverse.com/en-us/news/161066
+  - title: "ハッピーバースデー、ビリー｜スターライト・ビリー・エアリアル"
+    url: https://zenless.hoyoverse.com/en-us/news/167430
+  - title: "イッツ・ショータイム！|『ゼンレスゾーンゼロ』ビリー実戦紹介"
+    url: https://zenless.hoyoverse.com/en-us/news/113729
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -61,6 +69,7 @@ sources:
 | 特性 | 強攻 |
 | 陣営 | 邪兎屋 |
 | フルネーム | ビリー・キッド |
+| 誕生日 | 11月25日 |
 | モチーフ音動機 | [なんちゃってスターライトエンジン](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |
@@ -78,6 +87,12 @@ sources:
 > 特撮ドラマ『スターライトナイト』の熱狂的なファンで、スターライトナイトと自称したり、劇中のセリフを真似したりすることが多い。\
 > 威力の高い2丁のリボルバーを愛用し、「娘たち」と呼んでいる。旧知から譲り受けた特注品らしい。\
 > 一見頼りないが、本領を発揮すればあらゆるトラブルが立ちはだかろうとも悠々と片付けることができる。
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [イッツ・ショータイム！\|『ゼンレスゾーンゼロ』ビリー実戦紹介](https://www.youtube.com/watch?v=VAdc58euHaQ) | 2023-11-22 |
 
 ## 基礎ステータス
 

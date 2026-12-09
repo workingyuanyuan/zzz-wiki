@@ -29,6 +29,10 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「熱門卡司」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "生日快樂珂蕾妲｜大人的樣子"
+    url: https://zenless.hoyoverse.com/en-us/news/158539
+  - title: "生日快樂珂蕾妲｜工地下午茶"
+    url: https://zenless.hoyoverse.com/en-us/news/165612
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -48,6 +52,7 @@ sources:
 | 特性 | 擊破 |
 | 陣營 | 白祇重工 |
 | 全名 | 珂蕾妲·貝洛伯格 |
+| 生日 | 8 月 10 日 |
 | 專屬音擎 | [燃獄齒輪](/zh-tw/w-engines/) |
 | 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
 | 取得方式 | 「熱門卡司」常駐頻道 |

@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "V3.2 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "Happy Birthday Corin | Sharing Cake"
+    url: https://zenless.hoyoverse.com/en-us/news/156653
+  - title: "Happy Birthday Corin | Housekeeping Idol"
+    url: https://zenless.hoyoverse.com/en-us/news/164403
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -63,6 +67,7 @@ sources:
 | Specialty | Attack |
 | Faction | Victoria Housekeeping Co. |
 | Full name | Corin Wickes |
+| Birthday | June 2 |
 | Signature W-Engine | [Housekeeper](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel), Exclusive Channels |

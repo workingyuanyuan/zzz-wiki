@@ -45,6 +45,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "Ver.1.5「輝きのモーメント」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "ハッピーバースデー、ニコ｜脱兎の如く"
+    url: https://zenless.hoyoverse.com/en-us/news/126858
+  - title: "ハッピーバースデー、ニコ｜月と六ディニー"
+    url: https://zenless.hoyoverse.com/en-us/news/160823
+  - title: "ハッピーバースデー、ニコ｜家電回収のご相談"
+    url: https://zenless.hoyoverse.com/en-us/news/167305
+  - title: "ビジネスのちから | 『ゼンレスゾーンゼロ』ニコ実戦紹介"
+    url: https://zenless.hoyoverse.com/en-us/news/113831
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -64,6 +72,7 @@ sources:
 | 特性 | 支援 |
 | 陣営 | 邪兎屋 |
 | フルネーム | ニコ・デマラ |
+| 誕生日 | 11月11日 |
 | モチーフ音動機 | [ザ・ボールト](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |
@@ -82,6 +91,12 @@ sources:
 > 新エリー都の街中で鍛えられた「食わせ者」、同業者の間では「賢い兎は三つの隠し穴を持つが、ニコは三百も持っている」と「褒め称え」られている。\
 > 狡猾かつ手段を選ばないやり方が災いして、ブラックリストにたびたび登録される。\
 > お金が大好きなのに、金銭感覚に疎い。そのため「邪兎屋」は長年赤字続きで、多額の借金を背負っている。
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [ビジネスのちから \| 『ゼンレスゾーンゼロ』ニコ実戦紹介](https://www.youtube.com/watch?v=FljgTqV8X9w) | 2023-12-01 |
 
 ## 基礎ステータス
 

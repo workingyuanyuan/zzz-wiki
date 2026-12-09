@@ -39,6 +39,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159104
   - title: "V2.5 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/161695
+  - title: "Happy Birthday Anby | A Single Bite Is All It Takes"
+    url: https://zenless.hoyoverse.com/en-us/news/154418
+  - title: "Happy Birthday Anby | Birthday Present Zero - Anby"
+    url: https://zenless.hoyoverse.com/en-us/news/162670
+  - title: "Thunderbolt Silhouette | Zenless Zone Zero Anby Character Demo"
+    url: https://zenless.hoyoverse.com/en-us/news/114224
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -58,6 +64,7 @@ sources:
 | Specialty | Stun |
 | Faction | Cunning Hares AKA Gentle House |
 | Full name | Anby Demara |
+| Birthday | February 20 |
 | Signature W-Engine | [Demara Battery Mark II](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel), Exclusive Channels |
@@ -74,6 +81,12 @@ sources:
 > She is calm and collected, and unusually competent and efficient in combat, almost as if she'd had years of training.\
 > In an unexpected incident, Nicole brought her back to the Cunning Hares, and she's has an emotional independence on her ever since.\
 > She loves watching movies, but due to certain lack of common sense she seems to almost think them real-life stories.
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Thunderbolt Silhouette \| Zenless Zone Zero Anby Character Demo](https://www.youtube.com/watch?v=Y2HTc9JZvwc) | 2023-12-29 |
 
 ## Base stats
 

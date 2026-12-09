@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "2.8 버전 「뉴: 에리두의 일몰」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "스타라이트·빌리 캐릭터 플레이 「기사 등장! (소장판)」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/164316
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -68,6 +70,12 @@ sources:
 >
 > 「오직 선택받은 자들만이 별빛 기사가 될 수 있다고 생각하나? 아니, 어둠 앞에서도 용기를 품고 있다면——별빛은 너의 부름에 응답할지니!」\
 > ——〈별빛 기사〉 시즌 2 제7화
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [스타라이트·빌리 캐릭터 플레이 「기사 등장! (소장판)」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=Ud6TIb0Vc5k) | 2026-05-22 |
 
 ## 기본 스탯
 

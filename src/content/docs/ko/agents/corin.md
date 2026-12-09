@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "3.2 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "생일 축하해 코린 | 케이크 반쪽을 나눠드릴게요"
+    url: https://zenless.hoyoverse.com/en-us/news/156653
+  - title: "생일 축하해, 코린 | 하우스키핑 아이돌"
+    url: https://zenless.hoyoverse.com/en-us/news/164403
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -63,6 +67,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 빅토리아 하우스키핑 |
 | 전체 이름 | 코린 위크스 |
+| 생일 | 6월 2일 |
 | 전용 W-엔진 | [하우스키퍼](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |

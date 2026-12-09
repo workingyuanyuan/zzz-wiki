@@ -31,6 +31,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "Happy Birthday Aria｜Surprise Segment"
+    url: https://zenless.hoyoverse.com/en-us/news/164610
+  - title: "Aria Character Demo - \"Prelude: Mechanical Desire\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/162972
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -49,6 +53,7 @@ sources:
 | Attribute | Ether |
 | Specialty | Anomaly |
 | Faction | Angels of Delusion |
+| Birthday | June 7 |
 | Signature W-Engine | [Angel in the Shell](/w-engines/) |
 | Added in | [Version 2.6](/versions/2-6/) |
 | Obtained | Exclusive Channels (limited) |
@@ -73,6 +78,12 @@ sources:
 >
 > "Mom! There was this super pretty lady in the Hollow just now... She saved me while singing and dancing!"\
 > — Ethereals may not be into music, but luckily, Aria's got some pretty metal skills up her sleeve
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Aria Character Demo - "Prelude: Mechanical Desire" \| Zenless Zone Zero](https://www.youtube.com/watch?v=eFaQVb4mneE) | 2026-03-01 |
 
 ## Base stats
 

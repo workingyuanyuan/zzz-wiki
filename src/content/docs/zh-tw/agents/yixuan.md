@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156753
   - title: "2.6版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/162496
+  - title: "生日快樂儀玄｜園蔬愈珍饈"
+    url: https://zenless.hoyoverse.com/en-us/news/161237
+  - title: "生日快樂儀玄｜師門同慶"
+    url: https://zenless.hoyoverse.com/en-us/news/167598
+  - title: "《絕區零》儀玄角色展示｜決戰武道之巔"
+    url: https://zenless.hoyoverse.com/en-us/news/156643
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +52,7 @@ sources:
 | 屬性 | 玄墨（以太） |
 | 特性 | 命破 |
 | 陣營 | 雲巋山 |
+| 生日 | 12 月 3 日 |
 | 專屬音擎 | [青溟籠舍](/zh-tw/w-engines/) |
 | 加入版本 | [2.0 版](/zh-tw/versions/2-0/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -69,6 +76,12 @@ sources:
 >
 > 「那夜，天火燒紅半邊雲，雲巋山的師父們沉默無言，走入了那無邊無盡的黑夜裡……」\
 > ——在飲茶仙總能聽到關於「那時」的故事
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》儀玄角色展示｜決戰武道之巔](https://www.youtube.com/watch?v=uGbnfOXdb3c) | 2025-05-30 |
 
 ## 基礎屬性
 

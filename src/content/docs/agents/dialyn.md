@@ -28,6 +28,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "V3.1 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "Happy Birthday Dialyn | Fluff and Fur Day"
+    url: https://zenless.hoyoverse.com/en-us/news/164361
+  - title: "Dialyn Character Demo - \"Read & Replied Randomly\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/161079
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -46,6 +50,7 @@ sources:
 | Attribute | Physical |
 | Specialty | Stun |
 | Faction | Krampus Compliance Authority |
+| Birthday | May 28 |
 | Signature W-Engine | [Yesterday Calls](/w-engines/) |
 | Added in | [Version 2.4](/versions/2-4/) |
 | Obtained | Exclusive Channels (limited) |
@@ -69,6 +74,12 @@ sources:
 >
 > "Almost... I have to... Survive..."\
 > — Dying words from the other side that have yet to melt away
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Dialyn Character Demo - "Read & Replied Randomly" \| Zenless Zone Zero](https://www.youtube.com/watch?v=e0LoXFGJjSU) | 2025-11-25 |
 
 ## Base stats
 

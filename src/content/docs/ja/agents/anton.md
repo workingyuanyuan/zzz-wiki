@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "Ver.3.2期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/165979
+  - title: "ハッピーバースデー、アンドー丨業界のチャンピオン！"
+    url: https://zenless.hoyoverse.com/en-us/news/155704
+  - title: "ハッピーバースデー、アンドー｜無下にはできない厚意"
+    url: https://zenless.hoyoverse.com/en-us/news/163817
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -63,6 +67,7 @@ sources:
 | 特性 | 強攻 |
 | 陣営 | 白祇重工 |
 | フルネーム | アンドー·イワノフ |
+| 誕生日 | 5月2日 |
 | モチーフ音動機 | [ドリルリグ-レッドシャフト](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |

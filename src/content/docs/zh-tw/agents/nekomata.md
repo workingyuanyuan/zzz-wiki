@@ -29,6 +29,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「熱門卡司」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "生日快樂貓又｜綽綽有魚"
+    url: https://zenless.hoyoverse.com/en-us/news/158027
+  - title: "生日快樂貓又｜來源明確的禮物"
+    url: https://zenless.hoyoverse.com/en-us/news/165427
+  - title: "無法拒絕的條件｜《絕區零》貓又角色展示"
+    url: https://zenless.hoyoverse.com/en-us/news/122977
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -48,6 +54,7 @@ sources:
 | 特性 | 強攻 |
 | 陣營 | 狡兔屋 |
 | 全名 | 貓宮又奈 |
+| 生日 | 7 月 30 日 |
 | 專屬音擎 | [鋼鐵肉墊](/zh-tw/w-engines/) |
 | 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
 | 取得方式 | 「熱門卡司」常駐頻道 |
@@ -65,6 +72,12 @@ sources:
 > 身手矯健，行事大膽。再危險的空洞也敢進去探一探。\
 > 「貓愛吃魚」其實是一種不正確的刻板印象。但貓又確實愛吃魚。\
 > 經歷過許多「好奇心害死貓」的瞬間，也見識過不少不能說的秘密。
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [無法拒絕的條件｜《絕區零》貓又角色展示](https://www.youtube.com/watch?v=cJzdDyzfif0) | 2024-03-22 |
 
 ## 基礎屬性
 

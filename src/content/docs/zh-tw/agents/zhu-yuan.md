@@ -24,6 +24,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「直如朱絲繩」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/155216
+  - title: "生日快樂朱鳶｜好的計劃允許驚喜發生"
+    url: https://zenless.hoyoverse.com/en-us/news/125599
+  - title: "生日快樂朱鳶｜平凡和珍貴相同"
+    url: https://zenless.hoyoverse.com/en-us/news/159076
+  - title: "生日快樂朱鳶｜番茄學習法"
+    url: https://zenless.hoyoverse.com/en-us/news/165922
+  - title: "《絕區零》朱鳶角色展示｜全天候·朱鳶長官！"
+    url: https://zenless.hoyoverse.com/en-us/news/124942
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -42,6 +50,7 @@ sources:
 | 屬性 | 以太 |
 | 特性 | 強攻 |
 | 陣營 | 刑偵特勤組 |
+| 生日 | 9 月 1 日 |
 | 專屬音擎 | [防暴者Ⅵ型](/zh-tw/w-engines/) |
 | 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -62,6 +71,12 @@ sources:
 > ——新晉治安巡查\
 > **「現在叫隊長，以後可是要叫局長哦\~」**\
 > ——夜班首席代表
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》朱鳶角色展示｜全天候·朱鳶長官！](https://www.youtube.com/watch?v=m6jZr1T0Bww) | 2024-07-23 |
 
 ## 基礎屬性
 

@@ -30,6 +30,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "Happy Birthday Nangong Yu 丨 One-of-a-Kind Grand Prize"
+    url: https://zenless.hoyoverse.com/en-us/news/166496
+  - title: "Nangong Yu Character Demo - \"Full-Combo Angel\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/163204
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -48,6 +52,7 @@ sources:
 | Attribute | Ether |
 | Specialty | Stun |
 | Faction | Angels of Delusion |
+| Birthday | September 29 |
 | Signature W-Engine | [Neon Fantasies](/w-engines/) |
 | Added in | [Version 2.7](/versions/2-7/) |
 | Obtained | Exclusive Channels (limited) |
@@ -72,6 +77,12 @@ sources:
 >
 > "My biggest headache? It's gotta be 'keeping those two in check'... My greatest joy? I already told you that too\~"\
 > — At the Angels of Delusion, everyone's got their own responsibilities, and she's the one that dictates those responsibilities
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Nangong Yu Character Demo - "Full-Combo Angel" \| Zenless Zone Zero](https://www.youtube.com/watch?v=01YuCEPTK8c) | 2026-03-20 |
 
 ## Base stats
 

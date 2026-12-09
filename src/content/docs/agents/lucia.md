@@ -27,6 +27,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "Version 2.3 \"Memories of Dreams Bygone\" Update Details"
     url: https://zenless.hoyoverse.com/en-us/news/160259
+  - title: "Happy Birthday Lucia | Tight Embrace"
+    url: https://zenless.hoyoverse.com/en-us/news/163166
+  - title: "Lucia Character Demo - \"Identifying Popular Ethereals on Inter-Knot\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/160112
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -45,6 +49,7 @@ sources:
 | Attribute | Ether |
 | Specialty | Support |
 | Faction | Spook Shack |
+| Birthday | March 17 |
 | Signature W-Engine | [Dreamlit Hearth](/w-engines/) |
 | Added in | [Version 2.3](/versions/2-3/) |
 | Obtained | Exclusive Channels (limited) |
@@ -68,6 +73,12 @@ sources:
 >
 > "No fair!! That's not even a Starlight Knight move!"\
 > — The kid in the park whose every move gets blocked by the "Dullahan Chop"
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Lucia Character Demo - "Identifying Popular Ethereals on Inter-Knot" \| Zenless Zone Zero](https://www.youtube.com/watch?v=rT6FVNzD02E) | 2025-10-10 |
 
 ## Base stats
 

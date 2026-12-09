@@ -31,6 +31,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159176
   - title: "2.8 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/164330
+  - title: "생일 축하해, 오피 & 「도깨비불」 | 촛불에 불을 붙이자!"
+    url: https://zenless.hoyoverse.com/en-us/news/160669
+  - title: "생일 축하해, 오피 & 「도깨비불」 | 특별 승인"
+    url: https://zenless.hoyoverse.com/en-us/news/167088
+  - title: "오피 & 「도깨비불」 캐릭터 플레이 「과열된 총열」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/159622
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -50,6 +56,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 오볼로스 소대 |
 | 전체 이름 | 오피 & 「도깨비불」 |
+| 생일 | 11월 3일 |
 | 전용 W-엔진 | [소란한 총성과 화염](/ko/w-engines/) |
 | 추가 버전 | [2.2 버전](/ko/versions/2-2/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -73,6 +80,12 @@ sources:
 >
 > 「이번에는 직접 저승의 강을 건너는 노를 잡아보렴」\
 > ——이졸데 대령
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [오피 & 「도깨비불」 캐릭터 플레이 「과열된 총열」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=pDLCDVIVjG0) | 2025-09-23 |
 
 ## 기본 스탯
 

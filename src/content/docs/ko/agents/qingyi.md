@@ -27,6 +27,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125244
   - title: "「옥호빙처럼 푸른」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/129809
+  - title: "생일 축하해, 청의 | 뜻밖의 전개"
+    url: https://zenless.hoyoverse.com/en-us/news/127769
+  - title: "생일 축하해, 청의 | 우아하게 드리운 낚싯줄"
+    url: https://zenless.hoyoverse.com/en-us/news/161809
+  - title: "에이전트 전투 정보: 청의 〈젠레스 존 제로〉"
+    url: https://zenless.hoyoverse.com/en-us/news/125137
+  - title: "청의 캐릭터 플레이 「푸릇한 자태와 성숙한 영혼」 | 〈젠레스 존 제로〉"
+    url: https://zenless.hoyoverse.com/en-us/news/125185
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -45,6 +53,7 @@ sources:
 | 속성 | 전기 |
 | 특성 | 격파 |
 | 진영 | 형사특수팀 |
+| 생일 | 1월 1일 |
 | 전용 W-엔진 | [맑은 옥주전자](/ko/w-engines/) |
 | 추가 버전 | [1.1 버전](/ko/versions/1-1/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -68,6 +77,13 @@ sources:
 >
 > 「그대는 도리를 알고 정세를 읽을 줄 아는 자인 것 같군」\
 > ——고전 무협 영화
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 청의 〈젠레스 존 제로〉](https://www.youtube.com/watch?v=th5RHQbbzi0) | 2024-08-06 |
+| [청의 캐릭터 플레이 「푸릇한 자태와 성숙한 영혼」 \| 〈젠레스 존 제로〉](https://www.youtube.com/watch?v=e-J1-BnRVSs) | 2024-08-10 |
 
 ## 기본 스탯
 

@@ -29,6 +29,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "Ver.3.2「秘密と、過去と、彼女たちと」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "ハッピーバースデー、千夏｜Summer Dreaming Angel"
+    url: https://zenless.hoyoverse.com/en-us/news/165274
+  - title: "千夏 エキシビション「夢を描くサンプル」｜ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/162478
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -47,6 +51,7 @@ sources:
 | 属性 | 物理 |
 | 特性 | 支援 |
 | 陣営 | 妄想エンジェル |
+| 誕生日 | 7月18日 |
 | モチーフ音動機 | [想いが織りなす歌](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.6](/ja/versions/2-6/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -75,6 +80,12 @@ sources:
 > ダンスを練習してるときと、ネコミミを無理やりつけたときもだけど」\
 > ——天使たちがリハーサルに夢中になっている隙に、\
 > ショッピングアプリを開く彼女たちの「先生」
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [千夏 エキシビション「夢を描くサンプル」｜ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=FJ0HD6RC6PY) | 2026-02-02 |
 
 ## 基礎ステータス
 

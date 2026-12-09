@@ -29,6 +29,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "3.2版本「她與她的隱秘往事」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "生日快樂千夏｜仲夏之夢"
+    url: https://zenless.hoyoverse.com/en-us/news/165274
+  - title: "《絕區零》千夏角色展示｜築夢取樣"
+    url: https://zenless.hoyoverse.com/en-us/news/162478
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -47,6 +51,7 @@ sources:
 | 屬性 | 物理 |
 | 特性 | 支援 |
 | 陣營 | 妄想天使 |
+| 生日 | 7 月 18 日 |
 | 專屬音擎 | [思絡成歌](/zh-tw/w-engines/) |
 | 加入版本 | [2.6 版](/zh-tw/versions/2-6/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -71,6 +76,12 @@ sources:
 >
 > 「千夏彈著琴唱歌的時候，會讓人情不自禁地露出微笑……練舞和被迫戴貓耳頭飾的時候也是。」\
 > ——趁著天使們沉浸在排練中，她們的「老師」打開了購物軟體
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》千夏角色展示｜築夢取樣](https://www.youtube.com/watch?v=oyonmosiXFA) | 2026-02-02 |
 
 ## 基礎屬性
 

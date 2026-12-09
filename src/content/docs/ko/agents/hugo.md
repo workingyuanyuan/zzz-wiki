@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155604
   - title: "2.4 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/161024
+  - title: "생일 축하해, 휴고 | 이렇게 큰 다이아몬드를…"
+    url: https://zenless.hoyoverse.com/en-us/news/158859
+  - title: "생일 축하해, 휴고 | 달빛의 결정"
+    url: https://zenless.hoyoverse.com/en-us/news/165798
+  - title: "휴고 캐릭터 플레이 「종말의 주모자」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/155814
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -46,6 +52,7 @@ sources:
 | 속성 | 얼음 |
 | 특성 | 강공 |
 | 진영 | 모킹버드 |
+| 생일 | 8월 20일 |
 | 전용 W-엔진 | [천변하는 태양의 몰락](/ko/w-engines/) |
 | 추가 버전 | [1.7 버전](/ko/versions/1-7/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -68,6 +75,12 @@ sources:
 >
 > 「위조 화폐를 알면, 위조 화폐를 막을 수 있습니다. 데니를 소중히 하기, 모두의 책임입니다」\
 > ——뉴에리두 치안국 안내
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [휴고 캐릭터 플레이 「종말의 주모자」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=n161UP01GPw) | 2025-05-09 |
 
 ## 기본 스탯
 

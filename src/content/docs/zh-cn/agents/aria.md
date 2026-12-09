@@ -31,6 +31,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "3.2版本「她与她的隐秘往事」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "生日快乐爱芮｜惊喜环节"
+    url: https://zenless.hoyoverse.com/en-us/news/164610
+  - title: "《绝区零》爱芮角色展示｜序曲：机芯绮愿"
+    url: https://zenless.hoyoverse.com/en-us/news/162972
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -49,6 +53,7 @@ sources:
 | 属性 | 以太 |
 | 特性 | 异常 |
 | 阵营 | 妄想天使 |
+| 生日 | 6 月 7 日 |
 | 专属音擎 | [壳中之灵](/zh-cn/w-engines/) |
 | 加入版本 | [2.6 版](/zh-cn/versions/2-6/) |
 | 取得方式 | 独家频段（限定） |
@@ -73,6 +78,12 @@ sources:
 >
 > 「妈妈！刚刚在空洞里，是一个特别漂亮的姐姐…唱着歌跳着舞地救了我！」\
 > ——以骸不爱听歌，好在爱芮也略懂一些「硬」功夫
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》爱芮角色展示 \| 序曲：机芯绮愿](https://www.youtube.com/watch?v=eFaQVb4mneE) | 2026-03-01 |
 
 ## 基础属性
 

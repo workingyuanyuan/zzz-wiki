@@ -31,6 +31,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "Version 2.5 Exclusive Rescreening & W-Engine Reverberation"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "Happy Birthday Astra | May This Joy Last Year After Year"
+    url: https://zenless.hoyoverse.com/en-us/news/129676
+  - title: "Happy Birthday Astra | Singing the Happiest Melody"
+    url: https://zenless.hoyoverse.com/en-us/news/162456
+  - title: "Agent Combat Intel: Astra Yao | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/127981
+  - title: "Astra Yao Character Demo - \"Ridu Holidays\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/129561
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -49,6 +57,7 @@ sources:
 | Attribute | Ether |
 | Specialty | Support |
 | Faction | Stars of Lyra |
+| Birthday | January 31 |
 | Signature W-Engine | [Elegant Vanity](/w-engines/) |
 | Added in | [Version 1.5](/versions/1-5/) |
 | Obtained | Exclusive Channels (limited) |
@@ -74,6 +83,13 @@ sources:
 >
 > "Don't you get it? In New Eridu, where money talks, they can even strike a match and claim that it is the one and only sun!"\
 > —A controversial Inter-Knot post with over a thousand comments
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Astra Yao \| Zenless Zone Zero](https://www.youtube.com/watch?v=dFBqxmRtXdw) | 2025-01-14 |
+| [Astra Yao Character Demo - "Ridu Holidays" \| Zenless Zone Zero](https://www.youtube.com/watch?v=Tmd0cDFN-I4) | 2025-01-21 |
 
 ## Base stats
 

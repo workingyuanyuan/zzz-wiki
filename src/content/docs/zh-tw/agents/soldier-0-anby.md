@@ -29,6 +29,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "2.5版本獨家重映&音擎迴響"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "《絕區零》零號·安比角色展示｜第零適格者"
+    url: https://zenless.hoyoverse.com/en-us/news/154611
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -70,6 +72,12 @@ sources:
 >
 > 「我的絕望和渴望不過是一場因你降下視線而生的詛咒，你……會斬斷的吧。」\
 > ——是生命？是軀殼？還是永夜裡的一聲嘆息？
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》零號·安比角色展示｜第零適格者](https://www.youtube.com/watch?v=oQkyLwYOo14) | 2025-03-07 |
 
 ## 基礎屬性
 

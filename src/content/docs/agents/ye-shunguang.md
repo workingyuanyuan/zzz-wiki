@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161728
   - title: "V3.0 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/164735
+  - title: "Happy Birthday Xiao'Guang | A Slow and Steady Flavor"
+    url: https://zenless.hoyoverse.com/en-us/news/162223
+  - title: "Wallpaper Sharing | Ye Shunguang Themed Wallpapers"
+    url: https://zenless.hoyoverse.com/en-us/news/162002
+  - title: "Ye Shunguang Character Demo - \"Light-Year Phenomenon\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/161736
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -46,6 +52,7 @@ sources:
 | Attribute | Honed Edge (Physical) |
 | Specialty | Attack |
 | Faction | Yunkui Summit |
+| Birthday | January 20 |
 | Signature W-Engine | [Cloudcleave Radiance](/w-engines/) |
 | Added in | [Version 2.5](/versions/2-5/) |
 | Obtained | Exclusive Channels (limited) |
@@ -70,6 +77,12 @@ sources:
 >
 > "Her diary mentions you quite a fair bit... Wanna take a peek? I'll keep it between us..."\
 > — Dangerous whispers filled with traps
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Ye Shunguang Character Demo - "Light-Year Phenomenon" \| Zenless Zone Zero](https://www.youtube.com/watch?v=D_MtaEZRy3E) | 2025-12-29 |
 
 ## Base stats
 

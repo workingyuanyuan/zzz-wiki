@@ -34,6 +34,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "3.3版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/167269
+  - title: "生日快乐诺姆｜千万布要打扰她！"
+    url: https://zenless.hoyoverse.com/en-us/news/165358
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -53,6 +55,7 @@ sources:
 | 特性 | 击破 |
 | 阵营 | 外务筹策局 |
 | 全名 | 诺姆·霍洛维尔 |
+| 生日 | 7 月 26 日 |
 | 专属音擎 | [首席跟班](/zh-cn/w-engines/) |
 | 加入版本 | [3.0 版](/zh-cn/versions/3-0/) |
 | 取得方式 | 独家频段（限定） |

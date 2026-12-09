@@ -30,6 +30,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "생일 축하해, 그레이스 | 최우선 과제"
+    url: https://zenless.hoyoverse.com/en-us/news/155479
+  - title: "생일 축하해, 그레이스 | 직접 분해하기"
+    url: https://zenless.hoyoverse.com/en-us/news/163528
+  - title: "그레이스 캐릭터 플레이 -「기계를 향해 뛰는 심장」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/124144
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -49,6 +55,7 @@ sources:
 | 특성 | 이상 |
 | 진영 | 벨로보그 중공업 |
 | 전체 이름 | 그레이스 하워드 |
+| 생일 | 4월 14일 |
 | 전용 W-엔진 | [감입 컴파일러](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널 |
@@ -73,6 +80,12 @@ sources:
 >
 > 게다가 아주 이성적이지. 오일이 작은 소리로 속삭인다.\
 > 그레이스의 사전에 「약간」이라던가 「적당한」이라는 단어는 없어. 정확한 「밀리리터」만 있을 뿐이야
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [그레이스 캐릭터 플레이 -「기계를 향해 뛰는 심장」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=b7uacmcbrJg) | 2024-06-17 |
 
 ## 기본 스탯
 

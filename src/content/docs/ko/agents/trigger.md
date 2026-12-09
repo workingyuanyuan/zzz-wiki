@@ -29,6 +29,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "2.2 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/159104
+  - title: "생일 축하해, 「트리거」 | 오늘의 바람은 꽃향기를 싣고"
+    url: https://zenless.hoyoverse.com/en-us/news/155546
+  - title: "생일 축하해, 「트리거」 | 몰래 관찰하기"
+    url: https://zenless.hoyoverse.com/en-us/news/163609
+  - title: "「트리거」 캐릭터 플레이 「특별 구출 작전」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/155234
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -47,6 +53,7 @@ sources:
 | 속성 | 전기 |
 | 특성 | 격파 |
 | 진영 | 오볼로스 소대 |
+| 생일 | 4월 21일 |
 | 전용 W-엔진 | [탐혼의 눈동자](/ko/w-engines/) |
 | 추가 버전 | [1.6 버전](/ko/versions/1-6/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -70,6 +77,12 @@ sources:
 >
 > 「단팥빵이 8초 만에 매진됐는데, 거리에서 단팥빵 냄새를 거의 찾아볼 수가 없네요. 아무래도… 만만치 않은 상대를 만난 것 같아요」\
 > ——츠키시로 야나기
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [「트리거」 캐릭터 플레이 「특별 구출 작전」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=goZXHJvw4Po) | 2025-03-28 |
 
 ## 기본 스탯
 

@@ -27,6 +27,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156753
   - title: "V2.3 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/160694
+  - title: "Happy Birthday Ju Fufu | Be Nice to Your Seniors"
+    url: https://zenless.hoyoverse.com/en-us/news/161817
+  - title: "Ju Fufu Character Demo - \"Heroic Roar of the Tiger\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/157209
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -45,6 +49,7 @@ sources:
 | Attribute | Fire |
 | Specialty | Stun |
 | Faction | Yunkui Summit |
+| Birthday | January 6 |
 | Signature W-Engine | [Roaring Fur-nace](/w-engines/) |
 | Added in | [Version 2.0](/versions/2-0/) |
 | Obtained | Exclusive Channels (limited) |
@@ -67,6 +72,12 @@ sources:
 >
 > "Walking a tiger without a leash is like the tiger walking you!! Wait... actually, that's kinda true?"\
 > —The tough Thiren(..?) that's caught in the rampage of the "Hu Wei"
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Ju Fufu Character Demo - "Heroic Roar of the Tiger" \| Zenless Zone Zero](https://www.youtube.com/watch?v=DDl9QwUtLGg) | 2025-06-20 |
 
 ## Base stats
 

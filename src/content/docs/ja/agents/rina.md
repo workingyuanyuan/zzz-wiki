@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "【ハッピーバースデー、リナ】 優雅な行進曲"
+    url: https://zenless.hoyoverse.com/en-us/news/126026
+  - title: "ハッピーバースデー、リナ｜誰にも止められない"
+    url: https://zenless.hoyoverse.com/en-us/news/159606
+  - title: "ハッピーバースデー、リナ丨基本に立ち返って"
+    url: https://zenless.hoyoverse.com/en-us/news/166194
+  - title: "リナ実戦紹介「訪問客ご安全の手引き」丨ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/124213
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -49,6 +57,7 @@ sources:
 | 特性 | 支援 |
 | 陣営 | ヴィクトリア家政 |
 | フルネーム | アレクサンドリナ |
+| 誕生日 | 9月23日 |
 | モチーフ音動機 | [啜り泣くゆりかご](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」 |
@@ -74,6 +83,12 @@ sources:
 >
 > **「ソナタ・沈黙と悲愴」**\
 > キッチンに入るリナを見た人々の、脳内に響き渡るBGM。
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [リナ実戦紹介「訪問客ご安全の手引き」丨ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=b61JiFX7YPo) | 2024-06-21 |
 
 ## 基礎ステータス
 

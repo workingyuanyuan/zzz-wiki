@@ -26,6 +26,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "2.4 버전 「닿을 듯 닿지 않는 심연」 업데이트 안내"
     url: https://zenless.hoyoverse.com/en-us/news/161086
+  - title: "생일 축하해, 반악 | 악을 끊고 선을 닦다"
+    url: https://zenless.hoyoverse.com/en-us/news/165347
+  - title: "반악 캐릭터 플레이「무도 심사」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/161522
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -44,6 +48,7 @@ sources:
 | 속성 | 불 |
 | 특성 | 명파 |
 | 진영 | 크람푸스의 검은 가지 |
+| 생일 | 7월 24일 |
 | 전용 W-엔진 | [성난 눈의 금강](/ko/w-engines/) |
 | 추가 버전 | [2.4 버전](/ko/versions/2-4/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -67,6 +72,12 @@ sources:
 >
 > 「…미래의 네 선택은, 네가 이 세상에 『마음』을 가지고 존재한다는 가장 훌륭한 선언이 될 수 있지」\
 > ——「새로운 시작」의 때에 들려오는 희미한 속삭임
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [반악 캐릭터 플레이「무도 심사」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=0UVZRIHDCPw) | 2025-12-16 |
 
 ## 기본 스탯
 

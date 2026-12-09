@@ -34,6 +34,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "V3.1 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "Happy Birthday, Soukaku | Food Lifts Your Spirits"
+    url: https://zenless.hoyoverse.com/en-us/news/129605
+  - title: "Happy Birthday Soukaku | A Sweet & Salty Perpetual Cycle"
+    url: https://zenless.hoyoverse.com/en-us/news/162249
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -52,6 +56,7 @@ sources:
 | Attribute | Ice |
 | Specialty | Support |
 | Faction | Section 6 |
+| Birthday | January 23 |
 | Signature W-Engine | [Bashful Demon](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel), Exclusive Channels |

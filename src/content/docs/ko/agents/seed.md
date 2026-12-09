@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159176
   - title: "2.7 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/163500
+  - title: "생일 축하해, 「시드」 | 꽃이 피는 도중에"
+    url: https://zenless.hoyoverse.com/en-us/news/160970
+  - title: "생일 축하해, 「시드」 | 하나 더!"
+    url: https://zenless.hoyoverse.com/en-us/news/167412
+  - title: "「시드 」 캐릭터 플레이 「하얀 악마」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/159126
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -46,6 +52,7 @@ sources:
 | 속성 | 전기 |
 | 특성 | 강공 |
 | 진영 | 오볼로스 소대 |
+| 생일 | 11월 22일 |
 | 전용 W-엔진 | [기계 심장에 내린 씨앗](/ko/w-engines/) |
 | 추가 버전 | [2.2 버전](/ko/versions/2-2/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -69,6 +76,12 @@ sources:
 >
 > 「정체를 알 수 없는, 위험한 기운으로 가득한 냉혈 괴물 『빅 시드』… 정말 그 사람을 위해 목숨을 바칠 가치가 있나요?」\
 > ——손에 쥔 빛바랜 검진 보고서를 응시하는 여성
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [「시드 」 캐릭터 플레이 「하얀 악마」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=GJjp9p8pr2g) | 2025-09-01 |
 
 ## 기본 스탯
 

@@ -33,6 +33,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157675
   - title: "Version 2.8 \"New: Eridan Sunset\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "Happy Birthday Miyabi丨Frost in Early Summer"
+    url: https://zenless.hoyoverse.com/en-us/news/157102
+  - title: "Happy Birthday Miyabi 丨 Peak Training"
+    url: https://zenless.hoyoverse.com/en-us/news/164894
+  - title: "Agent Combat Intel: Hoshimi Miyabi | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/127292
+  - title: "Hoshimi Miyabi Character Demo - \"Everlasting Training\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/127464
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -52,6 +60,7 @@ sources:
 | Specialty | Anomaly |
 | Faction | Section 6 |
 | Full name | Hoshimi Miyabi |
+| Birthday | June 19 |
 | Signature W-Engine | [Hailstorm Shrine](/w-engines/) |
 | Added in | [Version 1.4](/versions/1-4/) |
 | Obtained | Exclusive Channels (limited) |
@@ -77,6 +86,13 @@ sources:
 >
 > "Thank you so much, Commander. Behind you... Is that, uh... an eye Thiren?"\
 > — A survivor rescued from the Hollows by Miyabi
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Hoshimi Miyabi \| Zenless Zone Zero](https://www.youtube.com/watch?v=HY4gBFsGpkI) | 2024-12-06 |
+| [Hoshimi Miyabi Character Demo - "Everlasting Training" \| Zenless Zone Zero](https://www.youtube.com/watch?v=vw63hN_9scA) | 2024-12-18 |
 
 ## Base stats
 

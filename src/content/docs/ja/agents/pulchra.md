@@ -43,6 +43,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "Ver.1.7「涙と過去を埋めて」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/155604
+  - title: "ハッピーバースデー、プルクラ｜尻尾はそういう扱いをするものじゃ…"
+    url: https://zenless.hoyoverse.com/en-us/news/157103
+  - title: "ハッピーバースデー、プルクラ丨ネコちゃん激写テクニック"
+    url: https://zenless.hoyoverse.com/en-us/news/164895
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -62,6 +66,7 @@ sources:
 | 特性 | 撃破 |
 | 陣営 | カリュドーンの子 |
 | フルネーム | プルクラ・フェリーニ |
+| 誕生日 | 6月19日 |
 | モチーフ音動機 | [ペーパーカッター](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.6](/ja/versions/1-6/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」（Ver.1.7から）、独占チャンネル |

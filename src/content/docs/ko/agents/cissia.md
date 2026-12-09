@@ -26,6 +26,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "2.7 버전 「영웅은 과거에 스러지지 않는다」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/163253
+  - title: "시시아 캐릭터 플레이 「용의자 X의 실책」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/163365
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -67,6 +69,12 @@ sources:
 >
 > 「절 보기만 하면 다리에 힘이 풀리는 것 같던데… 혹시 제가 인사할 때 목소리가 너무 컸던 걸까요?」\
 > ——주연
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [시시아 캐릭터 플레이 「용의자 X의 실책」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=Qc3ZX6adJa8) | 2026-04-10 |
 
 ## 기본 스탯
 

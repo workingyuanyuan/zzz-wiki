@@ -31,6 +31,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "2.5版本独家重映&音擎回响"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "生日快乐嘉音｜年年都有今日"
+    url: https://zenless.hoyoverse.com/en-us/news/129676
+  - title: "生日快乐嘉音｜唱最幸福的歌"
+    url: https://zenless.hoyoverse.com/en-us/news/162456
+  - title: "《绝区零》代理人战斗情报：耀嘉音"
+    url: https://zenless.hoyoverse.com/en-us/news/127981
+  - title: "《绝区零》耀嘉音角色展示｜丽都假日"
+    url: https://zenless.hoyoverse.com/en-us/news/129561
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -49,6 +57,7 @@ sources:
 | 属性 | 以太 |
 | 特性 | 支援 |
 | 阵营 | 天琴座 |
+| 生日 | 1 月 31 日 |
 | 专属音擎 | [玲珑妆匣](/zh-cn/w-engines/) |
 | 加入版本 | [1.5 版](/zh-cn/versions/1-5/) |
 | 取得方式 | 独家频段（限定） |
@@ -73,6 +82,13 @@ sources:
 >
 > 「还不明白吗？在资本只手遮天的丽都，他们随便划开一根火柴，都能宣称这是唯一的太阳！」\
 > ——绳网论坛中一篇有千条留言的争议贴文
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》代理人战斗情报：耀嘉音](https://www.youtube.com/watch?v=dFBqxmRtXdw) | 2025-01-14 |
+| [《绝区零》耀嘉音角色展示 \| 丽都假日](https://www.youtube.com/watch?v=Tmd0cDFN-I4) | 2025-01-21 |
 
 ## 基础属性
 

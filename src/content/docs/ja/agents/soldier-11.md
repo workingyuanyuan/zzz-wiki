@@ -27,6 +27,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "【ハッピーバースデー、「11号」】吹きあがる熱気"
+    url: https://zenless.hoyoverse.com/en-us/news/155068
+  - title: "ハッピーバースデー、「11号」｜上、上、下、下、左、右、左、右、攻、撃！"
+    url: https://zenless.hoyoverse.com/en-us/news/163205
+  - title: "「11号」実戦紹介「実績達成率...100%」丨ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/124271
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -45,6 +51,7 @@ sources:
 | 属性 | 炎 |
 | 特性 | 強攻 |
 | 陣営 | オボルス小隊 |
+| 誕生日 | 3月21日 |
 | モチーフ音動機 | [ブリムストーン](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」 |
@@ -61,6 +68,12 @@ sources:
 > 「兵器」に感情は必要ない、堅実に命令を遂行すべし…少なくとも11号はそう自分に言い聞かせてきた。\
 > いかなる強敵が立ちはだかろうとも、火をつけ、剣を振り上げ、迎撃すればいい…少なくとも「11号」はそうしてきた。\
 > 弱さは名前と共に捨て、己が持つのは強固たる意志のみである…少なくとも11号はそう信じていた。
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [「11号」実戦紹介「実績達成率...100%」丨ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=GCHON8B9rIk) | 2024-06-26 |
 
 ## 基礎ステータス
 

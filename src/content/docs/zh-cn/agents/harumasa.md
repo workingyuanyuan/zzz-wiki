@@ -31,6 +31,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127445
   - title: "3.1版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "生日快乐悠真｜开工没有回头见"
+    url: https://zenless.hoyoverse.com/en-us/news/157751
+  - title: "生日快乐浅羽悠真｜特勤任务"
+    url: https://zenless.hoyoverse.com/en-us/news/165287
+  - title: "《绝区零》代理人战斗情报：浅羽悠真"
+    url: https://zenless.hoyoverse.com/en-us/news/127297
+  - title: "《绝区零》浅羽悠真角色展示｜乌鸦停落之日"
+    url: https://zenless.hoyoverse.com/en-us/news/127319
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -50,6 +58,7 @@ sources:
 | 特性 | 强攻 |
 | 阵营 | 对空六课 |
 | 全名 | 浅羽悠真 |
+| 生日 | 7 月 19 日 |
 | 专属音擎 | [残心青囊](/zh-cn/w-engines/) |
 | 加入版本 | [1.4 版](/zh-cn/versions/1-4/) |
 | 取得方式 | 独家频段（限定） |
@@ -73,6 +82,13 @@ sources:
 >
 > 「小时候的他对一切事情都有十足的干劲！哎，要不是师父他…」\
 > ——悠真的师兄？
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》代理人战斗情报：浅羽悠真](https://www.youtube.com/watch?v=QYOF3zWVW_I) | 2024-12-06 |
+| [《绝区零》浅羽悠真角色展示 \| 乌鸦停落之日](https://www.youtube.com/watch?v=_3rq5fpGt0o) | 2024-12-10 |
 
 ## 基础属性
 

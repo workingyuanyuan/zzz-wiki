@@ -38,6 +38,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "Ver.2.7期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/163500
+  - title: "【ハッピーバースデー、ベン】小さな目標を立てよう"
+    url: https://zenless.hoyoverse.com/en-us/news/127527
+  - title: "ハッピーバースデー、ベン｜これで勝ち確だな！"
+    url: https://zenless.hoyoverse.com/en-us/news/161613
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -57,6 +61,7 @@ sources:
 | 特性 | 防護 |
 | 陣営 | 白祇重工 |
 | フルネーム | ベン・ビガー |
+| 誕生日 | 12月23日 |
 | モチーフ音動機 | [ビガー・シリンダー](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |

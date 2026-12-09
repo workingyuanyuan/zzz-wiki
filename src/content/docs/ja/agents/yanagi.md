@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126739
   - title: "Ver.2.1期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/158277
+  - title: "ハッピーバースデー、柳丨弛まぬ歩みを"
+    url: https://zenless.hoyoverse.com/en-us/news/159563
+  - title: "ハッピーバースデー、月城柳丨本当の貴重品"
+    url: https://zenless.hoyoverse.com/en-us/news/166190
+  - title: "エージェント戦闘情報：月城柳 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/126652
+  - title: "月城柳 エキシビション「ToDoリスト +99」｜ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/126696
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -48,6 +56,7 @@ sources:
 | 属性 | 電気 |
 | 特性 | 異常 |
 | 陣営 | 対ホロウ6課 |
+| 誕生日 | 9月21日 |
 | モチーフ音動機 | [刻流の賢者](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.3](/ja/versions/1-3/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -72,6 +81,13 @@ sources:
 >
 > 「月城副課長って、きょう誕生日でしたっけ…？」\
 > ――母の日に、花に埋もれた柳の机を見た対ホロウ行動部の新人
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：月城柳 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=r2oVM9ErJTM) | 2024-10-29 |
+| [月城柳 エキシビション「ToDoリスト +99」｜ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=LKA14yJf4XM) | 2024-11-01 |
 
 ## 基礎ステータス
 

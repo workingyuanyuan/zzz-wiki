@@ -33,6 +33,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157675
   - title: "2.8 버전 「뉴: 에리두의 일몰」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "생일 축하해, 미야비 | 초여름에 내린 서리"
+    url: https://zenless.hoyoverse.com/en-us/news/157102
+  - title: "생일 축하해, 미야비 | 오늘의 「고수」"
+    url: https://zenless.hoyoverse.com/en-us/news/164894
+  - title: "에이전트 전투 정보: 호시미 미야비 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/127292
+  - title: "호시미 미야비 캐릭터 플레이 「끝없는 수행」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/127464
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -52,6 +60,7 @@ sources:
 | 특성 | 이상 |
 | 진영 | 대공동 6과 |
 | 전체 이름 | 호시미 미야비 |
+| 생일 | 6월 19일 |
 | 전용 W-엔진 | [싸락눈 내린 별각](/ko/w-engines/) |
 | 추가 버전 | [1.4 버전](/ko/versions/1-4/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -76,6 +85,13 @@ sources:
 >
 > 「정말 감사합니다, 미야비 님. 뒤에 계신 분은… 어… 눈동자 시렌인가요?」\
 > ——미야비의 부하가 공동에서 구조한 생존자
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 호시미 미야비 \| 젠레스 존 제로](https://www.youtube.com/watch?v=WRazskguXkE) | 2024-12-06 |
+| [호시미 미야비 캐릭터 플레이 「끝없는 수행」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=EKPCHvdcg5M) | 2024-12-18 |
 
 ## 기본 스탯
 

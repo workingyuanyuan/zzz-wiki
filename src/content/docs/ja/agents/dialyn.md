@@ -28,6 +28,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "Ver.3.1期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "ハッピーバースデー、ダイアリン｜モフモフな一日"
+    url: https://zenless.hoyoverse.com/en-us/news/164361
+  - title: "ダイアリン エキシビション「返事はテキトー」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/161079
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -46,6 +50,7 @@ sources:
 | 属性 | 物理 |
 | 特性 | 撃破 |
 | 陣営 | クランプスの黒枝 |
+| 誕生日 | 5月28日 |
 | モチーフ音動機 | [昨夜からの着信](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.4](/ja/versions/2-4/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -73,6 +78,12 @@ sources:
 >
 > 「あと少し…必ず、生きて…生きて帰るんだ…」\
 > ――時の彼方から聞こえる、消えない死者の声
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [ダイアリン エキシビション「返事はテキトー」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=2NKK6Mg27XI) | 2025-11-25 |
 
 ## 基礎ステータス
 

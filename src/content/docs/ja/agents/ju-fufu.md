@@ -27,6 +27,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156753
   - title: "Ver.2.3期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/160694
+  - title: "ハッピーバースデー、橘福福｜姉弟子さんに優しく"
+    url: https://zenless.hoyoverse.com/en-us/news/161817
+  - title: "橘福福 エキシビション「絶世にして猛き虎」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/157209
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -45,6 +49,7 @@ sources:
 | 属性 | 炎 |
 | 特性 | 撃破 |
 | 陣営 | 雲嶽山 |
+| 誕生日 | 1月6日 |
 | モチーフ音動機 | [招福の虎炉](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.0](/ja/versions/2-0/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -72,6 +77,12 @@ sources:
 > いや、あながち間違ってもいないようであるな？」\
 > ――暴走した『虎威』に巻き込まれた頑丈な…シリオン？\
 > ——在饮茶仙总能听到关于「那时」的故事
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [橘福福 エキシビション「絶世にして猛き虎」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=PzvF1WBLibs) | 2025-06-20 |
 
 ## 基礎ステータス
 

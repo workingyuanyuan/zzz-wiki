@@ -45,6 +45,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "1.5 버전 「반짝이는 이 순간」 업데이트 안내"
     url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "니콜, 생일 축하해! | 날쌘 토끼처럼"
+    url: https://zenless.hoyoverse.com/en-us/news/126858
+  - title: "생일 축하해, 니콜 | 달과 6데니"
+    url: https://zenless.hoyoverse.com/en-us/news/160823
+  - title: "니콜, 생일 축하해 | 폐가전 수거는 어디로"
+    url: https://zenless.hoyoverse.com/en-us/news/167305
+  - title: "넝쿨째 굴러온 일감 | 〈젠레스 존 제로〉 니콜 캐릭터 플레이"
+    url: https://zenless.hoyoverse.com/en-us/news/113831
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -64,6 +72,7 @@ sources:
 | 특성 | 지원 |
 | 진영 | 교활한 토끼굴 |
 | 전체 이름 | 니콜 데마라 |
+| 생일 | 11월 11일 |
 | 전용 W-엔진 | [보물함](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |
@@ -82,6 +91,12 @@ sources:
 > 뉴에리두 뒷골목을 오랫동안 전전한 「베테랑」으로 동종 업계 사람들로부터 「영리한 토끼는 3개의 굴을 파지만, 니콜은 300개를 팠다」라는 「칭찬」을 받았다.\
 > 교활함과 수단과 방법을 가리지 않는 스타일로 인해 수많은 의뢰인들의 블랙리스트에 추가됐다.\
 > 돈을 좋아하지만, 재테크 능력은 바닥이다. 이로 인해 「교활한 토끼굴」은 항상 적자이며, 빚도 많다.
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [넝쿨째 굴러온 일감 \| 〈젠레스 존 제로〉 니콜 캐릭터 플레이](https://www.youtube.com/watch?v=qR4UeairoR8) | 2023-12-01 |
 
 ## 기본 스탯
 

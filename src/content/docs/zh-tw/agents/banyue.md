@@ -26,6 +26,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "2.4版本「將臨未抵的深淵」更新說明"
     url: https://zenless.hoyoverse.com/en-us/news/161086
+  - title: "生日快樂般岳｜斷惡修善"
+    url: https://zenless.hoyoverse.com/en-us/news/165347
+  - title: "《絕區零》般岳角色展示｜武道審查"
+    url: https://zenless.hoyoverse.com/en-us/news/161522
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -44,6 +48,7 @@ sources:
 | 屬性 | 火 |
 | 特性 | 命破 |
 | 陣營 | 坎卜斯黑枝 |
+| 生日 | 7 月 24 日 |
 | 專屬音擎 | [怒目金剛](/zh-tw/w-engines/) |
 | 加入版本 | [2.4 版](/zh-tw/versions/2-4/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -67,6 +72,12 @@ sources:
 >
 > 「……未來你的選擇，可以是你存在於世，擁有一顆『心』的最好宣言。」\
 > ——「新生」之時影影綽綽的低語
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》般岳角色展示｜武道審查](https://www.youtube.com/watch?v=FVJV1etAqhA) | 2025-12-16 |
 
 ## 基礎屬性
 

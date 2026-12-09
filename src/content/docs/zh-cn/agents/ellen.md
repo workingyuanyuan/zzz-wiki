@@ -36,6 +36,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "1.5版本「闪耀的此刻」更新说明"
     url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "生日快乐艾莲｜独家美味"
+    url: https://zenless.hoyoverse.com/en-us/news/127842
+  - title: "生日快乐艾莲｜圆鲨鲨庆生记"
+    url: https://zenless.hoyoverse.com/en-us/news/161815
+  - title: "《绝区零》艾莲角色展示｜制服、剪刀、鲨鱼尾"
+    url: https://zenless.hoyoverse.com/en-us/news/124567
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -55,6 +61,7 @@ sources:
 | 特性 | 强攻 |
 | 阵营 | 维多利亚居家服务 |
 | 全名 | 艾莲·乔 |
+| 生日 | 1 月 4 日 |
 | 专属音擎 | [深海访客](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 独家频段（限定） |
@@ -79,6 +86,12 @@ sources:
 >
 > **剥开糖纸，甜蜜一点**\
 > 把棒棒糖叼在嘴里，把少女的心思藏在怀里。
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》艾莲角色展示 \| 制服·剪刀·鲨鱼尾](https://www.youtube.com/watch?v=iOW8XhUce38) | 2024-07-03 |
 
 ## 基础属性
 

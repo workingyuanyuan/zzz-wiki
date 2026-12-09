@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155604
   - title: "Ver.2.4期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/161024
+  - title: "ハッピーバースデー、ヒューゴ丨輝き放つダイヤモンド"
+    url: https://zenless.hoyoverse.com/en-us/news/158859
+  - title: "ハッピーバースデー、ヒューゴ丨月下の決断"
+    url: https://zenless.hoyoverse.com/en-us/news/165798
+  - title: "ヒューゴ エキシビション「終末の首謀者」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/155814
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -46,6 +52,7 @@ sources:
 | 属性 | 氷 |
 | 特性 | 強攻 |
 | 陣営 | モッキンバード |
+| 誕生日 | 8月20日 |
 | モチーフ音動機 | [千面の落日](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.7](/ja/versions/1-7/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -71,6 +78,12 @@ sources:
 >
 > 「偽札を見分け、都市から追い出そう。みんなでディニーを大切に！」\
 > ——新エリー都治安局の注意喚起
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [ヒューゴ エキシビション「終末の首謀者」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=BtPVxkHoYTA) | 2025-05-09 |
 
 ## 基礎ステータス
 

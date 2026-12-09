@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126739
   - title: "2.1 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/158277
+  - title: "생일 축하해, 야나기 | 멈추지 않는 발걸음"
+    url: https://zenless.hoyoverse.com/en-us/news/159563
+  - title: "생일 축하해, 츠키시로 야나기 | 진정한 귀중품"
+    url: https://zenless.hoyoverse.com/en-us/news/166190
+  - title: "에이전트 전투 정보: 츠키시로 야나기 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/126652
+  - title: "츠키시로 야나기 캐릭터 플레이 「처리 대기 사항 99+」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/126696
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -49,6 +57,7 @@ sources:
 | 특성 | 이상 |
 | 진영 | 대공동 6과 |
 | 전체 이름 | 츠키시로 야나기 |
+| 생일 | 9월 21일 |
 | 전용 W-엔진 | [시류의 현자](/ko/w-engines/) |
 | 추가 버전 | [1.3 버전](/ko/versions/1-3/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -72,6 +81,13 @@ sources:
 >
 > 「오늘 츠키시로 야나기 부과장님 생일인가요?」\
 > ——어버이날 당일 야나기의 책상에 꽃이 잔뜩 쌓여있는 걸 본 대공동부 신입
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 츠키시로 야나기 \| 젠레스 존 제로](https://www.youtube.com/watch?v=-wyOoXRCx4A) | 2024-10-29 |
+| [츠키시로 야나기 캐릭터 플레이 「처리 대기 사항 99+」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=-z5uy50_LGY) | 2024-11-01 |
 
 ## 기본 스탯
 

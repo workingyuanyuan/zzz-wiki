@@ -27,6 +27,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "Ver.2.3「いまでも夢を覚えていますか」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/160259
+  - title: "ハッピーバースデー、リュシア｜ぎゅーってしてあげる！"
+    url: https://zenless.hoyoverse.com/en-us/news/163166
+  - title: "リュシア エキシビション「話題のエーテリアスを解説！」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/160112
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -45,6 +49,7 @@ sources:
 | 属性 | エーテル |
 | 特性 | 支援 |
 | 陣営 | 怪啖屋 |
+| 誕生日 | 3月17日 |
 | モチーフ音動機 | [炉で歌い上げられる夢](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.3](/ja/versions/2-3/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -71,6 +76,12 @@ sources:
 >
 > 「ズルいよそれ！！しかもスターライトナイトの技じゃないし！」\
 > ——どんな技を繰り出しても「デュラハンチョップ」でガードされる公園の子供
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [リュシア エキシビション「話題のエーテリアスを解説！」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=G5tW5IGjjk0) | 2025-10-10 |
 
 ## 基礎ステータス
 

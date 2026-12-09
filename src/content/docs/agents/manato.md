@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "Version 2.4 \"On the Precipice of the Abyss\" Update Details"
     url: https://zenless.hoyoverse.com/en-us/news/161086
+  - title: "Happy Birthday Komano Manato | Surprise Behind the Scam"
+    url: https://zenless.hoyoverse.com/en-us/news/161816
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -51,6 +53,7 @@ sources:
 | Specialty | Rupture |
 | Faction | Spook Shack |
 | Full name | Komano Manato |
+| Birthday | January 5 |
 | Signature W-Engine | [Grill O'Wisp](/w-engines/) |
 | Added in | [Version 2.3](/versions/2-3/) |
 | Obtained | Star-Studded Cast (stable channel) from version 2.4, Exclusive Channels |

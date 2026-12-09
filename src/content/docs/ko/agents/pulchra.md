@@ -43,6 +43,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "1.7 버전 「눈물은 과거와 함께 묻으리」 업데이트 안내"
     url: https://zenless.hoyoverse.com/en-us/news/155604
+  - title: "생일 축하해, 펄크라 | 꼬리는 그렇게 쓰는 게…"
+    url: https://zenless.hoyoverse.com/en-us/news/157103
+  - title: "생일 축하해, 펄크라 | 고양이 촬영 강좌"
+    url: https://zenless.hoyoverse.com/en-us/news/164895
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -62,6 +66,7 @@ sources:
 | 특성 | 격파 |
 | 진영 | 칼리돈의 자손 |
 | 전체 이름 | 펄크라 페리니 |
+| 생일 | 6월 19일 |
 | 전용 W-엔진 | [커터칼](/ko/w-engines/) |
 | 추가 버전 | [1.6 버전](/ko/versions/1-6/) |
 | 획득 방법 | 「인기 출연진」 일반 채널(1.7 버전부터), 독점 채널 |

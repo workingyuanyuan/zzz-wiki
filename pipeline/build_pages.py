@@ -17,6 +17,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import intro  # noqa: E402
+import news  # noqa: E402
 import notice_text as nt  # noqa: E402
 from opencc import OpenCC  # noqa: E402
 
@@ -131,6 +132,10 @@ L = {
     'voice_ko': {EN: 'Korean voice', ZH: '韓語配音', JA: '韓国語ボイス', KO: '한국어 성우'},
     'profile': {EN: 'Profile', ZH: '基本資料', JA: '基本情報', KO: '기본 정보'},
     'intro': {EN: 'Introduction', ZH: '代理人介紹', JA: 'エージェント紹介', KO: '에이전트 소개'},
+    'birthday': {EN: 'Birthday', ZH: '生日', JA: '誕生日', KO: '생일'},
+    'videos': {EN: 'Official videos', ZH: '官方影片', JA: '公式動画', KO: '공식 영상'},
+    'video': {EN: 'Video', ZH: '影片', JA: '動画', KO: '영상'},
+    'posted': {EN: 'Posted (UTC+8)', ZH: '發布日期（UTC+8）', JA: '公開日（UTC+8）', KO: '게시일 (UTC+8)'},
     'stats': {EN: 'Base stats', ZH: '基礎屬性', JA: '基礎ステータス', KO: '기본 스탯'},
     'stat': {EN: 'Stat', ZH: '屬性', JA: 'ステータス', KO: '스탯'},
     'channels': {EN: 'Signal Search channels', ZH: '調頻頻道', JA: '変調チャンネル', KO: '변조 채널'},
@@ -294,6 +299,19 @@ def src_agent_editions(lang):
 def src_notice(nid, lang):
     title = nt.load(nid, EDITION[lang]).get('sTitle', '').strip()
     return {'title': title, 'url': notice_url(nid)}
+
+
+def src_post(post, lang):
+    """A post of the official site's news channel, by the title its edition in this language gives."""
+    return {'title': post['title'][lang], 'url': notice_url(post['id'])}
+
+
+MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+
+def birthday(b, lang):
+    m, d = b['month'], b['day']
+    return {EN: f'{MONTHS[m - 1]} {d}', ZH: f'{m} 月 {d} 日', JA: f'{m}月{d}日', KO: f'{m}월 {d}일'}[lang]
 
 
 def src_enka(lang):
@@ -517,6 +535,9 @@ def agent_page(a, lang):
         if x not in notices:
             notices.append(x)
     sources += [src_notice(x, lang) for x in notices]
+    if a['birthday']:
+        sources += [src_post(p, lang) for p in a['birthday']['posts'] + ([a['birthday']['alias_post']] if a['birthday']['alias_post'] else [])]
+    sources += [src_post(v, lang) for v in a['videos']]
     sources.append(src_enka(lang))
     sources.append(src_api_md(lang))
     if a['rarity'] == 'S' or a['id'] in STANDARD_A:
@@ -544,6 +565,8 @@ def agent_page(a, lang):
         rows.append((L['faction'][lang], a['faction'][lang]))
     if a['full_name'].get(lang) and a['full_name'][lang] != n:
         rows.append((L['full_name'][lang], a['full_name'][lang]))
+    if a['birthday']:
+        rows.append((L['birthday'][lang], birthday(a['birthday'], lang)))
     sw = WENG_BY_ID.get(a['signature_w_engine'])
     if sw:
         rows.append((L['signature'][lang], link(lang, sw['name'][lang], 'w-engines')))
@@ -556,6 +579,8 @@ def agent_page(a, lang):
     body += [f"## {L['profile'][lang]}", '', table([L['item'][lang], L['value'][lang]], rows), '']
     if a['intro']:
         body += intro_section(a, lang)
+    if a['videos']:
+        body += [f"## {L['videos'][lang]}", ''] + news.video_table(a['videos'], lang, (L['video'][lang], L['posted'][lang])) + ['']
     srows = []
     for key, pid in STAT_ROWS:
         lv1, lv60 = a['stats']['lv1'].get(key), a['stats']['lv60'].get(key)

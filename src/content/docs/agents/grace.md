@@ -30,6 +30,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "Happy Birthday Grace | Top Priority"
+    url: https://zenless.hoyoverse.com/en-us/news/155479
+  - title: "Happy Birthday Grace | DIY Disassembly"
+    url: https://zenless.hoyoverse.com/en-us/news/163528
+  - title: "Grace Character Demo - \"Mech Mania\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/124144
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -49,6 +55,7 @@ sources:
 | Specialty | Anomaly |
 | Faction | Belobog Heavy Industries |
 | Full name | Grace Howard |
+| Birthday | April 14 |
 | Signature W-Engine | [Fusion Compiler](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel) |
@@ -74,6 +81,12 @@ sources:
 >
 > "And very rational," Oil muttered:\
 > "In her dictionary, there's no room for 'a little' or 'moderate amount'. It's all precise 'milliliters'."
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Grace Character Demo - "Mech Mania" \| Zenless Zone Zero](https://www.youtube.com/watch?v=tpHEWFnS1jQ) | 2024-06-17 |
 
 ## Base stats
 

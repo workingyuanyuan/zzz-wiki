@@ -30,6 +30,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "Ver.3.2「秘密と、過去と、彼女たちと」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "ハッピーバースデー、南宮羽｜オンリーワンの一等賞"
+    url: https://zenless.hoyoverse.com/en-us/news/166496
+  - title: "南宮羽 エキシビション「オールパーフェクト・エンジェル」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/163204
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -48,6 +52,7 @@ sources:
 | 属性 | エーテル |
 | 特性 | 撃破 |
 | 陣営 | 妄想エンジェル |
+| 誕生日 | 9月29日 |
 | モチーフ音動機 | [妄想ディスコテック](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.7](/ja/versions/2-7/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -77,6 +82,12 @@ sources:
 > 「ボクの最大の悩み？『2人をどうやって管理するか』かなあ～。\
 > え、最大の楽しみ？たったいま答えたけど…」\
 > ——「妄想エンジェル」には、それぞれ役割がある。役割を決める役割も
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [南宮羽 エキシビション「オールパーフェクト・エンジェル」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=aTS5xPu_H5Q) | 2026-03-20 |
 
 ## 基礎ステータス
 

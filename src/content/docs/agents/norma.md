@@ -34,6 +34,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "V3.3 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/167269
+  - title: "Happy Birthday Norma 丨 Boo Not Disturb!"
+    url: https://zenless.hoyoverse.com/en-us/news/165358
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -53,6 +55,7 @@ sources:
 | Specialty | Stun |
 | Faction | External Strategy Department |
 | Full name | Norma Hollowell |
+| Birthday | July 26 |
 | Signature W-Engine | [Chief Sidekick](/w-engines/) |
 | Added in | [Version 3.0](/versions/3-0/) |
 | Obtained | Exclusive Channels (limited) |

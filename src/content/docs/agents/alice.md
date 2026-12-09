@@ -34,6 +34,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "Version 2.5 Exclusive Rescreening & W-Engine Reverberation"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "Happy Birthday Alice | Continuation of Summer"
+    url: https://zenless.hoyoverse.com/en-us/news/159068
+  - title: "Happy Birthday Alice | Bunny on the Waves"
+    url: https://zenless.hoyoverse.com/en-us/news/165920
+  - title: "Alice Character Demo - \"Sword and Waltz\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/158279
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -53,6 +59,7 @@ sources:
 | Specialty | Anomaly |
 | Faction | Spook Shack |
 | Full name | Alice Thymefield |
+| Birthday | August 30 |
 | Signature W-Engine | [Practiced Perfection](/w-engines/) |
 | Added in | [Version 2.1](/versions/2-1/) |
 | Obtained | Exclusive Channels (limited) |
@@ -77,6 +84,12 @@ sources:
 >
 > "No matter how unremarkable an ore might be, slap a 'Porcelume' label on it and suddenly it's worth a fortune. Isn't that exactly how these so-called noble families operate too?"\
 > — Damian Blackwood
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Alice Character Demo - "Sword and Waltz" \| Zenless Zone Zero](https://www.youtube.com/watch?v=Fp7tFxXMoRM) | 2025-08-02 |
 
 ## Base stats
 

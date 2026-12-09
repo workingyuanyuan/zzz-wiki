@@ -1,7 +1,7 @@
 """Fetch the sources into cache/ (not committed). SOURCES.md says what each allows.
 
   python3 -I pipeline/fetch.py enka              # Enka.Network store files and docs/zzz/api.md at the pinned commit
-  python3 -I pipeline/fetch.py official          # official site: characters (5 editions), factions, notice lists (4 editions)
+  python3 -I pipeline/fetch.py official          # official site: characters and news (5 editions), factions, notice lists (4 editions)
   python3 -I pipeline/fetch.py notices           # full text of the notices the records cite (version, banner)
   python3 -I pipeline/fetch.py notice <id> ...   # full text of named notices, 4 editions
   python3 -I pipeline/fetch.py gacha             # the official Signal Search details: current channels and their items
@@ -28,11 +28,13 @@ ENKA_DOCS = {"api.md": "docs/zzz/api.md"}
 CONTENT = "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/3e9196a4b9274bd7"
 # The global official site's editions; the mainland site is not read (zh-cn pages are written from zh-tw).
 EDITIONS = ["en-us", "zh-tw", "ja-jp", "ko-kr"]
-# The global site's zh-cn edition is read for the character list only: the agents' introductions
-# and lines, which the zh-cn pages quote as that edition gives them.
-EXTRA_EDITIONS = {"characters": ["zh-cn"]}
-# Channels of the official site's content API (its own CHANNEL_ID_CONFIG): characters, factions, announcements.
-CHANNELS = {"characters": 287, "factions": 286, "announcements": 296}
+# The global site's zh-cn edition is read for the character list and the news channel only: the
+# agents' introductions and lines, and the titles and videos of the news posts, which the zh-cn
+# pages give as that edition gives them.
+EXTRA_EDITIONS = {"characters": ["zh-cn"], "news": ["zh-cn"]}
+# Channels of the official site's content API (its own CHANNEL_ID_CONFIG): characters, factions,
+# announcements, news (birthday posts and video posts, pipeline/news.py).
+CHANNELS = {"characters": 287, "factions": 286, "announcements": 296, "news": 295}
 
 
 def get(url: str) -> bytes:

@@ -34,6 +34,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "3.1版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "生日快乐柚叶｜南瓜、蓝莓、鼻涕虫！"
+    url: https://zenless.hoyoverse.com/en-us/news/160667
+  - title: "生日快乐柚叶｜接连金"
+    url: https://zenless.hoyoverse.com/en-us/news/167087
+  - title: "《绝区零》浮波柚叶角色展示｜鬼使狸差"
+    url: https://zenless.hoyoverse.com/en-us/news/157591
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -53,6 +59,7 @@ sources:
 | 特性 | 支援 |
 | 阵营 | 怪啖屋 |
 | 全名 | 浮波柚叶 |
+| 生日 | 11 月 2 日 |
 | 专属音擎 | [狸法七变化](/zh-cn/w-engines/) |
 | 加入版本 | [2.1 版](/zh-cn/versions/2-1/) |
 | 取得方式 | 独家频段（限定） |
@@ -77,6 +84,12 @@ sources:
 >
 > 「绝不能被他们发现…必须…离这里越远越好…」\
 > ——在「遗忘」中愈加清晰的过去
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》浮波柚叶角色展示 \| 鬼使狸差](https://www.youtube.com/watch?v=yV8loyeDX_M) | 2025-07-12 |
 
 ## 基础属性
 

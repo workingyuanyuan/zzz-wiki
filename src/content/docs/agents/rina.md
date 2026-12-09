@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "Happy Birthday, Rina | Graceful Sonata"
+    url: https://zenless.hoyoverse.com/en-us/news/126026
+  - title: "Happy Birthday Rina | Unstoppable"
+    url: https://zenless.hoyoverse.com/en-us/news/159606
+  - title: "Happy Birthday Rina 丨 Back to Basics"
+    url: https://zenless.hoyoverse.com/en-us/news/166194
+  - title: "Rina Character Demo - \"Rules for Wanderers Lost\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/124213
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -49,6 +57,7 @@ sources:
 | Specialty | Support |
 | Faction | Victoria Housekeeping Co. |
 | Full name | Alexandrina |
+| Birthday | September 23 |
 | Signature W-Engine | [Weeping Cradle](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel) |
@@ -74,6 +83,12 @@ sources:
 >
 > **Silent Sonata Pathetique**\
 > The soundtrack that resonates in many people's minds when they see Rina step into the kitchen.
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Rina Character Demo - "Rules for Wanderers Lost" \| Zenless Zone Zero](https://www.youtube.com/watch?v=vUEUNAzts-0) | 2024-06-21 |
 
 ## Base stats
 

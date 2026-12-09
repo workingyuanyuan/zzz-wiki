@@ -30,6 +30,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "3.2版本「她與她的隱秘往事」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "生日快樂南宮羽｜絕無僅有的大獎"
+    url: https://zenless.hoyoverse.com/en-us/news/166496
+  - title: "《絕區零》南宮羽角色展示｜全連全良天使"
+    url: https://zenless.hoyoverse.com/en-us/news/163204
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -48,6 +52,7 @@ sources:
 | 屬性 | 以太 |
 | 特性 | 擊破 |
 | 陣營 | 妄想天使 |
+| 生日 | 9 月 29 日 |
 | 專屬音擎 | [霓虹妄想](/zh-tw/w-engines/) |
 | 加入版本 | [2.7 版](/zh-tw/versions/2-7/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -72,6 +77,12 @@ sources:
 >
 > 「我最大的煩惱？應該是『如何約束兩位隊友』吧……最大的樂趣嗎？剛才也說過了喔～」\
 > ——在「妄想天使」，大家都有自己的分工，而她是決定分工的人
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》南宮羽角色展示｜全連全良天使](https://www.youtube.com/watch?v=lW7ATkqn-5E) | 2026-03-20 |
 
 ## 基礎屬性
 

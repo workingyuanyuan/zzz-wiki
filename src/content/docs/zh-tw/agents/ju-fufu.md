@@ -27,6 +27,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156753
   - title: "2.3版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/160694
+  - title: "生日快樂橘福福｜對師姐好點"
+    url: https://zenless.hoyoverse.com/en-us/news/161817
+  - title: "《絕區零》橘福福角色展示｜絕世豪虎"
+    url: https://zenless.hoyoverse.com/en-us/news/157209
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -45,6 +49,7 @@ sources:
 | 屬性 | 火 |
 | 特性 | 擊破 |
 | 陣營 | 雲巋山 |
+| 生日 | 1 月 6 日 |
 | 專屬音擎 | [福虓爐爐](/zh-tw/w-engines/) |
 | 加入版本 | [2.0 版](/zh-tw/versions/2-0/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -67,6 +72,12 @@ sources:
 >
 > 「遛虎不牽虎，等於虎遛虎！！欸？這麼說好像也沒錯？」\
 > ——被暴走中的「虎威」波及的堅硬……希人？
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》橘福福角色展示｜絕世豪虎](https://www.youtube.com/watch?v=BAhrDymyutQ) | 2025-06-20 |
 
 ## 基礎屬性
 

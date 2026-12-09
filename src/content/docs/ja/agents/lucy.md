@@ -38,6 +38,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "Ver.3.1「ロング・グッドバイ」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "ハッピーバースデー、ルーシー｜食材から器まで心を込めて"
+    url: https://zenless.hoyoverse.com/en-us/news/158603
+  - title: "ハッピーバースデー、ルーシー｜イノシシから、報告！"
+    url: https://zenless.hoyoverse.com/en-us/news/165652
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -56,6 +60,7 @@ sources:
 | 属性 | 炎 |
 | 特性 | 支援 |
 | 陣営 | カリュドーンの子 |
+| 誕生日 | 8月14日 |
 | モチーフ音動機 | [喧嘩腰のボンバルダム](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |

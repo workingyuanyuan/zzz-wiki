@@ -27,6 +27,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "2.3版本「可曾記得夢」更新說明"
     url: https://zenless.hoyoverse.com/en-us/news/160259
+  - title: "生日快樂盧西婭｜抱緊處理"
+    url: https://zenless.hoyoverse.com/en-us/news/163166
+  - title: "《絕區零》盧西婭角色展示｜鑑定繩網熱門以骸"
+    url: https://zenless.hoyoverse.com/en-us/news/160112
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -45,6 +49,7 @@ sources:
 | 屬性 | 以太 |
 | 特性 | 支援 |
 | 陣營 | 怪啖屋 |
+| 生日 | 3 月 17 日 |
 | 專屬音擎 | [鑄夢爐歌](/zh-tw/w-engines/) |
 | 加入版本 | [2.3 版](/zh-tw/versions/2-3/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -68,6 +73,12 @@ sources:
 >
 > 「你賴皮！！這根本不是星徽騎士的招式啊！」\
 > ——不管搓什麼招都被「杜拉罕手刀」格擋掉的公園小男孩
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》盧西婭角色展示｜鑑定繩網熱門以骸](https://www.youtube.com/watch?v=TjY6D07dy0c) | 2025-10-10 |
 
 ## 基礎屬性
 

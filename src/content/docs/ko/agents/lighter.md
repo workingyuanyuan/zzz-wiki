@@ -29,6 +29,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126739
   - title: "1.7 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/155886
+  - title: "생일 축하해, 라이터 | 달빛 아래서 한 잔"
+    url: https://zenless.hoyoverse.com/en-us/news/127618
+  - title: "생일 축하해, 라이터 | 치즈 챔피언"
+    url: https://zenless.hoyoverse.com/en-us/news/161689
+  - title: "에이전트 전투 정보: 라이터 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/127003
+  - title: "라이터 캐릭터 플레이 「TKO」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/127085
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -47,6 +55,7 @@ sources:
 | 속성 | 불 |
 | 특성 | 격파 |
 | 진영 | 칼리돈의 자손 |
+| 생일 | 12월 27일 |
 | 전용 W-엔진 | [화염의 월계관](/ko/w-engines/) |
 | 추가 버전 | [1.3 버전](/ko/versions/1-3/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -70,6 +79,13 @@ sources:
 >
 > 「환호와 박수 소리가 없더라도 진정한 챔피언입니다」\
 > ——퇴역한 용병
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 라이터 \| 젠레스 존 제로](https://www.youtube.com/watch?v=aAgUymh_8rs) | 2024-11-19 |
+| [라이터 캐릭터 플레이 「TKO」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=uHXbS0ZtDBM) | 2024-11-22 |
 
 ## 기본 스탯
 

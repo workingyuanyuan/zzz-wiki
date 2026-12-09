@@ -27,6 +27,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "2.3 버전 「지난날의 꿈을 기억하는가」 업데이트 안내"
     url: https://zenless.hoyoverse.com/en-us/news/160259
+  - title: "생일 축하해, 루시아 | 꼭 안아줄게"
+    url: https://zenless.hoyoverse.com/en-us/news/163166
+  - title: "루시아 캐릭터 플레이 「로프넷 인기 에테리얼 감정」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/160112
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -45,6 +49,7 @@ sources:
 | 속성 | 에테르 |
 | 특성 | 지원 |
 | 진영 | 괴담방 |
+| 생일 | 3월 17일 |
 | 전용 W-엔진 | [꿈을 빚는 용광로의 노래](/ko/w-engines/) |
 | 추가 버전 | [2.3 버전](/ko/versions/2-3/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -68,6 +73,12 @@ sources:
 >
 > 「치사해!! 이건 별빛 기사의 스킬이 아니잖아!」\
 > ——어떤 스킬을 써도 「듀라한의 손날」에 가드당하고 마는 공원 꼬마
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [루시아 캐릭터 플레이 「로프넷 인기 에테리얼 감정」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=isYwc9YtwR4) | 2025-10-10 |
 
 ## 기본 스탯
 

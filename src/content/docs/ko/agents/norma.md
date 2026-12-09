@@ -34,6 +34,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "3.3 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/167269
+  - title: "생일 축하해, 노르마 | 절대 「Bang」해하지 마!"
+    url: https://zenless.hoyoverse.com/en-us/news/165358
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -53,6 +55,7 @@ sources:
 | 특성 | 격파 |
 | 진영 | 외무전략국 |
 | 전체 이름 | 노르마·할로웰 |
+| 생일 | 7월 26일 |
 | 전용 W-엔진 | [수석 조수](/ko/w-engines/) |
 | 추가 버전 | [3.0 버전](/ko/versions/3-0/) |
 | 획득 방법 | 독점 채널(한정) |

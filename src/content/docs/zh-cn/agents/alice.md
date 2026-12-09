@@ -34,6 +34,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "2.5版本独家重映&音擎回响"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "生日快乐爱丽丝｜夏日待续"
+    url: https://zenless.hoyoverse.com/en-us/news/159068
+  - title: "生日快乐爱丽丝｜浪与兔"
+    url: https://zenless.hoyoverse.com/en-us/news/165920
+  - title: "《绝区零》爱丽丝角色展示｜剑与华尔兹"
+    url: https://zenless.hoyoverse.com/en-us/news/158279
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -53,6 +59,7 @@ sources:
 | 特性 | 异常 |
 | 阵营 | 怪啖屋 |
 | 全名 | 爱丽丝·泰姆菲尔德 |
+| 生日 | 8 月 30 日 |
 | 专属音擎 | [十方锻星](/zh-cn/w-engines/) |
 | 加入版本 | [2.1 版](/zh-cn/versions/2-1/) |
 | 取得方式 | 独家频段（限定） |
@@ -77,6 +84,12 @@ sources:
 >
 > 「不管多么不起眼的矿石，只要沾上『辉瓷』二字，就是另一副身价了。所谓的名门，本质上不也是如此吗？」\
 > ——达米安·布莱克伍德
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》爱丽丝角色展示 \| 剑与华尔兹](https://www.youtube.com/watch?v=Fp7tFxXMoRM) | 2025-08-02 |
 
 ## 基础属性
 

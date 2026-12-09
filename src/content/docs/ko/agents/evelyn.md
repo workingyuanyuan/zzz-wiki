@@ -32,6 +32,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/129572
   - title: "2.2 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/159564
+  - title: "생일 축하해 이블린 | 이 순간의 반짝임"
+    url: https://zenless.hoyoverse.com/en-us/news/159992
+  - title: "생일 축하해, 이블린 | 웅나! 지금 거신 번호는 연결이 되지 않습니다"
+    url: https://zenless.hoyoverse.com/en-us/news/166553
+  - title: "에이전트 전투 정보: 이블린 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/129753
+  - title: "이블린 캐릭터 플레이 「나의 이름으로」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/129782
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -51,6 +59,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 스타즈 오브 리라 |
 | 전체 이름 | 이블린 슈발리에 |
+| 생일 | 10월 7일 |
 | 전용 W-엔진 | [심금을 울리는 야상곡](/ko/w-engines/) |
 | 추가 버전 | [1.5 버전](/ko/versions/1-5/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -74,6 +83,13 @@ sources:
 >
 > 「흠, 이 비밀을 이용해 꾀꼬리의 노래에 쉼표를 찍어줄까」\
 > ——신원불명의 메시지
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 이블린 \| 젠레스 존 제로](https://www.youtube.com/watch?v=09H_kNBnarA) | 2025-02-04 |
+| [이블린 캐릭터 플레이 「나의 이름으로」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=-oAWQ9htOxA) | 2025-02-07 |
 
 ## 기본 스탯
 

@@ -33,6 +33,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157675
   - title: "Ver.2.8「新・エリー都の落日」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "ハッピーバースデー、雅丨霜降る初夏"
+    url: https://zenless.hoyoverse.com/en-us/news/157102
+  - title: "ハッピーバースデー、雅丨主役は席も耳も高く"
+    url: https://zenless.hoyoverse.com/en-us/news/164894
+  - title: "エージェント戦闘情報：星見雅 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/127292
+  - title: "星見雅 エキシビション「修行に涯て無し」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/127464
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -51,6 +59,7 @@ sources:
 | 属性 | 霜烈（氷） |
 | 特性 | 異常 |
 | 陣営 | 対ホロウ6課 |
+| 誕生日 | 6月19日 |
 | モチーフ音動機 | [あられ落つ星殿](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.4](/ja/versions/1-4/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -75,6 +84,13 @@ sources:
 >
 > 「本当にありがとうございます、長官殿！ちなみに、その後ろにいらっしゃるのは…目玉のシリオンですか？」\
 > ――ホロウで雅に助けられた生存者
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：星見雅 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=QIkDhq_8XSI) | 2024-12-06 |
+| [星見雅 エキシビション「修行に涯て無し」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=9WS6qNPjIe0) | 2024-12-18 |
 
 ## 基礎ステータス
 

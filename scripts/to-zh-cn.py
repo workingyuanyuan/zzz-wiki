@@ -7,8 +7,9 @@
 # Traditional one (from records/), replace Taiwan wording with mainland wording (VOC) and the game's
 # Traditional terms with its Simplified ones (GAME_TERMS), convert the characters (OpenCC tw2s),
 # swap the title with its Simplified alias, and point links at /zh-cn/.
-# Source URLs are kept as they are. An agent page's introduction is not converted: it is replaced by
-# the one the official site's zh-cn edition gives (records/agents.json, pipeline/intro.py).
+# Source URLs are kept as they are. An agent page's introduction and its official videos are not
+# converted: they are replaced by what the official site's zh-cn edition gives (records/agents.json,
+# pipeline/intro.py, pipeline/news.py).
 # OpenCC's phrase mode (tw2sp) is not used: it rewrites game terms.
 
 import glob
@@ -24,9 +25,13 @@ root = sys.argv[1] if len(sys.argv) > 1 else 'src/content/docs'
 RECORDS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'records')
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pipeline'))
 import intro  # noqa: E402
+import news  # noqa: E402
 
 INTRO_HEADING = '## 代理人介紹'
-INTROS = {a['slug']: a['intro']['zh-cn'] for a in json.load(open(os.path.join(RECORDS, 'agents.json'), encoding='utf-8')) if a.get('intro')}
+AGENTS = json.load(open(os.path.join(RECORDS, 'agents.json'), encoding='utf-8'))
+INTROS = {a['slug']: a['intro']['zh-cn'] for a in AGENTS if a.get('intro')}
+VIDEO_HEADING = '## 官方影片'
+VIDEOS = {a['slug']: a['videos'] for a in AGENTS if a.get('videos')}
 
 
 def intro_cn(rel, body):
@@ -45,6 +50,21 @@ def intro_cn(rel, body):
         lines += intro.quote(src['line']) + ['']
     lines += intro.quote(src['html']) + ['']
     return body[:sec.start()] + '\0INTRO\0\n' + body[sec.end():], '\n'.join(lines) + '\n'
+
+def videos_cn(rel, body):
+    """Split out an agent page's official videos; return (body with a placeholder, the zh-cn edition's table)."""
+    m = re.fullmatch(r'agents/([a-z0-9-]+)\.md', rel)
+    if not m or m.group(1) not in VIDEOS:
+        if VIDEO_HEADING in body:
+            sys.exit(f'{rel}: official videos with no zh-cn edition in records/agents.json')
+        return body, None
+    sec = re.search(r'^' + VIDEO_HEADING + r'\n.*?(?=^## )', body, re.S | re.M)
+    if not sec:
+        sys.exit(f'{rel}: no "{VIDEO_HEADING}" section')
+    head = re.search(r'^\| (.+?) \| (.+?) \|$', sec.group(0), re.M)
+    lines = [cc.convert(VIDEO_HEADING), ''] + news.video_table(VIDEOS[m.group(1)], 'zh-cn', (cc.convert(head.group(1)), cc.convert(head.group(2)))) + ['']
+    return body[:sec.start()] + '\0VIDEOS\0\n' + body[sec.end():], '\n'.join(lines) + '\n'
+
 
 # Taiwan wording -> mainland wording. Applied in order, before the character conversion.
 VOC = [
@@ -124,6 +144,7 @@ def page(src, rel):
     front = '\n'.join(out)
 
     body, intro_section = intro_cn(rel, body)
+    body, videos_section = videos_cn(rel, body)
     if '```' in body:
         sys.exit(f'{rel}: code blocks are not handled; keep them unconverted before using them')
     # A table whose header names both scripts holds names in each script: its rows stay
@@ -145,6 +166,8 @@ def page(src, rel):
     body = body.replace('/zh-tw/', '/zh-cn/')
     if intro_section:
         body = body.replace('\0INTRO\0\n', intro_section)
+    if videos_section:
+        body = body.replace('\0VIDEOS\0\n', videos_section)
 
     dst = os.path.join(root, 'zh-cn', rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)

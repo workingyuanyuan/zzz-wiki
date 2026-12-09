@@ -36,6 +36,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155563
   - title: "2.5 버전 「밤을 비추는 불씨가 되어」 업데이트 안내"
     url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "생일 축하해, 제인 | 위장의 틈 사이에서"
+    url: https://zenless.hoyoverse.com/en-us/news/154349
+  - title: "생일 축하해, 제인 | 마스크 아래"
+    url: https://zenless.hoyoverse.com/en-us/news/162669
+  - title: "에이전트 전투 정보: 제인 〈젠레스 존 제로〉"
+    url: https://zenless.hoyoverse.com/en-us/news/125556
+  - title: "제인 캐릭터 플레이 「치명적인 심문」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/125671
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -55,6 +63,7 @@ sources:
 | 특성 | 이상 |
 | 진영 | 형사특수팀 |
 | 전체 이름 | 제인 도 |
+| 생일 | 2월 16일 |
 | 전용 W-엔진 | [예리한 집게칼](/ko/w-engines/) |
 | 추가 버전 | [1.1 버전](/ko/versions/1-1/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -79,6 +88,13 @@ sources:
 >
 > 「순찰대원님\~ 절 찾으셨다던데\~?」\
 > ——신입 치안 순찰대원 앞에 있는, 스스로를 「엠마」라 칭하는 사람…?
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 제인 〈젠레스 존 제로〉](https://www.youtube.com/watch?v=OwsUCrzfKZ0) | 2024-08-27 |
+| [제인 캐릭터 플레이 「치명적인 심문」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=xkWuPAM5BJM) | 2024-09-03 |
 
 ## 기본 스탯
 

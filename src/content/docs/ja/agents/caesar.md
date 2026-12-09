@@ -34,6 +34,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126054
   - title: "Ver.2.0期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/157218
+  - title: "【ハッピーバースデー、シーザー】バラ色のページ"
+    url: https://zenless.hoyoverse.com/en-us/news/154736
+  - title: "ハッピーバースデー、シーザー｜荒嶺の花"
+    url: https://zenless.hoyoverse.com/en-us/news/163150
+  - title: "エージェント戦闘情報：シーザー | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/125984
+  - title: "シーザー実戦紹介「カリュドーンの騎行」｜ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/126012
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -53,6 +61,7 @@ sources:
 | 特性 | 防護 |
 | 陣営 | カリュドーンの子 |
 | フルネーム | キング・シーザー |
+| 誕生日 | 3月16日 |
 | モチーフ音動機 | [猛進するキバ](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.2](/ja/versions/1-2/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -79,6 +88,13 @@ sources:
 > 「えっ…？」\
 > ——シーザーの足の小指にぶつかって折れた\
 > テーブルの脚（が、もし話せたら）
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：シーザー \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=dExBAuFYKL0) | 2024-09-17 |
+| [シーザー実戦紹介「カリュドーンの騎行」｜ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=biuXi_x7-WA) | 2024-09-20 |
 
 ## 基礎ステータス
 

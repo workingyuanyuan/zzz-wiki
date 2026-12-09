@@ -34,6 +34,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "V3.3 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/166926
+  - title: "Happy Birthday Velina | Savoring a Moment of Peace"
+    url: https://zenless.hoyoverse.com/en-us/news/166193
+  - title: "Velina Character Demo - \"A Routine Tea Party\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/164714
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -53,6 +57,7 @@ sources:
 | Specialty | Anomaly |
 | Faction | External Strategy Department |
 | Full name | Velina Airgid |
+| Birthday | September 22 |
 | Signature W-Engine | [Joyau Dore](/w-engines/) |
 | Added in | [Version 3.0](/versions/3-0/) |
 | Obtained | Exclusive Channels (limited) |
@@ -77,6 +82,12 @@ sources:
 >
 > "Ehn-nzz... ZZZehn-nhe... (I'm next... Silver-haired witch... stay away... Save me... Miss angel...)"\
 > — A hibernating Bangboo citizen, whose logic core's data seems to have been scrambled
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Velina Character Demo - "A Routine Tea Party" \| Zenless Zone Zero](https://www.youtube.com/watch?v=XwRh8mviOKA) | 2026-06-12 |
 
 ## Base stats
 

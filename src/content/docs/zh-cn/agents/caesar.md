@@ -34,6 +34,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126054
   - title: "2.0版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/157218
+  - title: "生日快乐凯撒｜玫瑰色的内页"
+    url: https://zenless.hoyoverse.com/en-us/news/154736
+  - title: "生日快乐凯撒｜荒岭之花"
+    url: https://zenless.hoyoverse.com/en-us/news/163150
+  - title: "《绝区零》代理人战斗情报：凯撒"
+    url: https://zenless.hoyoverse.com/en-us/news/125984
+  - title: "《绝区零》凯撒角色展示｜卡吕冬的骑行"
+    url: https://zenless.hoyoverse.com/en-us/news/126012
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -53,6 +61,7 @@ sources:
 | 特性 | 防护 |
 | 阵营 | 卡吕冬之子 |
 | 全名 | 凯撒·金 |
+| 生日 | 3 月 16 日 |
 | 专属音擎 | [奔袭獠牙](/zh-cn/w-engines/) |
 | 加入版本 | [1.2 版](/zh-cn/versions/1-2/) |
 | 取得方式 | 独家频段（限定） |
@@ -76,6 +85,13 @@ sources:
 >
 > 「啊？」\
 > ——不小心被凯撒的小拇指撞碎的桌腿如果能开口说话
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》代理人战斗情报：凯撒](https://www.youtube.com/watch?v=NihInQv5Iyk) | 2024-09-17 |
+| [《绝区零》凯撒角色展示 \| 卡吕冬的骑行](https://www.youtube.com/watch?v=d17pewXhrI8) | 2024-09-20 |
 
 ## 基础属性
 

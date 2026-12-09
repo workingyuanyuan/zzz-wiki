@@ -32,6 +32,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160259
   - title: "Ver.3.1「ロング・グッドバイ」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "ハッピーバースデー、ビビアン | 船は一途にひたすらに"
+    url: https://zenless.hoyoverse.com/en-us/news/163441
+  - title: "ビビアン エキシビション「花束のように愛慕して」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/155580
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -50,6 +54,7 @@ sources:
 | 属性 | エーテル |
 | 特性 | 異常 |
 | 陣営 | モッキンバード |
+| 誕生日 | 4月10日 |
 | モチーフ音動機 | [鳥は夢へと羽ばたいて](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.7](/ja/versions/1-7/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -77,6 +82,12 @@ sources:
 > ンナ！ンナンナ！（落し物を何でも治安局に届けてくれるんです！\
 > たとえそれが飛ばされた風船でも！）\
 > ——ルミナスクエアの治安ボンプ
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [ビビアン エキシビション「花束のように愛慕して」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=hN8NSPmcJSc) | 2025-04-22 |
 
 ## 基礎ステータス
 

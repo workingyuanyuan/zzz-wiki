@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166926
   - title: "Ver.3.3「もう一度、空へと飛び立って」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "ハッピーバースデー、フィオニー｜苦あれば楽あり"
+    url: https://zenless.hoyoverse.com/en-us/news/167083
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -51,6 +53,7 @@ sources:
 | 特性 | 異常 |
 | 陣営 | クランプスの黒枝 |
 | フルネーム | フィオニー・レファエラ |
+| 誕生日 | 10月31日 |
 | モチーフ音動機 | [転生の炎翼](/ja/w-engines/) |
 | 実装バージョン | [Ver.3.3](/ja/versions/3-3/) |
 | 入手方法 | 独占チャンネル（限定） |

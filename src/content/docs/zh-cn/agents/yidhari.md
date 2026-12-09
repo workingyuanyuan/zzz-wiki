@@ -28,6 +28,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160259
   - title: "2.7版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/163213
+  - title: "生日快乐伊德海莉｜惊喜加更"
+    url: https://zenless.hoyoverse.com/en-us/news/163171
+  - title: "《绝区零》伊德海莉角色展示｜自导自演"
+    url: https://zenless.hoyoverse.com/en-us/news/160720
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +50,7 @@ sources:
 | 属性 | 冰 |
 | 特性 | 命破 |
 | 阵营 | 怪啖屋 |
+| 生日 | 3 月 19 日 |
 | 专属音擎 | [海妖摇篮](/zh-cn/w-engines/) |
 | 加入版本 | [2.3 版](/zh-cn/versions/2-3/) |
 | 取得方式 | 独家频段（限定） |
@@ -69,6 +74,12 @@ sources:
 >
 > 「每道龙骨都已刻上归途，沾了血的那头终究会砸向启程的岸。」\
 > ——带鱼腥味的风推不开盯着海平线的人
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》伊德海莉角色展示 \| 自导自演](https://www.youtube.com/watch?v=_Zo_zbHmOpI) | 2025-11-04 |
 
 ## 基础属性
 

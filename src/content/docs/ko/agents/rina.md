@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "리나, 생일 축하해! | 우아한 행진곡"
+    url: https://zenless.hoyoverse.com/en-us/news/126026
+  - title: "생일 축하해, 리나 | 아무도 그녀를 막을 수 없다"
+    url: https://zenless.hoyoverse.com/en-us/news/159606
+  - title: "생일 축하해, 리나 | 기본기부터 다시"
+    url: https://zenless.hoyoverse.com/en-us/news/166194
+  - title: "리나 캐릭터 플레이 「방문객 안전 수칙」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/124213
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -49,6 +57,7 @@ sources:
 | 특성 | 지원 |
 | 진영 | 빅토리아 하우스키핑 |
 | 전체 이름 | 알렉산드리나 |
+| 생일 | 9월 23일 |
 | 전용 W-엔진 | [흐느끼는 요람](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널 |
@@ -73,6 +82,12 @@ sources:
 >
 > **「슬픈 침묵의 소나타」**\
 > 리나가 주방으로 들어갈 때면 많은 이의 머릿속에 울려 퍼지는 BGM이다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [리나 캐릭터 플레이 「방문객 안전 수칙」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=lOziXeSnbWg) | 2024-06-21 |
 
 ## 기본 스탯
 

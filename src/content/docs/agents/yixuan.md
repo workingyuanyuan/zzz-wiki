@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156753
   - title: "V2.6 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/162496
+  - title: "Happy Birthday Yixuan 丨 Simple Vegetables Triumph Any Delicacies"
+    url: https://zenless.hoyoverse.com/en-us/news/161237
+  - title: "Happy Birthday, Yixuan | Sect-Wide Celebration"
+    url: https://zenless.hoyoverse.com/en-us/news/167598
+  - title: "Yixuan Character Demo - \"Martial Summit Showdown\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/156643
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -46,6 +52,7 @@ sources:
 | Attribute | Auric Ink (Ether) |
 | Specialty | Rupture |
 | Faction | Yunkui Summit |
+| Birthday | December 3 |
 | Signature W-Engine | [Qingming Birdcage](/w-engines/) |
 | Added in | [Version 2.0](/versions/2-0/) |
 | Obtained | Exclusive Channels (limited) |
@@ -69,6 +76,12 @@ sources:
 >
 > "That night, the sky was ablaze with crimson flames, and the Shifus of Yunkui Summit walked silently into that endless darkness..."\
 > — A story about "those times" you can always hear at Yum Cha Sin
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Yixuan Character Demo - "Martial Summit Showdown" \| Zenless Zone Zero](https://www.youtube.com/watch?v=ffubdFPFlS8) | 2025-05-30 |
 
 ## Base stats
 

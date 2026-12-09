@@ -32,6 +32,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160259
   - title: "3.1 버전 「기나긴 이별」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "생일 축하해, 비비안 | 계속 나아가는 배"
+    url: https://zenless.hoyoverse.com/en-us/news/163441
+  - title: "비비안 캐릭터 플레이 「꽃다발 같은 동경」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/155580
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -50,6 +54,7 @@ sources:
 | 속성 | 에테르 |
 | 특성 | 이상 |
 | 진영 | 모킹버드 |
+| 생일 | 4월 10일 |
 | 전용 W-엔진 | [별빛 꿈을 누비는 새](/ko/w-engines/) |
 | 추가 버전 | [1.7 버전](/ko/versions/1-7/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -73,6 +78,12 @@ sources:
 >
 > 웅나! 웅나웅나!(비비안은 뭘 주워도 치안국으로 가져와요! 심지어는 날아간 풍선도 가져온답니다!)\
 > ——루미나 광장 치안부
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [비비안 캐릭터 플레이 「꽃다발 같은 동경」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=rWh8nDIkt6o) | 2025-04-22 |
 
 ## 기본 스탯
 

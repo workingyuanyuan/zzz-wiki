@@ -31,6 +31,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127445
   - title: "3.1 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "생일 축하해 하루마사 | 노동에 「나중」은 없는 법"
+    url: https://zenless.hoyoverse.com/en-us/news/157751
+  - title: "생일 축하해, 아사바 하루마사 | 특별 임무"
+    url: https://zenless.hoyoverse.com/en-us/news/165287
+  - title: "에이전트 전투 정보: 아사바 하루마사 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/127297
+  - title: "아사바 하루마사 캐릭터 플레이 | 「까마귀가 멈춘 날」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/127319
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -50,6 +58,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 대공동 6과 |
 | 전체 이름 | 아사바 하루마사 |
+| 생일 | 7월 19일 |
 | 전용 W-엔진 | [잔심의 청낭](/ko/w-engines/) |
 | 추가 버전 | [1.4 버전](/ko/versions/1-4/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -73,6 +82,13 @@ sources:
 >
 > 「어렸을 때 하루마사는 뭘 해도 의욕이 넘쳤어요! 어휴, 스승님만 아니었어도…」\
 > ——하루마사의 선배?
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 아사바 하루마사 \| 젠레스 존 제로](https://www.youtube.com/watch?v=ygD1AE07v6c) | 2024-12-06 |
+| [아사바 하루마사 캐릭터 플레이 \| 「까마귀가 멈춘 날」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=_zFR8-MxWi4) | 2024-12-10 |
 
 ## 기본 스탯
 

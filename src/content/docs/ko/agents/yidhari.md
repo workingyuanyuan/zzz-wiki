@@ -28,6 +28,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160259
   - title: "2.7 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/163213
+  - title: "생일 축하해, 이드하리 | 깜짝 업데이트"
+    url: https://zenless.hoyoverse.com/en-us/news/163171
+  - title: "이드하리 캐릭터 플레이 「자작극」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/160720
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -46,6 +50,7 @@ sources:
 | 속성 | 얼음 |
 | 특성 | 명파 |
 | 진영 | 괴담방 |
+| 생일 | 3월 19일 |
 | 전용 W-엔진 | [크라켄의 요람](/ko/w-engines/) |
 | 추가 버전 | [2.3 버전](/ko/versions/2-3/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -69,6 +74,12 @@ sources:
 >
 > 「모든 용골에는 귀로가 새겨져 있으니, 피로 물든 쪽은 결국 시작의 해안으로 돌아가리」\
 > ——비린내 가득한 바람도 수평선을 응시하는 사람을 밀어낼 수는 없었다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [이드하리 캐릭터 플레이 「자작극」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=mJoEh3ZkABo) | 2025-11-04 |
 
 ## 기본 스탯
 

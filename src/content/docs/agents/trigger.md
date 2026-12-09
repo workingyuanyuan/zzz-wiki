@@ -29,6 +29,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "V2.2 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/159104
+  - title: "Happy Birthday Trigger | Pollen Filled Breeze"
+    url: https://zenless.hoyoverse.com/en-us/news/155546
+  - title: "Happy Birthday Trigger | Silent Observer"
+    url: https://zenless.hoyoverse.com/en-us/news/163609
+  - title: "Trigger Character Demo - \"Special Rescue\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/155234
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -47,6 +53,7 @@ sources:
 | Attribute | Electric |
 | Specialty | Stun |
 | Faction | Obol Squad |
+| Birthday | April 21 |
 | Signature W-Engine | [Spectral Gaze](/w-engines/) |
 | Added in | [Version 1.6](/versions/1-6/) |
 | Obtained | Exclusive Channels (limited) |
@@ -70,6 +77,12 @@ sources:
 >
 > "Twenty red bean buns sold out in an instant just 8 seconds ago, and the streets no longer carry their sweet aroma. It seems... I've encountered a worthy rival."\
 > —Tsukishiro Yanagi
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Trigger Character Demo - "Special Rescue" \| Zenless Zone Zero](https://www.youtube.com/watch?v=q-Y0AqzOxQI) | 2025-03-28 |
 
 ## Base stats
 

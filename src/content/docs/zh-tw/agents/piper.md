@@ -43,6 +43,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "3.1版本限時頻道"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "生日快樂派派｜壽比南山？"
+    url: https://zenless.hoyoverse.com/en-us/news/126534
+  - title: "生日快樂派派｜福如東海"
+    url: https://zenless.hoyoverse.com/en-us/news/160421
+  - title: "生日快樂派派｜落日飛車"
+    url: https://zenless.hoyoverse.com/en-us/news/166966
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -62,6 +68,7 @@ sources:
 | 特性 | 異常 |
 | 陣營 | 卡呂冬之子 |
 | 全名 | 派派·韋爾 |
+| 生日 | 10 月 21 日 |
 | 專屬音擎 | [轟鳴座駕](/zh-tw/w-engines/) |
 | 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
 | 取得方式 | 「熱門卡司」常駐頻道、獨家頻道 |

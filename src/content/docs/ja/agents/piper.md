@@ -43,6 +43,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "Ver.3.1期間限定チャンネル"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "【ハッピーバースデー、パイパー】 美意延年？"
+    url: https://zenless.hoyoverse.com/en-us/news/126534
+  - title: "ハッピーバースデー、パイパー｜まさかの大当たり"
+    url: https://zenless.hoyoverse.com/en-us/news/160421
+  - title: "ハッピーバースデー、パイパー｜サンセット・ドリフト"
+    url: https://zenless.hoyoverse.com/en-us/news/166966
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -62,6 +68,7 @@ sources:
 | 特性 | 異常 |
 | 陣営 | カリュドーンの子 |
 | フルネーム | パイパー・ウィール |
+| 誕生日 | 10月21日 |
 | モチーフ音動機 | [グロウル・マイ・カー](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |

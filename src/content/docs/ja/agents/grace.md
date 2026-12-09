@@ -30,6 +30,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "【ハッピーバースデー、グレース】最優先事項"
+    url: https://zenless.hoyoverse.com/en-us/news/155479
+  - title: "ハッピーバースデー、グレース丨自分の手でバラしてく"
+    url: https://zenless.hoyoverse.com/en-us/news/163528
+  - title: "グレース実戦紹介「胸の『メカ』鳴り」 | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/124144
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -49,6 +55,7 @@ sources:
 | 特性 | 異常 |
 | 陣営 | 白祇重工 |
 | フルネーム | グレース・ハワード |
+| 誕生日 | 4月14日 |
 | モチーフ音動機 | [複合コンパイラ](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」 |
@@ -73,6 +80,12 @@ sources:
 >
 > 「とても理性的ですしね」ガソリンがぼそっと呟いた。\
 > 「彼女の辞書に『少々』や『適量』といった文字はなく、あるのは精密な『ml』のみです。」
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [グレース実戦紹介「胸の『メカ』鳴り」 \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=_ielYZ64Zxk) | 2024-06-17 |
 
 ## 基礎ステータス
 

@@ -33,6 +33,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157675
   - title: "2.8版本「新·艾利都日落时」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "生日快乐雅｜于初夏成霜"
+    url: https://zenless.hoyoverse.com/en-us/news/157102
+  - title: "生日快乐雅｜今日「高人」"
+    url: https://zenless.hoyoverse.com/en-us/news/164894
+  - title: "《绝区零》代理人战斗情报：星见雅"
+    url: https://zenless.hoyoverse.com/en-us/news/127292
+  - title: "《绝区零》星见雅角色展示｜无尽修行"
+    url: https://zenless.hoyoverse.com/en-us/news/127464
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -52,6 +60,7 @@ sources:
 | 特性 | 异常 |
 | 阵营 | 对空六课 |
 | 全名 | 星见雅 |
+| 生日 | 6 月 19 日 |
 | 专属音擎 | [霰落星殿](/zh-cn/w-engines/) |
 | 加入版本 | [1.4 版](/zh-cn/versions/1-4/) |
 | 取得方式 | 独家频段（限定） |
@@ -76,6 +85,13 @@ sources:
 >
 > 「真的太谢谢您了长官，您身后这位是呃…眼睛希人？」\
 > ——在空洞中从雅的手下获救的幸存平民
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》代理人战斗情报：星见雅](https://www.youtube.com/watch?v=HY4gBFsGpkI) | 2024-12-06 |
+| [《绝区零》星见雅角色展示 \| 无尽修行](https://www.youtube.com/watch?v=vw63hN_9scA) | 2024-12-18 |
 
 ## 基础属性
 

@@ -38,6 +38,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "2.7 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/163500
+  - title: "생일 축하해, 벤 | 작은 목표를 정하자"
+    url: https://zenless.hoyoverse.com/en-us/news/127527
+  - title: "생일 축하해, 벤 | 효과 좋은 홍보법"
+    url: https://zenless.hoyoverse.com/en-us/news/161613
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -57,6 +61,7 @@ sources:
 | 특성 | 방어 |
 | 진영 | 벨로보그 중공업 |
 | 전체 이름 | 벤 비거 |
+| 생일 | 12월 23일 |
 | 전용 W-엔진 | [빅 실린더](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |

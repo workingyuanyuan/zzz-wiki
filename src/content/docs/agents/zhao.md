@@ -25,6 +25,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "Version 2.5 \"To Be Fuel for the Night\" Update Details"
     url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "Happy Birthday Zhao 丨 This Kind of Cake Doesn't Exist"
+    url: https://zenless.hoyoverse.com/en-us/news/166760
+  - title: "Zhao Character Demo - \"Bunny Therapy\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/161782
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -43,6 +47,7 @@ sources:
 | Attribute | Ice |
 | Specialty | Defense |
 | Faction | Krampus Compliance Authority |
+| Birthday | October 14 |
 | Signature W-Engine | [Half-Sugar Bunny](/w-engines/) |
 | Added in | [Version 2.5](/versions/2-5/) |
 | Obtained | Exclusive Channels (limited) |
@@ -66,6 +71,12 @@ sources:
 >
 > "People are just weights of different sizes. If you don't carry enough weight yourself, how can you expect the scales to tip in your favor?"\
 > — The murky past that has always believed in "fairness"
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Zhao Character Demo - "Bunny Therapy" \| Zenless Zone Zero](https://www.youtube.com/watch?v=35fRoOYhE6Y) | 2025-12-30 |
 
 ## Base stats
 

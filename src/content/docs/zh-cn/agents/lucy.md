@@ -38,6 +38,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "3.1版本「漫长的告别」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "生日快乐露西｜食材不基础，器皿也不基础"
+    url: https://zenless.hoyoverse.com/en-us/news/158603
+  - title: "生日快乐露西｜猪猪报告！"
+    url: https://zenless.hoyoverse.com/en-us/news/165652
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -56,6 +60,7 @@ sources:
 | 属性 | 火 |
 | 特性 | 支援 |
 | 阵营 | 卡吕冬之子 |
+| 生日 | 8 月 14 日 |
 | 专属音擎 | [好斗的阿炮](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段、独家频段 |

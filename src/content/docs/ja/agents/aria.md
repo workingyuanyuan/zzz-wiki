@@ -31,6 +31,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "Ver.3.2「秘密と、過去と、彼女たちと」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "ハッピーバースデー、アリア丨サプライズ企画"
+    url: https://zenless.hoyoverse.com/en-us/news/164610
+  - title: "アリア エキシビション「プロローグ：叶うかなキカイのネガイ」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/162972
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -49,6 +53,7 @@ sources:
 | 属性 | エーテル |
 | 特性 | 異常 |
 | 陣営 | 妄想エンジェル |
+| 誕生日 | 6月7日 |
 | モチーフ音動機 | [殻の中の魂](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.6](/ja/versions/2-6/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -77,6 +82,12 @@ sources:
 > 「ママ！ホロウは怖かったけど、すっごく綺麗なお姉ちゃんがいたの！\
 > 歌って踊りながら、私を助けてくれたんだ！」\
 > ————エーテリアスにアイドルの歌は届かない。そんなとき、アリアは「メタル」に訴える
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [アリア エキシビション「プロローグ：叶うかなキカイのネガイ」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=WLDpf47Cr-0) | 2026-03-01 |
 
 ## 基礎ステータス
 

@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155604
   - title: "2.4版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/161024
+  - title: "生日快乐雨果｜这么大的钻石……"
+    url: https://zenless.hoyoverse.com/en-us/news/158859
+  - title: "生日快乐雨果｜月色的决定"
+    url: https://zenless.hoyoverse.com/en-us/news/165798
+  - title: "《绝区零》雨果角色展示｜末日领衔主犯"
+    url: https://zenless.hoyoverse.com/en-us/news/155814
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +52,7 @@ sources:
 | 属性 | 冰 |
 | 特性 | 强攻 |
 | 阵营 | 反舌鸟 |
+| 生日 | 8 月 20 日 |
 | 专属音擎 | [千面日陨](/zh-cn/w-engines/) |
 | 加入版本 | [1.7 版](/zh-cn/versions/1-7/) |
 | 取得方式 | 独家频段（限定） |
@@ -68,6 +75,12 @@ sources:
 >
 > 「认识假币，防范假币。爱护丁尼，人人有责。」\
 > ——新艾利都治安局提醒您
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》雨果角色展示 \| 末日领衔主犯](https://www.youtube.com/watch?v=yWbFXxzHxk8) | 2025-05-09 |
 
 ## 基础属性
 

@@ -34,6 +34,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "3.1版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "生日快樂蒼角｜食至八九"
+    url: https://zenless.hoyoverse.com/en-us/news/129605
+  - title: "生日快樂蒼角｜甜鹹永動"
+    url: https://zenless.hoyoverse.com/en-us/news/162249
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -52,6 +56,7 @@ sources:
 | 屬性 | 冰 |
 | 特性 | 支援 |
 | 陣營 | 對空六課 |
+| 生日 | 1 月 23 日 |
 | 專屬音擎 | [含羞惡面](/zh-tw/w-engines/) |
 | 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
 | 取得方式 | 「熱門卡司」常駐頻道、獨家頻道 |

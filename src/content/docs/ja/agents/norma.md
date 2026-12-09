@@ -34,6 +34,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "Ver.3.3期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/167269
+  - title: "ハッピーバースデー、ノルムー丨邪魔しちゃダメンナ！"
+    url: https://zenless.hoyoverse.com/en-us/news/165358
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -53,6 +55,7 @@ sources:
 | 特性 | 撃破 |
 | 陣営 | 外務計策局 |
 | フルネーム | ノルムー・ホローウェル |
+| 誕生日 | 7月26日 |
 | モチーフ音動機 | [エースのオトモ](/ja/w-engines/) |
 | 実装バージョン | [Ver.3.0](/ja/versions/3-0/) |
 | 入手方法 | 独占チャンネル（限定） |

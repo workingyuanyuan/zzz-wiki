@@ -34,6 +34,9 @@
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
 // 15. Introductions as given: an agent page quotes the official site's introduction and line in its
 //     language's edition word for word (records/agents.json, and cache/official when present).
+// 16. Birthdays and official videos as posted: an agent page's birthday is the month and day of its
+//     "Happy Birthday" posts, and its video links and titles are those its language's edition of the
+//     official site's posts embeds and gives (records/agents.json, and cache/official when present).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -527,6 +530,59 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 			}
 		}
 		await closeWindows();
+	}
+}
+
+// 16. Birthdays and official videos: the built page against records/agents.json, and the record
+//     against the news channel in cache/official when it is there (a local run).
+{
+	const agents = JSON.parse(readFileSync(new URL('../records/agents.json', import.meta.url), 'utf8'));
+	const key = { '': 'en', 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja', ko: 'ko' };
+	const edition = { en: 'en-us', 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja-jp', ko: 'ko-kr' };
+	const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+	const BIRTHDAY = new Set(['Birthday', '生日', '誕生日', '생일']);
+	const cached = {};
+	for (const [k, e] of Object.entries(edition)) {
+		const file = new URL(`../cache/official/news-${e}.json`, import.meta.url);
+		if (existsSync(file)) cached[k] = new Map(JSON.parse(readFileSync(file, 'utf8')).map((x) => [x.iInfoId, x]));
+	}
+	if (Object.keys(cached).length < 5) console.log('note: cache/official lacks the news channel; birthdays and videos were checked against the records only');
+	const title = (x) => x.sTitle.replace(/\s+/g, ' ').trim();
+	for (const a of agents) {
+		for (const locale of LOCALES) {
+			const k = key[locale.dir];
+			const id = (locale.dir ? `${locale.dir}/` : '') + `agents/${a.slug}`;
+			const doc = jsdom(read((htmlPath(id) + 'index.html').slice(1))).window.document;
+			const row = [...doc.querySelectorAll('main tr')].find((tr) => BIRTHDAY.has(tr.cells[0]?.textContent.trim()));
+			const b = a.birthday;
+			if (!b !== !row) fail(id, b ? 'no birthday row, though records/agents.json has a birthday' : 'a birthday row with no birthday in records/agents.json');
+			else if (b) {
+				const value = row.cells[1].textContent.trim();
+				const ok = k === 'en' ? value === `${MONTHS[b.month - 1]} ${b.day}` : new RegExp(`^${b.month} ?[月월] ?${b.day} ?[日일]$`).test(value);
+				if (!ok) fail(id, `birthday "${value}" is not ${b.month}-${b.day} (records/agents.json)`);
+			}
+			const links = [...doc.querySelectorAll('main a[href^="https://www.youtube.com/watch?v="]')].map((x) => [x.href.split('v=')[1], x.textContent.trim()]);
+			const want = a.videos.map((v) => [v.youtube[k], v.title[k]]);
+			if (JSON.stringify(links) !== JSON.stringify(want)) fail(id, 'the video links or titles differ from the edition\'s posts in records/agents.json');
+		}
+		await closeWindows();
+		if (Object.keys(cached).length < 5) continue;
+		for (const p of [...(a.birthday?.posts ?? []), ...(a.birthday?.alias_post ? [a.birthday.alias_post] : []), ...a.videos]) {
+			for (const k of Object.keys(edition)) {
+				const x = cached[k].get(p.id);
+				if (!x || title(x) !== p.title[k]) fail('records/agents.json', `${a.slug}: post ${p.id}, ${k} title differs from cache/official (run pipeline/build_entities.py)`);
+			}
+		}
+		for (const p of a.birthday?.posts ?? []) {
+			const t = cached.en.get(p.id)?.dtStartTime ?? '';
+			if (Number(t.slice(5, 7)) !== a.birthday.month || Number(t.slice(8, 10)) !== a.birthday.day) fail('records/agents.json', `${a.slug}: birthday post ${p.id} is dated ${t.slice(0, 10)}, not ${a.birthday.month}-${a.birthday.day}`);
+		}
+		for (const v of a.videos) {
+			for (const k of Object.keys(edition)) {
+				const embedded = [...(cached[k].get(v.id)?.sContent ?? '').matchAll(/youtube\.com\/embed\/([\w-]{11})/g)].map((m) => m[1]);
+				if (embedded.length !== 1 || embedded[0] !== v.youtube[k]) fail('records/agents.json', `${a.slug}: post ${v.id}, the ${k} edition embeds ${embedded.join(', ') || 'no video'}, not ${v.youtube[k]}`);
+			}
+		}
 	}
 }
 

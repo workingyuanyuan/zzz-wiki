@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "Happy Birthday, Lycaon | \"Mr. Lycaon's Portrait\""
+    url: https://zenless.hoyoverse.com/en-us/news/126199
+  - title: "Happy Birthday Lycaon | Before the Day Ends"
+    url: https://zenless.hoyoverse.com/en-us/news/159990
+  - title: "Happy Birthday Lycaon | Vigil at Sunset"
+    url: https://zenless.hoyoverse.com/en-us/news/166536
+  - title: "Lycaon Character Demo - \"Wolfishly Charming\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/123832
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -49,6 +57,7 @@ sources:
 | Specialty | Stun |
 | Faction | Victoria Housekeeping Co. |
 | Full name | Von Lycaon |
+| Birthday | October 4 |
 | Signature W-Engine | [The Restrained](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel) |
@@ -66,6 +75,12 @@ sources:
 > Rational and wise, a true gentleman who can't tolerate a single stain.\
 > Offers absolute loyalty to the one he decides to follow.\
 > Though outwardly sophisticated and rational, his innate feral character will reveal itself when faced with certain dangers.
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Lycaon Character Demo - "Wolfishly Charming" \| Zenless Zone Zero](https://www.youtube.com/watch?v=8OqyvAXbgiQ) | 2024-05-28 |
 
 ## Base stats
 

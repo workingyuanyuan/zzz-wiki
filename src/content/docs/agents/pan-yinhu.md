@@ -36,6 +36,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163253
   - title: "Version 2.1 \"The Impending Crash of Waves\" Update Details"
     url: https://zenless.hoyoverse.com/en-us/news/157696
+  - title: "Happy Birthday Pan Yinhu | Long Noodles, Long Life"
+    url: https://zenless.hoyoverse.com/en-us/news/163875
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -54,6 +56,7 @@ sources:
 | Attribute | Physical |
 | Specialty | Defense |
 | Faction | Yunkui Summit |
+| Birthday | May 10 |
 | Signature W-Engine | [Tremor Trigram Vessel](/w-engines/) |
 | Added in | [Version 2.0](/versions/2-0/) |
 | Obtained | Star-Studded Cast (stable channel) from version 2.1, Exclusive Channels |

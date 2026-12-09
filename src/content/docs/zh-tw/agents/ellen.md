@@ -36,6 +36,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "1.5版本「閃耀的此刻」更新說明"
     url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "生日快樂艾蓮｜獨家美味"
+    url: https://zenless.hoyoverse.com/en-us/news/127842
+  - title: "生日快樂艾蓮｜圓鯊鯊慶生記"
+    url: https://zenless.hoyoverse.com/en-us/news/161815
+  - title: "《絕區零》艾蓮角色展示｜制服、剪刀、鯊魚尾"
+    url: https://zenless.hoyoverse.com/en-us/news/124567
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -55,6 +61,7 @@ sources:
 | 特性 | 強攻 |
 | 陣營 | 維多利亞居家服務 |
 | 全名 | 艾蓮·喬 |
+| 生日 | 1 月 4 日 |
 | 專屬音擎 | [深海訪客](/zh-tw/w-engines/) |
 | 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -79,6 +86,12 @@ sources:
 >
 > **剝開糖紙，甜蜜一點**\
 > 把棒棒糖叼在嘴哩，把少女的心思藏在懷裡。
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》艾蓮角色展示｜制服、剪刀、鯊魚尾](https://www.youtube.com/watch?v=yix9axPLxVY) | 2024-07-03 |
 
 ## 基礎屬性
 

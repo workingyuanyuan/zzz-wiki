@@ -31,6 +31,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127445
   - title: "V3.1 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "Happy Birthday Harumasa丨Hard(ly) Work(ing)"
+    url: https://zenless.hoyoverse.com/en-us/news/157751
+  - title: "Happy Birthday Asaba Harumasa | Special Mission"
+    url: https://zenless.hoyoverse.com/en-us/news/165287
+  - title: "Agent Combat Intel: Asaba Harumasa | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/127297
+  - title: "Asaba Harumasa Character Demo - \"When the Crows Perch\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/127319
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -50,6 +58,7 @@ sources:
 | Specialty | Attack |
 | Faction | Section 6 |
 | Full name | Asaba Harumasa |
+| Birthday | July 19 |
 | Signature W-Engine | [Zanshin Herb Case](/w-engines/) |
 | Added in | [Version 1.4](/versions/1-4/) |
 | Obtained | Exclusive Channels (limited) |
@@ -73,6 +82,13 @@ sources:
 >
 > "When he was a child, he was full of enthusiasm for everything! If it weren't for his master..."\
 > — Harumasa's superior?
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Agent Combat Intel: Asaba Harumasa \| Zenless Zone Zero](https://www.youtube.com/watch?v=QYOF3zWVW_I) | 2024-12-06 |
+| [Asaba Harumasa Character Demo - "When the Crows Perch" \| Zenless Zone Zero](https://www.youtube.com/watch?v=_3rq5fpGt0o) | 2024-12-10 |
 
 ## Base stats
 

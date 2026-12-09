@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "3.2版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/165979
+  - title: "生日快乐安东｜行业表彰！"
+    url: https://zenless.hoyoverse.com/en-us/news/155704
+  - title: "生日快乐安东｜盛情难却"
+    url: https://zenless.hoyoverse.com/en-us/news/163817
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -63,6 +67,7 @@ sources:
 | 特性 | 强攻 |
 | 阵营 | 白祇重工 |
 | 全名 | 安东·伊万诺夫 |
+| 生日 | 5 月 2 日 |
 | 专属音擎 | [旋钻机-赤轴](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段、独家频段 |

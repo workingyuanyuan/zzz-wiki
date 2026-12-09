@@ -24,6 +24,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「朱弦が如き実直」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/155216
+  - title: "【ハッピーバースデー、朱鳶】 サプライズにも対応できてこその計画"
+    url: https://zenless.hoyoverse.com/en-us/news/125599
+  - title: "ハッピーバースデー、朱鳶｜平凡という尊さ"
+    url: https://zenless.hoyoverse.com/en-us/news/159076
+  - title: "ハッピーバースデー、朱鳶｜トマトの教え"
+    url: https://zenless.hoyoverse.com/en-us/news/165922
+  - title: "朱鳶実戦紹介「全天候型・朱鳶長官！」 | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/124942
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -42,6 +50,7 @@ sources:
 | 属性 | エーテル |
 | 特性 | 強攻 |
 | 陣営 | 特務捜査班 |
+| 誕生日 | 9月1日 |
 | モチーフ音動機 | [サプレッサーⅥ型](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -63,6 +72,12 @@ sources:
 > ——新米治安巡査\
 > **「今は班長だけど…局長って呼ぶ日も、そう遠くないかしらね～？」**\
 > ——最も卓越した夜勤担当
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [朱鳶実戦紹介「全天候型・朱鳶長官！」 \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=0hRsW7TOaZ0) | 2024-07-23 |
 
 ## 基礎ステータス
 

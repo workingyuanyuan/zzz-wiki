@@ -28,6 +28,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126054
   - title: "「타고난 불꽃」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/154646
+  - title: "생일 축하해 버니스 | 원료는 캐러멜과 회전초"
+    url: https://zenless.hoyoverse.com/en-us/news/156019
+  - title: "생일 축하해, 버니스 | To: 외환선 퓨엘의 신"
+    url: https://zenless.hoyoverse.com/en-us/news/164293
+  - title: "에이전트 전투 정보: 버니스 | 〈젠레스 존 제로〉"
+    url: https://zenless.hoyoverse.com/en-us/news/126294
+  - title: "버니스 캐릭터 플레이 「한 잔은 슬퍼하는 너를 위하여」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/126407
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -46,6 +54,7 @@ sources:
 | 속성 | 불 |
 | 특성 | 이상 |
 | 진영 | 칼리돈의 자손 |
+| 생일 | 5월 23일 |
 | 전용 W-엔진 | [타오르는 셰이커](/ko/w-engines/) |
 | 추가 버전 | [1.2 버전](/ko/versions/1-2/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -69,6 +78,13 @@ sources:
 >
 > 「하하하! 시원하군! 버니스의 특제 칵테일은 절대 실망시키지 않지」\
 > ——카이사르 킹
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 버니스 \| 〈젠레스 존 제로〉](https://www.youtube.com/watch?v=_c4IBHL2ALs) | 2024-10-08 |
+| [버니스 캐릭터 플레이 「한 잔은 슬퍼하는 너를 위하여」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=9MYREocNUBA) | 2024-10-15 |
 
 ## 기본 스탯
 

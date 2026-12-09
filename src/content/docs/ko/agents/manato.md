@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "2.4 버전 「닿을 듯 닿지 않는 심연」 업데이트 안내"
     url: https://zenless.hoyoverse.com/en-us/news/161086
+  - title: "생일 축하해, 코마노 마나토 | 짓궂은 서프라이즈"
+    url: https://zenless.hoyoverse.com/en-us/news/161816
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -51,6 +53,7 @@ sources:
 | 특성 | 명파 |
 | 진영 | 괴담방 |
 | 전체 이름 | 코마노 마나토 |
+| 생일 | 1월 5일 |
 | 전용 W-엔진 | [어스름한 밤의 화염](/ko/w-engines/) |
 | 추가 버전 | [2.3 버전](/ko/versions/2-3/) |
 | 획득 방법 | 「인기 출연진」 일반 채널(2.4 버전부터), 독점 채널 |

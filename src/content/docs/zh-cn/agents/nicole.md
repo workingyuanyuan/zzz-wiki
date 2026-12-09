@@ -45,6 +45,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "1.5版本「闪耀的此刻」更新说明"
     url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "生日快乐妮可｜势若脱兔"
+    url: https://zenless.hoyoverse.com/en-us/news/126858
+  - title: "生日快乐妮可｜月亮与六丁尼"
+    url: https://zenless.hoyoverse.com/en-us/news/160823
+  - title: "生日快乐妮可｜家电回收去哪里"
+    url: https://zenless.hoyoverse.com/en-us/news/167305
+  - title: "当生意来敲门｜《绝区零》妮可角色展示"
+    url: https://zenless.hoyoverse.com/en-us/news/113831
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -64,6 +72,7 @@ sources:
 | 特性 | 支援 |
 | 阵营 | 狡兔屋 |
 | 全名 | 妮可·德玛拉 |
+| 生日 | 11 月 11 日 |
 | 专属音擎 | [聚宝箱](/zh-cn/w-engines/) |
 | 加入版本 | [1.0 版](/zh-cn/versions/1-0/) |
 | 取得方式 | 「热门卡司」常驻频段、独家频段 |
@@ -82,6 +91,12 @@ sources:
 > 在新艾利都街头摸爬滚打多年的「老江湖」，在同行间享有「狡兔有三窟，妮可三百窟」的「美誉」。\
 > 因其圆滑狡黠、黑白通吃的作风，也被很多委托人拉入了黑名单。\
 > 喜欢钱，理财能力却离奇的差，导致「狡兔屋」常年在赤字边缘徘徊，还背了不少债务。
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [当生意来敲门 \| 《绝区零》妮可角色展示](https://www.youtube.com/watch?v=BA5eUSejUiQ) | 2023-12-01 |
 
 ## 基础属性
 

@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "2.8版本「新·艾利都日落時」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "《絕區零》普羅米婭角色展示｜致命拍品"
+    url: https://zenless.hoyoverse.com/en-us/news/163837
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -68,6 +70,12 @@ sources:
 >
 > 「解開它吧！向所有人露出你的獠牙，你的本性……我的，『老朋友』。」\
 > ——空洞裡，鐵面下的利齒發出狂妄的冷笑
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》普羅米婭角色展示｜致命拍品](https://www.youtube.com/watch?v=eXFW_bM3YhE) | 2026-05-02 |
 
 ## 基礎屬性
 

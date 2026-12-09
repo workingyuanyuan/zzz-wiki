@@ -27,6 +27,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125244
   - title: "「青如玉壺冰」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/129809
+  - title: "生日快樂青衣｜柳暗花明"
+    url: https://zenless.hoyoverse.com/en-us/news/127769
+  - title: "生日快樂青衣｜垂綸雅集"
+    url: https://zenless.hoyoverse.com/en-us/news/161809
+  - title: "《絕區零》代理人戰鬥情報：青衣"
+    url: https://zenless.hoyoverse.com/en-us/news/125137
+  - title: "《絕區零》青衣角色展示 | 青童與白叟"
+    url: https://zenless.hoyoverse.com/en-us/news/125185
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -45,6 +53,7 @@ sources:
 | 屬性 | 電 |
 | 特性 | 擊破 |
 | 陣營 | 刑偵特勤組 |
+| 生日 | 1 月 1 日 |
 | 專屬音擎 | [玉壺青冰](/zh-tw/w-engines/) |
 | 加入版本 | [1.1 版](/zh-tw/versions/1-1/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -68,6 +77,13 @@ sources:
 >
 > 「如此看來，閣下真是，既知公理，也識時務。」\
 > ——一部古裝武俠電影
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》代理人戰鬥情報：青衣](https://www.youtube.com/watch?v=bdqltjc7cwk) | 2024-08-06 |
+| [《絕區零》青衣角色展示 \| 青童與白叟](https://www.youtube.com/watch?v=VSg-Mi5jqWk) | 2024-08-10 |
 
 ## 基礎屬性
 

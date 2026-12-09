@@ -34,6 +34,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "3.3 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/166926
+  - title: "생일 축하해, 벨리나 | 잠깐의 여유"
+    url: https://zenless.hoyoverse.com/en-us/news/166193
+  - title: "벨리나 캐릭터 플레이 「여느 때와 다름없는 다과회」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/164714
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -53,6 +57,7 @@ sources:
 | 특성 | 이상 |
 | 진영 | 외무전략국 |
 | 전체 이름 | 벨리나·에어기드 |
+| 생일 | 9월 22일 |
 | 전용 W-엔진 | [영롱한 금빛 마음](/ko/w-engines/) |
 | 추가 버전 | [3.0 버전](/ko/versions/3-0/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -77,6 +82,12 @@ sources:
 >
 > 「웡나… 웡나…(다음은 내 차례야… 은발의 마녀… 가까이 오지 마… 천사님… 살려주세요…)」\
 > ——휴면 중인 「Bangboo」 시민의 로직 코어에 데이터 혼선이 발생한 듯하다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [벨리나 캐릭터 플레이 「여느 때와 다름없는 다과회」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=s3WF2dKLdKY) | 2026-06-12 |
 
 ## 기본 스탯
 

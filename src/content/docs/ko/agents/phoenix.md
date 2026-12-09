@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166926
   - title: "3.3 버전 「다시 하늘을 향해」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "생일 축하해, 피닉스 | 소 「잃기 전에」 외양간 고치기"
+    url: https://zenless.hoyoverse.com/en-us/news/167083
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -51,6 +53,7 @@ sources:
 | 특성 | 이상 |
 | 진영 | 크람푸스의 검은 가지 |
 | 전체 이름 | 피닉스 레파엘라 |
+| 생일 | 10월 31일 |
 | 전용 W-엔진 | [열반의 첫 깃](/ko/w-engines/) |
 | 추가 버전 | [3.3 버전](/ko/versions/3-3/) |
 | 획득 방법 | 독점 채널(한정) |

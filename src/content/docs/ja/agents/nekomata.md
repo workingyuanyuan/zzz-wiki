@@ -29,6 +29,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "ハッピーバースデー、猫又｜特盛、海の幸！"
+    url: https://zenless.hoyoverse.com/en-us/news/158027
+  - title: "ハッピーバースデー、猫又丨それはまぎれもなくあいつからの"
+    url: https://zenless.hoyoverse.com/en-us/news/165427
+  - title: "断れないオファー丨『ゼンレスゾーンゼロ』猫又実戦紹介"
+    url: https://zenless.hoyoverse.com/en-us/news/122977
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -48,6 +54,7 @@ sources:
 | 特性 | 強攻 |
 | 陣営 | 邪兎屋 |
 | フルネーム | 猫宮又奈 |
+| 誕生日 | 7月30日 |
 | モチーフ音動機 | [鋼の肉球](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」 |
@@ -65,6 +72,12 @@ sources:
 > 軽い身のこなしで、大胆に事を成す。どんなに危険なホロウでも、臆せず突き進んでゆく。\
 > 「猫は魚が好き」という先入観は、必ずしも正しいわけではない。ただ、魚が好きな猫は確かにいる。\
 > 「好奇心は猫をも殺す」瞬間を何度も乗り越え、重大な秘密をいくつも目撃してきた。
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [断れないオファー丨『ゼンレスゾーンゼロ』猫又実戦紹介](https://www.youtube.com/watch?v=mazdo2MHxN4) | 2024-03-22 |
 
 ## 基礎ステータス
 

@@ -31,6 +31,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "2.5 버전 독점 재개봉 & W-엔진의 메아리"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "생일 축하해, 아스트라 | 매일이 오늘만 같기를"
+    url: https://zenless.hoyoverse.com/en-us/news/129676
+  - title: "생일 축하해, 아스트라 | 가장 행복한 노래를 불러"
+    url: https://zenless.hoyoverse.com/en-us/news/162456
+  - title: "에이전트 전투 정보: 아스트라 야오 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/127981
+  - title: "아스트라 야오 캐릭터 플레이 「리두의 휴일」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/129561
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -49,6 +57,7 @@ sources:
 | 속성 | 에테르 |
 | 특성 | 지원 |
 | 진영 | 스타즈 오브 리라 |
+| 생일 | 1월 31일 |
 | 전용 W-엔진 | [우아한 베니티백](/ko/w-engines/) |
 | 추가 버전 | [1.5 버전](/ko/versions/1-5/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -74,6 +83,13 @@ sources:
 >
 > 「아직도 모르겠어? 여긴 자본이 지배하는 뉴에리두야. 그 인간들은 불붙인 성냥개비도 유일한 태양이라고 주장할 수 있는 작자들이라고!」\
 > ——수천 개의 댓글이 달린 논란의 로프넷 포럼 게시글
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [에이전트 전투 정보: 아스트라 야오 \| 젠레스 존 제로](https://www.youtube.com/watch?v=zIWjgF4BUJs) | 2025-01-14 |
+| [아스트라 야오 캐릭터 플레이 「리두의 휴일」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=OgY8LJTlktU) | 2025-01-21 |
 
 ## 기본 스탯
 

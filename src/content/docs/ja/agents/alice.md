@@ -34,6 +34,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "Ver.2.5独占再上映＆音動機再奏"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "ハッピーバースデー、アリス｜夏の続き"
+    url: https://zenless.hoyoverse.com/en-us/news/159068
+  - title: "ハッピーバースデー、アリス｜波と兎"
+    url: https://zenless.hoyoverse.com/en-us/news/165920
+  - title: "アリス エキシビション「剣とワルツ」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/158279
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -53,6 +59,7 @@ sources:
 | 特性 | 異常 |
 | 陣営 | 怪啖屋 |
 | フルネーム | アリス・タイムフィールド |
+| 誕生日 | 8月30日 |
 | モチーフ音動機 | [十面百錬の星](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.1](/ja/versions/2-1/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -81,6 +88,12 @@ sources:
 > 「どんなに目立たない鉱石でも、『輝磁』という二文字が付けば、\
 > その価値は一変します。名門というのも、本質的に同じようなものではありませんか？」\
 > ——ダミアン・ブラックウッド
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [アリス エキシビション「剣とワルツ」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=El0GKaGBNyc) | 2025-08-02 |
 
 ## 基礎ステータス
 

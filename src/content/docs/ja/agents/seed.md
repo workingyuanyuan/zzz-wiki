@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159176
   - title: "Ver.2.7期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/163500
+  - title: "ハッピーバースデー、「シード」丨花咲くいまこの時を"
+    url: https://zenless.hoyoverse.com/en-us/news/160970
+  - title: "ハッピーバースデー、「シード」｜もういっぽん！"
+    url: https://zenless.hoyoverse.com/en-us/news/167412
+  - title: "「シード」 エキシビション「白い悪霊」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/159126
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -46,6 +52,7 @@ sources:
 | 属性 | 電気 |
 | 特性 | 強攻 |
 | 陣営 | オボルス小隊 |
+| 誕生日 | 11月22日 |
 | モチーフ音動機 | [駆動する種](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.2](/ja/versions/2-2/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -73,6 +80,12 @@ sources:
 > 「出身不明、危険な気配に満ちた冷徹な怪物。彼女は本当に、あなたが\
 > 命を懸けて守るほどの価値があったのかしら、『ビッグ・シード』？」\
 > ――手の中の黄ばんだ健康診断書をじっと見つめる女性
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [「シード」 エキシビション「白い悪霊」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=pqOJai2C7S0) | 2025-09-01 |
 
 ## 基礎ステータス
 

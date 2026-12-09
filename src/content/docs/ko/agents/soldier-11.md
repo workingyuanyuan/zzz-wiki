@@ -27,6 +27,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "생일 축하해, 「11호」 | 솟구치는 화기"
+    url: https://zenless.hoyoverse.com/en-us/news/155068
+  - title: "생일 축하해, 「11호」 | ↑ ↑ ↓ ↓ ← → ← → 공격!"
+    url: https://zenless.hoyoverse.com/en-us/news/163205
+  - title: "11호 캐릭터 플레이 -「업적 달성률……100%」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/124271
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -46,6 +52,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 오볼로스 소대 |
 | 전체 이름 | 11호 |
+| 생일 | 3월 21일 |
 | 전용 W-엔진 | [유황석](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널 |
@@ -70,6 +77,12 @@ sources:
 > 나약함은 이름과 함께 버리고 오직 강인한\
 > 의지만이 남았을 뿐…. 11호는 적어도 이렇게\
 > 여기고 있다.
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [11호 캐릭터 플레이 -「업적 달성률……100%」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=NkSU7O9s8eA) | 2024-06-26 |
 
 ## 기본 스탯
 

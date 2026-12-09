@@ -26,6 +26,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "Version 2.4 \"On the Precipice of the Abyss\" Update Details"
     url: https://zenless.hoyoverse.com/en-us/news/161086
+  - title: "Happy Birthday Banyue | Eradicate Evil, Cultivate Good"
+    url: https://zenless.hoyoverse.com/en-us/news/165347
+  - title: "Banyue Character Demo - \"Martial Arts Review\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/161522
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -44,6 +48,7 @@ sources:
 | Attribute | Fire |
 | Specialty | Rupture |
 | Faction | Krampus Compliance Authority |
+| Birthday | July 24 |
 | Signature W-Engine | [Wrathful Vajra](/w-engines/) |
 | Added in | [Version 2.4](/versions/2-4/) |
 | Obtained | Exclusive Channels (limited) |
@@ -67,6 +72,12 @@ sources:
 >
 > "...Your future choices can be the best declaration that you exist in this world, that you have a 'heart.'"\
 > — The faint whispers during the moment of "rebirth"
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Banyue Character Demo - "Martial Arts Review" \| Zenless Zone Zero](https://www.youtube.com/watch?v=HUymJ5QYCAk) | 2025-12-16 |
 
 ## Base stats
 

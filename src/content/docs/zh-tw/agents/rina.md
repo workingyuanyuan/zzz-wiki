@@ -30,6 +30,14 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「熱門卡司」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "生日快樂麗娜｜優雅進行曲"
+    url: https://zenless.hoyoverse.com/en-us/news/126026
+  - title: "生日快樂麗娜｜不可阻擋"
+    url: https://zenless.hoyoverse.com/en-us/news/159606
+  - title: "生日快樂麗娜｜回歸基本功"
+    url: https://zenless.hoyoverse.com/en-us/news/166194
+  - title: "《絕區零》麗娜角色展示｜訪客安全守則"
+    url: https://zenless.hoyoverse.com/en-us/news/124213
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -49,6 +57,7 @@ sources:
 | 特性 | 支援 |
 | 陣營 | 維多利亞居家服務 |
 | 全名 | 亞歷山德麗娜 |
+| 生日 | 9 月 23 日 |
 | 專屬音擎 | [啜泣搖籃](/zh-tw/w-engines/) |
 | 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
 | 取得方式 | 「熱門卡司」常駐頻道 |
@@ -73,6 +82,12 @@ sources:
 >
 > **「沉默悲愴奏鳴曲」**\
 > 看到麗娜走進廚房時，很多人腦中會響起的配樂。
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》麗娜角色展示｜訪客安全守則](https://www.youtube.com/watch?v=qoEzbJ8G35I) | 2024-06-21 |
 
 ## 基礎屬性
 

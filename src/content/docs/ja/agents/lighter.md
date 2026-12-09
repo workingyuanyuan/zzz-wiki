@@ -29,6 +29,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126739
   - title: "Ver.1.7期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/155886
+  - title: "【ハッピーバースデー、ライト】月下独酌"
+    url: https://zenless.hoyoverse.com/en-us/news/127618
+  - title: "ハッピバースデー、ライト｜チーズinチャンピオン"
+    url: https://zenless.hoyoverse.com/en-us/news/161689
+  - title: "エージェント戦闘情報：ライト | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/127003
+  - title: "ライト エキシビション「テクニカルノックアウト」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/127085
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -47,6 +55,7 @@ sources:
 | 属性 | 炎 |
 | 特性 | 撃破 |
 | 陣営 | カリュドーンの子 |
+| 誕生日 | 12月27日 |
 | モチーフ音動機 | [炎心の桂冠](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.3](/ja/versions/1-3/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -73,6 +82,13 @@ sources:
 >
 > 「たとえ歓声や拍手がなくとも、あいつは本物のチャンピオンだ」\
 > ――とある引退した傭兵
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：ライト \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=IZZ4WlUrB2M) | 2024-11-19 |
+| [ライト エキシビション「テクニカルノックアウト」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=A5XzswSZHDI) | 2024-11-22 |
 
 ## 基礎ステータス
 

@@ -27,6 +27,12 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "Happy Birthday Soldier 11 | Seven Apertures Scorching Wind"
+    url: https://zenless.hoyoverse.com/en-us/news/155068
+  - title: "Happy Birthday Soldier 11 | Up, up, down, down! Left, right, left, right! Attack, attack!"
+    url: https://zenless.hoyoverse.com/en-us/news/163205
+  - title: "Soldier 11 Character Demo - \"Achievements Completion Rate... 100%\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/124271
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -45,6 +51,7 @@ sources:
 | Attribute | Fire |
 | Specialty | Attack |
 | Faction | Obol Squad |
+| Birthday | March 21 |
 | Signature W-Engine | [The Brimstone](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel) |
@@ -60,6 +67,12 @@ sources:
 > Weapons don't need emotions, and need only follow orders... At least that's what Soldier 11 tells herself.\
 > No matter how strong the enemy, just get fired up and face it head on... At least that's what Soldier 11 does.\
 > She's shed her weakness along with her name, leaving only resolve... At least that's what Soldier 11 thinks.
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Soldier 11 Character Demo - "Achievements Completion Rate... 100%" \| Zenless Zone Zero](https://www.youtube.com/watch?v=cdjl01vqjEQ) | 2024-06-26 |
 
 ## Base stats
 

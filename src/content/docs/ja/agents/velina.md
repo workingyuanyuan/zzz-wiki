@@ -34,6 +34,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "Ver.3.3期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/166926
+  - title: "ハッピーバースデー、ヴェリナ丨PEACEFUL MOMENT"
+    url: https://zenless.hoyoverse.com/en-us/news/166193
+  - title: "ヴェリナ エキシビション「お茶会は、いつも通り」｜ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/164714
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -53,6 +57,7 @@ sources:
 | 特性 | 異常 |
 | 陣営 | 外務計策局 |
 | フルネーム | ヴェリナ・エガード |
+| 誕生日 | 9月22日 |
 | モチーフ音動機 | [金襴の心](/ja/w-engines/) |
 | 実装バージョン | [Ver.3.0](/ja/versions/3-0/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -81,6 +86,12 @@ sources:
 > 「ウンナ…ウンナ…\
 > （次はボクの番だ…銀髪の魔女が来る…やだよ…天使様、助けて…）」\
 > ——休眠中のボンプ市民。論理コアにデータの乱れあり？
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [ヴェリナ エキシビション「お茶会は、いつも通り」｜ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=YaRJNVw6cp8) | 2026-06-12 |
 
 ## 基礎ステータス
 

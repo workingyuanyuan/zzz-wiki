@@ -43,6 +43,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "V3.1 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "Happy Birthday Piper | Warmest Wishes for Longevity?"
+    url: https://zenless.hoyoverse.com/en-us/news/126534
+  - title: "Happy Birthday Piper | Fortune Favors the Elderly"
+    url: https://zenless.hoyoverse.com/en-us/news/160421
+  - title: "Happy Birthday Piper 丨 Sunset Cruising"
+    url: https://zenless.hoyoverse.com/en-us/news/166966
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -62,6 +68,7 @@ sources:
 | Specialty | Anomaly |
 | Faction | Sons of Calydon |
 | Full name | Piper Wheel |
+| Birthday | October 21 |
 | Signature W-Engine | [Roaring Ride](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel), Exclusive Channels |

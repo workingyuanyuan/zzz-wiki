@@ -29,6 +29,10 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
+  - title: "ハッピーバースデー、クレタ｜大人の振る舞い"
+    url: https://zenless.hoyoverse.com/en-us/news/158539
+  - title: "ハッピーバースデー、クレタ丨現場のアフタヌーンティー"
+    url: https://zenless.hoyoverse.com/en-us/news/165612
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -48,6 +52,7 @@ sources:
 | 特性 | 撃破 |
 | 陣営 | 白祇重工 |
 | フルネーム | クレタ・ベロボーグ |
+| 誕生日 | 8月10日 |
 | モチーフ音動機 | [燃獄ギア](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」 |

@@ -28,6 +28,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126054
   - title: "「高嶺の火花」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/154646
+  - title: "ハッピーバースデー、バーニス丨材料はキャラメルとタンブルウィード"
+    url: https://zenless.hoyoverse.com/en-us/news/156019
+  - title: "ハッピーバースデー、バーニス｜To：燃料を司る郊外のネ申"
+    url: https://zenless.hoyoverse.com/en-us/news/164293
+  - title: "エージェント戦闘情報：バーニス | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/126294
+  - title: "バーニス エキシビション「傷心を癒すスペシャルドリンク」｜ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/126407
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -46,6 +54,7 @@ sources:
 | 属性 | 炎 |
 | 特性 | 異常 |
 | 陣営 | カリュドーンの子 |
+| 誕生日 | 5月23日 |
 | モチーフ音動機 | [バーニング・シェイカー](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.2](/ja/versions/1-2/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -73,6 +82,13 @@ sources:
 > 「プハーッ！っぱうめぇなぁ！\
 > バーニスのスペシャルドリンクは間違いねぇぜ！」\
 > ——キング・シーザー
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：バーニス \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=8_xscpj8M74) | 2024-10-08 |
+| [バーニス エキシビション「傷心を癒すスペシャルドリンク」｜ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=8-che_oqcuw) | 2024-10-15 |
 
 ## 基礎ステータス
 

@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Version 2.8 \"New: Eridan Sunset\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "Promeia Character Demo - \"Fatal Auction\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/163837
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -68,6 +70,12 @@ sources:
 >
 > "Unleash them! Show everyone your fangs, your true nature... my 'old friend.'"\
 > — Words uttered from sharp fangs beneath an iron mask in the Hollows, followed by a cold, arrogant laugh
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Promeia Character Demo - "Fatal Auction" \| Zenless Zone Zero](https://www.youtube.com/watch?v=pw_-QPXzlSA) | 2026-05-02 |
 
 ## Base stats
 

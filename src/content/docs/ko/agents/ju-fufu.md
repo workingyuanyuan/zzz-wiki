@@ -27,6 +27,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156753
   - title: "2.3 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/160694
+  - title: "생일 축하해, 귤복복 | 사저한테 잘해주기"
+    url: https://zenless.hoyoverse.com/en-us/news/161817
+  - title: "귤복복 캐릭터 플레이「절세맹호」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/157209
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -45,6 +49,7 @@ sources:
 | 속성 | 불 |
 | 특성 | 격파 |
 | 진영 | 운규산 |
+| 생일 | 1월 6일 |
 | 전용 W-엔진 | [복을 뿜는 맹호](/ko/w-engines/) |
 | 추가 버전 | [2.0 버전](/ko/versions/2-0/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -67,6 +72,12 @@ sources:
 >
 > 「호랑이를 산책시키는데 줄을 안 매면, 호랑이가 호랑이를 산책시키는 거지! 어? 이것도 맞는 말이긴 한데…」\
 > ——폭주한 『호위』에 휘말린 단단한… 시렌?
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [귤복복 캐릭터 플레이「절세맹호」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=Ws1pKw0tvxY) | 2025-06-20 |
 
 ## 기본 스탯
 

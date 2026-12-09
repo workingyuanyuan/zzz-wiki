@@ -36,6 +36,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "1.5 버전 「반짝이는 이 순간」 업데이트 안내"
     url: https://zenless.hoyoverse.com/en-us/news/129572
+  - title: "생일 축하해, 엘렌 | 독보적인 맛"
+    url: https://zenless.hoyoverse.com/en-us/news/127842
+  - title: "생일 축하해, 엘렌 | 뚠뚠 상어의 생일 파티"
+    url: https://zenless.hoyoverse.com/en-us/news/161815
+  - title: "엘렌 캐릭터 플레이 -「유니폼·가위·상어 꼬리」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/124567
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -55,6 +61,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 빅토리아 하우스키핑 |
 | 전체 이름 | 엘렌 조 |
+| 생일 | 1월 4일 |
 | 전용 W-엔진 | [심해 방문객](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -79,6 +86,12 @@ sources:
 >
 > **사탕 껍질을 까듯, 달콤하게**\
 > 막대 사탕을 입에 물고 어린 소녀의 마음을 깊이 감춘다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [엘렌 캐릭터 플레이 -「유니폼·가위·상어 꼬리」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=0I4nDRxlmrs) | 2024-07-03 |
 
 ## 기본 스탯
 

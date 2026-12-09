@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "Ver.3.1期間限定チャンネル"
     url: https://zenless.hoyoverse.com/en-us/news/165363
+  - title: "【ハッピーバースデー、セス】手紙に込められた想い"
+    url: https://zenless.hoyoverse.com/en-us/news/155381
+  - title: "ハッピーバースデー、セス丨ちょうど通りかかっただけ"
+    url: https://zenless.hoyoverse.com/en-us/news/163437
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -63,6 +67,7 @@ sources:
 | 特性 | 防護 |
 | 陣営 | 特務捜査班 |
 | フルネーム | セス・ローウェル |
+| 誕生日 | 4月8日 |
 | モチーフ音動機 | [秩序の守り手・特化型](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.1](/ja/versions/1-1/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |

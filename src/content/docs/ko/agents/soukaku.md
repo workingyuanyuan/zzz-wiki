@@ -34,6 +34,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "3.1 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "생일 축하해, 소우카쿠 | 「새로먹자」"
+    url: https://zenless.hoyoverse.com/en-us/news/129605
+  - title: "생일 축하해, 소우카쿠 | 단짠단짠 무한동력"
+    url: https://zenless.hoyoverse.com/en-us/news/162249
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -52,6 +56,7 @@ sources:
 | 속성 | 얼음 |
 | 특성 | 지원 |
 | 진영 | 대공동 6과 |
+| 생일 | 1월 23일 |
 | 전용 W-엔진 | [수줍은 악마](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |

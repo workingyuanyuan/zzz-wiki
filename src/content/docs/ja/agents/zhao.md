@@ -25,6 +25,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "Ver.2.5「この身に『希望』を灯すとき」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "ハッピーバースデー、照｜こんなケーキあり？"
+    url: https://zenless.hoyoverse.com/en-us/news/166760
+  - title: "照 エキシビション「うさうさ相談室」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/161782
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -43,6 +47,7 @@ sources:
 | 属性 | 氷 |
 | 特性 | 防護 |
 | 陣営 | クランプスの黒枝 |
+| 誕生日 | 10月14日 |
 | モチーフ音動機 | [甘さ控えめ雪うさぎ](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.5](/ja/versions/2-5/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -70,6 +75,12 @@ sources:
 > 「人は、大小の異なる分銅の集まりに過ぎん。十分な重さなくして、\
 > 天秤を自分の方に傾けよなどと…なぜ言えようか？」\
 > ――「公平」を常に信奉する、かの泥沼
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [照 エキシビション「うさうさ相談室」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=BSKG5nhlj5s) | 2025-12-30 |
 
 ## 基礎ステータス
 

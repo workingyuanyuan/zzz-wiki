@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156753
   - title: "2.6版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/162496
+  - title: "生日快乐仪玄｜园蔬愈珍馐"
+    url: https://zenless.hoyoverse.com/en-us/news/161237
+  - title: "生日快乐仪玄｜师门同庆"
+    url: https://zenless.hoyoverse.com/en-us/news/167598
+  - title: "《绝区零》仪玄角色展示｜决战武道之巅"
+    url: https://zenless.hoyoverse.com/en-us/news/156643
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +52,7 @@ sources:
 | 属性 | 玄墨（以太） |
 | 特性 | 命破 |
 | 阵营 | 云岿山 |
+| 生日 | 12 月 3 日 |
 | 专属音擎 | [青溟笼舍](/zh-cn/w-engines/) |
 | 加入版本 | [2.0 版](/zh-cn/versions/2-0/) |
 | 取得方式 | 独家频段（限定） |
@@ -69,6 +76,12 @@ sources:
 >
 > 「那夜，天火烧红半边云呐，云岿山的师父们沉默无言，走入了那无边无尽的黑夜里…」\
 > ——在饮茶仙总能听到关于「那时」的故事
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》仪玄角色展示 \| 决战武道之巅](https://www.youtube.com/watch?v=ffubdFPFlS8) | 2025-05-30 |
 
 ## 基础属性
 

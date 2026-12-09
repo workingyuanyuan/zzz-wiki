@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161728
   - title: "3.0版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/164735
+  - title: "生日快樂小光｜火慢一分，香多一分"
+    url: https://zenless.hoyoverse.com/en-us/news/162223
+  - title: "桌布分享｜葉瞬光主題桌布"
+    url: https://zenless.hoyoverse.com/en-us/news/162002
+  - title: "《絕區零》葉瞬光角色展示｜光年效應"
+    url: https://zenless.hoyoverse.com/en-us/news/161736
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +52,7 @@ sources:
 | 屬性 | 凜刃（物理） |
 | 特性 | 強攻 |
 | 陣營 | 雲巋山 |
+| 生日 | 1 月 20 日 |
 | 專屬音擎 | [雲霓孤光](/zh-tw/w-engines/) |
 | 加入版本 | [2.5 版](/zh-tw/versions/2-5/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -70,6 +77,12 @@ sources:
 >
 > 「她的日記裡可有不少關於你的事喔……想看嗎？我會幫你保密的～」\
 > ——危險的耳語佈滿陷阱
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》葉瞬光角色展示｜光年效應](https://www.youtube.com/watch?v=SmFC-J3UzbI) | 2025-12-29 |
 
 ## 基礎屬性
 

@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155604
   - title: "2.4版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/161024
+  - title: "生日快樂雨果｜這麼大的鑽石……"
+    url: https://zenless.hoyoverse.com/en-us/news/158859
+  - title: "生日快樂雨果｜月色的決定"
+    url: https://zenless.hoyoverse.com/en-us/news/165798
+  - title: "《絕區零》雨果角色展示｜末日領銜主犯"
+    url: https://zenless.hoyoverse.com/en-us/news/155814
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +52,7 @@ sources:
 | 屬性 | 冰 |
 | 特性 | 強攻 |
 | 陣營 | 反舌鳥 |
+| 生日 | 8 月 20 日 |
 | 專屬音擎 | [千面日隕](/zh-tw/w-engines/) |
 | 加入版本 | [1.7 版](/zh-tw/versions/1-7/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -68,6 +75,12 @@ sources:
 >
 > 「認識假幣，防範假幣。愛護丁尼，人人有責。」\
 > ——新艾利都治安局提醒您
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》雨果角色展示｜末日領銜主犯](https://www.youtube.com/watch?v=ENU-zRDfNeg) | 2025-05-09 |
 
 ## 基礎屬性
 

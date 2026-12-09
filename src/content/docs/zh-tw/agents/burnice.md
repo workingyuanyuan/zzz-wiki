@@ -28,6 +28,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126054
   - title: "「天生麗熾」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/154646
+  - title: "生日快樂柏妮思｜原料是焦糖和風滾草"
+    url: https://zenless.hoyoverse.com/en-us/news/156019
+  - title: "生日快樂柏妮思｜To：外環掌管燃油的神"
+    url: https://zenless.hoyoverse.com/en-us/news/164293
+  - title: "《絕區零》代理人戰鬥情報：柏妮思"
+    url: https://zenless.hoyoverse.com/en-us/news/126294
+  - title: "《絕區零》柏妮思角色展示｜傷心的人來杯特調"
+    url: https://zenless.hoyoverse.com/en-us/news/126407
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +54,7 @@ sources:
 | 屬性 | 火 |
 | 特性 | 異常 |
 | 陣營 | 卡呂冬之子 |
+| 生日 | 5 月 23 日 |
 | 專屬音擎 | [灼心搖壺](/zh-tw/w-engines/) |
 | 加入版本 | [1.2 版](/zh-tw/versions/1-2/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -69,6 +78,13 @@ sources:
 >
 > 「哈哈哈！痛快！柏妮思的特調從不讓人失望。」\
 > ——凱撒·金
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》代理人戰鬥情報：柏妮思](https://www.youtube.com/watch?v=vU_pcuDqQ5E) | 2024-10-08 |
+| [《絕區零》柏妮思角色展示｜傷心的人來杯特調](https://www.youtube.com/watch?v=OYg23QQqW1E) | 2024-10-15 |
 
 ## 基礎屬性
 

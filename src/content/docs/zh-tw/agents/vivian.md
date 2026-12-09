@@ -32,6 +32,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160259
   - title: "3.1版本「漫長的告別」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "生日快樂薇薇安｜船一直划"
+    url: https://zenless.hoyoverse.com/en-us/news/163441
+  - title: "《絕區零》薇薇安角色展示｜花束般的眷戀"
+    url: https://zenless.hoyoverse.com/en-us/news/155580
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -50,6 +54,7 @@ sources:
 | 屬性 | 以太 |
 | 特性 | 異常 |
 | 陣營 | 反舌鳥 |
+| 生日 | 4 月 10 日 |
 | 專屬音擎 | [飛鳥星夢](/zh-tw/w-engines/) |
 | 加入版本 | [1.7 版](/zh-tw/versions/1-7/) |
 | 取得方式 | 獨家頻道（限定） |
@@ -73,6 +78,12 @@ sources:
 >
 > 嗯呢！嗯呢嗯呢！（不管撿到什麼東西她都會送來治安局呢！哪怕是飛走的氣球，她也會送來！）\
 > ——光映廣場治安布
+
+## 官方影片
+
+| 影片 | 發布日期（UTC+8） |
+| --- | --- |
+| [《絕區零》薇薇安角色展示｜花束般的眷戀](https://www.youtube.com/watch?v=nxxIwrUC_PE) | 2025-04-22 |
 
 ## 基礎屬性
 

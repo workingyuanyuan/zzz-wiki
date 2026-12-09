@@ -32,6 +32,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160259
   - title: "Version 3.1 \"The Long Goodbye\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "Happy Birthday Vivian | Everlasting Voyage"
+    url: https://zenless.hoyoverse.com/en-us/news/163441
+  - title: "Vivian Character Demo - \"Love Like a Bouquet\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/155580
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -50,6 +54,7 @@ sources:
 | Attribute | Ether |
 | Specialty | Anomaly |
 | Faction | Mockingbird |
+| Birthday | April 10 |
 | Signature W-Engine | [Flight of Fancy](/w-engines/) |
 | Added in | [Version 1.7](/versions/1-7/) |
 | Obtained | Exclusive Channels (limited) |
@@ -73,6 +78,12 @@ sources:
 >
 > Ehn-ne! En-nah-nhe-ehn! (No matter what she picks up, she'll turn it in at the precinct! Even something as small as a stray balloon!)\
 > — Lumina Square's Securityboo
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Vivian Character Demo - "Love Like a Bouquet" \| Zenless Zone Zero](https://www.youtube.com/watch?v=Mr2Uuba41nI) | 2025-04-22 |
 
 ## Base stats
 

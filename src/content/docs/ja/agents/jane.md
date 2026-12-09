@@ -36,6 +36,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155563
   - title: "Ver.2.5「この身に『希望』を灯すとき」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/161728
+  - title: "【ハッピーバースデー、ジェーン】偽装の合間に"
+    url: https://zenless.hoyoverse.com/en-us/news/154349
+  - title: "ハッピーバースデー、ジェーン丨仮面の下には"
+    url: https://zenless.hoyoverse.com/en-us/news/162669
+  - title: "エージェント戦闘情報：ジェーン | 『ゼンレスゾーンゼロ』"
+    url: https://zenless.hoyoverse.com/en-us/news/125556
+  - title: "ジェーン実戦紹介「アブない取り調べ」｜ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/125671
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -55,6 +63,7 @@ sources:
 | 特性 | 異常 |
 | 陣営 | 特務捜査班 |
 | フルネーム | ジェーン・ドゥ |
+| 誕生日 | 2月16日 |
 | モチーフ音動機 | [磨き抜かれた切っ先](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.1](/ja/versions/1-1/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -80,6 +89,13 @@ sources:
 >
 > 「巡査さん、アタイを探してるのよね？」\
 > ——新米治安巡査の前に現れた、自称「エマ」…？
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：ジェーン \| 『ゼンレスゾーンゼロ』](https://www.youtube.com/watch?v=zLZcEIHBX38) | 2024-08-27 |
+| [ジェーン実戦紹介「アブない取り調べ」｜ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=HHwVbBYvd7g) | 2024-09-03 |
 
 ## 基礎ステータス
 

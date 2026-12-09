@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/159176
   - title: "V2.7 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/163500
+  - title: "Happy Birthday Seed | When Flowers Bloom"
+    url: https://zenless.hoyoverse.com/en-us/news/160970
+  - title: "Happy Birthday Seed | One More!"
+    url: https://zenless.hoyoverse.com/en-us/news/167412
+  - title: "Seed Character Demo - \"White Scooter Demon\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/159126
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -46,6 +52,7 @@ sources:
 | Attribute | Electric |
 | Specialty | Attack |
 | Faction | Obol Squad |
+| Birthday | November 22 |
 | Signature W-Engine | [Cordis Germina](/w-engines/) |
 | Added in | [Version 2.2](/versions/2-2/) |
 | Obtained | Exclusive Channels (limited) |
@@ -69,6 +76,12 @@ sources:
 >
 > "A mysterious, dangerous, cold-blooded monster... Is she really worth risking your life to protect, Seed Sr.?"\
 > — The woman gazing at the yellowed medical report in her hand
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Seed Character Demo - "White Scooter Demon" \| Zenless Zone Zero](https://www.youtube.com/watch?v=yVudzVUiBBQ) | 2025-09-01 |
 
 ## Base stats
 

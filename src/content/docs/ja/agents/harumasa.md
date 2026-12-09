@@ -31,6 +31,14 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127445
   - title: "Ver.3.1期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "ハッピーバースデー、悠真丨まさかの深夜残業？"
+    url: https://zenless.hoyoverse.com/en-us/news/157751
+  - title: "ハッピーバースデー、浅羽悠真丨特別任務"
+    url: https://zenless.hoyoverse.com/en-us/news/165287
+  - title: "エージェント戦闘情報：浅羽悠真 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/127297
+  - title: "浅羽悠真 エキシビション「カラスが止まった日」 | ゼンレスゾーンゼロ"
+    url: https://zenless.hoyoverse.com/en-us/news/127319
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -49,6 +57,7 @@ sources:
 | 属性 | 電気 |
 | 特性 | 強攻 |
 | 陣営 | 対ホロウ6課 |
+| 誕生日 | 7月19日 |
 | モチーフ音動機 | [残心の青籠](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.4](/ja/versions/1-4/) |
 | 入手方法 | 独占チャンネル（限定） |
@@ -75,6 +84,13 @@ sources:
 > 「小さい頃は何に対しても熱心なやつだった。\
 > 彼の師匠があんなことさえしなければ…」\
 > ――悠真の、兄弟子？
+
+## 公式動画
+
+| 動画 | 公開日（UTC+8） |
+| --- | --- |
+| [エージェント戦闘情報：浅羽悠真 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=sjMs9ATP_wo) | 2024-12-06 |
+| [浅羽悠真 エキシビション「カラスが止まった日」 \| ゼンレスゾーンゼロ](https://www.youtube.com/watch?v=ScVu2fD_1QI) | 2024-12-10 |
 
 ## 基礎ステータス
 

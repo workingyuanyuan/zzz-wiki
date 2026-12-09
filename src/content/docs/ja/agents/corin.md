@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "Ver.3.2期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/166475
+  - title: "【ハッピーバースデー、カリン】ケーキを半分こ"
+    url: https://zenless.hoyoverse.com/en-us/news/156653
+  - title: "ハッピーバースデー、カリン｜メイド系アイドル"
+    url: https://zenless.hoyoverse.com/en-us/news/164403
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -63,6 +67,7 @@ sources:
 | 特性 | 強攻 |
 | 陣営 | ヴィクトリア家政 |
 | フルネーム | カリン・ウィクス |
+| 誕生日 | 6月2日 |
 | モチーフ音動機 | [ハウスキーパー](/ja/w-engines/) |
 | 実装バージョン | [Ver.1.0](/ja/versions/1-0/) |
 | 入手方法 | 常設チャンネル「話題のキャスト」、独占チャンネル |

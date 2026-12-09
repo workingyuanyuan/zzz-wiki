@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166926
   - title: "3.3版本「重返天空的旅程」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "生日快樂菲歐妮｜否極泰來"
+    url: https://zenless.hoyoverse.com/en-us/news/167083
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -51,6 +53,7 @@ sources:
 | 特性 | 異常 |
 | 陣營 | 坎卜斯黑枝 |
 | 全名 | 菲歐妮·蕾法愛菈 |
+| 生日 | 10 月 31 日 |
 | 專屬音擎 | [涅槃初翎](/zh-tw/w-engines/) |
 | 加入版本 | [3.3 版](/zh-tw/versions/3-3/) |
 | 取得方式 | 獨家頻道（限定） |

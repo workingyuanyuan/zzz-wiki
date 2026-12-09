@@ -28,6 +28,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "3.1版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
+  - title: "生日快乐琉音｜毛茸茸之日"
+    url: https://zenless.hoyoverse.com/en-us/news/164361
+  - title: "《绝区零》琉音角色展示｜已读乱回"
+    url: https://zenless.hoyoverse.com/en-us/news/161079
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -46,6 +50,7 @@ sources:
 | 属性 | 物理 |
 | 特性 | 击破 |
 | 阵营 | 坎卜斯黑枝 |
+| 生日 | 5 月 28 日 |
 | 专属音擎 | [昨夜来电](/zh-cn/w-engines/) |
 | 加入版本 | [2.4 版](/zh-cn/versions/2-4/) |
 | 取得方式 | 独家频段（限定） |
@@ -69,6 +74,12 @@ sources:
 >
 > 「还差一点…一定要活着…活着回去…」\
 > ——时间那头传来的亡语未曾消融
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》琉音角色展示 \| 已读乱回](https://www.youtube.com/watch?v=e0LoXFGJjSU) | 2025-11-25 |
 
 ## 基础属性
 

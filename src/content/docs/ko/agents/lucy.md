@@ -38,6 +38,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "3.1 버전 「기나긴 이별」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "생일 축하해, 루시 | 특별하고 유별난"
+    url: https://zenless.hoyoverse.com/en-us/news/158603
+  - title: "생일 축하해, 루시 | 꿀꿀! 보고합니다!"
+    url: https://zenless.hoyoverse.com/en-us/news/165652
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -56,6 +60,7 @@ sources:
 | 속성 | 불 |
 | 특성 | 지원 |
 | 진영 | 칼리돈의 자손 |
+| 생일 | 8월 14일 |
 | 전용 W-엔진 | [호전적인 꽝꽝이](/ko/w-engines/) |
 | 추가 버전 | [1.0 버전](/ko/versions/1-0/) |
 | 획득 방법 | 「인기 출연진」 일반 채널, 독점 채널 |

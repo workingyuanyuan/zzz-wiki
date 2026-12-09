@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156753
   - title: "2.6 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/162496
+  - title: "생일 축하해, 의현 | 소박한 만찬"
+    url: https://zenless.hoyoverse.com/en-us/news/161237
+  - title: "생일 축하해, 의현 | 제자들과 함께하는 생일"
+    url: https://zenless.hoyoverse.com/en-us/news/167598
+  - title: "의현 캐릭터 플레이 「결전, 무도의 정상」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/156643
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -46,6 +52,7 @@ sources:
 | 속성 | 현묵 (에테르) |
 | 특성 | 명파 |
 | 진영 | 운규산 |
+| 생일 | 12월 3일 |
 | 전용 W-엔진 | [청명의 보금자리](/ko/w-engines/) |
 | 추가 버전 | [2.0 버전](/ko/versions/2-0/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -69,6 +76,12 @@ sources:
 >
 > 「그날 밤, 하늘의 불길이 구름 반쪽을 붉게 물들였고, 운규산의 수행자님들은 말없이 끝없는 어둠 속으로 걸어 들어갔지…」\
 > ——음차선에서는 항상 「그때」에 대한 이야기를 들을 수 있다
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [의현 캐릭터 플레이 「결전, 무도의 정상」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=WYrm2RTe7Ww) | 2025-05-30 |
 
 ## 기본 스탯
 

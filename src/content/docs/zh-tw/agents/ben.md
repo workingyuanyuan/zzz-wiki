@@ -38,6 +38,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "2.7版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/163500
+  - title: "生日快樂本｜定個小目標"
+    url: https://zenless.hoyoverse.com/en-us/news/127527
+  - title: "生日快樂本｜沉澱一套打法"
+    url: https://zenless.hoyoverse.com/en-us/news/161613
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -57,6 +61,7 @@ sources:
 | 特性 | 防護 |
 | 陣營 | 白祇重工 |
 | 全名 | 本·比格 |
+| 生日 | 12 月 23 日 |
 | 專屬音擎 | [比格氣缸](/zh-tw/w-engines/) |
 | 加入版本 | [1.0 版](/zh-tw/versions/1-0/) |
 | 取得方式 | 「熱門卡司」常駐頻道、獨家頻道 |

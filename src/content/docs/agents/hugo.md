@@ -28,6 +28,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155604
   - title: "V2.4 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/161024
+  - title: "Happy Birthday, Hugo 丨 Hiding in Plain Sight"
+    url: https://zenless.hoyoverse.com/en-us/news/158859
+  - title: "Happy Birthday Hugo | Moonlit Decisions"
+    url: https://zenless.hoyoverse.com/en-us/news/165798
+  - title: "Hugo Character Demo - \"Leading Man of the Apocalypse\" | Zenless Zone Zero"
+    url: https://zenless.hoyoverse.com/en-us/news/155814
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -46,6 +52,7 @@ sources:
 | Attribute | Ice |
 | Specialty | Attack |
 | Faction | Mockingbird |
+| Birthday | August 20 |
 | Signature W-Engine | [Myriad Eclipse](/w-engines/) |
 | Added in | [Version 1.7](/versions/1-7/) |
 | Obtained | Exclusive Channels (limited) |
@@ -68,6 +75,12 @@ sources:
 >
 > "Know your counterfeit currency to prevent counterfeit scams. Everyone has a responsibility to protect your Dennies."\
 > — Reminder from the New Eridu Public Security
+
+## Official videos
+
+| Video | Posted (UTC+8) |
+| --- | --- |
+| [Hugo Character Demo - "Leading Man of the Apocalypse" \| Zenless Zone Zero](https://www.youtube.com/watch?v=yWbFXxzHxk8) | 2025-05-09 |
 
 ## Base stats
 

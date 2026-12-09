@@ -30,6 +30,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "3.2版本「她与她的隐秘往事」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "生日快乐南宫羽｜绝无仅有的大奖"
+    url: https://zenless.hoyoverse.com/en-us/news/166496
+  - title: "《绝区零》南宫羽角色展示｜全连全良天使"
+    url: https://zenless.hoyoverse.com/en-us/news/163204
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -48,6 +52,7 @@ sources:
 | 属性 | 以太 |
 | 特性 | 击破 |
 | 阵营 | 妄想天使 |
+| 生日 | 9 月 29 日 |
 | 专属音擎 | [霓虹妄想](/zh-cn/w-engines/) |
 | 加入版本 | [2.7 版](/zh-cn/versions/2-7/) |
 | 取得方式 | 独家频段（限定） |
@@ -72,6 +77,12 @@ sources:
 >
 > 「我最大的烦恼？应该是『如何约束两位队友』吧…最大的乐趣吗？刚才也说过了哦\~」\
 > ——在「妄想天使」，大家都有自己的分工，而她是决定分工的人
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》南宫羽角色展示 \| 全连全良天使](https://www.youtube.com/watch?v=01YuCEPTK8c) | 2026-03-20 |
 
 ## 基础属性
 

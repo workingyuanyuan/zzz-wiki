@@ -34,6 +34,12 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "2.5 버전 독점 재개봉 & W-엔진의 메아리"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "생일 축하해, 앨리스 | 여름의 끝자락"
+    url: https://zenless.hoyoverse.com/en-us/news/159068
+  - title: "생일 축하해, 앨리스 | 파도와 토끼"
+    url: https://zenless.hoyoverse.com/en-us/news/165920
+  - title: "앨리스 캐릭터 플레이 「검과 왈츠」 | 젠레스 존 제로"
+    url: https://zenless.hoyoverse.com/en-us/news/158279
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -53,6 +59,7 @@ sources:
 | 특성 | 이상 |
 | 진영 | 괴담방 |
 | 전체 이름 | 앨리스 타임필드 |
+| 생일 | 8월 30일 |
 | 전용 W-엔진 | [완벽하게 단조된 별](/ko/w-engines/) |
 | 추가 버전 | [2.1 버전](/ko/versions/2-1/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -77,6 +84,12 @@ sources:
 >
 > 「아무리 평범한 광석이라도 『포르셀룸』라는 이름만 붙으면 값어치가 완전히 달라지죠. 명문가라는 것도, 본질은 같지 않나요?」\
 > ——다미안 블랙우드
+
+## 공식 영상
+
+| 영상 | 게시일 (UTC+8) |
+| --- | --- |
+| [앨리스 캐릭터 플레이 「검과 왈츠」 \| 젠레스 존 제로](https://www.youtube.com/watch?v=XtbkNuGlRus) | 2025-08-02 |
 
 ## 기본 스탯
 

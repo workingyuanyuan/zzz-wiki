@@ -36,6 +36,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163253
   - title: "2.1版本「遲吟的浪湧」更新說明"
     url: https://zenless.hoyoverse.com/en-us/news/157696
+  - title: "生日快樂潘引壺｜長麵百歲"
+    url: https://zenless.hoyoverse.com/en-us/news/163875
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -54,6 +56,7 @@ sources:
 | 屬性 | 物理 |
 | 特性 | 防護 |
 | 陣營 | 雲巋山 |
+| 生日 | 5 月 10 日 |
 | 專屬音擎 | [震元奇樞](/zh-tw/w-engines/) |
 | 加入版本 | [2.0 版](/zh-tw/versions/2-0/) |
 | 取得方式 | 「熱門卡司」常駐頻道（2.1 版起）、獨家頻道 |

@@ -44,6 +44,10 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "V3.2 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/165979
+  - title: "Happy Birthday Anton | Industry Recognition!"
+    url: https://zenless.hoyoverse.com/en-us/news/155704
+  - title: "Happy Birthday Anton | Undeniable Passion"
+    url: https://zenless.hoyoverse.com/en-us/news/163817
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -63,6 +67,7 @@ sources:
 | Specialty | Attack |
 | Faction | Belobog Heavy Industries |
 | Full name | Anton Ivanov |
+| Birthday | May 2 |
 | Signature W-Engine | [Drill Rig - Red Axis](/w-engines/) |
 | Added in | [Version 1.0](/versions/1-0/) |
 | Obtained | Star-Studded Cast (stable channel), Exclusive Channels |
