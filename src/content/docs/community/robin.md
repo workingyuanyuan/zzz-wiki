@@ -6,12 +6,14 @@ aliases:
   - "ロビン攻略"
   - "로빈 공략"
   - "知更鸟攻略"
-appliesTo: "Version 3.4, CN server; 1 guide by 梦轩dada (Bilibili, published 2026-12-02; read 2026-12-08)"
-lastVerified: 2026-12-08
+appliesTo: "Version 3.4, CN server; 2 guides by 梦轩dada, 粥粥的终极理解 (Bilibili, published 2026-12-02; read 2026-12-08, 2026-12-09)"
+lastVerified: 2026-12-09
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池 (Bilibili, 梦轩dada, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1xZ16zREh1/
+  - title: "【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！ (Bilibili, 粥粥的终极理解, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1tZ1YzrEZE/
 ---
 
 ## Pulls and Mindscape Cinema
@@ -33,6 +35,20 @@ sources:
 | Mindscape Cinema 4 | almost nothing, about 1% at most | Robin's own damage is low and the cooldown is long |
 | Mindscape Cinema 6 | about 10% overall; one of the few support Mindscape Cinema 6 effects that lift the whole team, not only the agent | — |
 
+| Advice ([粥粥的终极理解](https://www.bilibili.com/video/BV1tZ1YzrEZE/)) |
+| --- |
+| With one limited S-Rank to spend on Robin alone: take Mindscape Cinema 1 if you own Caesar's signature Tusks of Fury; otherwise Robin's signature W-Engine, which its channel gives more often and which adds a visual effect. |
+| With a budget of two limited S-Ranks, consider 1+1 (Mindscape Cinema 1 and the signature W-Engine). |
+| Counting the whole Sunbringer or Claret team, spend on the main damage dealer first: those gains are at least as large as spending on Robin. |
+| Whether spare budget should go to Robin has no standard answer: consider whether a stronger agent in the same role may come later, and decide by how much you like Robin and by your own understanding of the game. |
+
+| Item | Gain (粥粥的终极理解) | Conditions |
+| --- | --- | --- |
+| Mindscape Cinema 1 | close to 20% team DPS in a Sunbringer team; about 15% in a Claret team | the creator's tests; higher with Sunbringer because its 20% DEF ignore works against dilution with Sunbringer's own DEF ignore |
+| Mindscape Cinema 2 | a little over 10% team DPS; it also helps the team fight enemies that resist its attributes | the creator's tests |
+| Mindscape Cinema 4 | small; it raises Robin's own damage and shield | — |
+| Mindscape Cinema 6 | about 20% team DPS over Mindscape Cinema 2; it raises Robin's own damage further and the team's Sharp DMG by 15% | the creator's tests |
+
 ## W-Engines and Drive Discs
 
 | W-Engines ([梦轩dada](https://www.bilibili.com/video/BV1xZ16zREh1/)) | Iridescent Starsong, Tusks of Fury, Half-Sugar Bunny, Bunny Band, Original Transmorpher |
@@ -52,6 +68,22 @@ sources:
 | Tip | Without those, the A-Rank Bunny Band or Original Transmorpher reach about 73% of the signature W-Engine. |
 | Reason | Sub-stats: HP only; stack HP to 26,000 first, which is needed to get all of the buffs, then a little CRIT Rate. |
 
+| W-Engines ([粥粥的终极理解](https://www.bilibili.com/video/BV1tZ1YzrEZE/)) | Iridescent Starsong, Tusks of Fury |
+| --- | --- |
+| 4-piece set | Bunny in Wonderland |
+| 2-piece set | Yunkui Tales |
+| Note | W-Engines in the creator's order, then any other W-Engine with an HP sub-stat; Drive Disc main stats HP% on slots 4, 5 and 6; once out-of-combat HP reaches 26,000, Energy Regen on slot 6 and an Energy Regen 2-piece also work |
+
+|  | 粥粥的终极理解 |
+| --- | --- |
+| Reason | HP on both main and sub-stats, because Robin's shield and DEF buff scale with HP; the DEF buff caps at 26,000 out-of-combat HP. |
+| Reason | Energy Regen helps because, when a teammate's attack triggers Robin's follow-up and there is energy, it becomes an EX Special Attack with a doubled shield, more damage and a little more Decibels. |
+| Reason | Bunny in Wonderland 4-piece, since it raises Robin's own HP and gives the team up to 18% more damage. |
+| Tip | 2-piece: an HP set such as Yunkui Tales; once HP is full, an Energy Regen set also works. |
+| Reason | The signature Iridescent Starsong comes first: an HP sub-stat, and an effect that raises the shield, the team's Laceration DMG by 15% and the team's damage by 17%. |
+| Tip | Second tier: Caesar's signature Tusks of Fury, under 90% of the team DPS with the signature in the creator's tests; its effect does not always cover, so the results varied quite a bit. |
+| Tip | Third tier: any W-Engine with an HP sub-stat, of any specialty, as long as HP reaches the target; with one the team DPS is a little over 80% of that with the signature. |
+
 ## Teams and rotations
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1xZ16zREh1/) |
@@ -59,9 +91,47 @@ sources:
 | Tip | As the Armorer specialist support Robin goes with whichever of the two Armorer agents you have, Claret or Sunbringer. |
 | Tip | Routine: Robin goes in first and casts an Ultimate at the start, which puts all the buffs up; then Robin sings in the background while the main damage dealer fights; when the bar under the portrait fills, switch in once more, and no more field time is needed for the rest of the run. |
 
+|  | [粥粥的终极理解](https://www.bilibili.com/video/BV1tZ1YzrEZE/) |
+| --- | --- |
+| Reason | Robin adds DEF, so the main partners are Armorer agents, who scale with DEF. |
+| Tip | Sunbringer can also be played with Rina plus Robin, or with Claret plus Robin. |
+| Tip | Bangboo: with Sunbringer, the dedicated Sleepwalkerboo, though any effective Bangboo works; with Claret, the Bangboo used before, such as Snap. |
+
+### Sunbringer, Roxy, Robin
+
+|  | 粥粥的终极理解 |
+| --- | --- |
+| Members | [Sunbringer](/agents/sunbringer/) + [Roxy](/agents/roxy/) + [Robin](/agents/robin/) |
+| Note | the creator's formula for Sunbringer: bring a Stun agent and Robin; Roxy is the Stun agent shown |
+| Reason | Robin also gives the Stun agent 800 ATK, which makes up for Stun agents not benefiting from DEF. |
+| Tip | In the creator's tests with Sunbringer, Robin at 0+0 roughly matches Rina at 1+3, and the edge grows with more spending. |
+| Reason | The creator's reason: Sunbringer already ignores a good deal of DEF, which dilutes the PEN that Rina gives. |
+| Tip | DPS aside, Robin is a little simpler to play than Rina. |
+
+### Claret, Roxy, Robin
+
+|  | 粥粥的终极理解 |
+| --- | --- |
+| Members | [Claret](/agents/claret/) + [Roxy](/agents/roxy/) + [Robin](/agents/robin/) |
+| Note | the team the creator shows for Claret |
+| Tip | With Claret, who ignores no DEF and so does not dilute Rina's PEN, Robin at 0+0 tested slightly below Rina at 1+3, by under 10%, and overtakes with more spending. |
+| Reason | DPS aside, the Sharpness from Robin's Ultimate eases Claret's energy shortage. |
+
 ## Skills and play
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1xZ16zREh1/) |
 | --- | --- |
 | Reason | In slot 3 Robin takes almost no skill: two appearances a run, and the buff lasts 95 seconds, so a 180-second fight needs one refresh. |
 | Tip | Skills: max the Core Skill first, then the Special Attack. |
+
+|  | [粥粥的终极理解](https://www.bilibili.com/video/BV1tZ1YzrEZE/) |
+| --- | --- |
+| Tip | Robin enters battle with 3,000 Decibels, so lead with Robin, cast the Ultimate at once, and tap the Quick Assist as soon as the next agent's prompt appears. |
+| Tip | In battle, when the gauge under Robin's portrait reaches the mark, switch Robin in to cast the entry skill automatically, add the Ultimate if it is ready, then tap the Quick Assist again. |
+| Tip | Easy to miss: after a long time out of combat, if Robin's gauge no longer glows, tap the Special Attack once when the fight starts, then quickly tap the Quick Assist. |
+| Reason | The creator explains that most of Robin's value comes from singing in the background, the glowing-gauge state, which starts when the Ultimate, the entry skill or the Special Attack is followed by switching Robin out. |
+| Tip | In Deadly Assault the Ultimate can be cast before entering the battle area; it saves a little time and still brings up the Quick Assist, though the difference is small. |
+| Tip | When the Ultimate is ready mid-fight, cast it right as Robin switches in, interrupting the entry skill. |
+| Tip | No need to rush in once the gauge reaches the mark: each eighth takes about 10 seconds, so the gauge fills in about 80 seconds, about when the background singing ends. |
+| Tip | Against an enemy's purple-flash attack, switch early; at the gold-flash attack that follows, switching back would bring out Robin for the Counter Assist, but the creator usually switches forward, which always brings out Sunbringer or Claret, whose Counter Assist has higher priority and pays extra. |
+| Tip | Skill levels on the creator's build card: Basic Attack and Dodge need no points, Assist any, Special Attack 12, Chain Attack any, Core Skill 7. |

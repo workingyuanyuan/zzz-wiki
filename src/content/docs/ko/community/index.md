@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "젠레스 존 제로 플레이어 공략: Bilibili 공략 61건의 티어표와 에이전트 60명에 대한 조언."
+description: "젠레스 존 제로 플레이어 공략: Bilibili 공략 64건의 티어표와 에이전트 60명에 대한 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -8,7 +8,7 @@ aliases:
   - "ZZZ guides"
   - "絕區零攻略"
   - "绝区零攻略"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 1.7 버전, 2.0 버전, 2.1 버전, 2.2 버전, 2.3 버전, 2.4 버전, 2.5 버전, 2.6 버전, 2.7 버전, 2.8 버전, 3.0 버전, 3.1 버전, 3.2 버전, 3.3 버전, 3.4 버전, 중국 서버; 毕加丶, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组의 공략 61건(Bilibili, 2024-07-05~2026-12-06 게시, 2026-12-08, 2026-12-09 확인)"
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 1.7 버전, 2.0 버전, 2.1 버전, 2.2 버전, 2.3 버전, 2.4 버전, 2.5 버전, 2.6 버전, 2.7 버전, 2.8 버전, 3.0 버전, 3.1 버전, 3.2 버전, 3.3 버전, 3.4 버전, 중국 서버; 毕加丶, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组, 景风枫, 绝不是dd의 공략 64건(Bilibili, 2024-07-05~2026-12-06 게시, 2026-12-08, 2026-12-09 확인)"
 lastVerified: 2026-12-09
 caveat: "모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다."
 sources:
@@ -72,8 +72,8 @@ sources:
     url: https://www.bilibili.com/video/BV1gN5dztEnC/
   - title: "【绝区零】仪玄复刻攻略！手法/配队/养成/影画/补金顺序 (Bilibili, 粥粥的终极理解, 2026-01-31)"
     url: https://www.bilibili.com/video/BV1wkzfBTEfg/
-  - title: "【绝区零】锦上添花or强度质变？橘福福值不值得抽？新角色保姆级攻略！配装&手法全面分析 配队 技能 驱动盘 音擎 武器 专武 影画 (Bilibili, 梦轩dada, 2025-06-25)"
-    url: https://www.bilibili.com/video/BV1NuK3zBE9A/
+  - title: "【橘福福潜能激发】游龙！如黄仁勋般闪电归来！累充来选史上最强虎破王！挽昼队怎么玩？ (Bilibili, 毕加丶, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV11B1rz4EV3/
   - title: "【绝区零】贯穿力辅助，潘引壶详细攻略 (Bilibili, 打游戏的老二, 2025-06-09)"
     url: https://www.bilibili.com/video/BV1maTazKE4J/
   - title: "【绝区零】3蓄大能or过渡角色？爱丽丝保姆级攻略！双2影强度超过虚狩？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 2.1 版本卡池 (Bilibili, 梦轩dada, 2025-08-06)"
@@ -130,8 +130,14 @@ sources:
     url: https://www.bilibili.com/video/BV1jGnv6yEww/
   - title: "【绝区零】全新人权卡？堆料最猛的虚狩？挽昼值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 挽昼保姆级攻略 绝区零3.4卡池 (Bilibili, 梦轩dada, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1mi1rzZEKk/
+  - title: "【绝区零】挽昼攻略｜0+1底配就能打，影画提升有多大？玩法配队一次讲透！ (Bilibili, 景风枫, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1dU1vzxE1Z/
   - title: "【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池 (Bilibili, 梦轩dada, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1xZ16zREh1/
+  - title: "【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！ (Bilibili, 粥粥的终极理解, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1tZ1YzrEZE/
+  - title: "绝区零3.4版本强度榜，挽昼强势来袭，联动角色知更鸟上线！ (Bilibili, 绝不是dd, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1Bu1zzzEm2/
   - title: "【绝区零】挽昼版本-最新全角色强度榜！ (Bilibili, 老袜不是老袜, 2026-12-06)"
     url: https://www.bilibili.com/video/BV1BECMz5EPE/
 ---
@@ -237,7 +243,7 @@ sources:
 | 梦轩dada | [【绝区零】冰队最后拼图？2.0之前要抽吗？雨果保姆级攻略！配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料1.7版本卡池](https://www.bilibili.com/video/BV1RJEBzZENd/) | 2025-05-15 | 중국 서버 | 1.7 버전 | [휴고](/ko/agents/hugo/) |
 | 梦轩dada | [【绝区零】人权or陷阱？后台异常新神？薇薇安保姆级攻略!配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料1.7版本卡池](https://www.bilibili.com/video/BV1gN5dztEnC/) | 2025-04-23 | 중국 서버 | 1.7 버전 | [비비안](/ko/agents/vivian/) |
 | 粥粥的终极理解 | [【绝区零】仪玄复刻攻略！手法/配队/养成/影画/补金顺序](https://www.bilibili.com/video/BV1wkzfBTEfg/) | 2026-01-31 | 중국 서버 | 2.5 버전 | [의현](/ko/agents/yixuan/) |
-| 梦轩dada | [【绝区零】锦上添花or强度质变？橘福福值不值得抽？新角色保姆级攻略！配装&手法全面分析 配队 技能 驱动盘 音擎 武器 专武 影画](https://www.bilibili.com/video/BV1NuK3zBE9A/) | 2025-06-25 | 중국 서버 | 2.0 버전 | [귤복복](/ko/agents/ju-fufu/) |
+| 毕加丶 | [【橘福福潜能激发】游龙！如黄仁勋般闪电归来！累充来选史上最强虎破王！挽昼队怎么玩？](https://www.bilibili.com/video/BV11B1rz4EV3/) | 2026-12-02 | 중국 서버 | 3.4 버전 | [귤복복](/ko/agents/ju-fufu/) |
 | 打游戏的老二 | [【绝区零】贯穿力辅助，潘引壶详细攻略](https://www.bilibili.com/video/BV1maTazKE4J/) | 2025-06-09 | 중국 서버 | 2.0 버전 | [반인호](/ko/agents/pan-yinhu/) |
 | 梦轩dada | [【绝区零】3蓄大能or过渡角色？爱丽丝保姆级攻略！双2影强度超过虚狩？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 2.1 版本卡池](https://www.bilibili.com/video/BV1wStnzmEJy/) | 2025-08-06 | 중국 서버 | 2.1 버전 | [앨리스](/ko/agents/alice/) |
 | 梦轩dada | [【绝区零】陷阱卡or异常人权辅？浮波柚叶值不值得抽？保姆级攻略：配队/养成/手法全解析！配装 驱动盘 音擎 2.1版本抽取必看](https://www.bilibili.com/video/BV1D3u4zAE7n/) | 2025-07-16 | 중국 서버 | 2.1 버전 | [유즈하](/ko/agents/yuzuha/) |
@@ -266,5 +272,8 @@ sources:
 | 梦轩dada | [【绝区零】压力最大之人？塞维利安！虚狩前要不要抽卡？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 塞维利安卡池攻略](https://www.bilibili.com/video/BV1hPW166E6a/) | 2026-11-11 | 중국 서버 | 3.3 버전 | [세베리안](/ko/agents/severian/) |
 | 梦轩dada | [【绝区零】维丹队最后一块拼图？菲欧妮值不值不值得抽 配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 菲欧妮卡池攻略](https://www.bilibili.com/video/BV1jGnv6yEww/) | 2026-10-21 | 중국 서버 | 3.3 버전 | [피닉스](/ko/agents/phoenix/) |
 | 梦轩dada | [【绝区零】全新人权卡？堆料最猛的虚狩？挽昼值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 挽昼保姆级攻略 绝区零3.4卡池](https://www.bilibili.com/video/BV1mi1rzZEKk/) | 2026-12-02 | 중국 서버 | 3.4 버전 | [태양을 가져온 자](/ko/agents/sunbringer/) |
+| 景风枫 | [【绝区零】挽昼攻略｜0+1底配就能打，影画提升有多大？玩法配队一次讲透！](https://www.bilibili.com/video/BV1dU1vzxE1Z/) | 2026-12-02 | 중국 서버 | 3.4 버전 | [태양을 가져온 자](/ko/agents/sunbringer/) |
 | 梦轩dada | [【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池](https://www.bilibili.com/video/BV1xZ16zREh1/) | 2026-12-02 | 중국 서버 | 3.4 버전 | [로빈](/ko/agents/robin/) |
+| 粥粥的终极理解 | [【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！](https://www.bilibili.com/video/BV1tZ1YzrEZE/) | 2026-12-02 | 중국 서버 | 3.4 버전 | [로빈](/ko/agents/robin/) |
+| 绝不是dd | [绝区零3.4版本强度榜，挽昼强势来袭，联动角色知更鸟上线！](https://www.bilibili.com/video/BV1Bu1zzzEm2/) | 2026-12-02 | 중국 서버 | 3.4 버전 | [티어표](/ko/community/tier-list/) |
 | 老袜不是老袜 | [【绝区零】挽昼版本-最新全角色强度榜！](https://www.bilibili.com/video/BV1BECMz5EPE/) | 2026-12-06 | 중국 서버 | 3.4 버전 | [티어표](/ko/community/tier-list/) |

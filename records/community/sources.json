@@ -812,6 +812,78 @@
    "version": "2.0",
    "server": "cn",
    "subject": "soukaku"
+  },
+  {
+   "id": "zhouzhou-robin",
+   "creator": "粥粥的终极理解",
+   "platform": "Bilibili",
+   "title": "【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！",
+   "url": "https://www.bilibili.com/video/BV1tZ1YzrEZE/",
+   "published": "2026-12-02",
+   "read": "2026-12-09",
+   "seconds": 520,
+   "version": "3.4",
+   "server": "cn",
+   "subject": "robin"
+  },
+  {
+   "id": "jingfengfeng-sunbringer",
+   "creator": "景风枫",
+   "platform": "Bilibili",
+   "title": "【绝区零】挽昼攻略｜0+1底配就能打，影画提升有多大？玩法配队一次讲透！",
+   "url": "https://www.bilibili.com/video/BV1dU1vzxE1Z/",
+   "published": "2026-12-02",
+   "read": "2026-12-09",
+   "seconds": 1402,
+   "version": "3.4",
+   "server": "cn",
+   "subject": "sunbringer"
+  },
+  {
+   "id": "bijia-ju-fufu-3.4",
+   "creator": "毕加丶",
+   "platform": "Bilibili",
+   "title": "【橘福福潜能激发】游龙！如黄仁勋般闪电归来！累充来选史上最强虎破王！挽昼队怎么玩？",
+   "url": "https://www.bilibili.com/video/BV11B1rz4EV3/",
+   "published": "2026-12-02",
+   "read": "2026-12-09",
+   "seconds": 393,
+   "version": "3.4",
+   "server": "cn",
+   "subject": "ju-fufu"
+  },
+  {
+   "id": "juebushidd-tier-3.4",
+   "creator": "绝不是dd",
+   "platform": "Bilibili",
+   "title": "绝区零3.4版本强度榜，挽昼强势来袭，联动角色知更鸟上线！",
+   "url": "https://www.bilibili.com/video/BV1Bu1zzzEm2/",
+   "published": "2026-12-02",
+   "read": "2026-12-09",
+   "seconds": 483,
+   "version": "3.4",
+   "server": "cn",
+   "subject": "tier-list",
+   "scale": [
+    "T0",
+    "T0.5",
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+   ],
+   "caveat": {
+    "en": "The tiers are 绝不是dd's personal view of each agent's strength; the chart's legend groups T3 and T4 as not recommended to build or pull unless you are a fan of the agent.",
+    "zh-tw": "梯度是絕不是dd對各代理人強度的個人理解；圖例把 T3 與 T4 合稱為除非是真愛黨，否則不推薦培養和抽取。",
+    "ja": "段階は绝不是dd個人による各エージェントの強さの見方で、図の凡例はT3とT4をまとめて、そのキャラが好きでない限り育成も獲得も非推奨としている。",
+    "ko": "등급은 绝不是dd가 개인적으로 본 각 에이전트의 강함이며, 그림의 범례는 T3와 T4를 묶어 그 캐릭터를 좋아하는 경우가 아니면 육성과 뽑기를 추천하지 않는다고 한다."
+   },
+   "conditions": {
+    "en": "A rating of each agent's strength that the chart heads as the streamer's personal understanding. Its legend labels T0 very strong and very good at holding its value, the version's must-have; T0.5 strong in the current version, a solid pick; T1 fairly strong, enough for clearing content; T2 middling, build selectively; T3 and below not recommended to build or pull unless you are a fan or like the character.",
+    "zh-tw": "圖上標明為「主播個人理解」的代理人強度評價。圖例把 T0 標為強度極高、保值率極高、版本人權；T0.5 當前版本強勢、強度可觀、不錯的就業；T1 有一定強度、刷本夠用；T2 自身強度中規中矩、可以選擇性培養；T3 以下除非是真愛黨、XP 黨，否則不推薦培養和抽取。",
+    "ja": "図に「配信者の個人的な理解」と記されたエージェントの強さの評価。凡例はT0を非常に強く価値が落ちにくいバージョンの必須キャラ、T0.5を現バージョンで強く十分な出番がある、T1をある程度強く周回には足りる、T2を強さは並で選んで育成してよい、T3以下をそのキャラが好きでない限り育成も獲得も非推奨としている。",
+    "ko": "그림에 '스트리머 개인의 이해'라고 적힌 에이전트 강함 평가다. 범례는 T0을 매우 강하고 가치가 오래 유지되는 버전 필수 캐릭터, T0.5를 이 버전에서 강하고 쓰임새가 좋음, T1을 어느 정도 강해 반복 공략에 충분함, T2를 강함이 평범해 골라서 육성할 만함, T3 이하를 그 캐릭터를 좋아하는 경우가 아니면 육성과 뽑기 비추천으로 표시한다."
+   }
   }
  ]
 }
