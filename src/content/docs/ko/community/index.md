@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "젠레스 존 제로 플레이어 공략: Bilibili 공략 61건의 티어표와 에이전트 60명에 대한 조언."
+description: "젠레스 존 제로 플레이어 공략: Bilibili 공략 65건의 티어표와 에이전트 64명에 대한 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -8,16 +8,24 @@ aliases:
   - "ZZZ guides"
   - "絕區零攻略"
   - "绝区零攻略"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 1.7 버전, 2.0 버전, 2.1 버전, 2.2 버전, 2.3 버전, 2.4 버전, 2.5 버전, 2.6 버전, 2.7 버전, 2.8 버전, 3.0 버전, 3.1 버전, 3.2 버전, 3.3 버전, 3.4 버전, 중국 서버; 毕加丶, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组의 공략 61건(Bilibili, 2024-07-05~2026-12-06 게시, 2026-12-08, 2026-12-09 확인)"
+appliesTo: "1.0–3.4 버전, 중국 서버; 灵泉laiy, 毕加丶, 晓杰425, 请叫我952七, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组의 공략 65건(Bilibili, 2024-07-05~2026-12-06 게시, 2026-12-08, 2026-12-09 확인)"
 lastVerified: 2026-12-09
 caveat: "모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다."
 sources:
+  - title: "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南 (Bilibili, 灵泉laiy, 2026-11-20)"
+    url: https://www.bilibili.com/video/BV1uisp65EJG/
   - title: "【11号】偷偷比肩限定，传奇成长系喝汤王！加强版超详细攻略！音擎/驱动/主词条/配队/实战 (Bilibili, 毕加丶, 2026-01-07)"
     url: https://www.bilibili.com/video/BV1i2qMBCEvJ/
+  - title: "【绝区零3.2】必开潜能推荐-珂蕾妲！两锤子直接失衡！真正的击破虚狩 (Bilibili, 晓杰425, 2026-09-09)"
+    url: https://www.bilibili.com/video/BV1mXYx6BEew/
   - title: "【莱卡恩2.6】本来就强还加强？浪费机会还是好用？配队/武器音擎/驱动盘/实战玩法/加强攻略-雅狼苍/鲨狼妮/彷徨/爱芮 (Bilibili, 毕加丶, 2026-02-07)"
     url: https://www.bilibili.com/video/BV1dVFnzPEMU/
+  - title: "【绝区零】我说格莉丝才是蕾米埃尔最舒服的驾驶员，谁赞成？真正的大雷音式配队！ (Bilibili, 请叫我952七, 2026-09-14)"
+    url: https://www.bilibili.com/video/BV1a7Y16PEPM/
   - title: "【绝区零】艾莲喂饭级攻略！2.4复刻还值得抽吗？ (Bilibili, 粥粥的终极理解, 2025-11-16)"
     url: https://www.bilibili.com/video/BV1fgC9B4ErK/
+  - title: "【绝区零3.1】必开潜能推荐-丽娜加强后保姆级攻略 (Bilibili, 晓杰425, 2026-07-29)"
+    url: https://www.bilibili.com/video/BV184316rEEj/
   - title: "【绝区零】临时加强？最强爆发C？朱鸢配装&实战手法全面分析角色攻略！配队 技能 驱动盘 音擎 武器 专武 影画 (Bilibili, 梦轩dada, 2024-07-24)"
     url: https://www.bilibili.com/video/BV1BS42197hZ/
   - title: "【绝区零】御三家安比，角色详细攻略 (Bilibili, 打游戏的老二, 2024-07-05)"
@@ -142,9 +150,13 @@ sources:
 
 ## 에이전트
 
+- [네코마타](/ko/community/nekomata/)
 - [「11호」](/ko/community/soldier-11/)
+- [콜레다](/ko/community/koleda/)
 - [리카온](/ko/community/lycaon/)
+- [그레이스](/ko/community/grace/)
 - [엘렌](/ko/community/ellen/)
+- [리나](/ko/community/rina/)
 - [주연](/ko/community/zhu-yuan/)
 - [엔비](/ko/community/anby/)
 - [니콜](/ko/community/nicole/)
@@ -207,9 +219,13 @@ sources:
 
 | 제작자 | 공략(중국어) | 게시일 | 서버 | 게임 버전 | 대상 |
 | --- | --- | --- | --- | --- | --- |
+| 灵泉laiy | [【绝区零/完全解析】平民物理新神 猫又超详细攻略指南](https://www.bilibili.com/video/BV1uisp65EJG/) | 2026-11-20 | 중국 서버 | 3.3 버전 | [네코마타](/ko/agents/nekomata/) |
 | 毕加丶 | [【11号】偷偷比肩限定，传奇成长系喝汤王！加强版超详细攻略！音擎/驱动/主词条/配队/实战](https://www.bilibili.com/video/BV1i2qMBCEvJ/) | 2026-01-07 | 중국 서버 | 2.5 버전 | [「11호」](/ko/agents/soldier-11/) |
+| 晓杰425 | [【绝区零3.2】必开潜能推荐-珂蕾妲！两锤子直接失衡！真正的击破虚狩](https://www.bilibili.com/video/BV1mXYx6BEew/) | 2026-09-09 | 중국 서버 | 3.2 버전 | [콜레다](/ko/agents/koleda/) |
 | 毕加丶 | [【莱卡恩2.6】本来就强还加强？浪费机会还是好用？配队/武器音擎/驱动盘/实战玩法/加强攻略-雅狼苍/鲨狼妮/彷徨/爱芮](https://www.bilibili.com/video/BV1dVFnzPEMU/) | 2026-02-07 | 중국 서버 | 2.6 버전 | [리카온](/ko/agents/lycaon/) |
+| 请叫我952七 | [【绝区零】我说格莉丝才是蕾米埃尔最舒服的驾驶员，谁赞成？真正的大雷音式配队！](https://www.bilibili.com/video/BV1a7Y16PEPM/) | 2026-09-14 | 중국 서버 | 3.2 버전 | [그레이스](/ko/agents/grace/) |
 | 粥粥的终极理解 | [【绝区零】艾莲喂饭级攻略！2.4复刻还值得抽吗？](https://www.bilibili.com/video/BV1fgC9B4ErK/) | 2025-11-16 | 중국 서버 | 2.3 버전 | [엘렌](/ko/agents/ellen/) |
+| 晓杰425 | [【绝区零3.1】必开潜能推荐-丽娜加强后保姆级攻略](https://www.bilibili.com/video/BV184316rEEj/) | 2026-07-29 | 중국 서버 | 3.1 버전 | [리나](/ko/agents/rina/) |
 | 梦轩dada | [【绝区零】临时加强？最强爆发C？朱鸢配装&实战手法全面分析角色攻略！配队 技能 驱动盘 音擎 武器 专武 影画](https://www.bilibili.com/video/BV1BS42197hZ/) | 2024-07-24 | 중국 서버 | 1.0 버전 | [주연](/ko/agents/zhu-yuan/) |
 | 打游戏的老二 | [【绝区零】御三家安比，角色详细攻略](https://www.bilibili.com/video/BV1hw4m1a7x2/) | 2024-07-05 | 중국 서버 | 1.0 버전 | [엔비](/ko/agents/anby/) |
 | 毕加丶 | [【妮可2.5】依旧必练平民辅助！最新配队配装养成攻略！叶瞬光/照/妮可/全员养成/实战讲解](https://www.bilibili.com/video/BV1ayqwBDEww/) | 2026-01-06 | 중국 서버 | 2.5 버전 | [니콜](/ko/agents/nicole/) |

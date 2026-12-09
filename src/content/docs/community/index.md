@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Zenless Zone Zero player guides: a tier list and advice on 60 agents from 61 guides on Bilibili."
+description: "Zenless Zone Zero player guides: a tier list and advice on 64 agents from 65 guides on Bilibili."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,16 +8,24 @@ aliases:
   - "ZZZ guides"
   - "絕區零攻略"
   - "绝区零攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, Version 1.7, Version 2.0, Version 2.1, Version 2.2, Version 2.3, Version 2.4, Version 2.5, Version 2.6, Version 2.7, Version 2.8, Version 3.0, Version 3.1, Version 3.2, Version 3.3, Version 3.4, CN server; 61 guides by 毕加丶, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组 (Bilibili, published 2024-07-05 to 2026-12-06; read 2026-12-08, 2026-12-09)"
+appliesTo: "Version 1.0–3.4, CN server; 65 guides by 灵泉laiy, 毕加丶, 晓杰425, 请叫我952七, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组 (Bilibili, published 2024-07-05 to 2026-12-06; read 2026-12-08, 2026-12-09)"
 lastVerified: 2026-12-09
 caveat: "Every rating and recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
+  - title: "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南 (Bilibili, 灵泉laiy, 2026-11-20)"
+    url: https://www.bilibili.com/video/BV1uisp65EJG/
   - title: "【11号】偷偷比肩限定，传奇成长系喝汤王！加强版超详细攻略！音擎/驱动/主词条/配队/实战 (Bilibili, 毕加丶, 2026-01-07)"
     url: https://www.bilibili.com/video/BV1i2qMBCEvJ/
+  - title: "【绝区零3.2】必开潜能推荐-珂蕾妲！两锤子直接失衡！真正的击破虚狩 (Bilibili, 晓杰425, 2026-09-09)"
+    url: https://www.bilibili.com/video/BV1mXYx6BEew/
   - title: "【莱卡恩2.6】本来就强还加强？浪费机会还是好用？配队/武器音擎/驱动盘/实战玩法/加强攻略-雅狼苍/鲨狼妮/彷徨/爱芮 (Bilibili, 毕加丶, 2026-02-07)"
     url: https://www.bilibili.com/video/BV1dVFnzPEMU/
+  - title: "【绝区零】我说格莉丝才是蕾米埃尔最舒服的驾驶员，谁赞成？真正的大雷音式配队！ (Bilibili, 请叫我952七, 2026-09-14)"
+    url: https://www.bilibili.com/video/BV1a7Y16PEPM/
   - title: "【绝区零】艾莲喂饭级攻略！2.4复刻还值得抽吗？ (Bilibili, 粥粥的终极理解, 2025-11-16)"
     url: https://www.bilibili.com/video/BV1fgC9B4ErK/
+  - title: "【绝区零3.1】必开潜能推荐-丽娜加强后保姆级攻略 (Bilibili, 晓杰425, 2026-07-29)"
+    url: https://www.bilibili.com/video/BV184316rEEj/
   - title: "【绝区零】临时加强？最强爆发C？朱鸢配装&实战手法全面分析角色攻略！配队 技能 驱动盘 音擎 武器 专武 影画 (Bilibili, 梦轩dada, 2024-07-24)"
     url: https://www.bilibili.com/video/BV1BS42197hZ/
   - title: "【绝区零】御三家安比，角色详细攻略 (Bilibili, 打游戏的老二, 2024-07-05)"
@@ -142,9 +150,13 @@ sources:
 
 ## Agents
 
+- [Nekomata](/community/nekomata/)
 - [Soldier 11](/community/soldier-11/)
+- [Koleda](/community/koleda/)
 - [Lycaon](/community/lycaon/)
+- [Grace](/community/grace/)
 - [Ellen](/community/ellen/)
+- [Rina](/community/rina/)
 - [Zhu Yuan](/community/zhu-yuan/)
 - [Anby](/community/anby/)
 - [Nicole](/community/nicole/)
@@ -207,9 +219,13 @@ sources:
 
 | Creator | Guide | Published | Server | Version | Subject |
 | --- | --- | --- | --- | --- | --- |
+| 灵泉laiy | [【绝区零/完全解析】平民物理新神 猫又超详细攻略指南](https://www.bilibili.com/video/BV1uisp65EJG/) | 2026-11-20 | CN server | Version 3.3 | [Nekomata](/agents/nekomata/) |
 | 毕加丶 | [【11号】偷偷比肩限定，传奇成长系喝汤王！加强版超详细攻略！音擎/驱动/主词条/配队/实战](https://www.bilibili.com/video/BV1i2qMBCEvJ/) | 2026-01-07 | CN server | Version 2.5 | [Soldier 11](/agents/soldier-11/) |
+| 晓杰425 | [【绝区零3.2】必开潜能推荐-珂蕾妲！两锤子直接失衡！真正的击破虚狩](https://www.bilibili.com/video/BV1mXYx6BEew/) | 2026-09-09 | CN server | Version 3.2 | [Koleda](/agents/koleda/) |
 | 毕加丶 | [【莱卡恩2.6】本来就强还加强？浪费机会还是好用？配队/武器音擎/驱动盘/实战玩法/加强攻略-雅狼苍/鲨狼妮/彷徨/爱芮](https://www.bilibili.com/video/BV1dVFnzPEMU/) | 2026-02-07 | CN server | Version 2.6 | [Lycaon](/agents/lycaon/) |
+| 请叫我952七 | [【绝区零】我说格莉丝才是蕾米埃尔最舒服的驾驶员，谁赞成？真正的大雷音式配队！](https://www.bilibili.com/video/BV1a7Y16PEPM/) | 2026-09-14 | CN server | Version 3.2 | [Grace](/agents/grace/) |
 | 粥粥的终极理解 | [【绝区零】艾莲喂饭级攻略！2.4复刻还值得抽吗？](https://www.bilibili.com/video/BV1fgC9B4ErK/) | 2025-11-16 | CN server | Version 2.3 | [Ellen](/agents/ellen/) |
+| 晓杰425 | [【绝区零3.1】必开潜能推荐-丽娜加强后保姆级攻略](https://www.bilibili.com/video/BV184316rEEj/) | 2026-07-29 | CN server | Version 3.1 | [Rina](/agents/rina/) |
 | 梦轩dada | [【绝区零】临时加强？最强爆发C？朱鸢配装&实战手法全面分析角色攻略！配队 技能 驱动盘 音擎 武器 专武 影画](https://www.bilibili.com/video/BV1BS42197hZ/) | 2024-07-24 | CN server | Version 1.0 | [Zhu Yuan](/agents/zhu-yuan/) |
 | 打游戏的老二 | [【绝区零】御三家安比，角色详细攻略](https://www.bilibili.com/video/BV1hw4m1a7x2/) | 2024-07-05 | CN server | Version 1.0 | [Anby](/agents/anby/) |
 | 毕加丶 | [【妮可2.5】依旧必练平民辅助！最新配队配装养成攻略！叶瞬光/照/妮可/全员养成/实战讲解](https://www.bilibili.com/video/BV1ayqwBDEww/) | 2026-01-06 | CN server | Version 2.5 | [Nicole](/agents/nicole/) |

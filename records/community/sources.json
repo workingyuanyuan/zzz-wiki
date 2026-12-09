@@ -812,6 +812,58 @@
    "version": "2.0",
    "server": "cn",
    "subject": "soukaku"
+  },
+  {
+   "id": "952qi-grace",
+   "creator": "请叫我952七",
+   "platform": "Bilibili",
+   "title": "【绝区零】我说格莉丝才是蕾米埃尔最舒服的驾驶员，谁赞成？真正的大雷音式配队！",
+   "url": "https://www.bilibili.com/video/BV1a7Y16PEPM/",
+   "published": "2026-09-14",
+   "read": "2026-12-09",
+   "seconds": 758,
+   "version": "3.2",
+   "server": "cn",
+   "subject": "grace"
+  },
+  {
+   "id": "lingquan-nekomata",
+   "creator": "灵泉laiy",
+   "platform": "Bilibili",
+   "title": "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南",
+   "url": "https://www.bilibili.com/video/BV1uisp65EJG/",
+   "published": "2026-11-20",
+   "read": "2026-12-09",
+   "seconds": 394,
+   "version": "3.3",
+   "server": "cn",
+   "subject": "nekomata"
+  },
+  {
+   "id": "xiaojie-rina",
+   "creator": "晓杰425",
+   "platform": "Bilibili",
+   "title": "【绝区零3.1】必开潜能推荐-丽娜加强后保姆级攻略",
+   "url": "https://www.bilibili.com/video/BV184316rEEj/",
+   "published": "2026-07-29",
+   "read": "2026-12-09",
+   "seconds": 454,
+   "version": "3.1",
+   "server": "cn",
+   "subject": "rina"
+  },
+  {
+   "id": "xiaojie-koleda",
+   "creator": "晓杰425",
+   "platform": "Bilibili",
+   "title": "【绝区零3.2】必开潜能推荐-珂蕾妲！两锤子直接失衡！真正的击破虚狩",
+   "url": "https://www.bilibili.com/video/BV1mXYx6BEew/",
+   "published": "2026-09-09",
+   "read": "2026-12-09",
+   "seconds": 604,
+   "version": "3.2",
+   "server": "cn",
+   "subject": "koleda"
   }
  ]
 }

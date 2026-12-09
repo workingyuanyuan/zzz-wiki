@@ -408,8 +408,11 @@ def main():
             vs = sorted({s['version'] for s in srcs}, key=lambda v: tuple(map(int, v.split('.'))))
             dates = sorted(s['published'] for s in srcs)
             one, two = DATES[lang]
+            # The index spans every version: a range keeps its hidden note short, so all its links stay in the first 5,000 characters.
+            versions = (VERSION_WORD[lang].format(v=f'{vs[0]}–{vs[-1]}') if len(vs) > 3
+                        else t['sep'].join(VERSION_WORD[lang].format(v=v) for v in vs))
             return t['applies'].format(
-                versions=t['sep'].join(VERSION_WORD[lang].format(v=v) for v in vs),
+                versions=versions,
                 server=t['sep'].join(t[x] for x in sorted({s['server'] for s in srcs})),
                 n=len(srcs), s='' if len(srcs) == 1 else 's', platforms=platforms(srcs),
                 creators=t['sep'].join(dict.fromkeys(who(s) for s in srcs)),

@@ -26074,6 +26074,805 @@
     "ja": "{agent:苍角}のダッシュ攻撃を上げるべきかと聞かれ、投稿者は全スキルを最大まで上げていると答えた。",
     "ko": "{agent:苍角}의 대시 공격 스킬을 올려야 하냐는 질문에 제작자는 모든 스킬을 최대로 올린다고 답했다."
    }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "pull",
+   "at": 25,
+   "text": {
+    "en": "The creator calls {agent:格莉丝} the weakest Stable Channel S-Rank agent: at the bottom of most recent tier lists, a ranking the creator finds fair, and still very weak after every Stable Channel S-Rank agent was buffed.",
+    "zh-tw": "創作者稱{agent:格莉丝}是最弱的常駐 S 級代理人：最近很多人做的強度排行榜裡基本墊底，創作者認為這個排名沒什麼問題；常駐 S 級全部加強之後，{agent:格莉丝}依舊非常弱。",
+    "ja": "投稿者は{agent:格莉丝}を最も弱い常設S級エージェントと呼ぶ。最近の多くのティア表でほぼ最下位で、投稿者はその順位に異論がない。常設S級が全員強化された後も、{agent:格莉丝}は依然かなり弱い。",
+    "ko": "제작자는 {agent:格莉丝}를 가장 약한 일반 채널 S급 에이전트라고 부른다. 최근 여러 티어표에서 거의 최하위이며, 제작자는 그 순위가 타당하다고 본다. 일반 채널 S급이 모두 강화된 뒤에도 {agent:格莉丝}는 여전히 매우 약하다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "pull",
+   "at": 41,
+   "text": {
+    "en": "On numbers alone, the creator says a 6+1 {agent:格莉丝} needs {agent:柳}'s or {agent:薇薇安}'s signature W-Engine to deal about as much damage as a 0+1 {agent:柏妮思}, in Vortex damage and in the damage of {agent:蕾米埃尔}'s 耀變.",
+    "zh-tw": "創作者表示，單論數值，6+1 的{agent:格莉丝}需要有{agent:柳}的專屬音擎或{agent:薇薇安}的專屬音擎，傷害才能和 0+1 的{agent:柏妮思}差不多，指的是亂流的傷害和{agent:蕾米埃尔}耀變傷害的質量。",
+    "ja": "投稿者いわく、数値だけで見ると、6+1の{agent:格莉丝}は{agent:柳}か{agent:薇薇安}のモチーフ音動機があって初めて0+1の{agent:柏妮思}とほぼ同じダメージになる。比べているのは乱流のダメージと、{agent:蕾米埃尔}の「耀變」のダメージ。",
+    "ko": "제작자 말로는 수치만 보면 6+1 {agent:格莉丝}는 {agent:柳}나 {agent:薇薇安}의 전용 W-엔진이 있어야 0+1 {agent:柏妮思}와 비슷한 피해를 낸다. 비교 대상은 난류의 피해와 {agent:蕾米埃尔}의 '耀變' 피해다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "reason",
+   "at": 61,
+   "topic": "teams",
+   "text": {
+    "en": "The creator's reason that a weak {agent:格莉丝} still makes a good teammate: still the fastest Anomaly buildup among Anomaly agents, and Anomaly buildup is what {agent:蕾米埃尔} needs most, to gather its charges quickly.",
+    "zh-tw": "創作者的理由：{agent:格莉丝}本體弱不代表組隊弱，依舊是異常角色裡異常積蓄最快的代理人，而{agent:蕾米埃尔}最需要的就是異常積蓄，好快速攢豆。",
+    "ja": "投稿者の理由：{agent:格莉丝}は単体では弱くても編成では弱くない。異常キャラの中で今も異常蓄積が最も速く、{agent:蕾米埃尔}が最も必要とするのが、チャージを素早く溜めるための異常蓄積だからだ。",
+    "ko": "제작자의 이유: {agent:格莉丝}는 단독으로는 약해도 파티에서는 약하지 않다. 이상 캐릭터 중 여전히 이상 축적이 가장 빠르며, {agent:蕾米埃尔}에게 가장 필요한 것이 충전을 빨리 모으기 위한 이상 축적이기 때문이다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "at": 84,
+   "topic": "play",
+   "text": {
+    "en": "In the creator's words the buildup is not that fast; at most, Shock triggered in a row puts Vortex on cooldown so that it does not take effect, and {agent:蕾米埃尔} can reach three charges and come down right after taking flight, losing the hold-Basic-Attack animation and its damage; so you sometimes have to play slower to avoid the Vortex cooldown.",
+    "zh-tw": "創作者說積蓄其實也不快，最多讓亂流卡一下 CD：連續觸發感電時亂流不生效，還可能讓{agent:蕾米埃尔}剛飛天就三豆立刻下來，導致長按普通攻擊沒有動畫、傷害減少；所以有時操作得慢一點，免得卡亂流 CD。",
+    "ja": "投稿者いわく蓄積はそれほど速くない。せいぜい、感電を連続で起こすと乱流がクールタイムに入って発動しない、{agent:蕾米埃尔}が飛んだ直後にチャージ3つで降りてきて通常攻撃長押しの演出が出ずダメージが減る、という程度。そのため乱流のクールタイムを避けるよう、ときどき操作を遅らせる必要がある。",
+    "ko": "제작자 말로는 축적이 그렇게 빠르지는 않다. 기껏해야 감전을 연속으로 일으키면 난류가 쿨타임에 걸려 발동하지 않고, {agent:蕾米埃尔}가 날아오르자마자 충전 3개로 내려와 일반 공격 길게 누르기 연출이 나오지 않아 피해가 줄어드는 정도다. 그래서 난류 쿨타임을 피하려면 가끔 조작을 늦춰야 한다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "at": 104,
+   "topic": "teams",
+   "text": {
+    "en": "{agent:格莉丝}'s Anomaly damage is only average, but with fast buildup the rotation in the {agent:维琳娜} and {agent:蕾米埃尔} team can be arranged freely for the effect the player wants.",
+    "zh-tw": "{agent:格莉丝}的異常傷害質量很一般，但由於積蓄快，在{agent:维琳娜}和{agent:蕾米埃尔}的配隊中可以輕鬆任意排軸，打出自己想要的效果。",
+    "ja": "{agent:格莉丝}の異常ダメージの質は並みだが、蓄積が速いので、{agent:维琳娜}と{agent:蕾米埃尔}の編成では自由にローテーションを組み、狙いどおりの結果を出せる。",
+    "ko": "{agent:格莉丝}의 이상 피해는 평범하지만 축적이 빨라, {agent:维琳娜}와 {agent:蕾米埃尔} 파티에서는 순서를 자유롭게 짜서 원하는 결과를 낼 수 있다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "gain",
+   "at": 114,
+   "item": {
+    "mindscape": 2
+   },
+   "value": {
+    "en": "for new players, the only Mindscape Cinema with a somewhat larger gain; the others do not matter, and even {ms:6}'s extra grenade only adds some buildup",
+    "zh-tw": "對新手來說，除了意象影畫 2 提升稍大，其他影畫都不重要；即便是{ms:6}多一枚手雷，也只是多加點積蓄",
+    "ja": "新規にとって伸びがやや大きいのは心象映画2だけで、他は重要でない。{ms:6}で手榴弾が1つ増えても、蓄積が少し増えるだけ",
+    "ko": "신규에게는 형상 시네마 2만 상승폭이 조금 크고 나머지는 중요하지 않다. {ms:6}에서 수류탄이 하나 늘어도 축적이 조금 늘 뿐"
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "build",
+   "at": 133,
+   "wengines": [
+    "时流贤者",
+    "飞鸟星梦",
+    "嵌合编译器"
+   ],
+   "disc4": [],
+   "disc2": [],
+   "note": {
+    "en": "to play {agent:格莉丝} with {agent:维琳娜} and {agent:蕾米埃尔}, the creator says you need at least {agent:柳}'s signature {weng:时流贤者} or {agent:薇薇安}'s signature {weng:飞鸟星梦}; without them, {agent:格莉丝} at {ms:2} or above can use the own Stable Channel signature {weng:嵌合编译器}, but arranging the rotation is very painful; the creator's {agent:格莉丝} uses {weng:时流贤者}",
+    "zh-tw": "創作者表示，想玩{agent:格莉丝}搭配{agent:维琳娜}和{agent:蕾米埃尔}，至少得有{agent:柳}的專屬音擎{weng:时流贤者}或{agent:薇薇安}的專屬音擎{weng:飞鸟星梦}；沒有的話，{ms:2}以上的{agent:格莉丝}帶自己的常駐專屬音擎{weng:嵌合编译器}也能玩，但排軸會非常痛苦；創作者的{agent:格莉丝}裝備{weng:时流贤者}",
+    "ja": "投稿者いわく、{agent:格莉丝}を{agent:维琳娜}・{agent:蕾米埃尔}と組むなら、最低でも{agent:柳}のモチーフ{weng:时流贤者}か{agent:薇薇安}のモチーフ{weng:飞鸟星梦}が必要。どちらもなければ、{ms:2}以上の{agent:格莉丝}は自身の常設モチーフ{weng:嵌合编译器}でも使えるが、ローテーションを組むのがとても苦しい。投稿者の{agent:格莉丝}は{weng:时流贤者}を装備",
+    "ko": "제작자 말로는 {agent:格莉丝}를 {agent:维琳娜}·{agent:蕾米埃尔}와 쓰려면 최소한 {agent:柳}의 전용 {weng:时流贤者}나 {agent:薇薇安}의 전용 {weng:飞鸟星梦}가 필요하다. 둘 다 없으면 {ms:2} 이상의 {agent:格莉丝}는 자신의 일반 채널 전용 {weng:嵌合编译器}로도 쓸 수 있지만 순서 짜기가 매우 괴롭다. 제작자의 {agent:格莉丝}는 {weng:时流贤者}를 장착"
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "at": 145,
+   "topic": "play",
+   "text": {
+    "en": "Without those two W-Engines, a {agent:格莉丝} below {ms:6} can still reach full stars in Deadly Assault's top difficulty, but only by working for the operation score, which needs {agent:蕾米埃尔} to parry; chasing damage breaks the rotation, which the creator calls very off-putting for new players and players with weak hands.",
+    "zh-tw": "沒有創作者提到的那兩把音擎，非滿影畫的{agent:格莉丝}在危局強襲戰的絕境模式雖然也能滿星，但得凹操作分，凹操作分需要拿{agent:蕾米埃尔}來格擋；如果貪傷害就會亂軸導致對不上，創作者認為這對新手和手殘玩家非常勸退。",
+    "ja": "その2本の音動機がなくても、心象映画が6未満の{agent:格莉丝}で危局強襲戦の最高難度を満点にはできるが、操作点を稼ぐ必要があり、そのためには{agent:蕾米埃尔}でパリィしなければならない。ダメージを欲張るとローテーションが崩れて噛み合わなくなり、投稿者は新規や操作が苦手な人にはかなりきついと言う。",
+    "ko": "그 두 W-엔진이 없어도 형상 시네마 6 미만의 {agent:格莉丝}로 위험한 강습전 최고 난도에서 만점을 받을 수는 있지만, 조작 점수를 챙겨야 하고 그러려면 {agent:蕾米埃尔}로 패링해야 한다. 피해를 욕심내면 순서가 무너져 맞지 않게 되며, 제작자는 신규와 손이 서툰 플레이어에게 상당히 진입 장벽이 높다고 말한다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "build",
+   "at": 167,
+   "wengines": [],
+   "disc4": [
+    "自由蓝调"
+   ],
+   "disc2": [
+    "谶羽之誓",
+    "混沌爵士"
+   ],
+   "note": {
+    "en": "with {agent:蕾米埃尔}: 4-piece {disc:自由蓝调} with a 2-piece Anomaly Proficiency set; main stats Anomaly Proficiency on slot 4, Electric DMG on slot 5, Anomaly Mastery on slot 6; the creator's {agent:格莉丝} wears 2-piece {disc:谶羽之誓}",
+    "zh-tw": "搭配{agent:蕾米埃尔}時：4 件{disc:自由蓝调}加 2 件異常精通套；主屬性 4 號位異常精通、5 號位電屬性傷害、6 號位異常掌控；創作者的{agent:格莉丝}帶 2 件{disc:谶羽之誓}",
+    "ja": "{agent:蕾米埃尔}と組む場合：{disc:自由蓝调}4セット＋異常マスタリーの2セット。メインステータスは4番が異常マスタリー、5番が電気属性ダメージ、6番が異常掌握。投稿者の{agent:格莉丝}は{disc:谶羽之誓}の2セット",
+    "ko": "{agent:蕾米埃尔}와 함께할 때: {disc:自由蓝调} 4세트＋이상 마스터리 2세트. 메인 속성은 4번 이상 마스터리, 5번 전기 속성 피해, 6번 이상 장악력. 제작자의 {agent:格莉丝}는 {disc:谶羽之誓} 2세트"
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "team",
+   "at": 235,
+   "key": "维丹",
+   "label": {
+    "en": "Velina and Remielle",
+    "zh-tw": "維丹",
+    "ja": "ヴェリナ・レミエール",
+    "ko": "벨리나·레미엘"
+   },
+   "members": [
+    [
+     "格莉丝"
+    ],
+    [
+     "维琳娜"
+    ],
+    [
+     "蕾米埃尔"
+    ]
+   ],
+   "note": {
+    "en": "the creator's team in the showcase: 6+1 {agent:格莉丝} with 0+1 {agent:维琳娜} and 2+1 {agent:蕾米埃尔}, the highest-Mindscape team of the creator's low-spending account; played on the second stage of Deadly Assault and in its top difficulty",
+    "zh-tw": "創作者實戰展示的配隊：6+1 的{agent:格莉丝}搭配 0+1 的{agent:维琳娜}和 2+1 的{agent:蕾米埃尔}，是創作者這個平民月卡黨帳號影畫最高的配隊；實戰環境為危局強襲戰第二間和絕境模式",
+    "ja": "投稿者の実戦紹介の編成：6+1の{agent:格莉丝}に0+1の{agent:维琳娜}と2+1の{agent:蕾米埃尔}。月パスのみの微課金である投稿者のアカウントで心象映画が最も高い編成。危局強襲戦の第2ステージと最高難度で使用",
+    "ko": "제작자의 실전 시연 파티: 6+1 {agent:格莉丝}에 0+1 {agent:维琳娜}와 2+1 {agent:蕾米埃尔}. 월정액만 쓰는 소과금인 제작자 계정에서 형상 시네마가 가장 높은 파티이며, 위험한 강습전 두 번째 스테이지와 최고 난도에서 사용"
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "pull",
+   "at": 262,
+   "text": {
+    "en": "For a {agent:蕾米埃尔} that lacks a driver, {agent:格莉丝} is one of the best; in the creator's own view, {agent:格莉丝} even ranks above {agent:柏妮思} and {agent:爱芮}.",
+    "zh-tw": "如果你的{agent:蕾米埃尔}缺少駕駛員，{agent:格莉丝}絕對是最優秀的之一；在創作者心中，{agent:格莉丝}的地位甚至超過了{agent:柏妮思}和{agent:爱芮}。",
+    "ja": "{agent:蕾米埃尔}のドライバーが足りないなら、{agent:格莉丝}は間違いなく最良の一人。投稿者の中では{agent:柏妮思}や{agent:爱芮}よりも上。",
+    "ko": "{agent:蕾米埃尔}의 드라이버가 부족하다면 {agent:格莉丝}는 분명 최고 중 하나다. 제작자에게는 {agent:柏妮思}와 {agent:爱芮}보다도 위다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "reply": 317447792576,
+   "topic": "gear",
+   "text": {
+    "en": "Asked whether a high-Phase own signature or {agent:柳}'s signature at Phase 1 suits a {ms:6} {agent:格莉丝}, the creator answers that with {agent:蕾米埃尔} it is certainly {agent:柳}'s signature; for Disorder play even 4-piece {disc:自由蓝调} is not needed; with the own high-Phase signature, slot 5 takes Electric DMG, since stacking 56% PEN Ratio does not match Electric DMG.",
+    "zh-tw": "被問到高精煉專屬音擎和無精煉的{agent:柳}專屬音擎哪個更適合{ms:6}的{agent:格莉丝}，創作者回答：搭配{agent:蕾米埃尔}肯定是{agent:柳}的專屬音擎，打紊亂的話甚至不需要 4 件{disc:自由蓝调}；帶高精煉專屬音擎的話，5 號位選電屬性傷害，堆 56% 穿透率都不如電屬性傷害。",
+    "ja": "改良ランクの高い自身のモチーフと改良ランク1の{agent:柳}のモチーフのどちらが{ms:6}の{agent:格莉丝}に合うかと聞かれ、投稿者は、{agent:蕾米埃尔}と組むなら間違いなく{agent:柳}のモチーフ、混沌狙いなら{disc:自由蓝调}4セットすら要らないと答えた。改良ランクの高い自身のモチーフなら5番は電気属性ダメージで、貫通率を56%まで積んでも電気属性ダメージに及ばない。",
+    "ko": "★가 높은 자신의 전용과 ★1 {agent:柳} 전용 중 어느 쪽이 {ms:6} {agent:格莉丝}에게 맞는지 묻자, 제작자는 {agent:蕾米埃尔}와 함께라면 당연히 {agent:柳}의 전용이고, 혼돈을 노린다면 {disc:自由蓝调} 4세트조차 필요 없다고 답했다. ★가 높은 자신의 전용이라면 5번은 전기 속성 피해이며, 관통률을 56%까지 쌓아도 전기 속성 피해만 못하다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "reply": 317447956096,
+   "topic": "gear",
+   "text": {
+    "en": "Asked how {agent:柳}'s signature with Electric DMG on slot 5 compares with the own signature with PEN Ratio on slot 5, the creator says to use Electric DMG: against enemies of normal DEF and against low-DEF, high-HP Anomaly enemies, Electric DMG is better, and {agent:格莉丝} badly lacks DMG bonuses.",
+    "zh-tw": "被問到{agent:柳}專屬音擎配 5 號位電屬性傷害，和自己的專屬音擎配 5 號位穿透率差距大不大，創作者說用電屬性傷害：正常防禦的敵人和低防禦的高血量異常敵人都是電屬性傷害較優，{agent:格莉丝}特別缺增傷。",
+    "ja": "{agent:柳}のモチーフ＋5番電気属性ダメージと、自身のモチーフ＋5番貫通率の差を聞かれ、投稿者は電気属性ダメージを使うよう答えた。通常の防御力の敵にも、防御力が低くHPの多い異常系の敵にも電気属性ダメージの方が良く、{agent:格莉丝}はダメージアップが特に足りない。",
+    "ko": "{agent:柳}의 전용＋5번 전기 속성 피해와 자신의 전용＋5번 관통률의 차이를 묻자, 제작자는 전기 속성 피해를 쓰라고 답했다. 방어력이 보통인 적에게도, 방어력이 낮고 HP가 많은 이상 계열 적에게도 전기 속성 피해가 낫고, {agent:格莉丝}는 피해 증가가 특히 부족하다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "reply": 317497648096,
+   "topic": "gear",
+   "text": {
+    "en": "Asked for a modest finished build, the creator gives ATK about 2,700, and Anomaly Proficiency over 350 with {agent:柳}'s signature or {weng:嵌合编译器}, at least 420 with other Anomaly Proficiency W-Engines.",
+    "zh-tw": "被問到小畢業面板，創作者給出：攻擊力 2700 左右；異常精通在帶{agent:柳}的專屬音擎或{weng:嵌合编译器}時 350 以上，帶其他精通音擎時起碼 420。",
+    "ja": "ちょっとした完成ステータスを聞かれ、投稿者は、攻撃力2700前後、異常マスタリーは{agent:柳}のモチーフか{weng:嵌合编译器}なら350以上、他の異常マスタリー音動機なら最低420と答えた。",
+    "ko": "간단한 졸업 스탯을 묻자, 제작자는 공격력 2,700 안팎, 이상 마스터리는 {agent:柳}의 전용이나 {weng:嵌合编译器}라면 350 이상, 다른 이상 마스터리 W-엔진이라면 최소 420이라고 답했다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "reply": 317897187712,
+   "topic": "gear",
+   "text": {
+    "en": "Asked whether a {ms:4} {agent:格莉丝} should take the own signature at Phase 3 or {agent:薇薇安}'s signature at Phase 1, the creator answers that the own W-Engine deals more damage, while {agent:薇薇安}'s makes the cycle smoother and gives {agent:蕾米埃尔} more charges.",
+    "zh-tw": "被問到{ms:4}的{agent:格莉丝}帶 3 階的專屬音擎還是 1 階的{agent:薇薇安}專屬音擎，創作者回答：自己的音擎傷害高些，{agent:薇薇安}的循環舒服些，{agent:蕾米埃尔}的豆子就多些。",
+    "ja": "{ms:4}の{agent:格莉丝}に改良ランク3の自身のモチーフと改良ランク1の{agent:薇薇安}のモチーフのどちらを持たせるかと聞かれ、投稿者は、自身の音動機はダメージが高く、{agent:薇薇安}のものは循環が楽で{agent:蕾米埃尔}のチャージも多くなると答えた。",
+    "ko": "{ms:4} {agent:格莉丝}에게 ★3 자신의 전용과 ★1 {agent:薇薇安} 전용 중 무엇을 줄지 묻자, 제작자는 자신의 W-엔진이 피해가 높고, {agent:薇薇安}의 것은 순환이 편하며 {agent:蕾米埃尔}의 충전도 많아진다고 답했다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "reply": 317467242672,
+   "topic": "gear",
+   "text": {
+    "en": "With {agent:柳}'s signature, 2-piece {disc:法厄同之歌} is unnecessary: the buildup already overflows, so add damage instead.",
+    "zh-tw": "有{agent:柳}的專屬音擎就沒必要帶 2 件{disc:法厄同之歌}：積蓄都溢出了，還是補傷害。",
+    "ja": "{agent:柳}のモチーフがあれば{disc:法厄同之歌}の2セットは不要。蓄積はもうあふれているので、ダメージを補う。",
+    "ko": "{agent:柳}의 전용이 있으면 {disc:法厄同之歌} 2세트는 필요 없다. 축적은 이미 넘치므로 피해를 보충한다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "reason",
+   "reply": 323628711584,
+   "topic": "gear",
+   "text": {
+    "en": "Asked about 2-piece {disc:河豚电音} with 4-piece {disc:雷暴重金属} on a {agent:格莉丝} with the signature, the creator's reason against the 4-piece {disc:雷暴重金属}: the signature itself keeps at most one stack of its passive, which drops once {agent:蕾米埃尔}'s cutscene ends, and {disc:雷暴重金属} fares worse still, as the Shock is swallowed by Vortex.",
+    "zh-tw": "被問到帶專屬音擎的{agent:格莉丝}用 2 件{disc:河豚电音}加 4 件{disc:雷暴重金属}，創作者的理由是不用 4 件{disc:雷暴重金属}：專屬音擎本身最多只吃一層被動，{agent:蕾米埃尔}播完動畫就掉，{disc:雷暴重金属}更是因為感電被亂流吞了。",
+    "ja": "モチーフ装備の{agent:格莉丝}に{disc:河豚电音}2セット＋{disc:雷暴重金属}4セットはどうかと聞かれ、投稿者は{disc:雷暴重金属}4セットは不要とする。理由は、モチーフ自体もパッシブを最大1層しか得られず、{agent:蕾米埃尔}の演出が終わると切れること、{disc:雷暴重金属}はさらに感電が乱流に飲まれること。",
+    "ko": "전용을 든 {agent:格莉丝}에게 {disc:河豚电音} 2세트＋{disc:雷暴重金属} 4세트가 어떤지 묻자, 제작자는 {disc:雷暴重金属} 4세트는 필요 없다고 한다. 이유는 전용 자체도 패시브를 최대 1중첩만 얻고 {agent:蕾米埃尔}의 연출이 끝나면 사라지며, {disc:雷暴重金属}는 더욱이 감전이 난류에 먹히기 때문이다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "reason",
+   "reply": 318317802176,
+   "topic": "gear",
+   "text": {
+    "en": "Asked why a {agent:格莉丝} with the signature should not take PEN Ratio on the 2-piece and slot 5, the creator's reason: {agent:蕾米埃尔}'s cutscenes are long, so the signature easily loses its stacks and is not used to the full, and many Anomaly enemies are low-DEF and high-HP.",
+    "zh-tw": "被問到帶專屬音擎的{agent:格莉丝}二件套和 5 號位為什麼不選穿透率，創作者的理由：{agent:蕾米埃尔}播動畫的時間長，專屬音擎容易掉層，吃不滿；加上低防禦高血量的異常敵人多。",
+    "ja": "モチーフ装備の{agent:格莉丝}で2セットと5番に貫通率を選ばない理由を聞かれ、投稿者の答え：{agent:蕾米埃尔}の演出が長くモチーフの層が切れやすく、効果を活かしきれない。加えて防御力が低くHPの多い異常系の敵が多い。",
+    "ko": "전용을 든 {agent:格莉丝}가 2세트와 5번에 관통률을 고르지 않는 이유를 묻자, 제작자의 답: {agent:蕾米埃尔}의 연출이 길어 전용의 중첩이 쉽게 끊겨 효과를 다 받지 못하고, 방어력이 낮고 HP가 많은 이상 계열 적이 많다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "reply": 317497102816,
+   "topic": "team:维丹",
+   "text": {
+    "en": "Asked how to answer a yellow flash once {agent:蕾米埃尔} is in the air, the creator says {agent:蕾米埃尔} can be called down at any time: {agent:格莉丝} can trigger Shock twice in an instant, and one Wind Anomaly (風化) from {agent:维琳娜} on top makes three charges.",
+    "zh-tw": "被問到{agent:蕾米埃尔}飛天後怎麼應對黃光，創作者說可以隨時叫下來：{agent:格莉丝}能瞬間感電 2 次，加{agent:维琳娜}一次風化，就是三豆。",
+    "ja": "{agent:蕾米埃尔}が飛んだ後の黄色い光への対処を聞かれ、投稿者はいつでも降ろせると答えた。{agent:格莉丝}は一瞬で感電を2回起こせ、{agent:维琳娜}の風属性異常（風化）1回を足せばチャージ3つになる。",
+    "ko": "{agent:蕾米埃尔}가 날아오른 뒤 노란 빛에 어떻게 대응하는지 묻자, 제작자는 언제든 내려오게 할 수 있다고 답했다. {agent:格莉丝}는 순식간에 감전을 2번 일으킬 수 있고, {agent:维琳娜}의 바람 속성 이상(風化) 1번을 더하면 충전 3개가 된다."
+   }
+  },
+  {
+   "source": "952qi-grace",
+   "kind": "tip",
+   "reply": 317599830352,
+   "topic": "play",
+   "text": {
+    "en": "The creator finds {agent:格莉丝}'s held Special Attack a waste of time; a normal tap of the Special Attack does the job.",
+    "zh-tw": "創作者認為{agent:格莉丝}的長按特殊技很浪費時間，不如普通按一下特殊技就搞定。",
+    "ja": "投稿者は{agent:格莉丝}の特殊スキル長押しは時間の無駄で、普通に1回押せば済むと見ている。",
+    "ko": "제작자는 {agent:格莉丝}의 특수 스킬 길게 누르기는 시간 낭비이며, 그냥 한 번 누르면 된다고 본다."
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "tip",
+   "at": 57,
+   "topic": "play",
+   "text": {
+    "en": "With 40 or more 呼嚕能量 (purr energy) and an enemy flashing yellow or red before an attack, tap Dodge for a Perfect Dodge, tap Dodge again to slip behind the enemy, then tap Basic Attack for a wide claw strike, 絨爪穿刺, which costs 40 energy; the inputs must follow on without a pause.",
+    "zh-tw": "擁有 40 點及以上的呼嚕能量、且敵人閃黃光或紅光準備攻擊時，先點按閃避觸發極限閃避，再點按閃避閃到敵人身後，點按普通攻擊打出一段大範圍的爪痕攻擊「絨爪穿刺」，消耗 40 點能量；這套操作要連貫，中間不能停留。",
+    "ja": "呼嚕能量が40以上あり、敵が黄色か赤に光って攻撃してくるとき、回避を押して極限回避し、もう一度回避で敵の背後へ回り、通常攻撃で広範囲の爪攻撃「絨爪穿刺」を出す。エネルギーを40消費する。操作は途切れずに続ける必要がある。",
+    "ko": "呼嚕能量가 40 이상이고 적이 노란빛이나 붉은빛으로 공격하려 할 때, 회피를 눌러 극한 회피하고, 다시 회피를 눌러 적의 뒤로 돌아간 뒤 일반 공격으로 넓은 범위의 발톱 공격 '絨爪穿刺'를 낸다. 에너지 40을 소모하며, 조작은 멈춤 없이 이어져야 한다."
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "tip",
+   "at": 76,
+   "topic": "play",
+   "text": {
+    "en": "The creator calls the multiplier of 絨爪穿刺 high, basically second only to {agent:猫又}'s Ultimate.",
+    "zh-tw": "創作者表示「絨爪穿刺」的傷害倍率很高，基本上僅次於{agent:猫又}的終結技。",
+    "ja": "投稿者いわく、「絨爪穿刺」の倍率は高く、ほぼ{agent:猫又}の終結スキルに次ぐ。",
+    "ko": "제작자 말로는 '絨爪穿刺'의 배율은 높아서 거의 {agent:猫又}의 궁극기 다음이다."
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "tip",
+   "at": 87,
+   "topic": "play",
+   "text": {
+    "en": "Even without a dodge, holding Basic Attack once the 呼嚕能量 reaches 40 also gives 絨爪穿刺.",
+    "zh-tw": "實戰中即使不閃避，只要呼嚕能量達到 40 點，長按普通攻擊也可以打出「絨爪穿刺」。",
+    "ja": "回避しなくても、呼嚕能量が40に達していれば通常攻撃長押しで「絨爪穿刺」を出せる。",
+    "ko": "회피하지 않아도 呼嚕能量가 40에 도달했다면 일반 공격을 길게 눌러 '絨爪穿刺'를 낼 수 있다."
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "tip",
+   "at": 131,
+   "topic": "play",
+   "text": {
+    "en": "To get the most damage, land as many Dodge Counters as possible, or after a teammate's EX Special Attack tap Space to bring {agent:猫又} in with a Quick Assist, stacking {agent:猫又}'s own passive.",
+    "zh-tw": "想讓{agent:猫又}的輸出收益最大化，就要盡可能打出閃避反擊，或在隊友放出強化特殊技後點按空白鍵切換到{agent:猫又}，讓其快速支援入場，從而疊上自身的被動。",
+    "ja": "ダメージを最大にするには、できるだけ回避反撃を当てるか、味方の強化特殊スキルの後にスペースキーで{agent:猫又}をクイック支援で出し、自身のパッシブを重ねる。",
+    "ko": "피해를 최대로 내려면 회피 반격을 최대한 많이 넣거나, 아군의 강화 특수 스킬 뒤 스페이스 키로 {agent:猫又}를 빠른 지원으로 꺼내 자신의 패시브를 쌓는다."
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "reason",
+   "at": 151,
+   "topic": "play",
+   "text": {
+    "en": "In the Stun window, do not go out of the way to use 赤色之刃 (the three dashes from holding Basic Attack after the third hit); the normal five-hit Basic Attack is enough. The creator's reason: the three dashes together come to far less than the fourth and fifth hits of the Basic Attack.",
+    "zh-tw": "敵人失衡期間不要刻意使用「赤色之刃」（普通攻擊第三段後長按、連續穿過敵人三次），打出正常的五段普通攻擊就行。創作者的理由：三次加起來的倍率遠低於普通攻擊第四、五段的合計。",
+    "ja": "ブレイク中にわざわざ「赤色之刃」（通常攻撃3段目の後に長押しで敵を3回すり抜ける技）を使わず、通常の5段攻撃を出せばよい。投稿者の理由：3回合わせた倍率でも通常攻撃4段目と5段目の合計を大きく下回る。",
+    "ko": "그로기 중에 일부러 '赤色之刃'(일반 공격 3타 뒤 길게 눌러 적을 세 번 관통하는 공격)를 쓰지 말고, 평범한 5타 일반 공격을 하면 된다. 제작자의 이유: 세 번 합친 배율도 일반 공격 4타와 5타의 합계보다 한참 낮다."
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "team",
+   "at": 216,
+   "key": "猫安妮",
+   "label": {
+    "en": "Neko, Anby, Nicole",
+    "zh-tw": "貓安妮",
+    "ja": "猫アンニコ",
+    "ko": "네코·엔비·니콜"
+   },
+   "members": [
+    [
+     "猫又"
+    ],
+    [
+     "安比"
+    ],
+    [
+     "妮可"
+    ]
+   ],
+   "note": {
+    "en": "the team the creator uses for the demonstration",
+    "zh-tw": "創作者用來演示實戰用法的隊伍",
+    "ja": "投稿者が実戦の使い方の実演に使う編成",
+    "ko": "제작자가 실전 사용법 시연에 쓰는 파티"
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "rotation",
+   "team": "猫安妮",
+   "at": 220,
+   "text": {
+    "en": "Open with {agent:妮可}'s Basic Attack to put DEF reduction on the enemy, then switch to {agent:猫又} for Basic Attacks; when the enemy flashes and the 呼嚕能量 suffices, Dodge twice and Basic Attack for 絨爪穿刺; without enough energy, Dodge Counter first or switch to {agent:安比} to parry.",
+    "zh-tw": "開局先切{agent:妮可}普通攻擊給敵人掛上減防，切{agent:猫又}普通攻擊；敵人閃光、呼嚕能量夠時，連續點按閃避再點按普通攻擊打出「絨爪穿刺」；能量不夠的話，可以先閃避反擊，或切{agent:安比}彈刀。",
+    "ja": "開幕は{agent:妮可}の通常攻撃で敵に防御力ダウンを付け、{agent:猫又}に替えて通常攻撃。敵が光り呼嚕能量が足りれば回避2回＋通常攻撃で「絨爪穿刺」。足りなければ先に回避反撃するか、{agent:安比}に替えてパリィする。",
+    "ko": "개막에 {agent:妮可}의 일반 공격으로 적에게 방어력 감소를 걸고, {agent:猫又}로 바꿔 일반 공격. 적이 빛나고 呼嚕能量가 충분하면 회피 두 번＋일반 공격으로 '絨爪穿刺'. 부족하면 먼저 회피 반격하거나 {agent:安比}로 바꿔 패링한다."
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "rotation",
+   "team": "猫安妮",
+   "at": 235,
+   "text": {
+    "en": "Before the Stun, {agent:猫又}'s combo is the five-hit Basic Attack followed by an EX Special Attack; in the Stun window, switch to {agent:妮可} first, then to {agent:猫又} for the Chain Attack, which restores 呼嚕能量, hold Basic Attack to spend it on 絨爪穿刺, and use the Ultimate when it is ready.",
+    "zh-tw": "失衡前是普通攻擊五段接強化特殊技的連招；敵人失衡時先切{agent:妮可}，再切{agent:猫又}打出連攜技回復呼嚕能量，之後長按普通攻擊消耗掉、打出「絨爪穿刺」，有終結技就開終結技。",
+    "ja": "ブレイク前は通常攻撃5段＋強化特殊スキルのコンボ。ブレイクしたらまず{agent:妮可}、次に{agent:猫又}で連携スキルを出して呼嚕能量を回復し、通常攻撃長押しでそれを使って「絨爪穿刺」、終結スキルがあれば使う。",
+    "ko": "그로기 전에는 일반 공격 5타＋강화 특수 스킬 콤보. 그로기가 되면 먼저 {agent:妮可}, 다음 {agent:猫又}로 콤보 스킬을 써서 呼嚕能量를 회복하고, 일반 공격을 길게 눌러 그것으로 '絨爪穿刺'를 내며, 궁극기가 있으면 쓴다."
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "build",
+   "at": 291,
+   "wengines": [
+    "钢铁肉垫",
+    "硫磺石",
+    "加农转子",
+    "强音热望",
+    "星徽引擎"
+   ],
+   "disc4": [],
+   "disc2": [],
+   "note": {
+    "en": "first choice the signature {weng:钢铁肉垫}, whose effect fits perfectly; second, {agent:「11号」}'s signature {weng:硫磺石}, which also fits well; the Battle Pass W-Engine {weng:加农转子} also works; failing all of these, the max-refinement {weng:强音热望} given in an earlier event, or the free {weng:星徽引擎} from the toy shop",
+    "zh-tw": "首選專屬音擎{weng:钢铁肉垫}，效果完美適配{agent:猫又}；次選{agent:「11号」}的專屬音擎{weng:硫磺石}，效果也很適配；大月卡音擎{weng:加农转子}也可以使用；以上都沒有的話，之前活動贈送的滿精煉音擎{weng:强音热望}，以及玩具店免費的{weng:星徽引擎}也可以使用",
+    "ja": "第一候補はモチーフの{weng:钢铁肉垫}で、効果が完璧に合う。次点は{agent:「11号」}のモチーフ{weng:硫磺石}で、これもよく合う。バトルパスの音動機{weng:加农转子}も使える。どれもなければ、以前のイベントで配られた改良ランク最大の{weng:强音热望}や、おもちゃ屋で無料の{weng:星徽引擎}でもよい",
+    "ko": "1순위는 효과가 완벽히 맞는 전용 {weng:钢铁肉垫}, 2순위는 효과가 잘 맞는 {agent:「11号」}의 전용 {weng:硫磺石}. 배틀 패스 W-엔진 {weng:加农转子}도 쓸 수 있다. 모두 없다면 예전 이벤트에서 준 최대 ★의 {weng:强音热望}나 장난감 가게에서 무료인 {weng:星徽引擎}도 된다"
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "build",
+   "at": 315,
+   "wengines": [],
+   "disc4": [
+    "啄木鸟电音",
+    "激素朋克",
+    "河豚电音"
+   ],
+   "disc2": [
+    "啄木鸟电音",
+    "河豚电音",
+    "折枝剑歌"
+   ],
+   "note": {
+    "en": "main stats: CRIT Rate or CRIT DMG on slot 4, PEN Ratio or Physical DMG on slot 5, ATK on slot 6; sub-stats: CRIT Rate and CRIT DMG above ATK, ATK at or above PEN",
+    "zh-tw": "主屬性：4 號位暴擊率或暴擊傷害，5 號位穿透率或物理傷害加成，6 號位攻擊力；副屬性：暴擊率、暴擊傷害＞攻擊力≥穿透值",
+    "ja": "メインステータス：4番は会心率か会心ダメージ、5番は貫通率か物理属性ダメージ、6番は攻撃力。サブステータス：会心率・会心ダメージ＞攻撃力≧貫通値",
+    "ko": "메인 속성: 4번 치명타 확률 또는 치명타 피해, 5번 관통률 또는 물리 속성 피해, 6번 공격력. 부속성: 치명타 확률·치명타 피해 > 공격력 ≥ 관통 수치"
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "tip",
+   "at": 335,
+   "topic": "play",
+   "text": {
+    "en": "Skills: the Core Skill must be maxed; Basic Attack, Dodge and Ultimate as high as possible when resources allow; Assist and Special Attack to level 10 or above.",
+    "zh-tw": "技能加點：核心技需要點滿；普通攻擊、閃避、終結技在資源充足的情況下盡量都升滿；支援技、特殊技需要升到 10 級以上。",
+    "ja": "スキル：コアスキルは最大まで。通常攻撃・回避・終結スキルは素材に余裕があればできるだけ最大に。支援スキルと特殊スキルはレベル10以上。",
+    "ko": "스킬: 핵심 스킬은 최대로. 일반 공격·회피·궁극기는 재화가 충분하면 되도록 최대로. 지원 스킬과 특수 스킬은 10레벨 이상."
+   }
+  },
+  {
+   "source": "lingquan-nekomata",
+   "kind": "tip",
+   "at": 343,
+   "topic": "teams",
+   "text": {
+    "en": "The team needs a Support agent, or an agent of {agent:猫又}'s faction or attribute, to trigger {agent:猫又}'s additional ability; {agent:猫又} with any Stun or Support agent works, such as {agent:猫又} with {agent:安比} and {agent:妮可}.",
+    "zh-tw": "配隊要保證隊伍中有支援職業，或與{agent:猫又}陣營或屬性相同的角色，以此觸發{agent:猫又}的額外能力；可以用{agent:猫又}加任意擊破或支援位的組合，如{agent:猫又}加{agent:安比}加{agent:妮可}。",
+    "ja": "{agent:猫又}の追加能力を発動させるには、編成に支援特性のキャラか、{agent:猫又}と同じ陣営か属性のキャラが必要。{agent:猫又}に撃破か支援の誰を組み合わせてもよく、たとえば{agent:猫又}・{agent:安比}・{agent:妮可}。",
+    "ko": "{agent:猫又}의 추가 능력을 발동하려면 파티에 지원 특성 캐릭터나 {agent:猫又}와 같은 진영 또는 속성의 캐릭터가 있어야 한다. {agent:猫又}에 격파나 지원 아무나 더한 조합이면 되며, 예를 들어 {agent:猫又}·{agent:安比}·{agent:妮可}."
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "pull",
+   "at": 5,
+   "text": {
+    "en": "For players of an Electric team or of a special {agent:丽娜} team, the creator says the Potential Awakening is a must.",
+    "zh-tw": "創作者建議，如果你玩電能隊，或玩那種特殊的{agent:丽娜}隊，這個潛能激發一定要開。",
+    "ja": "電気編成や特殊な{agent:丽娜}編成を使うなら、この潜在覚醒は必ず開放すべきだと投稿者は言う。",
+    "ko": "전기 파티나 특수한 {agent:丽娜} 파티를 쓴다면 이 잠재 각성은 꼭 개방해야 한다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "reason",
+   "at": 53,
+   "topic": "play",
+   "text": {
+    "en": "The creator's reason for calling the awakened {agent:丽娜} overtuned: up to 576 ATK and 480 DEF for teammates; many agents buff ATK, but few give a flat amount, and this one gives both ATK and DEF.",
+    "zh-tw": "創作者稱激發後的{agent:丽娜}非常超模，理由是可以給隊友提供最多 576 點攻擊力和 480 點防禦力：能提供攻擊拐的角色很多，但能提供固定數值攻擊拐的不多，而且攻防雙加。",
+    "ja": "投稿者が覚醒後の{agent:丽娜}を壊れ性能と呼ぶ理由：味方に最大で攻撃力576、防御力480を与える。攻撃力バフ役は多いが固定値で上げる者は少なく、しかも攻撃と防御の両方。",
+    "ko": "제작자가 각성 후 {agent:丽娜}를 사기급이라 부르는 이유: 아군에게 최대 공격력 576, 방어력 480을 준다. 공격력 버퍼는 많지만 고정 수치로 주는 캐릭터는 드물고, 공격과 방어를 모두 올린다."
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "tip",
+   "at": 90,
+   "topic": "play",
+   "text": {
+    "en": "Since the Potential Awakening, the two dolls can fight while {agent:丽娜} is off the field: put {agent:丽娜} on the field, use a heavy attack (重擊), then switch out and time the Ultimates to keep the two fighting all along.",
+    "zh-tw": "潛能激發後，那兩個小傢伙可以脫手了：把{agent:丽娜}掛在場上放個重擊，然後下場卡終結技軸，就能讓兩個小傢伙一直幫你打架。",
+    "ja": "潜在覚醒後、2体の人形は{agent:丽娜}が控えにいても戦えるようになった。{agent:丽娜}をフィールドに出して重撃を出し、交代して終結スキルのタイミングを合わせれば、2体がずっと戦い続ける。",
+    "ko": "잠재 각성 후 두 인형은 {agent:丽娜}가 필드에 없어도 싸운다. {agent:丽娜}를 필드에 두고 강공격(重擊)을 쓴 뒤 교대해 궁극기 타이밍을 맞추면 두 인형이 계속 싸운다."
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "team",
+   "at": 228,
+   "key": "纯感电队",
+   "label": {
+    "en": "Pure Shock team",
+    "zh-tw": "純感電隊",
+    "ja": "純感電編成",
+    "ko": "순수 감전 파티"
+   },
+   "members": [
+    [
+     "丽娜"
+    ],
+    [
+     "柳"
+    ],
+    [
+     "格莉丝"
+    ]
+   ],
+   "note": {
+    "en": "the team the creator recommends for {agent:丽娜} after the Potential Awakening",
+    "zh-tw": "創作者建議潛能激發後的{agent:丽娜}綁的隊伍",
+    "ja": "投稿者が潜在覚醒後の{agent:丽娜}に勧める編成",
+    "ko": "제작자가 잠재 각성 후의 {agent:丽娜}에게 추천하는 파티"
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "team",
+   "at": 263,
+   "key": "偏门队",
+   "label": {
+    "en": "Off-meta team",
+    "zh-tw": "偏門隊",
+    "ja": "変則編成",
+    "ko": "비주류 파티"
+   },
+   "members": [
+    [
+     "丽娜"
+    ],
+    [
+     "格莉丝"
+    ],
+    [
+     "柏妮思"
+    ]
+   ],
+   "note": {
+    "en": "the creator calls it off-meta: overall weaker than a standard team, but with strong damage from how the team works; with {agent:柏妮思} and {agent:格莉丝} both awakened, {agent:丽娜} joins them in a special Electric team",
+    "zh-tw": "創作者稱這組比較偏門：整體強度肯定沒有正規隊那麼好，但能提供的體系傷害強；{agent:柏妮思}和{agent:格莉丝}兩人都潛能激發後，配合{agent:丽娜}就能組那種特殊的電流隊",
+    "ja": "投稿者いわく変則的な編成：全体の強さは正規の編成に及ばないが、仕組みによるダメージは高い。{agent:柏妮思}と{agent:格莉丝}がともに潜在覚醒していれば、{agent:丽娜}と組んで特殊な電気編成になる",
+    "ko": "제작자 말로는 비주류 파티: 전체 성능은 정규 파티에 못 미치지만 구조에서 나오는 피해가 크다. {agent:柏妮思}와 {agent:格莉丝}가 모두 잠재 각성했다면 {agent:丽娜}와 함께 특수한 전기 파티가 된다"
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "team",
+   "at": 292,
+   "key": "丽娜主C队",
+   "label": {
+    "en": "Rina as main damage dealer",
+    "zh-tw": "麗娜主 C 隊",
+    "ja": "リナがメインアタッカーの編成",
+    "ko": "리나 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "丽娜"
+    ],
+    [
+     "薇薇安"
+    ],
+    [
+     "柚叶"
+    ]
+   ],
+   "note": {
+    "en": "the second pair the creator lists in the off-meta group, overall weaker than a standard team: {agent:丽娜} as the main damage dealer while {agent:薇薇安} and {agent:柚叶} rotate; what the team mainly needs is the Anomaly applied, which {agent:柚叶} can help with, or the buffs can go to {agent:丽娜}",
+    "zh-tw": "創作者列在偏門類的第二組，整體強度不如正規隊：{agent:薇薇安}加{agent:柚叶}換軸，{agent:丽娜}當主 C；這隊主要需要染色，可以靠{agent:柚叶}稍微染一下，或者把拐給到{agent:丽娜}使用",
+    "ja": "投稿者が変則編成として挙げる2組目で、全体の強さは正規の編成に及ばない。{agent:薇薇安}と{agent:柚叶}が交代で動き、{agent:丽娜}がメインアタッカー。主に必要なのは属性異常の付与で、{agent:柚叶}が少し手伝えるほか、バフを{agent:丽娜}に回してもよい",
+    "ko": "제작자가 비주류 파티로 꼽는 두 번째 조합으로, 전체 성능은 정규 파티에 못 미친다. {agent:薇薇安}와 {agent:柚叶}가 번갈아 움직이고 {agent:丽娜}가 메인 딜러. 주로 필요한 것은 속성 이상 부여로, {agent:柚叶}가 조금 도울 수 있고 버프를 {agent:丽娜}에게 몰아줘도 된다"
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "team",
+   "at": 308,
+   "key": "狡兔屋",
+   "label": {
+    "en": "Cunning Hares",
+    "zh-tw": "狡兔屋",
+    "ja": "邪兎屋",
+    "ko": "교활한 토끼굴"
+   },
+   "members": [
+    [
+     "丽娜"
+    ],
+    [
+     "妮可"
+    ],
+    [
+     "安比"
+    ]
+   ],
+   "note": {
+    "en": "for players without a team: copy this Cunning Hares team, in which {agent:妮可} gives support and {agent:安比} Stun, with {agent:丽娜} carrying the main rotation",
+    "zh-tw": "實在沒有隊伍的話可以抄這一隊狡兔屋：{agent:妮可}提供支援、{agent:安比}提供擊破，拿{agent:丽娜}打主軸",
+    "ja": "編成が組めないならこの邪兎屋の編成をまねればよい。{agent:妮可}が支援、{agent:安比}が撃破を担い、{agent:丽娜}が主軸を担う",
+    "ko": "파티가 없다면 이 교활한 토끼굴 파티를 따라 하면 된다. {agent:妮可}가 지원, {agent:安比}가 격파를 맡고 {agent:丽娜}가 주축을 맡는다"
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "tip",
+   "at": 328,
+   "topic": "teams",
+   "text": {
+    "en": "A new player can also pull {agent:安东} for a pure Electric team.",
+    "zh-tw": "新手也可以抽{agent:安东}出來打純電軸。",
+    "ja": "新規なら{agent:安东}を引いて純電気の編成にするのもよい。",
+    "ko": "신규라면 {agent:安东}를 뽑아 순수 전기 파티를 짜도 된다."
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "tip",
+   "at": 332,
+   "topic": "teams",
+   "text": {
+    "en": "{agent:丽娜} works on a low budget or a high one, as the player wants.",
+    "zh-tw": "想讓{agent:丽娜}低配，可以很低配；想讓{agent:丽娜}高配，也可以做到很高配。",
+    "ja": "{agent:丽娜}は低コストにも高コストにも、プレイヤーの望みどおりに組める。",
+    "ko": "{agent:丽娜}는 플레이어가 원하는 대로 저비용으로도 고비용으로도 꾸릴 수 있다."
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "build",
+   "at": 346,
+   "wengines": [
+    "啜泣摇篮",
+    "时光切片",
+    "好斗的阿炮"
+   ],
+   "disc4": [],
+   "disc2": [],
+   "note": {
+    "en": "the signature {weng:啜泣摇篮} first; without it, an A-Rank general-purpose W-Engine such as {weng:时光切片} or {weng:好斗的阿炮}",
+    "zh-tw": "優先考慮專屬音擎{weng:啜泣摇篮}；沒有的話，可以拿 A 級的泛用音擎，比如{weng:时光切片}和{weng:好斗的阿炮}",
+    "ja": "モチーフの{weng:啜泣摇篮}を優先。なければ{weng:时光切片}や{weng:好斗的阿炮}などA級の汎用音動機",
+    "ko": "전용 {weng:啜泣摇篮}를 우선. 없으면 {weng:时光切片}나 {weng:好斗的阿炮} 같은 A급 범용 W-엔진"
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "build",
+   "at": 389,
+   "wengines": [],
+   "disc4": [
+    "月光骑士颂",
+    "雷暴重金属"
+   ],
+   "disc2": [
+    "摇摆爵士"
+   ],
+   "note": {
+    "en": "the creator's pick, since the creator's {agent:丽娜} plays support; the other option is the old Electric set {disc:雷暴重金属} with 2-piece {disc:摇摆爵士}",
+    "zh-tw": "創作者推薦的搭配，因為創作者的{agent:丽娜}是打輔助的；另一個選擇是老電套{disc:雷暴重金属}加 2 件{disc:摇摆爵士}",
+    "ja": "投稿者の{agent:丽娜}はサポート役なので、投稿者のおすすめ。もう一つの選択肢は旧来の電気セット{disc:雷暴重金属}4セット＋{disc:摇摆爵士}2セット",
+    "ko": "제작자의 {agent:丽娜}는 서포터라 제작자가 추천하는 조합. 다른 선택지는 예전 전기 세트 {disc:雷暴重金属} 4세트＋{disc:摇摆爵士} 2세트"
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "reason",
+   "at": 409,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's reason the old Electric set does less for a support {agent:丽娜}: its bonus needs Shock to be triggered, and {agent:丽娜}'s own Anomaly buildup is not high, not as extreme as {agent:格莉丝}'s.",
+    "zh-tw": "創作者的理由：老電套要觸發感電才能加成，而{agent:丽娜}自身的打異常能力並不高，沒有像{agent:格莉丝}那麼誇張，所以對打輔助的{agent:丽娜}沒那麼厲害。",
+    "ja": "投稿者の理由：旧来の電気セットは感電を起こさないと効果が出ず、{agent:丽娜}自身の異常蓄積能力は高くなく{agent:格莉丝}ほど突出していないので、サポートの{agent:丽娜}にはそれほど強くない。",
+    "ko": "제작자의 이유: 예전 전기 세트는 감전을 일으켜야 효과가 나는데, {agent:丽娜} 자신의 이상 축적 능력은 높지 않고 {agent:格莉丝}만큼 뛰어나지 않으므로 서포터 {agent:丽娜}에게는 그리 강하지 않다."
+   }
+  },
+  {
+   "source": "xiaojie-rina",
+   "kind": "tip",
+   "at": 427,
+   "topic": "gear",
+   "text": {
+    "en": "For a {agent:丽娜} who deals the main damage, the Electric set is still usable: pair it with {agent:格莉丝}, whose grenades, or another teammate, build the Anomaly so that Shock triggers for the bonus.",
+    "zh-tw": "要玩主輸出的話，那套電套也不是不能用：要搭配{agent:格莉丝}，靠{agent:格莉丝}的手雷或別人幫忙卡一下異常值，觸發感電來吃加成。",
+    "ja": "メインアタッカーにするなら電気セットも使えなくはない。{agent:格莉丝}と組み、{agent:格莉丝}の手榴弾か他の味方で異常値を調整して感電を起こし、効果を得る。",
+    "ko": "메인 딜러로 쓴다면 전기 세트도 못 쓸 것은 없다. {agent:格莉丝}와 함께해 {agent:格莉丝}의 수류탄이나 다른 동료로 이상 수치를 맞춰 감전을 일으키고 효과를 받는다."
+   }
+  },
+  {
+   "source": "xiaojie-koleda",
+   "kind": "pull",
+   "at": 28,
+   "text": {
+    "en": "The creator says anyone who can afford it should definitely take the Potential Awakening, especially with a high-Mindscape {agent:珂蕾妲}.",
+    "zh-tw": "創作者建議有條件一定要開潛能激發，特別是{agent:珂蕾妲}高影畫的情況下。",
+    "ja": "余裕があれば潜在覚醒は必ず開放すべきで、特に心象映画の高い{agent:珂蕾妲}なら、と投稿者は勧める。",
+    "ko": "여유가 있다면 잠재 각성은 꼭 개방하라고 제작자는 권하며, 특히 형상 시네마가 높은 {agent:珂蕾妲}라면 더욱 그렇다."
+   }
+  },
+  {
+   "source": "xiaojie-koleda",
+   "kind": "pull",
+   "at": 228,
+   "text": {
+    "en": "Take the Potential Awakening to level 3: levels 1 and 2 unlock the move modules and extra features, while level 3 is the real power increase; level 2 also works, but level 3 is best, since its added value just reaches the threshold of some agents, such as {agent:克拉蕾}'s, so the creator puts level 3 first.",
+    "zh-tw": "潛能激發建議開到 3 級：1、2 級是開模組、開額外功能，3 級才是本質加強；2 級也行，但 3 級最好，因為 3 級加的那個值剛好可以卡部分角色的閾值，比如{agent:克拉蕾}的閾值，所以創作者建議優先考慮 3 級。",
+    "ja": "潜在覚醒はレベル3まで。レベル1・2は技のモジュールと追加の機能の開放で、レベル3が本質的な強化。レベル2でも使えるがレベル3が最善で、その上昇値がちょうど{agent:克拉蕾}など一部のキャラの閾値に届くため、投稿者はレベル3を優先する。",
+    "ko": "잠재 각성은 3레벨까지. 1·2레벨은 기술 모듈과 추가 기능 개방이고, 3레벨이 본질적인 강화다. 2레벨도 되지만 3레벨이 가장 좋은데, 그 상승치가 {agent:克拉蕾} 등 일부 캐릭터의 임계치에 딱 맞기 때문이라 제작자는 3레벨을 우선한다."
+   }
+  },
+  {
+   "source": "xiaojie-koleda",
+   "kind": "build",
+   "at": 250,
+   "wengines": [
+    "燃狱齿轮",
+    "昨夜来电",
+    "首席跟班",
+    "拘缚者",
+    "人为刀俎",
+    "炎炙沸釜"
+   ],
+   "disc4": [],
+   "disc2": [],
+   "note": {
+    "en": "the signature {weng:燃狱齿轮} first; without it, {agent:琉音}'s signature {weng:昨夜来电} as a stopgap, which the creator recalls also regenerates Energy, or {agent:诺姆}'s signature {weng:首席跟班}; {agent:莱卡恩}'s signature {weng:拘缚者} also works, but only with timed rotations and a few Basic Attacks first, otherwise its effect is fairly poor; without S-Rank ones, the A-Rank {weng:人为刀俎} or {weng:炎炙沸釜}, whose bonuses are not high, though {weng:炎炙沸釜} is free from an event at full refinement, or another A-Rank W-Engine",
+    "zh-tw": "優先考慮專屬音擎{weng:燃狱齿轮}；沒有的話，可以暫時帶{agent:琉音}的專屬音擎{weng:昨夜来电}，創作者記得它也有回能，或者{agent:诺姆}的專屬音擎{weng:首席跟班}；{agent:莱卡恩}的專屬音擎{weng:拘缚者}也可以用，但要卡軸、先打幾下普通攻擊才能用，不然它的能力相對比較差勁；實在沒有 S 級的，可以用 A 級的{weng:人为刀俎}或{weng:炎炙沸釜}，雖然加成不高，但{weng:炎炙沸釜}是活動免費送、滿精煉的，或別的 A 級音擎",
+    "ja": "モチーフの{weng:燃狱齿轮}を優先。なければつなぎに{agent:琉音}のモチーフ{weng:昨夜来电}（投稿者の記憶ではこれもエネルギー回復がある）か、{agent:诺姆}のモチーフ{weng:首席跟班}。{agent:莱卡恩}のモチーフ{weng:拘缚者}も使えるが、ローテーションを調整して先に通常攻撃を数回当てる必要があり、そうしないと効果はかなり劣る。S級がなければA級の{weng:人为刀俎}か{weng:炎炙沸釜}（どちらも上昇値は高くないが、{weng:炎炙沸釜}はイベントで無料・改良ランク最大で手に入る）か他のA級音動機",
+    "ko": "전용 {weng:燃狱齿轮}를 우선. 없으면 임시로 {agent:琉音}의 전용 {weng:昨夜来电}(제작자 기억으로는 이것도 에너지 회복이 있다)나 {agent:诺姆}의 전용 {weng:首席跟班}. {agent:莱卡恩}의 전용 {weng:拘缚者}도 쓸 수 있지만, 순환을 맞춰 먼저 일반 공격을 몇 번 넣어야 하며 그러지 않으면 효과가 꽤 떨어진다. S급이 없으면 A급 {weng:人为刀俎}나 {weng:炎炙沸釜}(둘 다 상승치는 높지 않지만 {weng:炎炙沸釜}는 이벤트에서 무료로 최대 ★로 얻는다), 또는 다른 A급 W-엔진"
+   }
+  },
+  {
+   "source": "xiaojie-koleda",
+   "kind": "reason",
+   "at": 252,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's reason for the signature: it regenerates Energy while {agent:珂蕾妲} is off the field and gives Impact, the two stats {agent:珂蕾妲} mainly needs since the Potential Awakening; only with Impact and Energy Regen both maxed does the awakening reach its full potential, and since the gears only come from a hammer blow with the Special Attack, faster Energy means gears more often.",
+    "zh-tw": "創作者推薦專屬音擎的理由：它掛後台會回能，還能給衝擊力，而潛能激發後的{agent:珂蕾妲}主要要兩個屬性：回能和衝擊力；衝擊力和回能都滿時，才能發揮這個模組最大的空間；齒輪要用特殊技錘一下才會有，所以回能越快，齒輪的頻率就越快。",
+    "ja": "投稿者がモチーフを勧める理由：控えにいる間エネルギーを回復し、衝撃力も上がる。潜在覚醒後の{agent:珂蕾妲}が主に求めるのはエネルギー回復と衝撃力の2つで、両方そろって初めて覚醒の伸びしろを活かしきれる。歯車は特殊スキルで叩かないと出ないので、エネルギー回復が速いほど歯車も多く出る。",
+    "ko": "제작자가 전용을 권하는 이유: 대기 중에 에너지를 회복하고 충격력도 준다. 잠재 각성 후의 {agent:珂蕾妲}에게 주로 필요한 것은 에너지 회복과 충격력 두 가지이며, 둘 다 갖춰야 각성의 잠재력을 다 살린다. 톱니는 특수 스킬로 내리쳐야 나오므로 에너지 회복이 빠를수록 톱니도 자주 나온다."
+   }
+  },
+  {
+   "source": "xiaojie-koleda",
+   "kind": "tip",
+   "at": 290,
+   "topic": "gear",
+   "text": {
+    "en": "{weng:首席跟班} gives up some of what the creator calls 穿透力 for added stacks, so {agent:珂蕾妲} deals more damage in short rotations; since the fully opened awakening already strengthens {agent:珂蕾妲}'s Stun, the creator finds the effect of this loss not very large.",
+    "zh-tw": "{weng:首席跟班}失去了一定的穿透力（創作者用語），但換來一定的加成層數，可以讓{agent:珂蕾妲}在打短軸的情況下傷害更高；好消息是{agent:珂蕾妲}本身開滿模組就有對擊破的加強，所以創作者認為這個損失影響不是特別大。",
+    "ja": "{weng:首席跟班}は投稿者のいう「穿透力」を一部失う代わりに重ねがけの層数が得られ、短いローテーションで{agent:珂蕾妲}のダメージが上がる。覚醒を全開放した{agent:珂蕾妲}にはもともと撃破の強化があるので、その損失の影響はそれほど大きくないと投稿者は見ている。",
+    "ko": "{weng:首席跟班}는 제작자가 말하는 '穿透力'를 일부 잃는 대신 중첩 수를 얻어, 짧은 순환에서 {agent:珂蕾妲}의 피해가 오른다. 각성을 모두 개방한 {agent:珂蕾妲}에게는 원래 격파 강화가 있어서, 그 손실의 영향이 그리 크지 않다고 제작자는 본다."
+   }
+  },
+  {
+   "source": "xiaojie-koleda",
+   "kind": "tip",
+   "at": 351,
+   "topic": "gear",
+   "text": {
+    "en": "Drive Discs: {disc:山大王} and {disc:月光骑士颂}; Impact comes first, but Energy is needed too, and these two are the priorities; other sets also work, such as the older Fire set with a Stun set, or the newer Energy sets.",
+    "zh-tw": "驅動光碟建議帶{disc:山大王}和{disc:月光骑士颂}；衝擊力是首要，但能量也要，這兩個是優先級；也可以用別的光碟來頂，例如老一批的火套加擊破套，或之前新出的充能套。",
+    "ja": "ドライバディスクは{disc:山大王}と{disc:月光骑士颂}。衝撃力が最優先だがエネルギーも必要で、この2つが優先事項。旧来の炎セット＋撃破セットや、以前に出たエネルギーのセットなど、他のセットでも代わりになる。",
+    "ko": "디스크는 {disc:山大王}와 {disc:月光骑士颂}. 충격력이 최우선이지만 에너지도 필요하며 이 둘이 우선순위다. 예전 불 세트＋격파 세트나 이전에 나온 에너지 세트 등 다른 세트로도 대신할 수 있다."
+   }
+  },
+  {
+   "source": "xiaojie-koleda",
+   "kind": "tip",
+   "at": 477,
+   "topic": "teams",
+   "text": {
+    "en": "Older team systems also work, for example {agent:「11号」} with {agent:橘福福}, {agent:雨果} with {agent:莱卡恩}, or {agent:朱鸢} with {agent:耀嘉音}; any team that lacks Stun can take {agent:珂蕾妲}.",
+    "zh-tw": "也可以組一些老體系，比如{agent:「11号」}加{agent:橘福福}、{agent:雨果}加{agent:莱卡恩}，或{agent:朱鸢}加{agent:耀嘉音}；只要隊伍缺乏擊破能力，就可以組{agent:珂蕾妲}。",
+    "ja": "旧来の編成でもよく、たとえば{agent:「11号」}と{agent:橘福福}、{agent:雨果}と{agent:莱卡恩}、{agent:朱鸢}と{agent:耀嘉音}。撃破が足りない編成なら{agent:珂蕾妲}を入れられる。",
+    "ko": "예전 체계의 파티도 되며, 예를 들어 {agent:「11号」}와 {agent:橘福福}, {agent:雨果}와 {agent:莱卡恩}, {agent:朱鸢}와 {agent:耀嘉音}. 격파가 부족한 파티라면 {agent:珂蕾妲}를 넣을 수 있다."
+   }
+  },
+  {
+   "source": "xiaojie-koleda",
+   "kind": "tip",
+   "at": 497,
+   "topic": "teams",
+   "text": {
+    "en": "Even in an Anomaly team such as one with {agent:薇薇安} and {agent:柚叶}, when the Stun bar fills very slowly and the enemy flies around, {agent:珂蕾妲} can stun it first; the team loses an Anomaly teammate but gains one who fills the Stun bar for higher damage and can even give buffs.",
+    "zh-tw": "甚至包括異常隊伍，比如{agent:薇薇安}、{agent:柚叶}這一類：有時打條打得特別慢、敵人又到處飛，可以考慮用{agent:珂蕾妲}先把它錘暈再打；雖然少了一個異常位的隊友，但多了一個能幫你擊破爆條、造成更高傷害的隊友，甚至還可以加拐。",
+    "ja": "{agent:薇薇安}や{agent:柚叶}などの異常編成でも、ブレイクゲージの溜まりが遅く敵が飛び回るときは、{agent:珂蕾妲}で先にブレイクさせられる。異常役が1人減る代わりに、ブレイクゲージを満たしてダメージを上げ、バフまで与える仲間が加わる。",
+    "ko": "{agent:薇薇安}나 {agent:柚叶} 같은 이상 파티에서도 그로기 게이지가 너무 느리게 차고 적이 날아다닐 때는 {agent:珂蕾妲}로 먼저 그로기시킬 수 있다. 이상 담당이 하나 줄지만, 그로기 게이지를 채워 피해를 높이고 버프까지 주는 동료가 생긴다."
+   }
+  },
+  {
+   "source": "xiaojie-koleda",
+   "kind": "tip",
+   "reply": 316898578272,
+   "topic": "teams",
+   "text": {
+    "en": "Asked whether a 4+1 {agent:珂蕾妲} or a 0+0 {agent:橘福福} suits {agent:仪玄} better, the creator suggests taking both for a double-Stun team.",
+    "zh-tw": "被問到 4+1 的{agent:珂蕾妲}和 0+0 的{agent:橘福福}哪個更適合{agent:仪玄}，創作者建議兩個都要，直接雙擊破。",
+    "ja": "4+1の{agent:珂蕾妲}と0+0の{agent:橘福福}のどちらが{agent:仪玄}に合うかと聞かれ、投稿者は両方入れてダブル撃破にすればよいと答えた。",
+    "ko": "4+1 {agent:珂蕾妲}와 0+0 {agent:橘福福} 중 누가 {agent:仪玄}에게 맞는지 묻자, 제작자는 둘 다 넣어 더블 격파로 가라고 답했다."
+   }
   }
  ]
 }
