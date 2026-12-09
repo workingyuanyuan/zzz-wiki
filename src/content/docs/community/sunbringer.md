@@ -6,12 +6,14 @@ aliases:
   - "サンブリンガー攻略"
   - "태양을 가져온 자 공략"
   - "挽昼攻略"
-appliesTo: "Version 3.4, CN server; 1 guide by 梦轩dada (Bilibili, published 2026-12-02; read 2026-12-08)"
-lastVerified: 2026-12-08
+appliesTo: "Version 3.4, CN server; 2 guides by 梦轩dada, 景风枫 (Bilibili, published 2026-12-02; read 2026-12-08, 2026-12-09)"
+lastVerified: 2026-12-09
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【绝区零】全新人权卡？堆料最猛的虚狩？挽昼值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 挽昼保姆级攻略 绝区零3.4卡池 (Bilibili, 梦轩dada, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1mi1rzZEKk/
+  - title: "【绝区零】挽昼攻略｜0+1底配就能打，影画提升有多大？玩法配队一次讲透！ (Bilibili, 景风枫, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1dU1vzxE1Z/
 ---
 
 ## Pulls and Mindscape Cinema
@@ -28,6 +30,22 @@ sources:
 | Mindscape Cinema 2 | about 29%, the biggest step; it also improves the resource loop | — |
 | Mindscape Cinema 4 | about 14% | works together with Mindscape Cinema 2 |
 | Mindscape Cinema 6 | about 35%, a big one for a Mindscape Cinema 6 | read it as one extra multiplier plus 15% more DEF ignored |
+
+| Advice ([景风枫](https://www.bilibili.com/video/BV1dU1vzxE1Z/)) |
+| --- |
+| Sunbringer's Mindscape Cinema keeps the Void Hunter pattern: the first two give a striking gain. |
+| Budget after getting Sunbringer: with one more S-Rank pull take the signature W-Engine Dragonfire Mirage (0+1) rather than Mindscape Cinema 1, however convenient Mindscape Cinema 1 is; with two, 1+1; with three, 2+1. |
+| With two more S-Rank pulls after Sunbringer, the creator recommends 1+1; but if Sunbringer borrows Claret's signature Crimson Thirst, 2+0 gives a somewhat higher overall output. |
+| With budget beyond 2+1, bring Robin to 0+1 or 1+1. |
+
+| Item | Gain (景风枫) | Conditions |
+| --- | --- | --- |
+| Mindscape Cinema 1 | about 15% in output; the 15% Fire RES ignored alone is worth 9.4% to 12.5%, less the more other RES reduction the team brings | counting the burst on entry (enough gauge for the spear and two super EX Special Attacks at once), the creator finds the real gain well beyond this figure |
+| Mindscape Cinema 2 | close to 23% over Mindscape Cinema 1; Mindscape Cinema 1 and Mindscape Cinema 2 together over 40% | — |
+| Mindscape Cinema 3 | 8% to 9% (skill levels +2) | — |
+| Mindscape Cinema 4 | about 5% overall; its 10% DMG bonus gives 3% to 4% | the larger extra effect triggers only once every 180 s and on one move |
+| Mindscape Cinema 5 | 8% to 9% (skill levels +2) | — |
+| Mindscape Cinema 6 | around 20% overall: ignoring 15% of the enemy's DEF gives 11.7% to 18%, and the rest about 5% | the DEF-ignore part gains more the more DEF reduction the team already stacks |
 
 ## W-Engines and Drive Discs
 
@@ -51,6 +69,22 @@ sources:
 | Tip | Main stats: CRIT Rate on slot 4; Fire DMG Bonus, DEF or PEN Ratio on slot 5; DEF on slot 6. Sub-stats in the order CRIT Rate, CRIT DMG, DEF. |
 | Tip | With Rina in slot 3 instead of Robin: 4-piece Thorned Rose, 2-piece Puffer Electro, and PEN Ratio on slot 5. |
 | Reason | Sunbringer's Mindscape Cinema gains are on the high side, yet the signature W-Engine gives a large base DEF, an effect that is easy to trigger and lasts all fight, and its own multiplier for Sharp DMG, so it ranks higher. |
+
+| W-Engines ([景风枫](https://www.bilibili.com/video/BV1dU1vzxE1Z/)) | Dragonfire Mirage, Crimson Thirst, Bloodmarrow Coffer, Catty Luck, Candlelit Scheme |
+| --- | --- |
+| 4-piece set | Monument of the Star or Thorned Rose |
+| 2-piece set | Inferno Metal or Thorned Rose or Woodpecker Electro or Puffer Electro |
+| Note | W-Engines in the order of the creator's chart; 4-piece Thorned Rose only with Rina at 1+1 or higher, then with 2-piece Puffer Electro; 2-piece Woodpecker Electro first if in-combat CRIT Rate stays under 192% |
+
+|  | 景风枫 |
+| --- | --- |
+| Tip | 4-piece: the new set Monument of the Star in most cases; Thorned Rose only when the team has Rina at 1+1 or higher, with 2-piece Puffer Electro and PEN Ratio on slot 5, and even then the gap to Monument of the Star is not large. |
+| Tip | The new domain set Bloodwing Nocturne is a Stun-support set: nearly every Stun agent in a Sunbringer team should switch to it. |
+| Tip | 2-piece in the order Fire DMG > DEF > CRIT: Inferno Metal, then Thorned Rose, then Woodpecker Electro; Puffer Electro is the exception, only with 4-piece Thorned Rose. |
+| Tip | Main stats: CRIT Rate on slot 4, DEF on slot 6, Fire DMG Bonus over DEF on slot 5. Sub-stats: CRIT Rate and DEF%; CRIT DMG may come with a disc but is best not levelled; first reach 200% CRIT Rate in combat, then stack DEF. |
+| Reason | Crimson Thirst has 5% more CRIT Rate, but lacks the signature's 20% DMG bonus and its 10% Sharp DMG, a separate multiplier, so the gap stays sizable even with the field's Sharp DMG buff. |
+| Tip | W-Engine chart, signature Dragonfire Mirage = 100%: Crimson Thirst 86.27%, Bloodmarrow Coffer at Phase 5 81.47%, Catty Luck at Phase 5 78.33%, Candlelit Scheme at Phase 5 77.97%, Bloodmarrow Coffer at Phase 1 76.81%. |
+| Tip | The A-Rank W-Engines, even at Phase 5, are close to 20% behind the signature; on the chart Catty Luck needs 148% CRIT Rate on the out-of-combat panel to cap, a lottery-level difficulty. |
 
 ## Teams and rotations
 
@@ -76,6 +110,40 @@ sources:
 | Rotation | Before the Stun, aim for three Maim hits, which fill 120 of the gauge, and keep 30-odd Sharpness for the Stun window; whenever Koleda has Energy, switch in to Stun the enemy. |
 | Rotation | In the Stun window: Sunbringer holds Basic Attack to throw the spear (two tokens), picks Sunbringer for the Chain Attack, casts the first stage of the Ultimate, uses one EX Special Attack, casts the second stage, and fills the rest with two EX Special Attacks; it ends right as the Stun does, and pays a little more than the simple 1-2-3; for the highest ceiling, practise this one. |
 
+|  | [景风枫](https://www.bilibili.com/video/BV1dU1vzxE1Z/) |
+| --- | --- |
+| Tip | Bangboo: Sleepwalkerboo gives a separate DMG multiplier, 2.5% at Phase 1 and 5% at Phase 5; small, but a clear gain for a Bangboo. |
+| Tip | With Support and Stun, the support slot is usually Robin or Rina; once you have used Robin, it is hard to go back to Rina. |
+| Tip | Koleda is a solid standard fallback for the Stun slot, but gains little from more pulls and has a low ceiling. |
+| Reason | Ju Fufu at 0+0 did slightly worse than Koleda in the creator's hands: the Potential Awakening likely serves Rupture, Sunbringer does not use the CRIT DMG buff, and the Additional Ability's 20% Stun DMG is lost; at 1+0 it improves slightly but still cannot match 0+0 Roxy. |
+| Tip | Dialyn at 0+0 beats Koleda and Ju Fufu, but the extra Ultimate means spending the gauge outside the Stun afterwards to clear its effect, or the next second-stage Ultimate goes off early; the agent's Mindscape Cinema 1 is tied to the Additional Ability, so pulls gain little. |
+| Tip | Qingyi, with over 80% bonus, gives Stun quality second only to Roxy and the better time and score when played well, but is demanding on field; Trigger works from the background and is far easier, and gains more from pulls: the signature W-Engine's 25% DEF reduction raises Sunbringer's output by 21.1%, against the short 15% of Qingyi's Mindscape Cinema 1. |
+| Tip | Roxy, with the best Stun quality for now, leads even at 0+0; Norma at 0+0 edges out Trigger at 0+0 but gains little from more pulls; together with Trigger they are the best picks for strength and comfort. |
+| Tip | A support with the Armorer Claret instead of a Stun agent also works: Claret holds the field and triggers Maim to fill Sunbringer's gauge, then Sunbringer comes in to burst; the team is viable and not weak, but hard to sequence. |
+
+### Sunbringer base team
+
+|  | 景风枫 |
+| --- | --- |
+| Members | [Sunbringer](/agents/sunbringer/) + [Koleda](/agents/koleda/) + [Robin](/agents/robin/) |
+| Note | the creator's demo: Sunbringer at 0+1, Robin at Mindscape Cinema 0 with Original Transmorpher, Koleda at Mindscape Cinema 0 with Steam Oven; a base most players can put together, unless they skip the signature W-Engine |
+| Rotation | Robin dashes in and opens with the Ultimate; Sunbringer enters by Quick Assist, uses the fourth Basic Attack hit into the enhanced EX Special Attack to change form, and keeps looping; when Koleda has Energy, swap in for an EX Special Attack to trigger the set bonus, and parry back to Sunbringer. |
+| Tip | In the demo Koleda's enhanced Basic Attack Stunned the boss early, which is not good: the team lost the gain from breaking the boss's mechanic with parries and some Stun time. |
+
+### Sunbringer with Support and Stun
+
+|  | 景风枫 |
+| --- | --- |
+| Members | [Sunbringer](/agents/sunbringer/) + [Norma](/agents/norma/) or [Roxy](/agents/roxy/) or [Dialyn](/agents/dialyn/) or [Koleda](/agents/koleda/) or [Qingyi](/agents/qingyi/) or [Trigger](/agents/trigger/) or [Ju Fufu](/agents/ju-fufu/) + [Robin](/agents/robin/) or [Rina](/agents/rina/) |
+| Note | the Stun slot is picked from the seven agents on the creator's chart, in its order; some cannot trigger their Additional Ability and may lose some value, but still work |
+
+### Sunbringer with two supports
+
+|  | 景风枫 |
+| --- | --- |
+| Members | [Sunbringer](/agents/sunbringer/) + [Robin](/agents/robin/) + [Rina](/agents/rina/) or [Nicole](/agents/nicole/) |
+| Note | works because Sunbringer parries and builds Daze well; both teams have higher Stun quality than Robin with Koleda; Nicole is hard to play, so with no Stun agent but Koleda, try Rina |
+
 ## Skills and play
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1mi1rzZEKk/) |
@@ -83,3 +151,15 @@ sources:
 | Tip | Sunbringer's Stun window is fixed: one charged Basic Attack, two Ultimates and three EX Special Attacks; as with Ye Shunguang, do not press whatever lights up, but save resources for the Stun window. |
 | Tip | The 1-2-3 combo for when it all gets confusing: once the gauge is full, a charged Basic Attack (two tokens), then both Ultimates back to back, then three EX Special Attacks after the animation; when Sharpness runs out, start the next round. It is the simplest way and loses some multiplier. |
 | Tip | Skills: Basic Attack, Special Attack and Ultimate share the damage evenly, so max all three; Dodge only a token amount. |
+
+|  | [景风枫](https://www.bilibili.com/video/BV1dU1vzxE1Z/) |
+| --- | --- |
+| Tip | The core loop: outside the Stun, keep attacking to build tokens and spend them to fill the gauge, aiming for three quarters before the Stun; once the enemy is Stunned, open with the spear and spend it all in the burst. |
+| Tip | A gold flash brings in the small form first even if the next teammate is the Stun agent; to have that teammate parry instead (to refresh a buff, say), use the reverse switch key, which also keeps Rina's evasive assist from firing in a Rina and Lycaon team. |
+| Tip | Outside the Stun, chain Basic Attack into EX Special Attack and back, and let the small form parry gold-flash attacks and clash with purple-flash control attacks, then resume the loop. |
+| Tip | Set Chain Attacks to manual. The standard burst: hold Basic Attack for the spear and keep holding it; meanwhile tap Special Attack, which spends the yellow star for a super EX Special Attack that costs no energy; still holding, tap the Ultimate, then release. After the animation take Sunbringer's own Chain Attack, cancel the window, use an EX Special Attack and swap in a teammate's EX Special Attack to trigger the second Chain Attack. |
+| Reason | The final detonation is true damage that ignores the Stun DMG bonus, but it records part of the spear, super EX and Ultimate damage, which do take that bonus: landing them outside the Stun lowers the detonation too. |
+| Tip | A second burst with two spears gives slightly more output but is harder: it needs reserve resources brought into the Stun, careful rotation planning and a Stun-extending teammate such as Norma or Roxy; otherwise it falls below the standard burst, which the creator's calculations use. |
+| Tip | Skills: Dodge is hardly used; max everything else. |
+| Tip | After a burst Sunbringer often still holds plenty of resources: spend them outside the Stun on a small burst of the spear plus two super EX Special Attacks; handle the boss's gold flashes and Sunbringer is fairly easy to play well. |
+| Tip | With Mindscape Cinema 1, Sunbringer clears Shiyu Defense waves and farming stages fast: in a domain, open with Robin's Special Attack instead of the Ultimate so that Sunbringer comes in by Quick Assist and clears the screen with the spear. |
