@@ -17,6 +17,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「苦難の果てに」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/127412
   - title: "Ver.1.4「星流れ、神鳴の奔るが如く」アップデート詳細"
@@ -48,6 +56,25 @@ sources:
 | 日本語ボイス | 柿原徹也 |
 | 中国語ボイス | 徐翔 |
 | 韓国語ボイス | 정의택 |
+
+## エージェント紹介
+
+> 会えて嬉しいよ。残業しろって言いに来たなら、話は変わってくるけどね
+
+> 「あの男は見てくれより遥かに強い。さながら\
+> 甘さ控えめのティーミルクに偽装した、赤辛鳥白湯ラーメンだ」\
+> ――星見雅
+>
+> 「ハルマサがコーヒー飲むときって、いつもお砂糖の袋が\
+> 仲間はずれなの。でも大丈夫、蒼角がもらってあげてるから！」\
+> ――蒼角
+>
+> 「天才だって？ただ遠巻きに見てるだけの臆病者だろ！」\
+> ――罵倒する悠真の「元同僚」
+>
+> 「小さい頃は何に対しても熱心なやつだった。\
+> 彼の師匠があんなことさえしなければ…」\
+> ――悠真の、兄弟子？
 
 ## 基礎ステータス
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.5期間限定チャンネル"
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "Ver.2.5「この身に『希望』を灯すとき」アップデート詳細"
@@ -46,6 +54,26 @@ sources:
 | 日本語ボイス | M・A・O |
 | 中国語ボイス | 陶典 |
 | 韓国語ボイス | 김하루 |
+
+## エージェント紹介
+
+> 「我が剣を以て、あらゆる因果を斬り伏せん」
+
+> 「いや～今日は久々に妹弟子が山籠もりから戻ってくるもんで、たらふく食わして\
+> やりたいんだ。というわけでおば…お姉さん、いっぱい買うからその、おまけなんかを…」\
+> ——朝早くから市場に出かけた潘引壺
+>
+> 「天賦の才と術法は似ている。片鱗は見せても、その裏に渦巻くものは悟らせない…\
+> あの華奢な肩に、知られざる努力がどれだけ積み重なっていることか」\
+> ——儀玄
+>
+> 「はは…妹はいつもああなんです。自分のことを差し置いて\
+> 他人の安全を気にかけようとするきらいがありまして…困ったものですね」\
+> ——葉釈淵
+>
+> 「この子の日記、アナタのことがたくさん書いてあるわよ。\
+> 読みたいなら、アタシは秘密にしといてあげてもいいけど？」\
+> ——罠に満ち溢れた危険なささやき
 
 ## 基礎ステータス
 

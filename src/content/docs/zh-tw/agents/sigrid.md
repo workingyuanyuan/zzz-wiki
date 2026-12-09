@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.1版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "3.1版本「漫長的告別」更新公告"
@@ -50,6 +58,22 @@ sources:
 | 日語配音 | 甲斐田裕子 |
 | 中文配音 | 賀若帆 |
 | 韓語配音 | 강해나 |
+
+## 代理人介紹
+
+> 「榮光，引領我們前行！」
+
+> 「希格莉德做的餅乾一點也不輸給她祖母，織出的圍巾也很有她母親的味道，至於戰鬥實力更是比之前所有的德拉敘爾們都要厲害！」\
+> ——林德薇恩
+>
+> 「名稱：無情擊飛布。使命：第一時間擊飛希格莉德隨時有可能施捨的各種『小玩意兒』。」\
+> ——諾姆尚未成功的發明報告之一
+>
+> 「總務副官大人輕揮寒芒，那如猛獸般襲來的空洞應聲開裂——剎那間雲雨散去，和平的陽光重新灑向羅斯凱利法！」\
+> ——焦點劇場裡的旁白布在希格莉布抬手的幾秒內完成了貫口
+>
+> 「虛狩固然強無敵，但在希格莉德大人面前還差點意思！你見過全力希格莉德嗎？在新艾利都戰力榜上可是最高等級，可惜除了林德薇恩大人，沒人親眼見過……」\
+> ——空巡局的士兵們，閒暇時的高談闊論
 
 ## 基礎屬性
 

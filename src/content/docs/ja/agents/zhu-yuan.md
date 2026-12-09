@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「朱弦が如き実直」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/155216
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
@@ -41,6 +49,20 @@ sources:
 | 日本語ボイス | 井上麻里奈 |
 | 中国語ボイス | Mace |
 | 韓国語ボイス | 이주은 |
+
+## エージェント紹介
+
+> 都市秩序部捜査課、班長、朱鳶。スタンバイ。
+
+> **「うちの娘ったら優秀なんだから！**\
+> **スーパーに連れてって自慢したいくらいだわ！」**\
+> ——母親からのボイスメッセージ、No.148\
+> **「常に精進せんとする者は、不変を患いとする。」**\
+> ——後輩のような先輩\
+> **「班長の手に負えないモフモフは、全部オレが対応します！」**\
+> ——新米治安巡査\
+> **「今は班長だけど…局長って呼ぶ日も、そう遠くないかしらね～？」**\
+> ——最も卓越した夜勤担当
 
 ## 基礎ステータス
 

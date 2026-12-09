@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.5 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "Version 2.5 \"To Be Fuel for the Night\" Update Details"
@@ -46,6 +54,22 @@ sources:
 | Japanese voice | M・A・O |
 | Chinese voice | 陶典 |
 | Korean voice | 김하루 |
+
+## Introduction
+
+> "I shall wield my blade and shatter every thread of fate."
+
+> "Today's the day my junior sister ends her seclusion. After such an austere retreat, she needs some proper nourishment! Say, miss, since I'm buying so much today, how about throwing in some seasonal vegetables and fruits?"\
+> — Pan Yinhu, who got up early to visit the market
+>
+> "Talent and techniques are similar in that they can lead one to miss the forest for the trees, oblivious to the darker undercurrents. That child's thin shoulders have already carried countless untold hardships."\
+> — Yixuan
+>
+> "My sister's always like this... Putting everyone else's safety before her own."\
+> — Ye Shiyuan
+>
+> "Her diary mentions you quite a fair bit... Wanna take a peek? I'll keep it between us..."\
+> — Dangerous whispers filled with traps
 
 ## Base stats
 

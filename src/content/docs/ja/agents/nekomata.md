@@ -19,6 +19,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
@@ -47,6 +55,16 @@ sources:
 | 日本語ボイス | 原紗友里 |
 | 中国語ボイス | 花玲 |
 | 韓国語ボイス | 이보희 |
+
+## エージェント紹介
+
+> まだ食べてないサバより\
+> 美味しそうなものはないにゃ～
+
+> 元気でわんぱくないたずらっ子、あなたの財布にもゾッコン（これは冗談ではない）。\
+> 軽い身のこなしで、大胆に事を成す。どんなに危険なホロウでも、臆せず突き進んでゆく。\
+> 「猫は魚が好き」という先入観は、必ずしも正しいわけではない。ただ、魚が好きな猫は確かにいる。\
+> 「好奇心は猫をも殺す」瞬間を何度も乗り越え、重大な秘密をいくつも目撃してきた。
 
 ## 基礎ステータス
 

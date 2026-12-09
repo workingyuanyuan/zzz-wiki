@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「天生麗熾」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "1.2版本「火獄騎行」更新說明"
@@ -45,6 +53,22 @@ sources:
 | 日語配音 | 高橋花林 |
 | 中文配音 | 葛子瑞 |
 | 韓語配音 | 배하경 |
+
+## 代理人介紹
+
+> 你看起來沒什麼熱情呢，要「燃燒」起來嗎\~
+
+> 「柏妮思！你離大鋼牙的油箱遠一點！」\
+> ——派派·韋爾
+>
+> 「是個自來熟的傢伙，以骸來了都得先陪她喝兩杯再走。」\
+> ——萊特
+>
+> 「是我的錯覺嗎？柏妮思每次來了之後，小豬們都變得更……紅了？」\
+> ——露西亞娜·奧克希斯·提奧多·德·蒙特夫
+>
+> 「哈哈哈！痛快！柏妮思的特調從不讓人失望。」\
+> ——凱撒·金
 
 ## 基礎屬性
 

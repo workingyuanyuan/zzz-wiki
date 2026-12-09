@@ -18,6 +18,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「青如玉壶冰」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "「休心沐月」调频说明"
@@ -60,6 +68,16 @@ sources:
 | 日语配音 | 林勇 |
 | 中文配音 | 陈润秋 |
 | 韩语配音 | 이주승 |
+
+## 代理人介绍
+
+> 星徽骑士可是不会输的\
+> 哈——哈哈哈！
+
+> 造型帅气倜傥，个性吊儿郎当的智能机械人。\
+> 是特摄剧《星徽骑士》的狂热粉丝，不仅自称星徽骑士，还把剧中台词常挂嘴边。\
+> 手持一对特殊定制的高威力左轮枪，比利称其为「姑娘们」，似乎是故人所赠。\
+> 虽然看似一副不靠谱的样子，一旦认真起来，比利可以游刃有余地应对任何挑战。
 
 ## 基础属性
 

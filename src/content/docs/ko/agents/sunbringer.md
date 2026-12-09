@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.4 버전 기간 한정 채널"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4 버전 「긴 나날의 끝자락」 업데이트 공지"
@@ -45,6 +53,22 @@ sources:
 | 일본어 성우 | 大原さやか |
 | 중국어 성우 | 张若瑜 |
 | 한국어 성우 | 소연 |
+
+## 에이전트 소개
+
+> 「『태양을 가져온 자』——이 이름은 세상의 바람이자, 우리 셋이 어깨를 나란히 하겠다는 약속이야」
+
+> 「저기, 너희 셋이 진 빚은, 다 적어 뒀어… 포르셀로이 얘기가 아니잖아! 그 오랜 시간 동안 비밀을 숨긴 채 강한 척하면서, 멋대로 위험에 뛰어들었던 일 말이야. 위기를 무사히 해결하고 셋 다 멀쩡한 모습으로 돌아와야 해, 그땐 하나하나 빠짐없이 따져 물을 테니까!」\
+> ——클라렛
+>
+> 「정말 그 사람답네… 언제나 말없이 고통은 혼자 짊어지면서, 희망은 미래에 맡기지. 너희는 물론 그녀가 아니지만, 그녀의 이상이자, 바람이며 사랑이야… 그러니, 필요할 땐 나를 오랜 친구로 생각해 줘. 기꺼이 그 희망을 더 높은 곳에 전해줄 테니까」\
+> ——레미엘
+>
+> 「로스캘리퍼의 모든 아이는 태양을 가져온 자님의 이야기를 들으며 자랐습니다. 태양을 가져온 자님에 대한 믿음은 증명이 필요 없는 일이지요. 설령 하늘이 눈앞에서 무너져 내린다 해도, 태양을 가져온 자들께서 계시는 한 로스캘리퍼는 절대 추락하지 않을 것입니다」\
+> ——어느 평범한 로스캘리퍼 시민
+>
+> 「태양을 가져온 자, 넌 교수와 달라. 넌 언제나 볼 수 있었잖아, 안 그래?」\
+> ——████████
 
 ## 기본 스탯
 

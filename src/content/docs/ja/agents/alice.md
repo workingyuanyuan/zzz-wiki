@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.1期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/158277
   - title: "Ver.2.1「遅れてきた波の花たちに」アップデート詳細"
@@ -53,6 +61,26 @@ sources:
 | 日本語ボイス | 田中美海 |
 | 中国語ボイス | 多多 |
 | 韓国語ボイス | 박시윤 |
+
+## エージェント紹介
+
+> 「こ…この程度、タイムフィールド家を継ぐ者たる私が、恐れるわけないのだわ！」
+
+> 「貴族の優しさなんて、ディニーに甘えてるだけじゃんて思うけど…あなたのは\
+> 違うよね、生まれつきの優しさっていうか。甘ちゃんなとこもだけどね～」\
+> ——浮波柚葉
+>
+> 「『も、モンテフィーノさん？…御髪がその…シンメトリーなツインテールに\
+> してみる気は？うちのメイドが得意なのだわ』…それがアリスの第一声でしてよ」\
+> ——思い出に浸るルーシー
+>
+> 「あんなに難解なエーテル科学だって理解できるアリスお嬢様なのに、\
+> どうして値札だけは読めないのでしょう…」\
+> ——タイムフィールド家に仕えるメイドのため息
+>
+> 「どんなに目立たない鉱石でも、『輝磁』という二文字が付けば、\
+> その価値は一変します。名門というのも、本質的に同じようなものではありませんか？」\
+> ——ダミアン・ブラックウッド
 
 ## 基礎ステータス
 

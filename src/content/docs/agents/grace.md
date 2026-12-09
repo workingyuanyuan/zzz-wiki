@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
@@ -48,6 +56,24 @@ sources:
 | Japanese voice | Shiraishi Haruka |
 | Chinese voice | 小敢 |
 | Korean voice | 김예림 |
+
+## Introduction
+
+> Such sharp and strong lines, truly beautiful...\
+> I can't help but want to open it up and\
+> take a look.
+
+> "Did you say Grace?" Wrench jumped in and answered:\
+> "Hm, she's the first person I've met nice enough to give me a massage."
+>
+> "She's genuinely caring," Screw quickly added:\
+> "Rather than being tightly wound, I prefer her way of tightening screws just right."
+>
+> Gear joined in at this point:\
+> "Her intelligent mind is alluring and elegant like a well-engaged gearbox!"
+>
+> "And very rational," Oil muttered:\
+> "In her dictionary, there's no room for 'a little' or 'moderate amount'. It's all precise 'milliliters'."
 
 ## Base stats
 

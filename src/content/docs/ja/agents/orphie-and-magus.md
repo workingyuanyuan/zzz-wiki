@@ -17,6 +17,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.2期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/159564
   - title: "Ver.2.2アップデート詳細"
@@ -49,6 +57,24 @@ sources:
 | 日本語ボイス | 宮本侑芽 |
 | 中国語ボイス | 刘十四 |
 | 韓国語ボイス | 류지아 |
+
+## エージェント紹介
+
+> 「戦術プラン：殲滅・Ⅳだ！」「はっ！『鬼火』隊長！」
+
+> 「隊長は、自分が何をしているかを理解しているわ。心に曇りがあろうと、けして狙いを\
+> 狂わせることはない。たとえそんな瞬間があろうと…オルペウスが彼女を支えるもの」\
+> ——「11号」
+>
+> 「申し訳ありません、当店ではお客様の「尻尾」のケアはお受け出来かねます…\
+> それと、こちらの「尻尾」様にはなるべく乱暴な言葉遣いをご遠慮いただきたく…」\
+> ——美容サロン「ビファース」の店員
+>
+> 「親とは見守る灯台であるべきで、舵を取る船頭であってはならない」\
+> ——『親子関係の共生ホロウ化を避けるには』から引用、その2
+>
+> 「冥き河を渡る櫂、今度は自らの手で握りしめるといい」\
+> ――イゾルデ大佐
 
 ## 基礎ステータス
 

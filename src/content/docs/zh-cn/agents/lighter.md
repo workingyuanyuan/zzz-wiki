@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「余烬之冕」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/127095
   - title: "1.3版本「虚拟杀机」更新说明"
@@ -46,6 +54,22 @@ sources:
 | 日语配音 | 高桥広树 |
 | 中文配音 | 张沛 |
 | 韩语配音 | 정의한 |
+
+## 代理人介绍
+
+> 有人想要挑战一下常胜冠军吗？
+
+> 「本小姐认可他的战无不胜，可不是因为输给过他！」\
+> ——露西亚娜·奥克希斯·提奥多·德·蒙特夫
+>
+> 「压倒性的实力在外环可以解决很多问题，但并非所有。」\
+> ——大老爹
+>
+> 「很不妙的『红围巾』，和传闻中的一样扎眼。」\
+> ——某位来自外环的打手
+>
+> 「即使没有欢呼和掌声，他也是一位真正的冠军。」\
+> ——一位退役的雇佣兵
 
 ## 基础属性
 

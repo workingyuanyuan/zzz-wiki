@@ -19,6 +19,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「高嶺の火花」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "「青氷が如き清白」変調詳細"
@@ -64,6 +72,16 @@ sources:
 | 日本語ボイス | 芹澤優 |
 | 中国語ボイス | 陈婷婷 |
 | 韓国語ボイス | 신나리 |
+
+## エージェント紹介
+
+> 見る目があるわね！\
+> 先に言っておくけど、あたしは高くつくわよ！
+
+> 何でも屋「邪兎屋」のボス、ホロウの調査に関する各種依頼を引き受ける。\
+> 新エリー都の街中で鍛えられた「食わせ者」、同業者の間では「賢い兎は三つの隠し穴を持つが、ニコは三百も持っている」と「褒め称え」られている。\
+> 狡猾かつ手段を選ばないやり方が災いして、ブラックリストにたびたび登録される。\
+> お金が大好きなのに、金銭感覚に疎い。そのため「邪兎屋」は長年赤字続きで、多額の借金を背負っている。
 
 ## 基礎ステータス
 

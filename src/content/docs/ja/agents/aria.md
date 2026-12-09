@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.6期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "Ver.2.6「いつかの妄想に、アンコール」アップデート詳細"
@@ -49,6 +57,26 @@ sources:
 | 日本語ボイス | 前田佳織里 |
 | 中国語ボイス | 静宸 |
 | 韓国語ボイス | 차영희 |
+
+## エージェント紹介
+
+> 「私たちと一緒に、世界イチのステージを作ろ！」
+
+> 「徹夜で作曲なんて、なーんもしんどくないで！アリアちゃんが\
+> うちの曲を歌ってくれる…そう考えるだけで、あと100曲は書けるんやから」\
+> ――深夜、ファンとのグルチャにおける千夏のコメント
+>
+> 「ちなっちゃんスマホ！『セルシー様』か、『ヴェスポお姉ちゃん』の曲…\
+> なんでもいいから、早く流して！！」\
+> ――疲れ切ったアリアのため、秘策を講じる南宮羽
+>
+> 「あ、あの子…メインで歌いながら長時間踊り続ける体力は、一体どこから\
+> 来てるんだ…？—本当は人間のフリをした知能構造体とかじゃないよな…？」\
+> ——応援だけで息を切らしてしまった観客の一言
+>
+> 「ママ！ホロウは怖かったけど、すっごく綺麗なお姉ちゃんがいたの！\
+> 歌って踊りながら、私を助けてくれたんだ！」\
+> ————エーテリアスにアイドルの歌は届かない。そんなとき、アリアは「メタル」に訴える
 
 ## 基礎ステータス
 

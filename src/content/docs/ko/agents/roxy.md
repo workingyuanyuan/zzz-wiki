@@ -19,6 +19,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.2 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "3.2 버전 「그녀들의 숨겨진 과거」 업데이트 공지"
@@ -49,6 +57,24 @@ sources:
 | 일본어 성우 | 赤﨑千夏 |
 | 중국어 성우 | 刘一蕾 |
 | 한국어 성우 | 이보용 |
+
+## 에이전트 소개
+
+> 「아가씨, 모든 것이 계획대로라고 하셨는데… 그 안에 분명  『길 잃어버리기』라는 항목도 포함되어 있겠군요」
+
+> 「『나머지 아홉 명의 조수는 어디 갔냐고?』 …록시 혼자서도 열 사람 몫은 거뜬히 해낸다고!」\
+> ——클라렛·플린트
+>
+> 「『마지막』——벌써 17번째\
+> 『아주 조금만』——예산의 3.2배인데?\
+> 『나름 절제하고 있어』——정말일까?」\
+> ——록시가 클라렛의 회의 발언을 받아 적으면서 메모 중이다
+>
+> 「왼쪽에서 오른쪽 순으로, 출간된 연도에 따라 정리해 주세요. 같은 해에 출간된 책은 저자 성의 첫 글자순으로, 같은 저자의 책은 시리즈 번호순으로… 멋대로 정리하지 마시고, 곤란한 일이 생기면 록시를 크게 불러 주세요」\
+> ——플린트 공방의 책장은 항상 정돈되어 있다
+>
+> 「만약 실수로 심야의 비리움에 발을 들여, 쨍하고 울리는 망치 소리를 들었다면… 두리번거리지도, 수군거리지도 말아라…」\
+> ——절름발이 까마귀 탐정사무소 스페셜 프로그램 〈비리움 기담〉
 
 ## 기본 스탯
 

@@ -17,6 +17,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Honed Blade of Reflection Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/127414
   - title: "Version 1.4 \"A Storm of Falling Stars\" Update Details"
@@ -52,6 +60,23 @@ sources:
 | Japanese voice | Koshimizu Ami |
 | Chinese voice | 阮从青 |
 | Korean voice | 김도희 |
+
+## Introduction
+
+> Order cannot be\
+> broken.
+
+> "Phew, luckily I got a good boss. This job might be worthwhile after all."\
+> — Asaba Harumasa
+>
+> At first, the way she speaks might be difficult to understand, but it's not as bad as the rumors suggest... In any case, you'll understand once you meet her."\
+> — Zhu Yuan
+>
+> "What day are we on of the boss's 'determining melon content by eating melon products' training program?"\
+> — Soukaku, who claims to have already forgotten what melon tastes like
+>
+> "Thank you so much, Commander. Behind you... Is that, uh... an eye Thiren?"\
+> — A survivor rescued from the Hollows by Miyabi
 
 ## Base stats
 

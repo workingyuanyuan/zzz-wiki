@@ -18,6 +18,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Web of Light and Shadow Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/129810
   - title: "Version 1.5 \"Astra-nomical Moment\" Update Details"
@@ -50,6 +58,22 @@ sources:
 | Japanese voice | Hikasa Yoko |
 | Chinese voice | 李婵妃 |
 | Korean voice | 장채연 |
+
+## Introduction
+
+> "Miss Yao is currently enjoying her private time and will not be taking any interviews.""
+
+> "Wow, you're so sharp, Eve! What did you do before becoming a manager... a detective? Or a PubSec officer?"\
+> —Astra Yao, hoping to get answers by using flattery and acting cute
+>
+> "She's unyielding, sharp, decisive, and never leaves openings for a rebuttal. With a manager like that paving the way, no wonder she's earning what she does."\
+> —An investor rep, losing ground in a business negotiation
+>
+> "My Queen! Here, over here! Wait... This lady is so pretty... Is she a celebrity as well?"\
+> —A new fan, attending Astra Yao's in-person fan event for the first time
+>
+> "Hmph, how about using this secret to put a rest to that nightingale's swan song?"\
+> —A cryptic voice message from an unknown sender
 
 ## Base stats
 

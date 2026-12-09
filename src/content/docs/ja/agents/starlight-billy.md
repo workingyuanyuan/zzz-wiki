@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.8期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "Ver.2.8「新・エリー都の落日」アップデート詳細"
@@ -45,6 +53,29 @@ sources:
 | 日本語ボイス | 林勇 |
 | 中国語ボイス | 陈润秋 |
 | 韓国語ボイス | 이주승 |
+
+## エージェント紹介
+
+> 「ただの通りすがりの——スターライトナイトだ！」
+
+> 「はぁ？ビリーの新しい装備？たしかに最近、給料を前借りしたいとかふざけたこと\
+> 言ってきたけど…どうせ数量限定だか絶版だかのバカでっかいフィギュアでしょ、\
+> 邪兎屋のリビングにさえ置かなきゃなんでもいいけど！とにかく今あたしは\
+> でっかいヤマを抱えてて、それが終わったら――」\
+> ——電話の向こう側、ニコの途切れ途切れな声がぷつりと途絶えた
+>
+> 「パイセンの新しいフォーム？別に意外でもなんでもないが――\
+> あの赤いマフラーを、まだ覚えてたなんてな」\
+> ——ライト
+>
+> 「うんうん！新しいビリーは銃でも大砲でもなんでも出せて…それで？\
+> サバは！？サバも出せるの！？…それは無理？フンだ、つまんなーい…」\
+> ——ビリーの「武装プレゼン」に0点をつけた猫又
+>
+> 「スターライトナイトは、選ばれし者だけがなれる…\
+> そう思っていないかい？暗闇を前にしても勇気を抱き続ける限り――\
+> スターライトは、君の呼びかけにきっと答えてくれる！」\
+> ——『スターライトナイト』シーズン2 第7話より
 
 ## 基礎ステータス
 

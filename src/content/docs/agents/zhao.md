@@ -13,6 +13,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.5 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "Version 2.5 \"To Be Fuel for the Night\" Update Details"
@@ -42,6 +50,22 @@ sources:
 | Japanese voice | Ohzora Naomi |
 | Chinese voice | 诺亚 |
 | Korean voice | 미소 |
+
+## Introduction
+
+> "Since you're here, how about we cut a deal?"
+
+> "'The Unbeaten Legend'? Hahaha, if you ask me, she's just a one-track mind. No need to slap such a corny title on those bunny ears of hers."\
+> — Dialyn
+>
+> "Even though an opportunity presented itself, it's way too early to breathe easy. Luckily, I could still barely procure her stated price with my skills..."\
+> — Damian Blackwood
+>
+> "Stir-fried peppers and pork without pork... Scrambled eggs with tomatoes, hold the eggs? Sis Sweety, what are we supposed to do with this order?!"\
+> — A poor Yum Cha Sin intern who had never seen an order like this
+>
+> "People are just weights of different sizes. If you don't carry enough weight yourself, how can you expect the scales to tip in your favor?"\
+> — The murky past that has always believed in "fairness"
 
 ## Base stats
 

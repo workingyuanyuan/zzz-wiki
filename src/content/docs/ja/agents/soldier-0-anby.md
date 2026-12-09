@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「瞬雷に映る影」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/154645
   - title: "Ver.1.6「忘却の廃墟にて」アップデート詳細"
@@ -46,6 +54,27 @@ sources:
 | 日本語ボイス | 種﨑敦美 |
 | 中国語ボイス | 宴宁 |
 | 韓国語ボイス | 김보나 |
+
+## エージェント紹介
+
+> 「大きな戦闘の前に、装備を一新する。映画ではお決まりね」
+
+> 「…アンビーがあのカッコで戻ってきたとき、なんか…混乱したわ。\
+> 貯金箱を割ったときのディニーみたいに、昔の記憶がザバーって。\
+> あのコにならって映画オタクっぽく言うなら…モンタージュ、的な？」\
+> ——ニコ・デマラ
+>
+> 「名声や讃美に執着せず、刃には血への渇望もない…\
+> 『憎しみ』を向けられることさえ、厭わないと？」\
+> ——「トリガー」
+>
+> 「しっかし…この猫の額みてぇな六分街で、\
+> よくあの辛党の嬢ちゃんと鉢合わせねぇもんだな！？」\
+> ——チョップ大将
+>
+> 「私の絶望も、渇望も…あなたが私に視線を落とした瞬間、\
+> 生まれた『呪い』よ。断ち斬って…くれる？」\
+> ——命？うつろな殻？はたまた、明けない夜のため息
 
 ## 基礎ステータス
 

@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.8版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "2.8版本「新·艾利都日落時」更新公告"
@@ -44,6 +52,22 @@ sources:
 | 日語配音 | 林勇 |
 | 中文配音 | 陳潤秋 |
 | 韓語配音 | 이주승 |
+
+## 代理人介紹
+
+> 「只是個路過的——星徽騎士！」
+
+> 「啊？比利的新裝備？他最近的確常和我提起想預支工資買個大傢伙，肯定又是什麼限量啦、絕版啦、等身周邊之類的，反正別放在狡兔屋的客廳就行。我現在也沒空管這個啦，等我搞完手頭的大單子再——」\
+> ——電話那頭，妮可斷斷續續的語音戛然而止
+>
+> 「他的新形態？算是意料之中吧……不，還是有一點滿出人意料的——他還記得那條紅圍巾。」\
+> ——萊特
+>
+> 「你的意思是，你的新裝備可以變出槍，也能變出炮……什麼都能變？真的嗎？那能變出鯖魚嗎？！……果然不行啊，我就知道，無聊。」\
+> ——貓又對比利的「武備宣講會」測試回饋打了0分
+>
+> 「你以為星徽騎士，只誕生於被選中的名字之中嗎？你錯了，只要在黑暗面前仍懷抱勇氣——星徽，便會回應你的呼喚！」\
+> ——《星徽騎士》第二季第七集
 
 ## 基礎屬性
 

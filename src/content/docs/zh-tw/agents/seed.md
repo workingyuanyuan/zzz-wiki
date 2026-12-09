@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.2版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/159104
   - title: "2.2版本更新說明"
@@ -45,6 +53,22 @@ sources:
 | 日語配音 | 安野希世乃/玄田哲章 |
 | 中文配音 | 蘇婉/趙梓涵 |
 | 韓語配音 | 유혜지/구원 |
+
+## 代理人介紹
+
+> 「繩匠……是『同類』呢。就像四葉草和油菜花。」
+
+> 「找不到她時，可以去狹窄密閉的地方或者機械倉庫看看……但最近為了不跟人接觸，她好像開始在空洞裡搭『安全屋』了。」\
+> ——「扳機」
+>
+> 「……喂，是我。啊？『席德』又撞斷了這次聯合作戰指揮官的肋骨？但生擒了全身粉碎性骨折的叛軍首腦？這兩件事還是同時發生的？」\
+> ——接到電話後對事件過程百思不得其解的「鬼火」
+>
+> 「嗯↘吶↗！（係個又俊又會同俺縮邦布語的人類，奏是介個口音也忒重了點餒，聽不太懂嘞！）」\
+> ——外地布
+>
+> 「來歷不明、充滿危險氣息的冷血怪物……『老席德』，她真的值得你付出性命來守護嗎？」\
+> ——女人凝視著手中早已泛黃的體檢報告單
 
 ## 基礎屬性
 

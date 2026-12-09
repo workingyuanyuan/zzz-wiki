@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.3版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "3.3版本「重返天空的旅程」更新公告"
@@ -51,6 +59,22 @@ sources:
 | 日语配音 | 森川智之 |
 | 中文配音 | 杨超然 |
 | 韩语配音 | 김민주 |
+
+## 代理人介绍
+
+> 「治安局秩序督察，赛维里安·洛威尔。不必寒暄了，现在情况如何？」
+
+> 「你们说大魔…呃，洛威尔长官？等、等等…他不在附近吧？你们确定？…好，那我就直说了！我从没见过他笑！他是真正的、真正的、真正的恶魔！」\
+> ——谨慎观察周围后，说话声越来越小、又陡然大叫起来的希希芙
+>
+> 「大家都说，『赛维里安·洛威尔长官是所有治安官的榜样』。但我…好吧，虽然听起来有点可笑，但他不是我的榜样。如果『他能按照自己说好的时间回家』？那也不是！」\
+> ——赛斯
+>
+> 「黑枝的档案里有他的资料。呃，这会不会有点夸张…我知道要『避免与之发生冲突』，但也不用最大字号、红色字体，加粗标注三次吧？」\
+> ——菲欧妮
+>
+> 「长官他…好像会在大家出外勤的时候，给我的番茄和青衣前辈的绿植浇水？虽然我没有证据。我暂时还无法想象和他讨论任何工作以外的问题…」\
+> ——朱鸢
 
 ## 基础属性
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.4 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/161024
   - title: "Version 2.4 \"On the Precipice of the Abyss\" Update Details"
@@ -45,6 +53,22 @@ sources:
 | Japanese voice | Taketatsu Ayana |
 | Chinese voice | 蔡书瑾 |
 | Korean voice | 박이서 |
+
+## Introduction
+
+> "A complaint? Hey, don't get too worked up\~" "Considering you looked a bit pale, that was a special service to get some color back in your face\~"
+
+> "They always say you've got a 'tongue that's dripping in venom.' Is it because the summer heat's been messing with your system, making it hard for you to detox?"\
+> — Banyue, who hurriedly brought over a few medicinal prescriptions
+>
+> "As a junior, you're overstepping your bounds, so please get your hand off my ears. Or... maybe reconsider the terms I offered you?"\
+> — A rabbit Thiren suddenly changing the topic
+>
+> "Thanks to customer service rep Dialyn for recommending the 'God of War Chat Package' — Now I can finally continue my 28th complaint. Her thoughtful recommendation gave me the confidence to keep filing complaints against TOPS."\
+> — A fan from Failume Heights
+>
+> "Almost... I have to... Survive..."\
+> — Dying words from the other side that have yet to melt away
 
 ## Base stats
 

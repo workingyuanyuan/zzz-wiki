@@ -12,7 +12,7 @@
 // A line names only a notice id, a channel id, a commit or one of our pages: never a title, which
 // can name an entry that is not released (AGENTS.md, Decisions).
 //
-// Six things are watched:
+// Seven things are watched:
 //
 //   1. The official announcement list (content API channel 296, Traditional Chinese edition, whose
 //      titles classify a notice as pipeline/list_notices.py does), newest first: a new version or
@@ -26,6 +26,8 @@
 //      past now. This needs no network.
 //   6. The items of the Bangboo channel (gacha type 5001): an id that records/bangboo.json lacks,
 //      holds with another rank, or holds and the channel no longer lists.
+//   7. The character list (content API channel 287) in the five editions the agent pages quote:
+//      an introduction or line that differs from records/agents.json.
 
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
@@ -40,6 +42,9 @@ const write = process.argv.includes('--write');
 
 const CONTENT = 'https://sg-public-api-static.hoyoverse.com/content_v2_user/app/3e9196a4b9274bd7';
 const ANNOUNCEMENTS = 296;
+const CHARACTERS = 287;
+// Record key -> edition of the character list (pipeline/build_entities.py INTRO_EDITIONS).
+const INTRO_EDITIONS = { en: 'en-us', 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja-jp', ko: 'ko-kr' };
 const LIST_PAGES = 3;
 const PAGE_SIZE = 50;
 const NOTICE_URL = /^https:\/\/zenless\.hoyoverse\.com\/en-us\/news\/(\d+)$/;
@@ -270,6 +275,28 @@ async function main() {
 			else if (recorded.get(id) !== rank) differences.push(`Bangboo rank changed: ${id}: ${recorded.get(id)} in records/bangboo.json, ${rank} in the channel (bangboo)`);
 		}
 		for (const id of recorded.keys()) if (!live.has(id)) differences.push(`Bangboo left the channel: ${id}: in records/bangboo.json, not in the channel (bangboo)`);
+	} catch (error) {
+		failures.push(error.message);
+	}
+
+	// 7. The agents' introductions and lines against records/agents.json. A line names our page only.
+	try {
+		const agents = readJson('records/agents.json').filter((a) => a.intro);
+		for (const [key, edition] of Object.entries(INTRO_EDITIONS)) {
+			const list = [];
+			for (let n = 1; ; n++) {
+				const data = await content(`getContentList?iPageSize=100&iPage=${n}&sLangKey=${edition}&iChanId=${CHARACTERS}`);
+				list.push(...data.list);
+				if (data.list.length < 100) break;
+			}
+			const byId = new Map(list.map((x) => [x.iInfoId, x]));
+			for (const a of agents) {
+				const x = byId.get(a.art?.official_id);
+				const line = x ? (JSON.parse(x.sExt)['chara-line'] ?? '').trim() : null;
+				if (!x) differences.push(`introduction gone: agents/${a.slug}: ${edition} edition of the character list (agents/${a.slug})`);
+				else if (x.sContent !== a.intro[key].html || line !== a.intro[key].line) differences.push(`introduction changed: agents/${a.slug}: ${edition} edition (agents/${a.slug})`);
+			}
+		}
 	} catch (error) {
 		failures.push(error.message);
 	}

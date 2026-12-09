@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.3 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "2.3 버전 「지난날의 꿈을 기억하는가」 업데이트 안내"
@@ -44,6 +52,22 @@ sources:
 | 일본어 성우 | 土屋李央 |
 | 중국어 성우 | 梁爽 |
 | 한국어 성우 | 손정민 |
+
+## 에이전트 소개
+
+> 「에테리얼 이야기 들어볼래? 하나만 들어봐\~ 하나 들으면 우린 친구, 두 개 들으면 좋은 친구!」
+
+> 「만나보기 전에는 나도 늘 의심했지… 혹시 공동에 사는 요정과 대화를 나누는 건 아닐까 하고\~」\
+> ——이드하리
+>
+> 「이야기든 장난이든 사람들의 관심을 끌려면 작가의 신념이 필요하답니다. 작가님의 확고한 필체는 괴담이나 헛소리조차도 뉴스 기사처럼 생생하고 힘 있게 만들 수 있다니까요!」\
+> 우키나미 유즈하
+>
+> 「잠깐만! 정리해 볼게! 첫째로, 넌 귀신도 아니고 범죄자도 아니라고 했지. 둘째로, 비디오 가게 실외기 위에 앉아 있던 건 필수적인 경비 임무였다고!?」\
+> ——심야에 6단지에서 순찰 임무 수행 중인 제란트
+>
+> 「치사해!! 이건 별빛 기사의 스킬이 아니잖아!」\
+> ——어떤 스킬을 써도 「듀라한의 손날」에 가드당하고 마는 공원 꼬마
 
 ## 기본 스탯
 

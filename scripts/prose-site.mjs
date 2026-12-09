@@ -2,8 +2,8 @@
 //
 // - derived: locales a script writes from another (Simplified Chinese from Traditional);
 //   their prose is the source locale's, converted, and is read there.
-// - skip(path, lang): text a page shows as its source gives it. This site shows none of the
-//   game's own text, so nothing is skipped.
+// - skip(path, lang): text a page shows as its source gives it. The only such text, the agents'
+//   introductions, is in blockquotes, which prose-review.mjs leaves out already, so nothing is skipped.
 
 export default {
 	derived: ['zh-cn'],

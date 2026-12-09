@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「타고난 불꽃」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "「역경을 넘어 별을 향해」 변조 안내"
@@ -56,6 +64,22 @@ sources:
 | 일본어 성우 | 朝井彩加 |
 | 중국어 성우 | 闲踏梧桐 |
 | 한국어 성우 | 김미소 |
+
+## 에이전트 소개
+
+> 귀한 손님이 오셨군요. 본녀가 상대해 드리죠!
+
+> 「젊어서 기운이 넘치네\~」\
+> ——파이퍼 휠
+>
+> 「아주 멋진 취향을 갖고 있지! 뭐, 돈이 없으면 맞추기 힘든 취향이긴 하지만, 하하하」\
+> ——열정적인 바텐더
+>
+> 「선견지명이 있는 부모는 다음 몇 가지 방법으로 아이의 성장에 자유를 준다」\
+> ——〈부모 자녀 관계를 동반 공동처럼 만들지 않기〉에서 발췌
+>
+> 「행방을 아는 분이 있다면 연락주세요. 보상은 두! 둑! 이! 챙겨드리겠습니다」\
+> ——황금시간대 「사람을 찾습니다」 광고
 
 ## 기본 스탯
 

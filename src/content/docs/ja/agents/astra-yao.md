@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「千の音を奏でて」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/129524
   - title: "Ver.1.5「輝きのモーメント」アップデート詳細"
@@ -50,6 +58,27 @@ sources:
 | 日本語ボイス | 遠藤 綾 |
 | 中国語ボイス | 小N |
 | 韓国語ボイス | 윤아영 |
+
+## エージェント紹介
+
+> 次の歌は、\
+> この世界に捧げるわ！
+
+> 「起きる時間だ、お嬢様。さもなければ遅刻——\
+> 分かった、あと1分だぞ。それだけだからな」\
+> ——イヴリン・シェヴァリエ
+>
+> 「ああ、女王様…！アナタはさながら新エリー都を照らす星、\
+> 万人が耳を傾けずにはいられない音楽の帝王…！」\
+> ——推しの話になると興奮しだす知能機械人
+>
+> 「Fairyを利用して販売開始から82ミリ秒以内に購入ボタンを押すのは、\
+> たとえマスターであっても超能力の悪用と同義です」\
+> ——アストラ・ヤオのチケット争奪戦を振り返るFairy
+>
+> 「まだ分からないのか？新エリー都は資本に牛耳られてるんだ！\
+> ただのマッチ棒に火をつけて、唯一の太陽だと言い張れるような連中にな！」\
+> ——インターノットで物議を醸している、1000件のレスがついたスレッド
 
 ## 基礎ステータス
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「天生麗熾」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "「循此苦旅」調頻說明"
@@ -56,6 +64,22 @@ sources:
 | 日語配音 | 朝井彩加 |
 | 中文配音 | 閒踏梧桐 |
 | 韓語配音 | 김미소 |
+
+## 代理人介紹
+
+> 有貴客登門，就讓本小姐來招待吧！
+
+> 「年輕人的精神真好啊\~」\
+> ——派派·韋爾
+>
+> 「很有品味！但是她看得上的特調，沒一點錢還真做不出來哈哈哈。」\
+> ——一位熱情的調飲師
+>
+> 「有遠見的父母，懂得使用以下幾種方法給孩子成長的自由。」\
+> ——《別讓親子關係成為伴生空洞》節選
+>
+> 「如有知其下落者請聯絡我們，必有重！重！重賞！」\
+> ——黃金時段的尋人啟事廣告
 
 ## 基礎屬性
 

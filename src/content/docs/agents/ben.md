@@ -18,6 +18,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "\"Champion of Embers\" Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/127095
   - title: "Electric Reflection Signal Search Details"
@@ -56,6 +64,23 @@ sources:
 | Japanese voice | Hamada Kenji |
 | Chinese voice | 孟祥龍 |
 | Korean voice | 한복현 |
+
+## Introduction
+
+> I'm kind of a math nerd, but that doesn't\
+> stop me from beating on some thugs.
+
+> **Strong Body & Honest Soul**\
+> Those paws could shatter bones, luckily they're busy tapping away on a calculator.
+>
+> **Has His Fish and Eats It Too**\
+> Finds an easy ballance between fighting thugs with his pillar on the battlefield and returning to accounting at the times of peace... The only thing that could make it all better is a jar of caviar.
+>
+> **Fuzzy Fur, No Fuzzy Math**\
+> Naturally sensitive to all things numerical, he's careful in his bookkeeping, and has memorized all 58 account ledgers in his office.
+>
+> **Repays Recognition With Loyalty**\
+> After 1 year and 321 days of employment, Koleda promoted him to Head of Finance, and he's followed her faithfully ever since.
 
 ## Base stats
 

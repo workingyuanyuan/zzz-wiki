@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「栄光の残り火」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/127095
   - title: "Ver.1.3「虚ろに潜む報復劇」アップデート詳細"
@@ -46,6 +54,25 @@ sources:
 | 日本語ボイス | 高橋広樹 |
 | 中国語ボイス | 张沛 |
 | 韓国語ボイス | 정의한 |
+
+## エージェント紹介
+
+> さて、『無敗のチャンピオン』に挑みたいやつ\
+> はいるか？
+
+> 「ま、彼の『無敗』は認めてあげないこともないですわ。\
+> 断じて、私があれに負けたからではなくってよ！」\
+> ——ルシアーナ・オクシスィース・テオドロ・デ・モンテフィーノ
+>
+> 「確かに、郊外では圧倒的な力が物を言う。\
+> だが、それですべてを解決できはしない」\
+> ——ビッグダディ
+>
+> 「噂通りだな…あのヤバそうな『赤いマフラー』、よく目立つぜ」\
+> ――郊外のとある殴り屋
+>
+> 「たとえ歓声や拍手がなくとも、あいつは本物のチャンピオンだ」\
+> ――とある引退した傭兵
 
 ## 基礎ステータス
 

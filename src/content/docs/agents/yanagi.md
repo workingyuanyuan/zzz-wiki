@@ -16,6 +16,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "\"Moonlit Serenity\" Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/126713
   - title: "Version 1.3 \"Virtual Revenge\" Update Details"
@@ -48,6 +56,22 @@ sources:
 | Japanese voice | Nazuka Kaori |
 | Chinese voice | 菊花花 |
 | Korean voice | 권다예 |
+
+## Introduction
+
+> Hello, I'm Tsukishiro Yanagi, Deputy Chief of Section 6.
+
+> “Are red bean buns really that tasty? Nagi gave me the rest of her lunchbox and went to get red bean buns again."\
+> — Soukaku
+>
+> "I really can't deal with Tsukishiro. Does she not have the phrase 'turn a blind eye' in her dictionary?"\
+> — Asaba Harumasa
+>
+> "Yanagi, does the report really have to be written by the section chief? What... even modifying this policy requires a report?"\
+> — Hoshimi Miyabi
+>
+> "Is today Deputy Chief Tsukishiro's birthday?"\
+> — A new Hollow Special Operations employee who saw Yanagi's desk filled with flowers on Mother's Day
 
 ## Base stats
 

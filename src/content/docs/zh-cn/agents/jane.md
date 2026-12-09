@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『查无此人』」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "1.1版本「卧底蓝调」更新说明"
@@ -55,6 +63,22 @@ sources:
 | 日语配音 | 嶋村侑 |
 | 中文配音 | 曾彤 |
 | 韩语配音 | 장예나 |
+
+## 代理人介绍
+
+> 哎呀，上次是上次嘛！这次我说的是真的哦，相信我吧\~
+
+> 「弗兰克啊…确实是个不可多得的绅士，连吃泡面都很优雅。」\
+> ——勉强接受调查的富家千金
+>
+> 「安妮可是我们的最佳员工！大家不爱的夜班她都主动承担。」\
+> ——爽快接受调查的便利店老板
+>
+> 「我们这儿有一百个凯莉。忙着呢，要找人自己来找。」\
+> ——新晋治安巡查手机里的一则语音回复
+>
+> 「治安巡查大人，听说\~你在找我？」\
+> ——新晋治安巡查面前这位自称叫「艾玛」的…人？
 
 ## 基础属性
 

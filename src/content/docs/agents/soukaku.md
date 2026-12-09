@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Mellow Waveride Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "Honed Blade of Reflection Signal Search Details"
@@ -51,6 +59,23 @@ sources:
 | Japanese voice | Machico |
 | Chinese voice | 劉雯 |
 | Korean voice | 이지현 |
+
+## Introduction
+
+> I'm happy as long as\
+> I can always eat my fill\~
+
+> **Soukaku, Deceptively Strong in Combat**\
+> Not only a member of Section 6, but also one of its "assets." Enemies who underestimate her have a tendency to vanish from existence. Totally.
+>
+> **Not Picky, Hates Wasting Food**\
+> She loves to eat, and gets angry when seeing others waste food. Totally.
+>
+> **Trouble With Words**\
+> Due to certain reasons, she's somewhat uneducated, and often mispronounces words, which results in some cute blunders. Totally.
+>
+> **A Pure & Innocent Child**\
+> Though only an immature kid, much like the boy in "The Emperor's New Clothes," she often uncovers the simple truths. Totally.
 
 ## Base stats
 

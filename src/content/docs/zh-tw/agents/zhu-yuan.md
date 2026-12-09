@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「直如朱絲繩」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/155216
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
@@ -41,6 +49,19 @@ sources:
 | 日語配音 | 井上麻里奈 |
 | 中文配音 | Mace |
 | 韓語配音 | 이주은 |
+
+## 代理人介紹
+
+> 都市秩序部刑偵組下屬分隊長朱鳶，隨時待命。
+
+> **「我那個優秀的女兒啊，去菜市場都想帶著！」**\
+> ——選自媽媽的第148條語音\
+> **「精益求精者，患在不變。」**\
+> ——宛如後輩的前輩\
+> **「隊長搞不定的毛茸茸，統統交給我！」**\
+> ——新晉治安巡查\
+> **「現在叫隊長，以後可是要叫局長哦\~」**\
+> ——夜班首席代表
 
 ## 基礎屬性
 

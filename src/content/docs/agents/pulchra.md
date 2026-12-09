@@ -19,6 +19,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Electric Reflection Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/154645
   - title: "Version 1.6 \"Among the Forgotten Ruins\" Update Details"
@@ -60,6 +68,22 @@ sources:
 | English voice | Marrisa Lenti |
 | Chinese voice | 潘丹妮 |
 | Korean voice | 손선영 |
+
+## Introduction
+
+> "My loyalty lies with the winner. And the winner? That's always me."
+
+> "Sure, we've had our beef before, but that's all water under the bridge now. An Overlord should... beat swords into plush hares!"\
+> —Caesar King
+>
+> "Fine, you can come with us, furball. But if you even think about touching my shampoo... oh, wait. I almost forgot, you cat Thirens aren't exactly fans of bathing, tsk."\
+> —Luciana Auxesis Theodoro de Montefio
+>
+> "Watch out for Pulchra! She's ungrateful, conniving, and just plain shady! Unless I absolutely have to, I'm staying far, far away from her."\
+> —Bellum
+>
+> "Minor burns. Doctor's advice: No more BBQ for the big tail."\
+> —A crumpled medical record from a dingy Outer Ring clinic
 
 ## Base stats
 

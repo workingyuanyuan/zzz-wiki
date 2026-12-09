@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.1 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/158277
   - title: "Version 2.1 \"The Impending Crash of Waves\" Update Details"
@@ -53,6 +61,22 @@ sources:
 | Japanese voice | Minami Tanaka |
 | Chinese voice | 多多 |
 | Korean voice | 박시윤 |
+
+## Introduction
+
+> "T—This... A Thymefield descendant would never back down from a challenge of this level!"
+
+> "I used to think nobility's kindness is due to the excessive naivety of having too much Dennies, but you're different... Your kindness is innate, and well, so is your innocence."\
+> — Ukinami Yuzuha
+>
+> "'Miss Montefio... Would you like to try out symmetrical twin tails? Our maids are quite skilled at that.' That was the first thing Alice mustered up the courage to say to me."」\
+> — A nostalgic Lucy
+>
+> "Our young lady can master complex Ether science, yet have trouble reading price tags..."\
+> — The lamentations of a Thymefield family maid
+>
+> "No matter how unremarkable an ore might be, slap a 'Porcelume' label on it and suddenly it's worth a fortune. Isn't that exactly how these so-called noble families operate too?"\
+> — Damian Blackwood
 
 ## Base stats
 

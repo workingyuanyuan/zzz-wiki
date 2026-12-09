@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.0期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "Ver.2.0「雲霞の行き着く処」アップデート詳細"
@@ -53,6 +61,26 @@ sources:
 | 英語ボイス | Phillip Sacremento |
 | 日本語ボイス | 竹内良太 |
 | 韓国語ボイス | 오건우 |
+
+## エージェント紹介
+
+> 「草木でさえ土を食み、露を飲むんだ。腹が減っちゃ修行どころじゃないだろう！」
+
+> 「『わざとに決まってるだろ！姉弟子は栄養が偏りすぎてる！』…潘さんが\
+> あんなに大声を出したの、値引きが白熱してるとき以外で初めてでしたよ…」\
+> ——山盛りのブロッコリーを指差して「わざとですか？うっかりですか？」と聞いた橘福福
+>
+> 「潘のやつ、やる気は結構だが頑固でな。居眠りしてた青溟鳥の唾液を\
+> ツバメの巣と言い張り、福福と一時間も論争を繰り広げていたほどだ」\
+> ——儀玄
+>
+> 「気が充ちているときは食欲も湧かないもの。満腹で修行に臨むのは、\
+> 石臼をかついで梯子に登るようなものです。ただの比喩ではありませんよ」\
+> ——葉釈淵（イェー・シーエン）
+>
+> 「よかれと思ってニンニクをサービスしたら、ネギまでおまけさせられちゃったよ！\
+> あの先生の『術法』にはかなわないね。せめて近所に言いふらさないといいけど」\
+> ——衛非地区で開店セール中の店長がこぼした愚痴
 
 ## 基礎ステータス
 

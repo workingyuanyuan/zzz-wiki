@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.4版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "2.4版本「將臨未抵的深淵」更新說明"
@@ -43,6 +51,22 @@ sources:
 | 日語配音 | 速水奨 |
 | 中文配音 | 劉北辰 |
 | 韓語配音 | 김상백 |
+
+## 代理人介紹
+
+> 「我所護佑之地，豈容爾等邪祟踏足！」
+
+> 「我們的心跳、呼吸、飢餓感，不也是寫在血肉中的『演算法』嗎？……我相信他，因為行動的回應，是有溫度的。」\
+> ——葉瞬光
+>
+> 「那天我正在觀內灑掃，路過的般岳師父說我發力不實、神意渙散，突然出手——喀嚓一下，很快啊。」\
+> ——已接受道歉的橘福福
+>
+> 「他就這麼『勿，勿！』地叫著，配合他那張看不出什麼表情的臉，乍一聽，還以為他哭了呢。噢！忘記拍下來了。」\
+> ——曾企圖給般岳「植毛」的琉音
+>
+> 「……未來你的選擇，可以是你存在於世，擁有一顆『心』的最好宣言。」\
+> ——「新生」之時影影綽綽的低語
 
 ## 基礎屬性
 

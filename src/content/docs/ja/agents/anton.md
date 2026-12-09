@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「気だるげな波」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「燃ゆる桂冠」変調詳細"
@@ -62,6 +70,22 @@ sources:
 | 日本語ボイス | 神尾晋一郎 |
 | 中国語ボイス | 萧翟 |
 | 韓国語ボイス | 장서화 |
+
+## エージェント紹介
+
+> 厄介な仕事だと？オレに任しとけ！
+
+> **仕事熱心、頼れる兄貴。**\
+> 白祇重工の幹部の一人。工事現場の責任者で、どんな状況にも素早く対応できる力を持つ。
+>
+> **血気盛んな大黒柱。**\
+> 身体の90%が「やる気」で出来ている。困難には真正面から取り組むタイプ。
+>
+> **心根の優しさは、暗黙の事実。**\
+> 口は悪いが根は優しい。助けが必要な人に対して「NO」と言えない。
+>
+> **容貌魁偉、豪放磊落。**\
+> いつも堂々としており、何かに悩む姿をあまり見ない。
 
 ## 基礎ステータス
 

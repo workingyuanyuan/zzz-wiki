@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.3版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/160694
   - title: "2.3版本「可曾記得夢」更新說明"
@@ -45,6 +53,22 @@ sources:
 | 日語配音 | 原由実 |
 | 中文配音 | 張曄 |
 | 韓語配音 | 김서현 |
+
+## 代理人介紹
+
+> 「真希望所有的故事都沒有結局，那樣我就有了不停翻頁的勇氣。」
+
+> 「太陽底下沒有新鮮事了嗎？你再找她打聽打聽看看呢？」\
+> ——浮波柚葉
+>
+> 「別看她說話慢悠悠的，打字聊天的時候速度很快喔，能同時和群組裡不同的三批人聊得火熱！」\
+> ——盧西婭
+>
+> 「某天晚上的怪談大會，她突然說『我在空洞裡看到過小時候的你哦。』說實話，第一次聽怪談聽到冷汗直流。」\
+> ——狛野真斗
+>
+> 「每道龍骨都已刻上歸途，沾了血的那頭終究會砸向啟程的岸。」\
+> ——帶魚腥味的風推不開盯著海平線的人
 
 ## 基礎屬性
 

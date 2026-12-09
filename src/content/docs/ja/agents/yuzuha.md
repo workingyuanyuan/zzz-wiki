@@ -18,6 +18,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.1期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/157675
   - title: "Ver.2.1「遅れてきた波の花たちに」アップデート詳細"
@@ -52,6 +60,25 @@ sources:
 | 日本語ボイス | 長谷川育美 |
 | 中国語ボイス | 金娜 |
 | 韓国語ボイス | 김선주 |
+
+## エージェント紹介
+
+> 「最近はツイてないっていうなら…狸の知恵を借りてもいいですよ～？」
+
+> 「柚葉が渡してくる飲みモンは要注意っス。コーラ奢るとか言って、中身が野菜ジュースに\
+> すり替えられてたりするんで…まあ野菜の高ぇときは逆に助かるんスけど」\
+> ——狛野真斗
+>
+> 「あれから1年…あの子が狸に指示を出してるところをこの目で見てなかったら、\
+> 狸の神様を怒らせたんだと一生思い込んでいたろうな…」\
+> ——とある足を洗った商人
+>
+> 「宝栄おじさんのところの子たちは、ほんとにしっかりしてるわ。特に\
+> あの柚葉って子、口は達者だしお店もしっかり手伝うし…宝栄おじさんも果報者ね」\
+> ——澄輝坪町内会副会長
+>
+> 「やつらに見つからないよう…できるだけ遠くへ行くんだ…」\
+> ——「忘却」の中でより鮮明になる過去
 
 ## 基礎ステータス
 

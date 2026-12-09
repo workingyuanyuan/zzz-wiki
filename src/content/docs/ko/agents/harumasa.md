@@ -17,6 +17,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「역경을 넘어 별을 향해」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/127412
   - title: "1.4 버전 「쏟아지는 별의 폭풍」 업데이트 안내"
@@ -49,6 +57,22 @@ sources:
 | 일본어 성우 | 柿原徹也 |
 | 중국어 성우 | 徐翔 |
 | 한국어 성우 | 정의택 |
+
+## 에이전트 소개
+
+> 만나서 반가워요! 잔업 하라고 부르신 게 아니라면 말이죠
+
+> 「그는 보기와 다르게 매우 강한 사람입니다. 마치 티밀크로 위장한 홍고추 닭육수라면처럼요」\
+> ——호시미 미야비
+>
+> 「하루마사 씨는 매번 커피를 마실 때마다 스틱 설탕을 옆으로 던져버려! 하지만 괜찮아, 소우카쿠가 다 데려갈 거거든\~」\
+> ——소우카쿠
+>
+> 「천재라고요? 제가 볼 땐 그냥 강 건너 불구경만 하는 겁쟁이일 뿐이에요」\
+> ——욕설을 퍼붓고 있는 하루마사의 「전 동료」
+>
+> 「어렸을 때 하루마사는 뭘 해도 의욕이 넘쳤어요! 어휴, 스승님만 아니었어도…」\
+> ——하루마사의 선배?
 
 ## 기본 스탯
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "\"Born to Burn\" Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "Per Aspera Signal Search Details"
@@ -56,6 +64,22 @@ sources:
 | Japanese voice | Ayaka Asai |
 | Chinese voice | 闲踏梧桐 |
 | Korean voice | 김미소 |
+
+## Introduction
+
+> An honored guest just arrived. Allow me, Lady Lucy, to entertain you!
+
+> "Youngsters these days sure have a lotta energy to spare\~"\
+> —Piper Wheel
+>
+> "She's got good taste! But the drinks she likes aren't ones you can get without splurging a little, hahaha\~"\
+> —A passionate bartender
+>
+> "Parents with forethought know to give their children freedom with the following methods."\
+> —Selection from "Don't Let Your Parental Relationship Become a Companion Hollow"
+>
+> "If anyone knows where this person is, please contact us! We are offering a very, very generous reward!"\
+> —Missing person report broadcasted at prime time
 
 ## Base stats
 

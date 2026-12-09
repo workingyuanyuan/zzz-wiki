@@ -19,6 +19,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
@@ -47,6 +55,23 @@ sources:
 | Japanese voice | Iguchi Yuka |
 | Chinese voice | 穆雪婷 |
 | Korean voice | 정해은 |
+
+## Introduction
+
+> I'm Belobog Heavy Industries'\
+> president, Koleda.
+
+> **Small & Cute, With Some Fierce Combat Power**\
+> She may be small, but can certainly wield that huge hammer.
+>
+> **A Fierce Young Girl Who's Also a President**\
+> The young leader at the helm of Belobog Industries.
+>
+> **A President Who Leads by Example**\
+> She prefers to work out in the field, rather than being stuck at a desk.
+>
+> **Leads by Example While Maintaining Her Cute Nature**\
+> Her maturity sometimes gives way to occasional childishness. She's a leader who sometimes needs to be taken care of by her followers.
 
 ## Base stats
 

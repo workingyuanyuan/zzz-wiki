@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「熱門卡司」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
@@ -47,6 +55,22 @@ sources:
 | 日語配音 | 井口裕香 |
 | 中文配音 | 穆雪婷 |
 | 韓語配音 | 정해은 |
+
+## 代理人介紹
+
+> 我就是白祇重工的社長，珂蕾妲。
+
+> **可愛嬌小，但是戰力「兇惡」**\
+> 個頭小是事實，但能把重工錘揮舞得虎虎生風也是事實。
+>
+> **「兇惡」少女，但是是社長**\
+> 白祇重工的老大，年紀輕輕的掌舵人。
+>
+> **是社長，但是身先士卒**\
+> 比起坐鎮管理，更喜歡投入到實地工作中，十分賣力。
+>
+> **身先士卒，但是本性可愛**\
+> 強撐的成熟終究掩蓋不了偶爾流露的童真，率領眾人的同時也被眾人呵護。
 
 ## 基礎屬性
 

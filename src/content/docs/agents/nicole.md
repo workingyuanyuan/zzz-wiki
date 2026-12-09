@@ -19,6 +19,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "\"Born to Burn\" Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "Untainted Jade Signal Search Details"
@@ -64,6 +72,17 @@ sources:
 | Japanese voice | Yu Serizawa |
 | Chinese voice | 陈婷婷 |
 | Korean voice | 신나리 |
+
+## Introduction
+
+> A wise choice!\
+> But I should warn you,\
+> my services don't come cheap!
+
+> The leader of the odd-job agency the Cunning Hares, who accept all kinds of Hollow-related commissions.\
+> She's been on the streets for many years, and has a reputation among her peers as being exceedingly cunning.\
+> She's been blacklisted by many clients due to her all-or nothing approach.\
+> She loves money, but is surprisingly bad at managing it, leaving the Cunning Hares constantly on the edge of bankruptcy and owing many debts.
 
 ## Base stats
 

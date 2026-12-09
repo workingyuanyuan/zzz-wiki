@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Mellow Waveride Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "Mellow Waveride Signal Search Details"
@@ -55,6 +63,22 @@ sources:
 | Japanese voice | Wakayama Shion |
 | Chinese voice | 萧清源 |
 | Korean voice | 이지나 |
+
+## Introduction
+
+> Ah, another annoying commission... I should've taken a different shift.
+
+> **Less Is More, Simple Is Key**\
+> Complexity has no place here. Just keep everything simple.
+>
+> **Work Smart and Rest More**\
+> Take breaks at the right time... to minimize the annoyance of working.
+>
+> **Work With Focus, Prevail With Caution**\
+> Whether she takes it too seriously or not seriously enough, it's her enemy who ends up suffering from it.
+>
+> **Unleash Sweet Delight, Unwrap and Indulge**\
+> Savoring the lollipop and concealing her true thoughts.
 
 ## Base stats
 

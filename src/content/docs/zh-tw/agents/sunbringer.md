@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.4版本限時頻道"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4版本「長日終盡」更新公告"
@@ -45,6 +53,22 @@ sources:
 | 日語配音 | 大原さやか |
 | 中文配音 | 張若瑜 |
 | 韓語配音 | 소연 |
+
+## 代理人介紹
+
+> 「『挽晝』——這個名字是世界的期許，也是我們三人並肩的承諾。」
+
+> 「那個，你們三個的帳，我可記下了……誰說輝金的事了？我是說，你們這麼多年藏著秘密不說，整天只會逞強，擅自讓自己陷入危險的事。等你們順利解決危機，必須得毫髮無傷地回來，我是要一一跟你們算帳的！」\
+> ——克拉蕾
+>
+> 「真像是她會做的事啊……總是沉默著，把苦難留給自己，把希望留給未來。你們當然不是她，但卻是她的理想、她的期許、她的愛……所以，需要的時候儘管把我當作老友吧，我很樂意把這份希望送往更高的地方。」\
+> ——蕾米埃爾
+>
+> 「每個羅斯凱利法的孩子，都是聽著挽晝大人的故事長大的，對挽晝大人的堅信，是一件不需要證明的事。哪怕天空傾毀在眼前，只要挽晝大人們的身影不曾離去，羅斯凱利法就不會墜落。」\
+> ——一位平凡的羅斯凱利法公民
+>
+> 「挽晝，你和教授一直都不一樣，你一直都能看見，不是嗎？」\
+> ——████████
 
 ## 基礎屬性
 

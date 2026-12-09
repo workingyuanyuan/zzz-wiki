@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.4期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "Ver.2.4「遥かなる深淵に臨めども」アップデート詳細"
@@ -43,6 +51,26 @@ sources:
 | 日本語ボイス | 速水奨 |
 | 中国語ボイス | 刘北辰 |
 | 韓国語ボイス | 김상백 |
+
+## エージェント紹介
+
+> 「我輩が守護せしこの地に、邪祟が踏み入る隙なし！」
+
+> 「ワタシたちが息をしたり、お腹が空くのだって…血や肉にそういう『アルゴリズム』\
+> があるようなものでしょ。あの人は冷たくなんかない、ワタシは信じてる」\
+> ――葉瞬光
+>
+> 「あたし、普通にほうきでお掃除してたんですけど…通りかかった盤岳さんが\
+> 『その程度の気合ではとうてい折れぬ！貸してみよ！』って…それで、ポッキリ…」\
+> ――めちゃくちゃ謝られた橘福福
+>
+> 「面白かったですよ。ずっと『ぬぅ！』しか言わないし、表情も変わらないしで、\
+> 何を『縫う』んですか～？って笑ってました。あ、写真撮っとけばよかったです」\
+> ――盤岳に「植毛」を試みたダイアリン
+>
+> 「…この先、君が下す決断は…君がこの世界に存在していること、\
+> また『心』が存在するということの、何よりの宣言となるだろう」\
+> ――「新生」の時、おぼろげな囁き
 
 ## 基礎ステータス
 

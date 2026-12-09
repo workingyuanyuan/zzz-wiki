@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.4版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/161024
   - title: "2.4版本「將臨未抵的深淵」更新說明"
@@ -45,6 +53,22 @@ sources:
 | 日語配音 | 竹達彩奈 |
 | 中文配音 | 蔡書瑾 |
 | 韓語配音 | 박이서 |
+
+## 代理人介紹
+
+> 「投訴？別生氣呀～」「考慮到您氣色不好，剛才那是特地為您準備的『暴怒』服務呢～」
+
+> 「他們總說你『赤口毒舌』是何緣故，可是最近暑氣侵體，排毒不暢所致？」\
+> ——匆忙帶來幾味藥方的般岳
+>
+> 「作為後輩，你逾矩了，請把手從我的耳朵上拿開。或者……再重新考慮一下我開的條件呢？」\
+> ——只見兔希人話鋒一轉
+>
+> 「感謝客服『Dialyn』推薦的『戰神暢聊吃到飽方案』，現在總算可以繼續我的第28次投訴。她的精心推薦給了我繼續客訴TOPS的信心。」\
+> ——愛來自澄輝坪
+>
+> 「還差一點……一定要活著……活著回去……」\
+> ——時間那頭傳來的亡語未曾消融
 
 ## 基礎屬性
 

@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.1版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "3.1版本「漫长的告别」更新公告"
@@ -51,6 +59,22 @@ sources:
 | 日语配音 | 大西沙织 |
 | 中文配音 | 醋醋 |
 | 韩语配音 | 채림 |
+
+## 代理人介绍
+
+> 「这么说来，我们是…『共犯』？这听起来要比『舞伴』更让人心跳加速呢\~」
+
+> 「你可别被那个坏女人蛊惑了！下次遇到她，我、我会带你一起逃跑的！」\
+> ——希希芙
+>
+> 「嗯呐呐呐？！！（我可没有看见什么粉头发的可疑女人——噢不，我没有说过她是粉头发！）」\
+> ——一位有待优化撒谎模块的嗯呢帮成员
+>
+> 「读到这封信时，不管是你，还是你生活其中的那个世界。都已经，变了模样。」\
+> ——《吾本如斯》
+>
+> 「初代虚狩，◼◼◼◼与◼◼◼◼于百年前的高危空洞任务中遭遇不测，双双殉职。此任务相关档案记载现已遗失，故无更多相关细节可考。」\
+> ——《奇迹之都——艾利都建城史》
 
 ## 基础属性
 

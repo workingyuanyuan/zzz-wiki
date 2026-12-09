@@ -16,6 +16,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「賜暇の心月」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/126713
   - title: "Ver.1.3「虚ろに潜む報復劇」アップデート詳細"
@@ -47,6 +55,23 @@ sources:
 | 日本語ボイス | 名塚佳織 |
 | 中国語ボイス | 菊花花 |
 | 韓国語ボイス | 권다예 |
+
+## エージェント紹介
+
+> 対ホロウ6課副課長、月城です。よろしくお願いします
+
+> あんぱんってそんなにおいしいのお？ナギねえったら、お弁当を蒼角に渡して、またあんぱん食べに行っちゃった！\
+> ――蒼角
+>
+> 「副課長どのにはホントお手上げだよ。\
+> あの人の辞書に、見て見ぬふりって言葉はないのかな」\
+> ――浅羽悠真
+>
+> 「柳。私が思うに報告書とは、課長でなくとも書くことが…なに？この制度を改めるのにも報告書がいるのか」\
+> ――星見雅
+>
+> 「月城副課長って、きょう誕生日でしたっけ…？」\
+> ――母の日に、花に埋もれた柳の机を見た対ホロウ行動部の新人
 
 ## 基礎ステータス
 

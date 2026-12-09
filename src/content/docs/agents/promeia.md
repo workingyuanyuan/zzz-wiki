@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.2 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Version 2.8 \"New: Eridan Sunset\" Update Announcement"
@@ -44,6 +52,22 @@ sources:
 | Japanese voice | Kito Akari |
 | Chinese voice | 云鹤追 |
 | Korean voice | 전해리 |
+
+## Introduction
+
+> "I've been prepared to crash and burn for a long time now."
+
+> "No way, no way, absolutely not! She's an icy storm you don't wanna mess with. If we don't bail now, we'll be toast... Hey! Stop, my life's plenty precious, you know!"\
+> — Cissia
+>
+> "A little secret: Contrary to what you think, she's not quite... Whoops, almost spilled the beans there. This isn't free intel, y'know."\
+> — Zhao
+>
+> "Miss, would you like to order a teamilk...? Ah! S—Sorry, I didn't notice your, your h—h—hands..."\
+> — Coco, scrambling to explain herself while doing her routine pitch for their signature drinks
+>
+> "Unleash them! Show everyone your fangs, your true nature... my 'old friend.'"\
+> — Words uttered from sharp fangs beneath an iron mask in the Hollows, followed by a cold, arrogant laugh
 
 ## Base stats
 

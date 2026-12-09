@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "1.7 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/155886
   - title: "1.7 버전 「눈물은 과거와 함께 묻으리」 업데이트 안내"
@@ -44,6 +52,22 @@ sources:
 | 영어 성우 | Jimmie Yamaguchi |
 | 일본어 성우 | 福山潤 |
 | 한국어 성우 | 김혜성 |
+
+## 에이전트 소개
+
+> 「친애하는 친구, 전 반드시 눈사태처럼 다시 돌아올 겁니다」
+
+> 「재난으로 가득한 이 시대를 살아가기에, 그의 눈동자에 담긴 『정의』를 더는 인정할 수 없는 겁니다. 날카로운 발톱으로 악을 도려내면, 그 자리엔 결국 증오라는 흉터만이 남을 뿐입니다」\
+> ——리카온
+>
+> 「혈통은 이익보다 더 단단한 사슬이지. 그러니 난 네 비열함과 음험함을 전적으로 믿는다」\
+> ——익명의 귀족
+>
+> 「자선 파티? 겉만 번지르르한 위선자들이 서로 내통하는 수단일 뿐이잖아. 범죄자라고? 모킹버드야말로 영웅 아닐까!?」\
+> ——또 다른 수집품 도난 사건 뉴스 아래 인기 댓글
+>
+> 「위조 화폐를 알면, 위조 화폐를 막을 수 있습니다. 데니를 소중히 하기, 모두의 책임입니다」\
+> ——뉴에리두 치안국 안내
 
 ## 기본 스탯
 

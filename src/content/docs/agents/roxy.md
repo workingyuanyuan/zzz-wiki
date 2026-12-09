@@ -19,6 +19,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.2 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
@@ -49,6 +57,22 @@ sources:
 | Japanese voice | Akasaki Chinatsu |
 | Chinese voice | 刘一蕾 |
 | Korean voice | 이보용 |
+
+## Introduction
+
+> "Milady, you said everything was going according to plan... I assume 'getting lost' is also a part of that plan, too."
+
+> "What do you mean 'where are my other nine assistants?'... Roxy alone is worth ten of them!"\
+> — Claret Flint
+>
+> "'For the last time' — uttered 17 times. 'Just a tiny bit' — 3.2 times over budget. 'I know what I'm doing' — debatable."\
+> — Roxy, taking notes and recording Claret's meeting remarks
+>
+> "Arrange from left to right by publication year. For publications in the same year, arrange in alphabetical order by author's last name. For works by the same author, arrange by series number. Do NOT stray from these instructions. If you run into trouble, call Roxy."\
+> — The bookshelves at Flint Workshop, always impeccably arranged
+>
+> "If you stumble into Vyrium late at night and hear the clang of hammers... don't look around, don't talk in hushed whispers..."\
+> — The Hobbling Crow Detective Agency's Special Program: Tales of Vyrium
 
 ## Base stats
 

@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「天生麗熾」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "「青如玉壺冰」調頻說明"
@@ -64,6 +72,16 @@ sources:
 | 日語配音 | 芹澤優 |
 | 中文配音 | 陳婷婷 |
 | 韓語配音 | 신나리 |
+
+## 代理人介紹
+
+> 明智之選！\
+> 不過先說好，我的出場費可不低哦！
+
+> 萬能事務所「狡兔屋」的老大，承接各種空洞調查相關的委託。\
+> 在新艾利都街頭混跡多年的「老江湖」，在同行間享有「狡兔有三窟，妮可三百窟」的「美名」。\
+> 因作風圓滑狡黠、黑白通吃，也被很多委託人放進黑名單裡。\
+> 喜歡錢，理財能力卻出奇地離譜，導致「狡兔屋」常年在赤字邊緣徘徊，還欠了不少債務。
 
 ## 基礎屬性
 

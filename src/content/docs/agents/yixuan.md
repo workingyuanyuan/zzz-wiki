@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.0 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "Version 2.0 \"Where Clouds Embrace the Dawn\" Update Details"
@@ -45,6 +53,22 @@ sources:
 | English voice | Felicia Valenti |
 | Japanese voice | Noto Mamiko |
 | Korean voice | 수현 |
+
+## Introduction
+
+> "Once you enter these gates, leave your worldly concerns and formalities at the foot of the mountain."
+
+> "Maybe loneliness isn't an issue for someone as strong as Shifu... but whenever I think about that, I can't help but an inexplicable sadness.\
+> — Ju Fufu
+>
+> "The way the Qingming Bird looks at me sometimes — it's exactly like Shifu's gaze! Not sure who's copying who here... but man, it's uncanny."\
+> — Pan Yinhu
+>
+> "I'd rather be banished by my own talismans than face that look from Shifu again..."\
+> — A Yunkui Summit disciple whose talisman failed to receive Yixuan's evaluation
+>
+> "That night, the sky was ablaze with crimson flames, and the Shifus of Yunkui Summit walked silently into that endless darkness..."\
+> — A story about "those times" you can always hear at Yum Cha Sin
 
 ## Base stats
 

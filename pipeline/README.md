@@ -5,7 +5,7 @@ Scripts that read the sources into `cache/` (not committed), write the records i
 | Order | Command | Writes |
 | --- | --- | --- |
 | 1 | `python3 -I pipeline/fetch.py enka` | `cache/enka/<commit>/`: Enka store files and `docs/zzz/api.md` (as `api.md`) at the commit in `records/pins.json` |
-| 1 | `python3 -I pipeline/fetch.py official` | `cache/official/`: characters, factions and announcement lists in four editions |
+| 1 | `python3 -I pipeline/fetch.py official` | `cache/official/`: factions and announcement lists in four editions, characters in five (the global site's `zh-cn` edition too, for the introductions) |
 | 1 | `python3 -I pipeline/fetch.py notices` | `cache/notices/`: full text of every notice in `records/notices.json` (run after step 2 when it adds one) |
 | 1 | `python3 -I pipeline/fetch.py gacha` | `cache/gacha/<day>/`: the Signal Search channels open that day, four editions, and the stable, exclusive, W-Engine and Bangboo channels (1001, 2001, 3001, 5001) also in `zh-cn` (`fetch.py gacha 1001 2001 3001 5001 --edition=zh-cn` fetches those files) |
 | 2 | `python3 -I pipeline/list_notices.py` | `records/notices.json`: version and banner notices |

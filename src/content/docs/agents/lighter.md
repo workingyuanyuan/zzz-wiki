@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "\"Champion of Embers\" Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/127095
   - title: "Version 1.3 \"Virtual Revenge\" Update Details"
@@ -46,6 +54,23 @@ sources:
 | Japanese voice | Takahashi Hiroki |
 | Chinese voice | 张沛 |
 | Korean voice | 정의한 |
+
+## Introduction
+
+> Is anyone up for challenging the\
+> undefeated Champion?
+
+> "I admit there's no one he can't beat, but it's not because I've lost to him!"\
+> — Luciana Auxesis Theodoro de Montefio
+>
+> "Overwhelming force can solve many problems in the Outer Ring, but not all of 'em."\
+> – Big Daddy
+>
+> "An ominous 'Red Scarf,' just as eye-catching as the rumors say."\
+> — A fighter from the Outer Ring
+>
+> "Even without cheers and applause, he's still a true champion."\
+> — A retired mercenary
 
 ## Base stats
 

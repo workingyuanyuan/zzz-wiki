@@ -17,6 +17,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Per Aspera Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/127412
   - title: "Version 1.4 \"A Storm of Falling Stars\" Update Details"
@@ -49,6 +57,22 @@ sources:
 | Japanese voice | Kakihara Tetsuya |
 | Chinese voice | 徐翔 |
 | Korean voice | 정의택 |
+
+## Introduction
+
+> Nice to meet you, unless you're here to make me work overtime.
+
+> "He is much stronger than he appears, like spicy chicken noodle soup disguised as a cup of half-sweet teamilk."\
+> — Hoshimi Miyabi
+>
+> "Harumasa always tosses the sugar packets away every time he drinks coffee! But that's okay! All the more for me..."\
+> — Soukaku
+>
+> "A genius? I see nothing more than a coward watching from the sidelines."\
+> — A disgruntled "former colleague" of Harumasa
+>
+> "When he was a child, he was full of enthusiasm for everything! If it weren't for his master..."\
+> — Harumasa's superior?
 
 ## Base stats
 

@@ -17,6 +17,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.2版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/159564
   - title: "2.2版本更新说明"
@@ -48,6 +56,22 @@ sources:
 | 日语配音 | 宫本侑芽 |
 | 中文配音 | 刘十四 |
 | 韩语配音 | 류지아 |
+
+## 代理人介绍
+
+> 「战术对策：歼灭-四！」「是！『鬼火』队长！」
+
+> 「队长很清楚自己在做什么，情绪的灰霾不会蒙住她的枪口。哪怕有这样的瞬间…奥菲丝也总能帮她一把。」\
+> ——「11号」
+>
+> 「这位客人，很抱歉，我们店没法替您的尾巴做保养\~还有，她也不可以在这里说脏话哦。」\
+> ——彼佛斯美容美发沙龙店员
+>
+> 「父母要做守望的灯塔，而非掌舵的船长。」\
+> ——《别让亲子关系成为伴生空洞》节选2
+>
+> 「渡过冥河的船橹，这一次握在自己手中吧。」\
+> ——伊瑟尔德上校
 
 ## 基础属性
 

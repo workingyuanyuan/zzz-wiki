@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.7版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/163213
   - title: "2.7版本「英雄不死於往昔」更新公告"
@@ -48,6 +56,22 @@ sources:
 | 日語配音 | 高尾奏音 |
 | 中文配音 | 杜晴晴 |
 | 韓語配音 | 임지연 |
+
+## 代理人介紹
+
+> 「接下來，是只有乖孩子才能擁有的懲、罰、時、間——哇哦，你好像已經開始期待了？」
+
+> 「噗——小羽！你、你這哪裡是哭，分明是五官在表演啦！」\
+> ——手指上的辣椒醬可以她潸然淚下，也可以讓隊友破涕為笑
+>
+> 「南、南宮！這個舞步……難道……對人類來說很簡單嗎？！我才不相信！」\
+> ——在從從容容的天才面前，哪怕是構造體也顯得匆匆忙忙
+>
+> 「好羨慕小南宮啊……熬夜的時候，羽毛不會掉下來、光環也不會——這才是真正的『身為創作者的優勢』吧？」\
+> ——組合內唯一一組「真實」的光環和羽毛，連聲樂老師都為之感慨
+>
+> 「我最大的煩惱？應該是『如何約束兩位隊友』吧……最大的樂趣嗎？剛才也說過了喔～」\
+> ——在「妄想天使」，大家都有自己的分工，而她是決定分工的人
 
 ## 基礎屬性
 

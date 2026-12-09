@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V1.7 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/155563
   - title: "Version 1.7 \"Bury Your Tears With the Past\" Update Details"
@@ -49,6 +57,22 @@ sources:
 | English voice | Sarah Wiedenheft |
 | Japanese voice | Mizuno Saku |
 | Korean voice | 장미 |
+
+## Introduction
+
+> "Do not close the window, for the birds will bring love and carry away death."
+
+> "This escape tool was made by Vivian. Intricate, isn't it? I taught her how to make it."\
+> — Hugo
+>
+> "Vivian introduced me to several of my jobs! She can work up to five jobs in a day, and I really look up to her!"\
+> — Sjal
+>
+> "Lately, those crazy Phaethon fans haven't been posting love messages all over Inter-Knot, and it's starting to seem a bit unusual..."\
+> — An anonymous Inter-Knot user
+>
+> Ehn-ne! En-nah-nhe-ehn! (No matter what she picks up, she'll turn it in at the precinct! Even something as small as a stray balloon!)\
+> — Lumina Square's Securityboo
 
 ## Base stats
 

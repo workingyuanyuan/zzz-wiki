@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
@@ -48,6 +56,24 @@ sources:
 | 日本語ボイス | 新井里美 |
 | 中国語ボイス | 张若瑜 |
 | 韓国語ボイス | 이은조 |
+
+## エージェント紹介
+
+> 次なるご主人様ですわね？\
+> ヴィクトリア家政の、\
+> リナがお仕えいたしますわ。
+
+> **「ロンド・夏の夜の夢」**\
+> 精緻にして柔和…しなやかで美しい旋律が、リナには自然と流れている。
+>
+> **「コンチェルト・運命の交錯」**\
+> 人形たちの繰り広げる、追加楽章を傾聴せよ。
+>
+> **「シンフォニー・新新世界より」**\
+> 激しく力強く、そして優雅に。誰かを殴る姿にさえ、変わらぬ美しさがある。
+>
+> **「ソナタ・沈黙と悲愴」**\
+> キッチンに入るリナを見た人々の、脳内に響き渡るBGM。
 
 ## 基礎ステータス
 

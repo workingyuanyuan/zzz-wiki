@@ -19,6 +19,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
@@ -47,6 +55,23 @@ sources:
 | 日本語ボイス | 井口裕香 |
 | 中国語ボイス | 穆雪婷 |
 | 韓国語ボイス | 정해은 |
+
+## エージェント紹介
+
+> あたしが白祇重工の社長、クレタだ。
+
+> **小柄で可愛いが、戦場では「凶暴」。**\
+> 背が小さいのは事実だが、重厚なハンマーを自由自在に振り回すのもまた事実。
+>
+> **「凶暴」な少女だが、実は社長。**\
+> 白祇重工の若きボスであり、舵取り役。
+>
+> **社長であるが、先頭に立つ。**\
+> 管理職として座っているより、現場の第一線で汗を流す方が性に合う。
+>
+> **先頭に立つが…やはり可愛い。**\
+> どんなに背伸びをしても、隠しきれない純真さが垣間見える。\
+> 皆を導きながらも、皆に守られている。
 
 ## 基礎ステータス
 

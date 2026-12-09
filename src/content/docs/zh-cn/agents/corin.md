@@ -18,6 +18,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「青如玉壶冰」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "「余烬之冕」调频说明"
@@ -62,6 +70,22 @@ sources:
 | 日语配音 | 五十岚裕美 |
 | 中文配音 | 沐霏 |
 | 韩语配音 | 조경이 |
+
+## 代理人介绍
+
+> 我、我这样的人……真的可以吗？
+
+> **无论是不是家政工作，只要交给她就没问题！**\
+> （唉、唉唉？可、可琳并没有这么厉害！）
+>
+> **乖巧听话、认真负责，不惧任何脏活与累活！**\
+> （请、请等一下！可琳并不是这样的！）
+>
+> **永不会让合作者受拖累，任何事接手就会负责到底！**\
+> （拜托了，请好好听可琳说话！这些夸大的宣传会让顾客误会的！）
+>
+> **可琳，她是可以在市场上找到的最好的选择！**\
+> （呜呜，请、请不要把这份报道发出去！这不是真正的可琳！）
 
 ## 基础属性
 

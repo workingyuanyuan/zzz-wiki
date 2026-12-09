@@ -16,6 +16,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.3 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "Version 2.3 \"Memories of Dreams Bygone\" Update Details"
@@ -51,6 +59,22 @@ sources:
 | Japanese voice | Okitsu Kazuyuki |
 | Chinese voice | 李卓霆 |
 | Korean voice | 서정익 |
+
+## Introduction
+
+> "If any trouble comes up, just get behind me."
+
+> "Hey, what were you thinking, rushing in like that?! The first step in investigating rule-based urban legends is to actually finish listening to the rules, isn't it?!"\
+> — Ukinami Yuzuha, who had only covered three of the seven precautions
+>
+> "What an amazing flavor! Thank you, Mr. Komano, for enlightening me that even instant noodles can be turned into such a delicious delicacy!"\
+> — Alice
+>
+> "Did he use an employee discount? Or points redemption? Don't tell me this kid used some mysterious technique on the vendors!!"\
+> — Pan Yinhu, after finding out he didn't get the best bargains at the market stalls
+>
+> "You still don't understand the difference between us, do you? I can wield my sword purely for 'Komano Manato,' while you can't."\
+> — The "dream" refracted in the mist
 
 ## Base stats
 

@@ -13,6 +13,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.5版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "2.5版本「微光引灯时」更新说明"
@@ -42,6 +50,22 @@ sources:
 | 日语配音 | 大空直美 |
 | 中文配音 | 诺亚 |
 | 韩语配音 | 미소 |
+
+## 代理人介绍
+
+> 「既然来了，不妨和我做个交易？」
+
+> 「『不败神话』？哈哈哈，我看前辈她只是一根筋而已，犯不着用这么土的称号给她的兔牙镶金吧。」\
+> ——琉音
+>
+> 「哪怕事情有所转机，却也远远没到能松一口气的时候。算我走运，她开出的价码，凭我的本事，还勉强够数…」\
+> ——达米安·布莱克伍德
+>
+> 「青椒炒肉去肉…番茄炒蛋走蛋？红豆姐，这个订单可怎么是好啊！」\
+> ——饮茶仙的实习生哪见过这个
+>
+> 「人不过是大小有别的砝码，若没有足够的重量，又怎敢要求天平向你倾斜？」\
+> ——那片泥沼向来信奉「公平」
 
 ## 基础属性
 

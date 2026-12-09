@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「热门卡司」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
@@ -48,6 +56,23 @@ sources:
 | 日语配音 | 新井里美 |
 | 中文配音 | 张若瑜 |
 | 韩语配音 | 이은조 |
+
+## 代理人介绍
+
+> 您就是这次的主人吗？\
+> 维多利亚家政丽娜，为您服务。
+
+> **「仲夏夜之梦舞曲」**\
+> 精致柔和的曼妙旋律，在丽娜身上自然而然地流淌。
+>
+> **「命运交织协奏曲」**\
+> 玩偶们演绎的附加乐章，最好竖起所有耳朵听。
+>
+> **「新新世界交响曲」**\
+> 激昂有力却不失优雅，揍人也是一如既往地美丽。
+>
+> **「沉默悲怆奏鸣曲」**\
+> 看到丽娜走进厨房时，很多人脑中会响起的配乐。
 
 ## 基础属性
 

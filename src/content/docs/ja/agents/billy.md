@@ -18,6 +18,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「青氷が如き清白」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "「賜暇の心月」変調詳細"
@@ -60,6 +68,16 @@ sources:
 | 日本語ボイス | 林勇 |
 | 中国語ボイス | 陈润秋 |
 | 韓国語ボイス | 이주승 |
+
+## エージェント紹介
+
+> スターライトナイトは負けないぜ！\
+> ハーッハッハ！
+
+> 流麗なフォルムを持つ、ちゃらんぽらんな性格の知能機械人。\
+> 特撮ドラマ『スターライトナイト』の熱狂的なファンで、スターライトナイトと自称したり、劇中のセリフを真似したりすることが多い。\
+> 威力の高い2丁のリボルバーを愛用し、「娘たち」と呼んでいる。旧知から譲り受けた特注品らしい。\
+> 一見頼りないが、本領を発揮すればあらゆるトラブルが立ちはだかろうとも悠々と片付けることができる。
 
 ## 基礎ステータス
 

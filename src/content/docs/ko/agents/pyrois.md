@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0 버전 「꿈속을 헤매는 이의 고백」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
@@ -37,6 +45,14 @@ sources:
 | 전용 W-엔진 | [태양의 유체](/ko/w-engines/) |
 | 추가 버전 | [3.0 버전](/ko/versions/3-0/) |
 | 획득 방법 | 메인 스토리에서 무료 획득(3.0 버전) |
+
+## 에이전트 소개
+
+> 하늘빛에 단련된 고삐를 꽉 움켜쥐고,
+>
+> 한 번 새겨진 화상은 결코 사라지지 않는다——
+>
+> 약속된 황금 마차에 다시 발을 내디딜 때까지
 
 ## 기본 스탯
 

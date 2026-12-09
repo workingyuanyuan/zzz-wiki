@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "\"Born to Burn\" Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "Version 1.2 Tour de Inferno: Update Details"
@@ -45,6 +53,22 @@ sources:
 | Japanese voice | Takahashi Karin |
 | Chinese voice | 葛子瑞 |
 | Korean voice | 배하경 |
+
+## Introduction
+
+> "You don't seem too fired up. Need a little spark\~?"
+
+> "Burnice! Keep away from Steeltusk's gas tank!"\
+> — Piper Wheel
+>
+> "She's very a sociable person. Even when Ethereals show up, you have to have a couple of Nitro Fuels with her before leaving."\
+> — Lighter
+>
+> "Am I imagining things? Whenever Burnice shows up, the little boars seem a little... redder?"\
+> — Luciana Auxesis Theodoro de Montefio
+>
+> "Hahaha! Excellent! Burnice's drinks never disappoint!"\
+> — Caesar King
 
 ## Base stats
 

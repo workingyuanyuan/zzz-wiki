@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「露電倒影」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/154645
   - title: "1.6版本「在被遺忘的廢墟之上」更新說明"
@@ -46,6 +54,22 @@ sources:
 | 日語配音 | 種﨑敦美 |
 | 中文配音 | 宴寧 |
 | 韓語配音 | 김보나 |
+
+## 代理人介紹
+
+> 「大戰前重新整裝待發。嗯，是很經典的電影橋段。」
+
+> 「怎麼說呢……現在看到安比換回這身行頭，思緒好亂。記憶的潮水像裝滿丁尼的撲滿被砸開一樣，用安比的話說，好像叫……蒙太奇？」\
+> ——妮可·德瑪拉
+>
+> 「不期待擁戴和讚美，刀刃上全然沒有對血的渴望，哪怕是『恨』也無妨嗎？」\
+> ——「扳機」
+>
+> 「六分街也不算大，她和那位愛吃辣的女孩從來沒遇到過嗎？！」\
+> ——喬普師傅
+>
+> 「我的絕望和渴望不過是一場因你降下視線而生的詛咒，你……會斬斷的吧。」\
+> ——是生命？是軀殼？還是永夜裡的一聲嘆息？
 
 ## 基礎屬性
 

@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "3.0 버전 「꿈속을 헤매는 이의 고백」 업데이트 공지"
@@ -52,6 +60,22 @@ sources:
 | 일본어 성우 | 和泉風花 |
 | 중국어 성우 | 王晓彤 |
 | 한국어 성우 | 김윤채 |
+
+## 에이전트 소개
+
+> 「같은 무게의 레이더와 「Bangboo」가 로스캘리퍼에서 동시에 떨어지면, 누가 먼저 땅에 닿을까\~?」
+
+> 「노르마 님, 손님의 머리카락을 『전자기 펄스에 휩쓸린 새 둥지』 같다고 하시면 안 돼요. 다음에는 이렇게 표현해 보세요——『스타일이 참 생동감이 넘치시네요』. 자, 한번 따라 해보세요」\
+> ——벨리나가 〈외무전략국 공무 예절 지침서〉를 보완하고 있다
+>
+> 「파괴는 창조의 어머니라고 수석 기술 전문가님께서 자주 말씀하셨어요. 그래서 복도마다 30m 간격으로 소방 시설을 설치해 두었죠——창의력을 충분히 발휘하기 위해서요…」\
+> ——식은땀을 흘리는 외무전략국 직원
+>
+> 「웅나웅나웅나!(그 달콤한 말에 넘어가서 그녀의 함정에 빠지면…)」\
+> ——「Bangboo」의 말이 끝나자, 노르마 피해자 협력회의 「Bangboo」들은 깊은 침묵에 빠진다
+>
+> 「작전 코드B——웅나 탄막! 작전 코드A-쿵쿵 드릴! 작전 코드Z는——모르는 게 좋을 걸\~」\
+> ——노르마가 자신의 자랑스러운 무기 재고를 뽐내고 있다
 
 ## 기본 스탯
 

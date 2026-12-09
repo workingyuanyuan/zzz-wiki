@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「高嶺の火花」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "Ver.1.2「ツール・ド・インフェルノ」アップデート詳細"
@@ -45,6 +53,26 @@ sources:
 | 日本語ボイス | 高橋花林 |
 | 中国語ボイス | 葛子瑞 |
 | 韓国語ボイス | 배하경 |
+
+## エージェント紹介
+
+> 「なんかテンション低くな～い？
+『火力』、上げてみちゃう？」
+
+> 「バーニス～！アイアンタスクの燃料タンクから離れろ～！」\
+> ——パイパー・ウィール
+>
+> 「馴れ馴れしいやつさ。たとえエーテリアスだろうが、\
+> あいつと一杯やるまでは帰してもらえまい」\
+> ——ライト
+>
+> 「私の錯覚でして？バーニスが来てからというもの、\
+> イノシシどもの顔が…もっと赤くなったような？」\
+> ——ルシアーナ・オクシスィース・テオドロ・デ・モンテフィーノ
+>
+> 「プハーッ！っぱうめぇなぁ！\
+> バーニスのスペシャルドリンクは間違いねぇぜ！」\
+> ——キング・シーザー
 
 ## 基礎ステータス
 

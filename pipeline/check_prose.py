@@ -2,7 +2,8 @@
 
 Usage: python3 -I pipeline/check_prose.py <page.md> [...]
 Pages in English, Traditional Chinese (zh-tw/), Japanese (ja/) and Korean (ko/).
-Checks the body only (the frontmatter may name sources). Exit code 1 when a page has a hit.
+Checks the body only (the frontmatter may name sources), and not quotations: a blockquote line is the
+source's own text (an agent's introduction), shown as given. Exit code 1 when a page has a hit.
 Each hit is one of:
   SOURCE   the prose names a source; the page notes name it. Allowed only where two sources
            disagree on something a reader acts on; a fact from one player test alone (NGA)
@@ -75,7 +76,7 @@ def check(path):
     jako = re.search(r'src/content/docs/(ja|ko)/', norm) is not None
     hits = []
     for n, line in enumerate(body_of(open(path, encoding='utf8').read()).split('\n'), 1):
-        if re.match(r'\[\^\w+\]:', line):
+        if re.match(r'\[\^\w+\]:', line) or line.startswith('>'):
             continue
         for kind, pats in PATTERNS.items():
             if kind in allowed:

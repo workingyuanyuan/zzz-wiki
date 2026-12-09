@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.0期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "Ver.3.0「ある夢に遊ぶ者の告白」アップデート詳細"
@@ -52,6 +60,26 @@ sources:
 | 日本語ボイス | 和泉風花 |
 | 中国語ボイス | 王晓彤 |
 | 韓国語ボイス | 김윤채 |
+
+## エージェント紹介
+
+> 「同じ質量のホロウレイダーとボンプを、ロスカリファから
+同時に落っことしたら…どっちが先に着地するのだ？」
+
+> 「ノルムー、お客様の髪型を『電磁パルスが直撃した鳥の巣』と形容するのはダメよ。\
+> 次は『とても生命力にあふれた御頭ですね』にしましょ。ほら、言ってみて？」\
+> ——『外務計策局公務エチケットの手引き』を増補している、ヴェリナ
+>
+> 「破壊は創造の母…首席技術者様はよくそう仰います。廊下の消防設備が30メートルおきに\
+> 設置されているのも、その創造力を存分に発揮していただくためなんでしょうね、恐らく…」\
+> ——冷や汗まじりの外務計策局職員
+>
+> 「ンナンナンナ…（甘い言葉に惑わされて、彼女の罠にかかったが最後…！）」\
+> ——そこまで言うと、「ノルムー被害者の会」のボンプたちは沈黙した
+>
+> 「作戦コードB——ンナナ！弾幕、作戦コードA——ゴロゴロドリル！\
+> 作戦コードZは——知らないほうが身のためなのだ！」\
+> ——自慢の武器たちをこれ見よがしに披露するノルムー
 
 ## 基礎ステータス
 

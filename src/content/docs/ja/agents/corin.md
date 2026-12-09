@@ -18,6 +18,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「青氷が如き清白」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "「栄光の残り火」変調詳細"
@@ -62,6 +70,22 @@ sources:
 | 日本語ボイス | 五十嵐裕美 |
 | 中国語ボイス | 沐霏 |
 | 韓国語ボイス | 조경이 |
+
+## エージェント紹介
+
+> わ、私なんかで…いいんでしょうか？
+
+> **家事であれ何であれ、彼女に任せておけば大丈夫！**\
+> （ええっ？！…こ、これ、カリンのことなんですか？！）
+>
+> **大人しくて真面目な働き者、「清掃」や力仕事もなんのその！**\
+> （お、お待ちください！カリンはそのような、優れたメイドでは…！）
+>
+> **決して仲間の足を引っ張らず、引き受けた仕事は、最後まで責任を持ってやり遂げます！**\
+> （お願いですから、カリンの話を聞いてくださいっ！！）
+>
+> **カリンは、あなたが雇用できる一番の人材です！**\
+> （うぅ…こんなものを掲載しないでください…だって、本当のカリンは…！）
 
 ## 基礎ステータス
 

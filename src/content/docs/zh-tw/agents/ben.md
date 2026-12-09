@@ -18,6 +18,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「餘燼之冕」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/127095
   - title: "「露電倒影」調頻說明"
@@ -56,6 +64,22 @@ sources:
 | 日語配音 | 浜田賢二 |
 | 中文配音 | 孟祥龍 |
 | 韓語配音 | 한복현 |
+
+## 代理人介紹
+
+> 我喜歡算術，但這不妨礙我一巴掌拍碎歹徒。
+
+> **強橫的身體，敦厚的靈魂**\
+> 巴掌力量足以拍碎骨頭，但這巴掌目前拍得最多的東西是計算機按鈕。
+>
+> **魚與熊掌可以兼得**\
+> 進可提棒戰歹徒，退可安坐算財務……再來罐魚子醬慰勞一下就更好了。
+>
+> **匠心毛茸茸**\
+> 對數字天生敏感，做賬認真仔細，甚至能背下辦公室的58本賬簿。
+>
+> **伯樂識熊之恩**\
+> 入職1年321天後被珂蕾妲提拔為財務負責人，從此忠心追隨。
 
 ## 基礎屬性
 

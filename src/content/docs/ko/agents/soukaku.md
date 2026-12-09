@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「게으른 파도」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「세상을 벼리는 시린 검」 변조 설명"
@@ -51,6 +59,23 @@ sources:
 | 일본어 성우 | Machico |
 | 중국어 성우 | 劉雯 |
 | 한국어 성우 | 이지현 |
+
+## 에이전트 소개
+
+> 계속 배부르게 먹을 수만 있다면\
+> 소우카쿠는 엄청 행복할 거야\~
+
+> **작은 뿔, 강한 전투력**\
+> 대공동 6과의 일원이자 「재산」이다. 그녀를 얕봤던 적은 이미 사라지고 없다. 물리적으로.
+>
+> **편식 및 음식 낭비 절대 없음**\
+> 먹는 걸 좋아하고 음식을 낭비하는 적을 보게 되면 아주 화를 낸다. 물리적으로.
+>
+> **생소한 단어, 할 줄 모름**\
+> 모종의 이유로 교육을 많이 받지 못한 듯 가끔 단어를 잘못 읽는다. 때문에 귀여운 실수를 한 적이 있다. 무심결에.
+>
+> **적자지심, 선량함**\
+> 아직 미성숙한 아이지만, 벌거벗은 임금님 동화에서 소리쳤던 꼬마처럼 소박한 진리를 찾아낼 수 있다. 무심결에.
 
 ## 기본 스탯
 

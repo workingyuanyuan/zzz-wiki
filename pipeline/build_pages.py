@@ -16,6 +16,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import intro  # noqa: E402
 import notice_text as nt  # noqa: E402
 from opencc import OpenCC  # noqa: E402
 
@@ -105,6 +106,12 @@ def notice_url(nid):
 
 
 AGENTS_URL = f'{OFFICIAL}/en-us/main/character'
+# The other editions of the agent list: each language's page quotes the introduction its edition gives
+# (zh-cn by scripts/to-zh-cn.py), and every language lists all five so the source lists stay the same.
+AGENT_EDITIONS = [('zh-tw', {EN: 'Traditional Chinese', ZH: '繁體中文版', JA: '繁体字中国語版', KO: '중국어 번체판'}),
+                  ('zh-cn', {EN: 'Simplified Chinese', ZH: '簡體中文版', JA: '簡体字中国語版', KO: '중국어 간체판'}),
+                  ('ja-jp', {EN: 'Japanese', ZH: '日文版', JA: '日本語版', KO: '일본어판'}),
+                  ('ko-kr', {EN: 'Korean', ZH: '韓文版', JA: '韓国語版', KO: '한국어판'})]
 ENKA_URL = f"https://github.com/EnkaNetwork/API-docs/tree/{ENKA['commit']}/store/zzz"
 
 # --- Words ------------------------------------------------------------------------------
@@ -123,6 +130,7 @@ L = {
     'voice_zh': {EN: 'Chinese voice', ZH: '中文配音', JA: '中国語ボイス', KO: '중국어 성우'},
     'voice_ko': {EN: 'Korean voice', ZH: '韓語配音', JA: '韓国語ボイス', KO: '한국어 성우'},
     'profile': {EN: 'Profile', ZH: '基本資料', JA: '基本情報', KO: '기본 정보'},
+    'intro': {EN: 'Introduction', ZH: '代理人介紹', JA: 'エージェント紹介', KO: '에이전트 소개'},
     'stats': {EN: 'Base stats', ZH: '基礎屬性', JA: '基礎ステータス', KO: '기본 스탯'},
     'stat': {EN: 'Stat', ZH: '屬性', JA: 'ステータス', KO: '스탯'},
     'channels': {EN: 'Signal Search channels', ZH: '調頻頻道', JA: '変調チャンネル', KO: '변조 채널'},
@@ -275,6 +283,12 @@ def check_desc(page, lang, d):
 def src_agents(lang):
     return {'title': {EN: 'Official site, Agents (HoYoverse)', ZH: '官方網站 代理人（HoYoverse）',
                       JA: '公式サイト エージェント（HoYoverse）', KO: '공식 사이트 에이전트 (HoYoverse)'}[lang], 'url': AGENTS_URL}
+
+
+def src_agent_editions(lang):
+    return [{'title': {EN: f'Official site, Agents, {ed[EN]} edition (HoYoverse)', ZH: f'官方網站 代理人，{ed[ZH]}（HoYoverse）',
+                       JA: f'公式サイト エージェント、{ed[JA]}（HoYoverse）', KO: f'공식 사이트 에이전트, {ed[KO]} (HoYoverse)'}[lang],
+             'url': f'{OFFICIAL}/{code}/main/character'} for code, ed in AGENT_EDITIONS]
 
 
 def src_notice(nid, lang):
@@ -488,7 +502,7 @@ def agent_page(a, lang):
     d = describe_agent(a, lang)
     check_desc(f"agents/{a['slug']}", lang, d)
     rel = a['release']
-    sources = [src_agents(lang)]
+    sources = [src_agents(lang)] + (src_agent_editions(lang) if a['intro'] else [])
     notices = []
     if rel['notice']:
         notices.append(rel['notice'])
@@ -540,6 +554,8 @@ def agent_page(a, lang):
         rows.append((W['outfits'][lang], link(lang, SEP[lang].join(o['names'][lang] for o in mine), 'outfits')))
     rows += voice_rows(a, lang)
     body += [f"## {L['profile'][lang]}", '', table([L['item'][lang], L['value'][lang]], rows), '']
+    if a['intro']:
+        body += intro_section(a, lang)
     srows = []
     for key, pid in STAT_ROWS:
         lv1, lv60 = a['stats']['lv1'].get(key), a['stats']['lv60'].get(key)
@@ -555,6 +571,15 @@ def agent_page(a, lang):
                  table([L['channel'][lang], L['version'][lang], L['featured'][lang], L['start'][lang], L['end'][lang]], crow), '']
     body += [f"## {L['names'][lang]}", '', table([L['language'][lang], L['name'][lang]], name_rows(a['name'], lang)), '']
     write(lang, f"agents/{a['slug']}", frontmatter(fm) + '\n' + '\n'.join(body))
+
+
+def intro_section(a, lang):
+    """The agent's line and introduction as the official site's edition in this language gives them."""
+    src = a['intro'][lang]
+    out = [f"## {L['intro'][lang]}", '']
+    if src['line']:
+        out += intro.quote(src['line']) + ['']
+    return out + intro.quote(src['html']) + ['']
 
 
 def agents_index(lang):

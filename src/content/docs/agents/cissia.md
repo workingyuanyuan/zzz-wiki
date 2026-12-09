@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.7 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "Version 2.7 \"Champions Never Fall to the Past\" Update Announcement"
@@ -43,6 +51,22 @@ sources:
 | Japanese voice | Fairouz Ai |
 | Chinese voice | 降温 |
 | Korean voice | 김이안 |
+
+## Introduction
+
+> "You guys and your whole 'love' and 'responsibility' and whatnot... How complicated. I just know one thing — if I like it, I sink my teeth in and don't let go\~"
+
+> "Who works for Public Security? Me? C'mon, quit it with the horror stories!"\
+> — When asked the question of how she became a case specialist
+>
+> "Her reimbursement statements this month are... 3 storefront windows, 1 old Energy Module sedan, and... 27 bowls of omelette rice? Don't ask more questions — just wire it to the Chief's personal account. These case specialists never expense through official channels, and they don't need proper reasons either."\
+> — A financial accounting specialist from the Metropolitan Order Division, while briefing a newcomer
+>
+> "My evaluation of working with her? She's the type of colleague who'd never share her lunch — selfish, yet endearing in her own way."\
+> — Jane
+>
+> "Her legs always give out the moment she sees me... Could it be that I'm greeting her too loudly?"\
+> — Zhu Yuan
 
 ## Base stats
 

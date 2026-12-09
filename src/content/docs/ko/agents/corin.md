@@ -18,6 +18,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「옥호빙처럼 푸른」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "「잿불의 챔피언」 변조 설명"
@@ -62,6 +70,22 @@ sources:
 | 일본어 성우 | 五十嵐裕美 |
 | 중국어 성우 | 沐霏 |
 | 한국어 성우 | 조경이 |
+
+## 에이전트 소개
+
+> 저, 저 같은 사람이… 진짜 괜찮을까요?
+
+> **가사 일이든 뭐든 전부 그녀에게 맡기면 된다!**\
+> (네에? 코, 코린은 그렇게 대단하지 않아요!)
+>
+> **얌전하고 책임감 넘치며 더러운 일과 힘든 일을 두려워하지 않는다!**\
+> (잠, 잠시만요! 코린은 절대 그렇지 않아요!)
+>
+> **절대 동료들의 발목을 잡지 않고 맡은 일은 끝까지 책임진다!**\
+> (제발 코린 말 좀 들어주세요! 이렇게 과장하시면 고객들이 오해할 수 있어요!)
+>
+> **코린, 당신이 할 수 있는 최선의 선택!**\
+> (흑흑, 제, 제발 이걸 보도하지 말아주세요! 이건 진짜 코린이 아니라고요!)
 
 ## 기본 스탯
 

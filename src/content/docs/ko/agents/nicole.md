@@ -19,6 +19,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「타고난 불꽃」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "「옥호빙처럼 푸른」 변조 설명"
@@ -64,6 +72,16 @@ sources:
 | 일본어 성우 | 芹澤優 |
 | 중국어 성우 | 陈婷婷 |
 | 한국어 성우 | 신나리 |
+
+## 에이전트 소개
+
+> 탁월한 선택이야!\
+> 내 출장비는 비싸다는 점 미리 알려줄게!
+
+> 만능 흥신소 「교활한 토끼굴」의 보스. 각종 공동 조사 의뢰를 받고 있다.\
+> 뉴에리두 뒷골목을 오랫동안 전전한 「베테랑」으로 동종 업계 사람들로부터 「영리한 토끼는 3개의 굴을 파지만, 니콜은 300개를 팠다」라는 「칭찬」을 받았다.\
+> 교활함과 수단과 방법을 가리지 않는 스타일로 인해 수많은 의뢰인들의 블랙리스트에 추가됐다.\
+> 돈을 좋아하지만, 재테크 능력은 바닥이다. 이로 인해 「교활한 토끼굴」은 항상 적자이며, 빚도 많다.
 
 ## 기본 스탯
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.0 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "2.0 버전 「구름과 노을이 만나는 곳」 업데이트 안내"
@@ -45,6 +53,22 @@ sources:
 | 영어 성우 | Felicia Valenti |
 | 일본어 성우 | 能登麻美子 |
 | 한국어 성우 | 수현 |
+
+## 에이전트 소개
+
+> 「산문에 들어섰으니, 세속의 번거로운 예의는 산 아래에 두고 오도록」
+
+> 「스승님 같은 강자에게는 외로움이 문제가 되지 않을지도 모르겠지만… 이런 생각이 들 때마다 어딘지 울적해져요」\
+> ——귤복복
+>
+> 「청명조의 눈빛이 가끔 사부님과 완전히 똑같을 때가 있어! 누가 누굴 따라 하는 건지는 모르겠지만… 정말 닮았어」\
+> ——반인호
+>
+> 「스승님의 그런 눈빛을 한 번 더 받느니, 차라리 내가 그린 부적에 퇴치당하는 게 나을 거야…」\
+> ——자신이 그린 부적이 의현의 평가를 받지 못한 운규산 제자
+>
+> 「그날 밤, 하늘의 불길이 구름 반쪽을 붉게 물들였고, 운규산의 수행자님들은 말없이 끝없는 어둠 속으로 걸어 들어갔지…」\
+> ——음차선에서는 항상 「그때」에 대한 이야기를 들을 수 있다
 
 ## 기본 스탯
 

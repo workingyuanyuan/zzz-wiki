@@ -19,6 +19,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「燃ゆる桂冠」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/126046
   - title: "「世を正す清澄」変調詳細"
@@ -61,6 +69,22 @@ sources:
 | 日本語ボイス | 石見舞菜香 |
 | 中国語ボイス | 吴哲茹 |
 | 韓国語ボイス | 손정민 |
+
+## エージェント紹介
+
+> 乗ってくかぁ？シートベルトは締めとけよっ！
+
+> 「宝くじの何がそんなにいいんですの？自分の関与できない勝ち負けなんて、無意味極まりないですわ！」\
+> ——ルシアーナ・オクシスィース・テオドロ・デ・モンテフィーノ
+>
+> 「あいつのプライベート？そりゃもう多彩なもんさ。まいど白黒した新聞とにらめっこしてら…」\
+> ——血を見ると倒れる？傭兵
+>
+> 「的確なレスで神スレ連発、車を愛し車に愛される車ニキ！」\
+> ——某車愛好家掲示板の管理者
+>
+> 「い、いつの間に…」\
+> ——放心状態になった「アイアンタスク」の乗客
 
 ## 基礎ステータス
 

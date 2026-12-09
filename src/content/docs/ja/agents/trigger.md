@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「冥き目と幽世の花」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/155217
   - title: "Ver.1.6「忘却の廃墟にて」アップデート詳細"
@@ -46,6 +54,27 @@ sources:
 | 日本語ボイス | 南條愛乃 |
 | 中国語ボイス | 秦紫翼 |
 | 韓国語ボイス | 임은지 |
+
+## エージェント紹介
+
+> 「あなたが、視えています」
+
+> 「『トリガーは』、あまり過去を話さないの。それでも彼女の意志や実力、\
+> 直感…そして宿舎を掃除する力には、信頼を置いているわ」\
+> ——「11号」
+>
+> 「これは…ハーモニカの音か？なんて美しい調べだ…\
+> 待てよ、なんで誰もいないのにハーモニカが？で、出た——！？」\
+> ——草むらに伏せている人物に\
+> まったく気づいていない防衛軍の兵士
+>
+> 「苦難の海に岸辺はない。だからこそ、我々にとり\
+> それを渡ることが生きた証となる。」\
+> ——死亡したとされる人物の合成音声
+>
+> 「20個のあんぱんが8秒前に売り切れ？なのに、通りにはもう\
+> あんぱんの気配がない…手強いライバルが現れたようですね」\
+> ——月城柳
 
 ## 基礎ステータス
 

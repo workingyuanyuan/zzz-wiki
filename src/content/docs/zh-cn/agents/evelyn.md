@@ -18,6 +18,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「光与影的纱网」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/129810
   - title: "1.5版本「闪耀的此刻」更新说明"
@@ -50,6 +58,22 @@ sources:
 | 日语配音 | 日笠阳子 |
 | 中文配音 | 李婵妃 |
 | 韩语配音 | 장채연 |
+
+## 代理人介绍
+
+> 「现在是小姐的私人时间，不接受任何形式的采访。」
+
+> 「好敏锐哦，伊芙成为经纪人之前到底是做什么工作的…侦探？治安官？」\
+> ——指望靠夸夸和撒娇就能得到答案的耀嘉音
+>
+> 「据理力争似猛兽般寸步不让，杀伐果断如疾风不落人口舌。有这么个经纪人铺路，这钱真是活该她挣。」\
+> ——在商业谈判中落入下风的资方代表
+>
+> 「女王大人！看这里！看这里！等等…这个姐姐也好美…她也是明星吗？」\
+> ——首次参与耀嘉音线下活动应援的入门粉丝
+>
+> 「哼，不如就用这个秘密来给那只夜莺的绝唱画上休止符吧。」\
+> ——一段语焉不详的神秘留言
 
 ## 基础属性
 

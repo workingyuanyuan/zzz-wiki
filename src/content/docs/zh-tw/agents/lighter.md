@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「餘燼之冕」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/127095
   - title: "1.3版本「虛擬殺機」更新說明"
@@ -46,6 +54,22 @@ sources:
 | 日語配音 | 高橋広樹 |
 | 中文配音 | 張沛 |
 | 韓語配音 | 정의한 |
+
+## 代理人介紹
+
+> 有人想要挑戰一下常勝冠軍嗎？
+
+> 「本小姐認可他的戰無不勝，可不是因為輸給過他！」\
+> ——露西亞娜·奧克希斯·提奧多·德·蒙特夫
+>
+> 「壓倒性的實力在外環可以解決很多問題，但並非所有。」\
+> ——大老爹
+>
+> 「很不妙的『紅圍巾』，和傳聞中的一樣顯眼。」\
+> ——某位來自外環的打手
+>
+> 「即使沒有歡呼和掌聲，他也是一位真正的冠軍。」\
+> ——一位退役的僱傭兵
 
 ## 基礎屬性
 

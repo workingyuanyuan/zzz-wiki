@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.0 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "2.0 버전 「구름과 노을이 만나는 곳」 업데이트 안내"
@@ -53,6 +61,22 @@ sources:
 | 영어 성우 | Phillip Sacremento |
 | 일본어 성우 | 竹内良太 |
 | 한국어 성우 | 오건우 |
+
+## 에이전트 소개
+
+> 「풀과 나무도 흙먼지와 이슬을 먹고 마시는데, 술법 수련할 때 절대 배고픈 채로 있으면 안 되지」
+
+> 「『사저의 균형있는 영양섭취를 위해서 일부러 그렇게 한 거야!』, 이건 제가 들어본 반 사제님의 목소리 중 흥정할 때를 제외하고는 가장 큰 목소리였어요…」\
+> ——그릇에 가득 담긴 브로콜리를 가리키며 「일부러 이런 건가요, 실수인가요!」라고 따지는 귤복복
+>
+> 「인호는 항상 의욕이 넘치는데, 가끔은 좀 집요할 때도 있달까. 한번은 자기가 귀한 제비집을 주웠다고 꿋꿋이 믿더군. 복복이 한참을 설득한 뒤에야 그건 그냥 청명조가 졸다가 흘린 침이란 사실을 받아들였지」\
+> ——의현
+>
+> 「마음속 기운이 충만하면 음식 생각도 자연히 나지 않는 법이죠. 배부른 채로 수련하는 건, 절구를 안고 험준한 산길을 오르는 것과 같잖아요? 얼마나 무거워요」\
+> ——엽석연
+>
+> 「마늘 공짜 서비스만 드렸는데 공짜 파까지 공략해 가실 줄이야! 수행자님의 재간을 당해낼 수 없어서 드리긴 했지만… 인터넷 게시판에 공짜 서비스 꿀팁 같은 걸 올리시지 않기만을 바라요!」\
+> ——각종 프로모션을 진행 중인 와이페이 반도 신규 매장 점장의 불평
 
 ## 기본 스탯
 

@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.8 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "Version 2.8 \"New: Eridan Sunset\" Update Announcement"
@@ -44,6 +52,22 @@ sources:
 | Japanese voice | Hayashi Yuu |
 | Chinese voice | 陈润秋 |
 | Korean voice | 이주승 |
+
+## Introduction
+
+> "Just a Starlight Knight passing through!"
+
+> "Huh? Billy's new equipment? He has been bugging me about getting an advance on his income to buy some big-ticket item, probably one of those limited-edition or discontinued paraphernalia or life-size collectible things again. I just hope he doesn't put it in our living room. I don't have time to deal with this right now. I'm working on closing this major deal—"\
+> — Nicole, whose voice suddenly gets cut off on the other end of the line
+>
+> "His new form? Yeah, I kinda expected it... But man, one thing did catch me off guard — he still remembers the red scarf."\
+> — Lighter
+>
+> "Wait, so you're saying your new equipment can turn into guns, cannons... anything at all? Really? Then can it dispense mackerel?! No...? How boring."\
+> — Nekomata, who gave Billy's equipment explanation trial a feedback score of 0
+>
+> "You think Starlight Knights are only born from the chosen few? Wrong. As long as you hold courage in the face of darkness, the starlight shall answer your call!"\
+> — "Starlight Knight" Season 2, Episode 7
 
 ## Base stats
 

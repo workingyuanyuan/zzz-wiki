@@ -13,6 +13,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「青如玉壺冰」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "1.1版本「臥底藍調」更新說明"
@@ -44,6 +52,22 @@ sources:
 | 日語配音 | 阿保まりあ |
 | 中文配音 | 皛四白 |
 | 韓語配音 | 김순미 |
+
+## 代理人介紹
+
+> 邂逅相遇，適我願兮。
+
+> 「前輩的從容是需要靠豐富的人生智慧堆砌的！」\
+> ——朱鳶
+>
+> 「青衣前輩嗎？坐在那裡。那縷灼熱的水汽，是她的狼煙。」\
+> ——治安局實習巡查員
+>
+> 「謝謝！是我丟的手……錶。您……舔這一下是正常流程嗎？」\
+> ——帶著失而復得喜悅（？）的民眾
+>
+> 「如此看來，閣下真是，既知公理，也識時務。」\
+> ——一部古裝武俠電影
 
 ## 基礎屬性
 

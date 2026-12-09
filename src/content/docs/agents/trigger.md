@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Sights of Asphodel Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/155217
   - title: "Version 1.6 \"Among the Forgotten Ruins\" Update Details"
@@ -46,6 +54,22 @@ sources:
 | Japanese voice | Nanjo Yoshino |
 | Chinese voice | 秦紫翼 |
 | Korean voice | 임은지 |
+
+## Introduction
+
+> "I see you."
+
+> "She rarely talks about her past... but I have absolute faith in her will, her abilities, her instincts, and, of course, her talent for managing the dorm."\
+> —Soldier 11
+>
+> "What a beautiful harmonica melody... Wait, there's no one here? C-Could it be a ghost?!"\
+> —A Defense Force soldier completely unaware of the person hiding in the nearby haystack
+>
+> "Knowing there's no shore at the end of this sea of suffering is precisely why rowing across it becomes the proof of our existence."\
+> —A synthesized voice of someone once marked as deceased
+>
+> "Twenty red bean buns sold out in an instant just 8 seconds ago, and the streets no longer carry their sweet aroma. It seems... I've encountered a worthy rival."\
+> —Tsukishiro Yanagi
 
 ## Base stats
 

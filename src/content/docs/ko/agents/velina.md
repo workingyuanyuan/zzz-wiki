@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "3.0 버전 「꿈속을 헤매는 이의 고백」 업데이트 공지"
@@ -53,6 +61,22 @@ sources:
 | 일본어 성우 | 斋藤千和 |
 | 중국어 성우 | 张安琪 |
 | 한국어 성우 | 신온유 |
+
+## 에이전트 소개
+
+> 「로스캘리퍼에 오신 것을 환영합니다. 저는 외무전략국 총무관이자 여러분의 가이드를 맡은——벨리나·에어기드입니다」
+
+> 「『어떤 일』이 저를 곤란하게 한다면, 빨리 처리하면 그만이죠. 만약, 『어떤 이』가 저를 곤란하게 한다면, 하…」\
+> ——최근 고민에 대해 이야기를 꺼내자, 총무관이 미소를 지으며 대답했다
+>
+> 「귀찮은 서류든 까다로운 어른이든, 곤란한 일이 생기면 벨리한테 맡겨봐. 벨리는 정말 효율적이니까!」\
+> ——안내하던 노르마가 묘책 하나를 전한다
+>
+> 「벨리나 님 말인가요? 물론 굉장히 믿음직하시죠! 다만… 무슨 사고를 치게 된다면, 너무 의지하지 않는 편이 좋아요. 해결은 해주실 테지만, 그 방식이 좀…」\
+> ——외무전략국 입사 연수회에서, 사람들이 서로 정보를 교환하고 있다
+>
+> 「웡나… 웡나…(다음은 내 차례야… 은발의 마녀… 가까이 오지 마… 천사님… 살려주세요…)」\
+> ——휴면 중인 「Bangboo」 시민의 로직 코어에 데이터 혼선이 발생한 듯하다
 
 ## 기본 스탯
 

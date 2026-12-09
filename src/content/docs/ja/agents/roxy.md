@@ -19,6 +19,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.2期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Ver.3.2「秘密と、過去と、彼女たちと」アップデート詳細"
@@ -49,6 +57,31 @@ sources:
 | 日本語ボイス | 赤﨑千夏 |
 | 中国語ボイス | 刘一蕾 |
 | 韓国語ボイス | 이보용 |
+
+## エージェント紹介
+
+> 「はあ、そうですかお嬢様…
+『すべて計画通り』とおっしゃるなら、迷子になって
+醜態を晒すのも計画のうちなのですね？」
+
+> 「『他の9人はどうした？』ですって？ロクシーはひとりで\
+> 十人分の働きをするのよ。覚えときなさいよね！」\
+> ——クラレッタ・フリンツ
+>
+> 『これで最後なんだからねっ！』――通算17回目\
+> 『いいわ、ほんのちょっとだけよっ！』――ほんのちょっと？予算の3.2倍が？\
+> 『はぁ！？わかってるっての！』――本当にわかってるんでしょうか？\
+> ――議事録に書き添えられた、ロクシーのメモ
+>
+> 「必ず左から右に、出版年の新しい順です。同じ年なら\
+> 著者の姓でアルファベット順、同一作者のシリーズは刊行順…\
+> 困ったらロクシーまで。間違ってもご自分だけで判断なさらないでください」\
+> ——フリンツ工房の本棚は、いつもきれいに整理されている
+>
+> 「もし君が深夜のヴィルリウムに迷い込み、\
+> 規則正しいハンマーの音を聞いたのなら…\
+> 辺りを見回すな。一言もしゃべるな…」\
+> ——ホブリング・クロウ探偵事務所特別番組『ヴィルリウム奇譚』
 
 ## 基礎ステータス
 

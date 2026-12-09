@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.1 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "Version 3.1 \"The Long Goodbye\" Update Announcement"
@@ -51,6 +59,25 @@ sources:
 | Japanese voice | Onishi Saori |
 | Chinese voice | 醋醋 |
 | Korean voice | 채림 |
+
+## Introduction
+
+> "So that makes us... 'accomplices'? Somehow that gets my heart racing way more than 'dance partners' ever could\~"
+
+> "So that makes us... 'accomplices'? Somehow that gets my heart racing way more than 'dance partners' ever could\~"\
+> Remielle Dan
+>
+> "Don't let that bad lady mess with your head! Next time we run into her, I—I'll get us both out!"\
+> — Cissia
+>
+> "Ehn nu nhe nah?!! (I never saw any suspicious woman with pink hair— Wait no, I didn't mention anything about her having pink hair!)"\
+> — A member of the En-Nah Gang whose lying module is in serious need of an upgrade
+>
+> "When you're reading this letter, I imagine much has changed."\
+> — "This Is How I Am"
+>
+> "The first-generation Void Hunters, ◼◼◼◼ and ◼◼◼◼, met their end during a high-risk Hollow mission a century ago, both perishing in the line of duty. All records pertaining to this mission have since been lost, leaving no further details to be found."\
+> —— "City of Miracles: A History of Eridu's Founding"
 
 ## Base stats
 

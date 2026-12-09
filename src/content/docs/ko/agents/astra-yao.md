@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「수천 개의 선율」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/129524
   - title: "1.5 버전 「반짝이는 이 순간」 업데이트 안내"
@@ -49,6 +57,23 @@ sources:
 | 일본어 성우 | 遠藤 綾 |
 | 중국어 성우 | 小N |
 | 한국어 성우 | 윤아영 |
+
+## 에이전트 소개
+
+> 다음 곡은 이 세상에 바치는\
+> 노래야!
+
+> 「아스트라, 이러다간 지각이야——좋아, 그럼 딱 1분 만이다, 약속한 거야」\
+> ——이블린 슈발리에
+>
+> 「아아, 여왕 폐하! 온 리두에서 가장 빛나는 별이시여! 모두의 마음을 물들일 수 있는 노랫소리를 가진 음악의 제왕이시여!」\
+> ——아이돌 얘기에 흥분한 스마트 로봇
+>
+> 「마스터, Fairy를 사용해 티켓팅을 할 경우 로봇으로 간주될 수 있습니다. 인간은 82밀리초 내에 티켓 구매 버튼을 누를 수 없어요」\
+> ——아스트라 콘서트 티켓팅을 회상하는 Fairy
+>
+> 「아직도 모르겠어? 여긴 자본이 지배하는 뉴에리두야. 그 인간들은 불붙인 성냥개비도 유일한 태양이라고 주장할 수 있는 작자들이라고!」\
+> ——수천 개의 댓글이 달린 논란의 로프넷 포럼 게시글
 
 ## 기본 스탯
 

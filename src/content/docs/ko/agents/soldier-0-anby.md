@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「찰나의 그림자」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/154645
   - title: "1.6 버전 「잊힌 폐허 위에서」 업데이트 안내"
@@ -46,6 +54,23 @@ sources:
 | 일본어 성우 | 種﨑敦美 |
 | 중국어 성우 | 宴宁 |
 | 한국어 성우 | 김보나 |
+
+## 에이전트 소개
+
+> 「대전 전 재정비. 음, 아주 클래식한 영화의 한 장면이죠」
+
+> 「뭐랄까… 엔비가 이 모습으로 돌아오니 마음이 복잡해. 저금통을 깰 때 쏟아지는 데니처럼 추억이 한 번에 쏟아져 들어오네. 엔비의 말을 빌리자면… 몽타주처럼?」\
+> ——니콜 데마라
+>
+> 「명성과 찬양에 집착하지 않고, 칼날에는 피에 대한 갈망도 없죠.\
+> 『증오』라고 해도 괜찮은 겁니까?」\
+> ——「트리거」
+>
+> 「6단지는 그렇게 크지도 않은데, 저 아이랑 매운 음식을 좋아하는 아이는 한 번도 마주친 적 없는 건가!?」\
+> ——쵸퍼 대장
+>
+> 「저의 절망과 갈망은, 당신의 눈길 한 번으로 태어난 『저주』일 뿐입니다. 그러니 당신이… 끊어내 주실 거죠?」\
+> ——생명일까, 빈껍데기일까? 아니면 기나긴 밤의 한숨일까?
 
 ## 기본 스탯
 

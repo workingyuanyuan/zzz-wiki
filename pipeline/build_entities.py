@@ -29,6 +29,8 @@ PINS = json.loads((REC / "pins.json").read_text(encoding="utf-8"))
 ENKA = CACHE / "enka" / PINS["enka"]["commit"]
 OFFICIAL = CACHE / "official"
 EDITIONS = {"en": "en-us", "zh-tw": "zh-tw", "ja": "ja-jp", "ko": "ko-kr"}
+# The character list is also read in the global site's zh-cn edition, for the agents' introductions.
+INTRO_EDITIONS = {**EDITIONS, "zh-cn": "zh-cn"}
 LANGS = ["en", "zh-tw", "zh-cn", "ja", "ko"]
 T2S = opencc.OpenCC("tw2s")
 
@@ -111,7 +113,7 @@ def main() -> int:
         return {l: locs[l].get(key, "") for l in LANGS}
 
     # Official characters, matched to Enka ids by the English name.
-    chars = {l: load(OFFICIAL / f"characters-{e}.json") for l, e in EDITIONS.items()}
+    chars = {l: load(OFFICIAL / f"characters-{e}.json") for l, e in INTRO_EDITIONS.items()}
     factions = {l: load(OFFICIAL / f"factions-{e}.json") for l, e in EDITIONS.items()}
     faction_by_channel = {}
     for l, items in factions.items():
@@ -148,6 +150,12 @@ def main() -> int:
         iid = official.get(k)
         return next((x for x in chars[lang] if x["iInfoId"] == iid), None) if iid else None
 
+    # Names of the agents and W-Engines that are not released, in every language: an introduction that
+    # names one is left out whole (a quotation is not cut), as no page names an unreleased entry.
+    unreleased = {n for kind, store in (("agent", avatars), ("w-engine", weapons)) for k, v in store.items()
+                  if (kind, k) not in rel for n in loc(v.get("Name") or v.get("ItemName")).values() if len(n) >= 2}
+    left_out = []
+
     agents = []
     for k, av in avatars.items():
         r = rel.get(("agent", k))
@@ -174,6 +182,18 @@ def main() -> int:
                 img = (ext.get("new-chara-cover-inner") or ext.get("chara-cover-inner") or [])
                 if img:
                     art = {"url": img[0]["url"], "official_id": x["iInfoId"]}
+        # The introduction and the line, as each edition gives them (HTML), in all five editions or none.
+        intro = {}
+        for l in INTRO_EDITIONS:
+            x = official_entry(k, l)
+            if x and x["sContent"].strip():
+                intro[l] = {"line": json.loads(x["sExt"]).get("chara-line", "").strip(), "html": x["sContent"]}
+        if intro and len(intro) != len(INTRO_EDITIONS):
+            sys.exit(f"{short['en']}: introduction only in {sorted(intro)}")
+        named = sorted({n for x in intro.values() for n in unreleased if n in x["line"] + x["html"]})
+        if named:
+            left_out.append((short["en"], named))
+            intro = {}
         if full.get("zh-tw") and T2S.convert(short["zh-tw"]) == short["zh-cn"]:
             full["zh-cn"] = T2S.convert(full["zh-tw"])
         weapon = str(av.get("WeaponId"))
@@ -196,6 +216,7 @@ def main() -> int:
             "core": core_steps(av),
             "release": {k2: r[k2] for k2 in ("version", "date", "clock", "notice")},
             "art": art,
+            "intro": intro or None,
         })
     for a in agents:
         # The table by promotion and the core skill steps add up to the Lv. 1 and Lv. 60 rows.
@@ -238,6 +259,8 @@ def main() -> int:
         (REC / name).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"agents {len(agents)}, W-Engines {len(wengines)}, Drive Disc sets {len(discs)}")
     print("no official entry:", [a["name"]["en"] for a in agents if not a["full_name"]])
+    print("no introduction:", [a["name"]["en"] for a in agents if not a["intro"]])
+    print("introduction left out, names an unreleased entry:", left_out)
     print("no faction:", sorted({(a["name"]["en"], a["faction_channel"]) for a in agents if not a["faction"]}))
     return 0
 

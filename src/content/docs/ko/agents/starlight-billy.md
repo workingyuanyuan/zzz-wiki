@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.8 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/164330
   - title: "2.8 버전 「뉴: 에리두의 일몰」 업데이트 공지"
@@ -44,6 +52,22 @@ sources:
 | 일본어 성우 | 林勇 |
 | 중국어 성우 | 陈润秋 |
 | 한국어 성우 | 이주승 |
+
+## 에이전트 소개
+
+> 「그저 지나가던——별빛 기사일 뿐이야!」
+
+> 「어? 빌리의 새 장비? 그러고 보니 얼마 전에 뭔 대단한 물건을 사겠다고 보수를 당겨 달라고 하긴 했는데, 또 한정판이니, 절판이니, 등신대 굿즈 같은 거겠지. 어쨌든 교활한 토끼굴의 거실에만 안 갖다 놓으면 돼. 지금은 그런 거 신경 쓸 여유 없어, 일단 눈앞의 큰 건부터——」\
+> ——전화기 너머로 니콜의 음성이 불안정해지더니 갑자기 끊어졌다
+>
+> 「새로운 형태? 어느 정도 예상했지만… 조금 의외인 게 하나 있어——그 빨간 스카프를 아직 기억하고 있다니」\
+> ——라이터
+>
+> 「네 말은, 네 새로운 장비로 총도 만들고 대포도 만들고… 뭐든지 만들 수 있다는 거지? 정말이야? 그럼 고등어도 만들어낼 수 있어?! …그건 안 된다고? 그럴 줄 알았어, 시시하네」\
+> ——빌리의 「무장 설명회」 테스트에 0점을 매긴 네코마타
+>
+> 「오직 선택받은 자들만이 별빛 기사가 될 수 있다고 생각하나? 아니, 어둠 앞에서도 용기를 품고 있다면——별빛은 너의 부름에 응답할지니!」\
+> ——〈별빛 기사〉 시즌 2 제7화
 
 ## 기본 스탯
 

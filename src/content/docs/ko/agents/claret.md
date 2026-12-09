@@ -18,6 +18,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.2 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "3.2 버전 「그녀들의 숨겨진 과거」 업데이트 공지"
@@ -48,6 +56,22 @@ sources:
 | 일본어 성우 | 植田佳奈 |
 | 중국어 성우 | 柳知萧 |
 | 한국어 성우 | 이이로 |
+
+## 에이전트 소개
+
+> 「두 눈 똑바로 뜨고 봐—— 포르셀로이 앞에 붙은 『플린트』 세 글자는 괜히 붙은 게 아니거든」
+
+> 「5분만 더 주무시겠다고요? 알겠습니다, 지금 바로 회의를 취소하겠습… 마음이 바뀌셨다고요? 알겠습니다, 지금 바로 의상을 준비해 드리겠습니다」\
+> ——록시·이프리타·프라이스
+>
+> 「이번 연구 프로젝트 예산이… 좀 많긴 하지만, 걱정할 필요 없어. 우리 가주님은 귀가 얇으시니까!」\
+> ——플린트 공방의 스승은 제자를 설득하며, 반드시 성공하겠다는 의지를 불태웠다
+>
+> 「클라렛 님이요? 총무관이라기보다는… 로스캘리퍼 전체의 큰 『채권자 』 같은 분이시죠」\
+> ——벨리나·에어기드
+>
+> 「\[긴급 요청\] 클라렛! 포르셀로이를 조금만 더 빌려줘! 운송 담당 「Bangboo」 50마리는 이미 출발했어, 걔네한테 물건만 넘겨주면 돼. 번거롭게 대접해 줄 필요는 없어\~」\
+> ——태양을 가져온 자의 긴급 메일이지만, 록시는 다과회가 끝난 후에 전달할 생각이다
 
 ## 기본 스탯
 

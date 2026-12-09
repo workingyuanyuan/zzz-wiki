@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「잿불의 챔피언」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/127095
   - title: "1.3 버전 「버추얼 리벤지」 업데이트 안내"
@@ -46,6 +54,22 @@ sources:
 | 일본어 성우 | 高橋広樹 |
 | 중국어 성우 | 张沛 |
 | 한국어 성우 | 정의한 |
+
+## 에이전트 소개
+
+> 무패의 챔피언에게 도전할 사람?
+
+> 「라이터가 무적이라는 건 본녀가 보증하죠. 싸움에서 진 적이 있어서 그러는 거 아니거든요!」\
+> ——루시아나 옥세시스 테오도로 드 몬테피오
+>
+> 「확실히, 외환선에서는 압도적인 실력으로 많은 문제를 해결할 수 있지. 하지만 모든 문제를 해결할 수 있는 건 아니야」\
+> ——빅대디
+>
+> 「저 불길한 『빨간 스카프』, 소문대로 아주 거슬린다니까」\
+> ——외환선에서 온 어느 싸움꾼
+>
+> 「환호와 박수 소리가 없더라도 진정한 챔피언입니다」\
+> ——퇴역한 용병
 
 ## 기본 스탯
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.4期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/161024
   - title: "Ver.2.4「遥かなる深淵に臨めども」アップデート詳細"
@@ -45,6 +53,26 @@ sources:
 | 日本語ボイス | 竹達彩奈 |
 | 中国語ボイス | 蔡书瑾 |
 | 韓国語ボイス | 박이서 |
+
+## エージェント紹介
+
+> 「クレームですか？まあまあそうプンスカしないでください～」「じゃーん！お客様の顔色に合わせた特別サービス、
+その名も『レッドで草』プランをご用意しました！」
+
+> 「おぬし、頻繁に『毒を吐いている』というのはまことか？\
+> このところ猛暑が続くゆえ、体に毒素が溜まっているのではあるまいな！」\
+> ――薬を抱えて慌ただしく駆け付けた盤岳
+>
+> 「ダイアちゃん？たまにはもっと後輩らしくしてもいいと思うなあ。\
+> さっきの条件…もっかい検討してくれないなら、お耳モフモフはもうおしまい！」\
+> ——流れを変えたいウサギのシリオン
+>
+> 「サポートの『Dialyn』さんが勧めてくれた『レスバお得プラン』のおかげで、通算\
+> 28回目のクレームも快適です！彼女はTOPSにクレームを入れ続ける勇気をくれました！」\
+> ――澄輝坪より愛を込めて
+>
+> 「あと少し…必ず、生きて…生きて帰るんだ…」\
+> ――時の彼方から聞こえる、消えない死者の声
 
 ## 基礎ステータス
 

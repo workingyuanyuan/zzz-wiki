@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「어둠 속에서 핀 꽃」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/155217
   - title: "1.6 버전 「잊힌 폐허 위에서」 업데이트 안내"
@@ -46,6 +54,22 @@ sources:
 | 일본어 성우 | 南條愛乃 |
 | 중국어 성우 | 秦紫翼 |
 | 한국어 성우 | 임은지 |
+
+## 에이전트 소개
+
+> 「당신이, 보입니다」
+
+> 「트리거는 과거에 대한 얘기를 잘 하지 않습니다… 하지만 저는 이 친구의 의지, 실력, 직감과 숙소를 정리하는 능력을 믿습니다」\
+> ——「11호」
+>
+> 「감미로운 하모니카 소리… 응? 주위에 아무도 없는데? 귀, 귀신?!」\
+> ——근처 짚 더미에 사람이 엎드려있는 걸 전혀 눈치채지 못한 방위군
+>
+> 「고해의 끝에는 피안이 없다. 그렇기에 우리가 노를 젓는 것이야말로 존재의 증명이다」\
+> ——사망한 것으로 알려진 어떤 사람의 합성된 목소리
+>
+> 「단팥빵이 8초 만에 매진됐는데, 거리에서 단팥빵 냄새를 거의 찾아볼 수가 없네요. 아무래도… 만만치 않은 상대를 만난 것 같아요」\
+> ——츠키시로 야나기
 
 ## 기본 스탯
 

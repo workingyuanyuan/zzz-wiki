@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『신원 조회 불가』」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "1.1 버전 「언더커버 R&B」 업데이트 안내"
@@ -55,6 +63,22 @@ sources:
 | 일본어 성우 | 嶋村侑 |
 | 중국어 성우 | 曾彤 |
 | 한국어 성우 | 장예나 |
+
+## 에이전트 소개
+
+> 에이, 지난번은 지난번이고 이번엔 진짜야. 믿어주라\~
+
+> 「프랭크 말이지… 신사 중의 신사지. 빵을 먹을 때마저 우아하더라니까」\
+> ——힘겹게 조사를 수락한 부잣집 아가씨
+>
+> 「앤은 우리 최고의 직원이지! 다들 추가 근무를 꺼리는데 글쎄 나서서 맡으려고 하더라니까」\
+> ——흔쾌히 조사를 수락한 편의점 사장
+>
+> 「여기 카일리가 얼마나 많은지 알아요? 바쁘니까 딴 사람 알아보세요」\
+> ——신입 순찰대원 휴대폰에 담긴 음성 메시지
+>
+> 「순찰대원님\~ 절 찾으셨다던데\~?」\
+> ——신입 치안 순찰대원 앞에 있는, 스스로를 「엠마」라 칭하는 사람…?
 
 ## 기본 스탯
 

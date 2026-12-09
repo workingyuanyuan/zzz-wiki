@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
@@ -48,6 +56,16 @@ sources:
 | Japanese voice | Kobayashi Chikahiro |
 | Chinese voice | 王宇航 |
 | Korean voice | 장민혁 |
+
+## Introduction
+
+> Your personal attendant Lycaon,\
+> at your service.
+
+> Can resolve any matter. The most trusted of attendants, and solid support for any team.\
+> Rational and wise, a true gentleman who can't tolerate a single stain.\
+> Offers absolute loyalty to the one he decides to follow.\
+> Though outwardly sophisticated and rational, his innate feral character will reveal itself when faced with certain dangers.
 
 ## Base stats
 

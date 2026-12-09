@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.3 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/160694
   - title: "Version 2.3 \"Memories of Dreams Bygone\" Update Details"
@@ -45,6 +53,22 @@ sources:
 | Japanese voice | Hara Yumi |
 | Chinese voice | 张晔 |
 | Korean voice | 김서현 |
+
+## Introduction
+
+> "I wish stories never end — then I'd have the courage to keep turning pages forever."
+
+> "Nothing new under the sun, huh? Why don't you try asking her about it?"\
+> — Ukinami Yuzuha
+>
+> "Don't let her slow talking fool you. When she's typing, she's lightning fast! She can keep three different conversations in the same group chat going at full steam all at once!"\
+> — Lucia
+>
+> "While sharing spooky stories late one night, she suddenly said 'I saw your childhood self in the Hollow.' No joke, that was the first time a ghost story made me break out in cold sweat."\
+> — Komano Manato
+>
+> “Every ship's keel is engraved with the path home, and the blood-stained end will ultimately crash upon the shore of departure.”\
+> — A person staring at the horizon, unbothered by the fishy scent carried in by the sea breeze
 
 ## Base stats
 

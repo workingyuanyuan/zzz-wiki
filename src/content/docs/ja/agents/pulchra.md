@@ -19,6 +19,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「瞬雷に映る影」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/154645
   - title: "Ver.1.6「忘却の廃墟にて」アップデート詳細"
@@ -61,6 +69,26 @@ sources:
 | 日本語ボイス | 藤原夏海 |
 | 中国語ボイス | 潘丹妮 |
 | 韓国語ボイス | 손선영 |
+
+## エージェント紹介
+
+> 「私は勝者にしっぽを振る――そして、勝者はいつだって私さ」
+
+> 「たしかにあん時はひと悶着あった…けど、ぜんぶ過ぎたことだぜ！\
+> 覇者たるもの、デケェ皿を持ってねぇとな！」\
+> ——キング・シーザー
+>
+> 「うちに入るのは構いませんけど、私のシャンプーを使おうものなら——\
+> いえ、ネコのシリオンはお風呂嫌いですものね？とんだ杞憂でしたわ～」\
+> ——ルシアーナ・オクシスィース・テオドロ・デ・モンテフィーノ
+>
+> 「プルクラには気ぃ付けろ！あいつは恩知らずで、ズル賢くて、\
+> 恩知らずな女だ！できることなら、関わりたくもねぇ！」\
+> ——ベルラム
+>
+> 「診断：軽いやけど。\
+> 医師からの所見：尻尾がモフけりゃ、医者はいらない」\
+> ——郊外のボロい診療所にある、しわくちゃの診断書
 
 ## 基礎ステータス
 

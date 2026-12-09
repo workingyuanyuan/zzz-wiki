@@ -19,6 +19,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
@@ -47,6 +55,22 @@ sources:
 | 일본어 성우 | 井口裕香 |
 | 중국어 성우 | 穆雪婷 |
 | 한국어 성우 | 정해은 |
+
+## 에이전트 소개
+
+> 내가 바로 벨로보그 중공업의 사장 콜레다야
+
+> **작고 귀엽지만 전투력은 「흉악」하다**\
+> 키가 작은 건 사실이지만, 공업용 망치를 자유자재로 휘두를 수 있는 것 또한 사실이다.
+>
+> **「흉악」한 소녀이지만, 사장이다**\
+> 벨로보그 중공업의 보스, 젊디젊은 선장이다.
+>
+> **솔선수범하는 사장**\
+> 사무실에 앉아 있는 것보다 현장에서 일하는 걸 더 좋아한다.
+>
+> **솔선수범하지만, 귀엽다**\
+> 성숙한 척해도 가끔 드러나는 천진함을 속일 수 없다. 그녀는 사람들을 이끄는 동시에 사람들의 보살핌을 받는다.
 
 ## 기본 스탯
 

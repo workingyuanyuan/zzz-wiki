@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.1版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/158277
   - title: "2.1版本「遲吟的浪湧」更新說明"
@@ -53,6 +61,22 @@ sources:
 | 日語配音 | 田中美海 |
 | 中文配音 | 多多 |
 | 韓語配音 | 박시윤 |
+
+## 代理人介紹
+
+> 「這……這種程度的挑戰，泰姆菲爾德家族的後人才不會退縮！」
+
+> 「我還以為貴族的善良都是源於丁尼太多的天真，但你和他們不同……你的善良是天生的，當然，天真也是。」\
+> ——浮波柚葉
+>
+> 「『蒙特夫小姐……要不要嘗試一下對稱的雙馬尾呢？我們家的女僕對此很有一手。』，這是愛麗絲鼓起勇氣對我說的第一句話。」\
+> ——陷入回憶的露西
+>
+> 「連那些艱澀的以太科學都能學會的小姐，怎麼就是看不懂價格標籤呢……」\
+> ——泰姆菲爾德家的女僕總嘆氣
+>
+> 「不管多麼不起眼的礦石，只要沾上『輝瓷』這兩個字，就是另一副身價了。所謂的名門，本質上不也是如此嗎？」\
+> ——達米安·布萊克伍德
 
 ## 基礎屬性
 

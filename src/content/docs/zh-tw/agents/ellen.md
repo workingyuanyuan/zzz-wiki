@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「慵懒逐浪」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「慵懶逐浪」調頻說明"
@@ -55,6 +63,22 @@ sources:
 | 日語配音 | 若山詩音 |
 | 中文配音 | 蕭清源 |
 | 韓語配音 | 이지나 |
+
+## 代理人介紹
+
+> 啊，又是麻煩的委託……果然該換個班表。
+
+> **三言兩語，簡單一點**\
+> 麻煩的事情在這裡是行不通的，一切從簡。
+>
+> **勞逸結合，輕鬆一點**\
+> 適時休息，當然是為了工作……的時候不要那麼心煩。
+>
+> **全神貫注，小心一點**\
+> 怕她不認真，也怕她過於認真，好在受苦的是敵人。
+>
+> **剝開糖紙，甜蜜一點**\
+> 把棒棒糖叼在嘴哩，把少女的心思藏在懷裡。
 
 ## 基礎屬性
 

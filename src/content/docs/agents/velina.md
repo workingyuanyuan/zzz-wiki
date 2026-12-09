@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.0 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "Version 3.0 \"A Sleepwalker's Confession\" Update Announcement"
@@ -53,6 +61,22 @@ sources:
 | Japanese voice | Saito Chiwa |
 | Chinese voice | 张安琪 |
 | Korean voice | 신온유 |
+
+## Introduction
+
+> "Welcome to Roscaelifer. I'm Velina, head of the External Strategy Department. I'll be your guide."
+
+> "If something's bugging me, I'll deal with it appropriately. If someone's bugging me, heh..."\
+> — The administrative director, replying with a smile when the topic shifts to her recent worries
+>
+> "Whether it's annoying paperwork or stubborn adults causing you trouble, just let her handle it. Veli's a highly efficient problem solver!"\
+> — Norma, dropping a piece of advice in the middle of a tour
+>
+> "The chief? Oh yeah, she's really reliable! But... if you find yourself in hot water, best not lean on her too much. She'll fix your mess, alright, but the way she goes about it..."\
+> — An External Strategy Department officer, swapping intel during orientation
+>
+> "Ehn-nzz... ZZZehn-nhe... (I'm next... Silver-haired witch... stay away... Save me... Miss angel...)"\
+> — A hibernating Bangboo citizen, whose logic core's data seems to have been scrambled
 
 ## Base stats
 

@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Electric Reflection Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/154645
   - title: "Version 1.6 \"Among the Forgotten Ruins\" Update Details"
@@ -46,6 +54,22 @@ sources:
 | Japanese voice | Tanezaki Atsumi |
 | Chinese voice | 宴宁 |
 | Korean voice | 김보나 |
+
+## Introduction
+
+> "Suiting up before the big battle. Hmm, a classic movie trope."
+
+> "I don't know... Seeing Anby back in this outfit stirs up such a mess of thoughts. Memories come rushing in, like a piggy bank full of Dennies smashed open. As Anby would put it, isn't this what they call... a montage?"\
+> —Nicole Demara
+>
+> "No desire for praise or adoration, no thirst for blood on your blade... Could 'hatred' even find its place there?"\
+> —Trigger
+>
+> "Sixth Street isn't even that big — how has she never crossed paths with that spicy-food-loving girl?!"\
+> —General Chop
+>
+> "My despair and longing are merely a curse born from the moment your gaze fell upon me. You... You will break it, won't you?"\
+> —Is it life? A hollow shell? Or merely a sigh in the eternal night?
 
 ## Base stats
 

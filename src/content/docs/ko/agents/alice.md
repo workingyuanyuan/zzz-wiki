@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.1 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/158277
   - title: "2.1 버전 「서서히 밀려드는 파도」 업데이트 안내"
@@ -53,6 +61,22 @@ sources:
 | 일본어 성우 | 田中美海 |
 | 중국어 성우 | 多多 |
 | 한국어 성우 | 박시윤 |
+
+## 에이전트 소개
+
+> 「타… 타임필드 가문의 후예는 이 정도 도전에는 절대 물러서지 않아요!」
+
+> 「전엔 귀족들이 상냥하게 구는 이유는 데니가 너무 많은 탓에 순진하기 짝이 없어 그런 거라고 생각했죠. 하지만 당신은 달라요. 당신의 선함은 타고난 거예요. 물론… 그 순진함도요」\
+> ——우키나미 유즈하
+>
+> 「『몬테피오 아가씨… 대칭으로 된 양갈래 머리를 시도해 보시는 건 어떠세요? 저희 가문 메이드가 그 머리 스타일을 참 잘해요』——이건 앨리스가 용기 내어 제게 처음 건넨 말이었어요」\
+> ——추억에 잠긴 루시
+>
+> 「그 복잡한 에테르 과학도 익힐 수 있는 아가씨께서 왜 가격표를 보는 법은 모르시는 걸까…」\
+> ——타임필드 가문 메이드의 한숨
+>
+> 「아무리 평범한 광석이라도 『포르셀룸』라는 이름만 붙으면 값어치가 완전히 달라지죠. 명문가라는 것도, 본질은 같지 않나요?」\
+> ——다미안 블랙우드
 
 ## 기본 스탯
 

@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「千千闕音」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/129524
   - title: "1.5版本「閃耀的此刻」更新說明"
@@ -49,6 +57,22 @@ sources:
 | 日語配音 | 遠藤 綾 |
 | 中文配音 | 小N |
 | 韓語配音 | 윤아영 |
+
+## 代理人介紹
+
+> 接下來的歌，獻給這個世界！
+
+> 「小姐，你該起床了，我們馬上就要遲到——好，那就再睡一分鐘。說好了喔。」\
+> ——伊芙琳·舒瓦利耶
+>
+> 「女王大人，是麗都最閃亮的星辰！是擁有滿分感染力歌聲的音樂帝王！」\
+> ——一位談及偶像激動不已的智慧機器人
+>
+> 「根據主人的指示，使用Fairy購票將會被界定為用超能力做壞事，因為人類無法在82毫秒內按下購票按鈕。」\
+> ——回憶起搶購耀嘉音演唱會門票經歷的Fairy
+>
+> 「還不明白嗎？在資本隻手遮天的麗都，他們隨便劃開一根火柴，都能宣稱這是唯一的太陽！」\
+> ——繩網論壇中一篇有千則留言的爭議文章
 
 ## 基礎屬性
 

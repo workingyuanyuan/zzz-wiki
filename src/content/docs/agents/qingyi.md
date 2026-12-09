@@ -13,6 +13,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Untainted Jade Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "Version 1.1 \"Undercover R&B\" Update Details"
@@ -44,6 +52,22 @@ sources:
 | Japanese voice | Abo Maria |
 | Chinese voice | 皛四白 |
 | Korean voice | 김순미 |
+
+## Introduction
+
+> A chance encounter, just as I had hoped.
+
+> "Qingyi's composure stems from her wealth of life experience!"\
+> — Zhu Yuan
+>
+> "Qingyi? She's sat over there. See that piping-hot rising steam? That'll lead you to her."\
+> — Public Security Rookie Patrol Officer
+>
+> "Thank you! That's the watch I... lost. Th—The part where you licked it... Was that standard procedure?"\
+> — A citizen who is happy (?) to get their lost property back
+>
+> "It seems, Master, that you are well-versed in not only principles but also current affairs."\
+> — Quote from a historical martial arts movie
 
 ## Base stats
 

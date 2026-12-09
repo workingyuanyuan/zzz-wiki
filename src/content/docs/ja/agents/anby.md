@@ -19,6 +19,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『該当する人物なし』」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "「賜暇の心月」変調詳細"
@@ -57,6 +65,15 @@ sources:
 | 日本語ボイス | 種﨑敦美 |
 | 中国語ボイス | 宴宁 |
 | 韓国語ボイス | 김보나 |
+
+## エージェント紹介
+
+> ターゲットを確認、行動開始。
+
+> 謎に包まれた少女。自分のことを一切語らないため、まるで過去がないように見える。\
+> 性格は冷静沈着。長年の訓練を受けてきたかのような、効率的で洗練された戦闘スタイルを持つ。\
+> ひょんなことからニコに「拾われ」、「邪兎屋」の一員となった。それ以降、ニコには刷り込み効果に近い感情を持っている。\
+> 一番の趣味は映画鑑賞。しかし常識に欠けるため、よく物語の内容を本当のことだと信じてしまう傾向にある。
 
 ## 基礎ステータス
 

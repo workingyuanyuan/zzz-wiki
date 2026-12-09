@@ -16,6 +16,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.3期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "Ver.2.3「いまでも夢を覚えていますか」アップデート詳細"
@@ -50,6 +58,26 @@ sources:
 | 日本語ボイス | 興津和幸 |
 | 中国語ボイス | 李卓霆 |
 | 韓国語ボイス | 서정익 |
+
+## エージェント紹介
+
+> 「面倒ごとか？オレの後ろに隠れとけ」
+
+> 「ちょ、真斗！まだ行かないでってば！？\
+> ちゃんとルールを守らないとダメな怪談なんだから、最後まで聞いてよ～！」\
+> ——7つの注意事項のうち3つしか伝えていない浮波柚葉
+>
+> 「驚きのお味だったのだわ！貴方は、インスタントラーメンを\
+> こんなにおいしく作れるのね…とても勉強になったのだわ！」\
+> ——アリス
+>
+> 「くっ…社割か？ポイント決済か？真斗くんめ…\
+> さては店員に何か術法を使ったなぁ！？」\
+> ――値切ったにも関わらず、もっと安く買えたと知って愕然とする潘引壺
+>
+> 「まだオレたちの差ってやつが理解（わか）んねぇか？オレは\
+> 一点の曇りもなく『狛野真斗』のために剣を振るえんだ。アンタと違ってなぁ！」\
+> ——霧の中で屈折する「夢」
 
 ## 基礎ステータス
 

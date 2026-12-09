@@ -16,6 +16,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「달빛 아래 휴식」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/126713
   - title: "1.3 버전 「버추얼 리벤지」 업데이트 안내"
@@ -48,6 +56,22 @@ sources:
 | 일본어 성우 | 名塚佳織 |
 | 중국어 성우 | 菊花花 |
 | 한국어 성우 | 권다예 |
+
+## 에이전트 소개
+
+> 대공동 6과 부과장 츠키시로 야나기, 인사 올립니다
+
+> 「단팥빵이 그렇게 맛있나요? 야나기 언니가 자기 도시락을 저 먹으라고 주더라고요. 그러고는 또 단팥빵을 먹으러 가버렸어요」\
+> ——소우카쿠
+>
+> 「츠키시로 부과장님은 정말 못 말린다니까요. 부과장님 사전에 융통성이란 단어는 없을걸요?」\
+> ——아사바 하루마사
+>
+> 「야나기, 보고서를 정말 과장만 쓸 수 있는 게 맞아요? 뭐라고요…? 그 규정을 바꾸려면 또 보고서를 써야 한다고요?」\
+> ——호시미 미야비
+>
+> 「오늘 츠키시로 야나기 부과장님 생일인가요?」\
+> ——어버이날 당일 야나기의 책상에 꽃이 잔뜩 쌓여있는 걸 본 대공동부 신입
 
 ## 기본 스탯
 

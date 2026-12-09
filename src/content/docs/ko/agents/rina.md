@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
@@ -48,6 +56,23 @@ sources:
 | 일본어 성우 | 新井里美 |
 | 중국어 성우 | 张若瑜 |
 | 한국어 성우 | 이은조 |
+
+## 에이전트 소개
+
+> 이번 주인님은 당신인가요?\
+> 리나가 당신을 모시겠습니다
+
+> **「한여름 밤의 꿈 무곡」**\
+> 세련되고 부드러우면서도 감미로운 선율이 리나의 몸짓에서 자연스럽게 흘러나온다
+>
+> **「뒤엉킨 운명 협주곡」**\
+> 인형들이 보여주는 추가 악장으로 모든 귀를 쫑긋 세우고 듣는 게 좋을 것이다
+>
+> **「신세계 교향곡」**\
+> 격정적인 와중에도 우아함을 잃지 않는다. 사람을 때릴 때도 여전히 아름답다
+>
+> **「슬픈 침묵의 소나타」**\
+> 리나가 주방으로 들어갈 때면 많은 이의 머릿속에 울려 퍼지는 BGM이다
 
 ## 기본 스탯
 

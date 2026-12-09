@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.1期間限定チャンネル"
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "Ver.3.1「ロング・グッドバイ」アップデート詳細"
@@ -51,6 +59,26 @@ sources:
 | 日本語ボイス | 大西沙織 |
 | 中国語ボイス | 醋醋 |
 | 韓国語ボイス | 채림 |
+
+## エージェント紹介
+
+> 「私たち、もう『共犯者』だもんね？『ダンスパートナー』よりドキドキしちゃう」
+
+> 「だからぁ、あの手羽先女に入れ込んじゃダメって言ってんの！絶対\
+> なんか騙されてんだから！次に会ってたらあーし、問答無用で引っぺがすかんね！」\
+> ——シーシィア
+>
+> 「ンナ？ナ？ンナナナ！（ピンク髪の怪しい人なんて見てないよ――えっ？\
+> 別にピンク髪とは言ってない？あわわ、知らない知らない！）」\
+> ——虚言モジュールの改善が必要なンナ・ギャングのメンバー
+>
+> 「この手紙を読んでいるとき、お前も、お前の世界も…\
+> ぜんぶ、変わってるだろう」\
+> ――『私たちのあるべき姿』
+>
+> 「初代虚狩り、◼◼◼◼と◼◼◼◼◼は百年前の任務中、高危険度ホロウにて不測の事態に遭遇し、\
+> 共に殉職。当該任務に関する記録は紛失しており、これ以上の詳細は不明」\
+> ——『奇跡の都——エリー都建創史』
 
 ## 基礎ステータス
 

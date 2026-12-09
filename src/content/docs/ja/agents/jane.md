@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『該当する人物なし』」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "Ver.1.1「ネズミ色のブルース」アップデート詳細"
@@ -55,6 +63,23 @@ sources:
 | 日本語ボイス | 嶋村侑 |
 | 中国語ボイス | 曾彤 |
 | 韓国語ボイス | 장예나 |
+
+## エージェント紹介
+
+> ああん、昔のことなんてもういいじゃない。\
+> こっちが本当…信じて？
+
+> 「フランクは…確かに稀に見る紳士ですわ。カップラーメンを食べる姿でさえ優雅ですもの」\
+> ——しぶしぶ聴取に応じた富豪のお嬢様
+>
+> 「アンネはうちで一番の従業員だよ！みんな嫌がる夜勤だって、あの子は進んで全部のシフトに入ってくれたんだ」\
+> ——快く聴取に応じたコンビニ店長
+>
+> 「あのな、ここにはケリーが百人もいるんだぞ。忙しいんだから、自分で来て探しな」\
+> ——新米治安巡査のスマホにあるボイスメッセージ
+>
+> 「巡査さん、アタイを探してるのよね？」\
+> ——新米治安巡査の前に現れた、自称「エマ」…？
 
 ## 基礎ステータス
 

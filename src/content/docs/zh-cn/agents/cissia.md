@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.7版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "2.7版本「英雄不死于往昔」更新公告"
@@ -43,6 +51,22 @@ sources:
 | 日语配音 | ファイルーズあい |
 | 中文配音 | 降温 |
 | 韩语配音 | 김이안 |
+
+## 代理人介绍
+
+> 「你们说的『爱』和『责任』可真复杂。我只知道——喜欢的，就咬住不放\~」
+
+> 「谁是治安局的？你说的是我？求求你，别说这种鬼故事！」\
+> ——被问起她成为案件专员的经过时
+>
+> 「她这个月的报销款项是…3面橱窗玻璃、1辆旧能源轿车、还有…27碗蛋包饭？别多问，转至长官的个人账户即可，这些案件专员的花费从来不走公账，也不需要理由。」\
+> ——都市秩序部的财务核算专员正在告知新来的同事
+>
+> 「对她的合作评价吗？大概是绝对不会把饭分给别人吃的，自私又可爱的『同事』吧\~」\
+> ——简
+>
+> 「她总是一见到我就腿软…难道是我向她打招呼的声音太大了吗？」\
+> ——朱鸢
 
 ## 基础属性
 

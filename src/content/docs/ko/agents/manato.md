@@ -16,6 +16,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.3 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "2.3 버전 「지난날의 꿈을 기억하는가」 업데이트 안내"
@@ -51,6 +59,22 @@ sources:
 | 일본어 성우 | 興津和幸 |
 | 중국어 성우 | 李卓霆 |
 | 한국어 성우 | 서정익 |
+
+## 에이전트 소개
+
+> 「혹시라도 무슨 일이 생기면 내 뒤로 숨어」
+
+> 「잠깐, 왜 곧바로 나서는 거야!?나폴리탄 괴담을 조사하는 첫 번째 단계는 규칙을 끝까지 듣는 거 아냐!?」\
+> ——이제 막 주의사항을 7분의 3 가량 전달한 우키나미 유즈하
+>
+> 「정말 놀라운 맛이야! 코마노 씨, 라면으로도 이렇게 맛있는 요리를 만들 수 있다는 걸 알려줘서 고마워\~」\
+> ——앨리스
+>
+> 「직원 할인인가? 아니면 포인트 할인? 설마 이 녀석이 노점상에 무슨 술법이라도 걸어둔 건가!?」\
+> ——시장에서 흥정 후 자신이 최저가를 제시한 게 아니라는 걸 안 반인호
+>
+> 「우리의 차이를 아직도 모르겠어? 나는 순수하게 『코마노 마나토』를 위해 검을 휘두를 수 있지만, 넌 아니지」\
+> ——짙은 안개 속 굴절된 「꿈」
 
 ## 기본 스탯
 

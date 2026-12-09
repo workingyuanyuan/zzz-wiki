@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「곧게 발사된 총알」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/155216
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
@@ -41,6 +49,19 @@ sources:
 | 일본어 성우 | 井上麻里奈 |
 | 중국어 성우 | Mace |
 | 한국어 성우 | 이주은 |
+
+## 에이전트 소개
+
+> 도시 관리부 형사팀 소속 분대장 주연, 출격 준비 완료
+
+> **「우리 딸이 어찌나 자랑스러운지, 시장에도 데려가고 싶더라니까!」**\
+> ——엄마의 148번째 음성 메시지\
+> **「완벽함을 추구하는 자의 걱정은 불변함에 있다」**\
+> ——후배 같은 선배\
+> **「대장님께서 해결하지 못하는 털복숭이들은 다 제게 맡기세요!」**\
+> ——신입 치안관\
+> **「지금은 대장님이지만 나중엔 국장님이라고 부르게 되겠지\~?」**\
+> ——야간근무 수석
 
 ## 기본 스탯
 

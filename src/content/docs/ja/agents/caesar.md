@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「燃ゆる桂冠」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/126046
   - title: "Ver.1.2「ツール・ド・インフェルノ」アップデート詳細"
@@ -52,6 +60,25 @@ sources:
 | 日本語ボイス | 佐藤利奈 |
 | 中国語ボイス | 苏子芜 |
 | 韓国語ボイス | 김보민 |
+
+## エージェント紹介
+
+> オレ様がカリュドーンの子のドン、シーザーだ！
+
+> 「名前の通りでしてよ。頭の中はサラダみたいに単純ですの」\
+> ——ルシアーナ・オクシスィース・テオドロ・デ・モンテフィーノ
+>
+> 「アネゴ！！！紹介するぜ、\
+> こっちはニコのおゃ…えっと…こっちはアンビーだ!」\
+> ——ビリー・キッド
+>
+> 「あいつは烈火の戴冠を待つ身だ。きっと\
+> あれの父親よりも上手くやれると…俺は信じている」\
+> ——ビッグダディ
+>
+> 「えっ…？」\
+> ——シーザーの足の小指にぶつかって折れた\
+> テーブルの脚（が、もし話せたら）
 
 ## 基礎ステータス
 

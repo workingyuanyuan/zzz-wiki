@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.7 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/163213
   - title: "Version 2.7 \"Champions Never Fall to the Past\" Update Announcement"
@@ -48,6 +56,22 @@ sources:
 | Japanese voice | Takao Kanon |
 | Chinese voice | 杜晴晴 |
 | Korean voice | 임지연 |
+
+## Introduction
+
+> "Next, it's punishment time, reserved only for well-behaved kids\~ Oh my, looks like someone's already getting excited?"
+
+> "Pfft— That's not crying, Xiao'Yu! That's just a whole performance piece with your face!"\
+> — The hot sauce on her fingers can elicit tears, but it can also turn her bandmates' tears into laughter
+>
+> "N—Nangong! Don't tell me... That dance move is actually much easier for humans?! I don't buy it!"\
+> — Even Constructs seem rushed and frantic before a genius who moves with such effortless grace.
+>
+> "I'm jealous of little Nangong... When pulling all-nighters, her feathers and halo don't fall off... Now that's what I call a real 'creator's advantage,' huh?"\
+> — The only "real" halo and wings in the group, such that even the vocal coach was moved by it
+>
+> "My biggest headache? It's gotta be 'keeping those two in check'... My greatest joy? I already told you that too\~"\
+> — At the Angels of Delusion, everyone's got their own responsibilities, and she's the one that dictates those responsibilities
 
 ## Base stats
 

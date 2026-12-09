@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V1.7 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/155886
   - title: "Version 1.7 \"Bury Your Tears With the Past\" Update Details"
@@ -44,6 +52,22 @@ sources:
 | English voice | Jimmie Yamaguchi |
 | Japanese voice | Fukuyama Jun |
 | Korean voice | 김혜성 |
+
+## Introduction
+
+> "My dear friend, I'll be back, like an avalanche."
+
+> "It is precisely because we are living in this era of disasters that I cannot acknowledge the so-called 'justice' he believes in. Carving out a malignant tumor forcefully with sharp claws will ultimately leave only a scar named vengeance."\
+> — Lycaon
+>
+> "Compared to mutual interests, blood ties are a stronger shackle. That is why I am quite at ease with your despicable and insidious nature."\
+> — An anonymous nobleman
+>
+> "A charity event? In reality, it's nothing more than a method for those self-righteous hypocrites to collude in secret. Criminals? Those people in Mockingbird should be considered heroes instead!"\
+> — A top-rated comment under another news article about a collection theft incident
+>
+> "Know your counterfeit currency to prevent counterfeit scams. Everyone has a responsibility to protect your Dennies."\
+> — Reminder from the New Eridu Public Security
 
 ## Base stats
 

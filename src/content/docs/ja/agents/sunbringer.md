@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.4期間限定チャンネル"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "Ver.3.4「ついには長き、日の終わり」アップデート詳細"
@@ -45,6 +53,29 @@ sources:
 | 日本語ボイス | 大原さやか |
 | 中国語ボイス | 张若瑜 |
 | 韓国語ボイス | 소연 |
+
+## エージェント紹介
+
+> 「『サンブリンガー』——この名は世界の希望であり、我ら三人が肩を並べて歩むという誓いでもある」
+
+> 「あんたたち三人には、言いたいことが山ほどあるんだから…\
+> 合金のことじゃないわよ！みんなに隠し事して、自分たちで全部しょいこんで…\
+> とにかく…無事に帰ってこなかったら承知しないんだからねっ！」\
+> ——クラレッタ
+>
+> 「苦しみは黙って自分のもの、希望は未来にいるみんなのもの…\
+> そういうとこは彼女そっくり。もちろんキミたちは彼女じゃないけど、\
+> 彼女の理想と願い、そして愛そのもの。だから旧友として頼ってくれていいよ。\
+> その希望を、もっと高いところへ届けたいなら…私は喜んで手伝うから」\
+> ——レミエール
+>
+> 「私たちは、子供の頃からサンブリンガー様の物語を聞いて育ちます。\
+> だからでしょうかね。たとえこの空が崩れ落ちようと…サンブリンガー様たちが\
+> いる限り、ロスカリファは決して墜ちないのだと信じられるのは」\
+> ——とあるロスカリファの市民
+>
+> 「なあ、お前には『見えてる』。教授と違ってな…だろ？」\
+> ——████████
 
 ## 基礎ステータス
 

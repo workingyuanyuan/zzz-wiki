@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「露电倒影」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/154645
   - title: "1.6版本「在被遗忘的废墟之上」更新说明"
@@ -61,6 +69,22 @@ sources:
 | 日语配音 | 藤原夏海 |
 | 中文配音 | 潘丹妮 |
 | 韩语配音 | 손선영 |
+
+## 代理人介绍
+
+> 「我只对赢家忠诚，而赢家，永远是我。」
+
+> 「即便我们结下过梁子，但现在都过去了，身为霸主嘛，就是要…化肉干为金箔！」\
+> ——凯撒·金
+>
+> 「加入我们也就罢了，你这个浑身是毛的家伙要是敢用本小姐的洗发水…噢\~差点忘了，你们猫希人连澡都不喜欢洗。」\
+> ——露西亚娜·奥克希斯·提奥多·德·蒙特夫
+>
+> 「警惕波可娜！她忘恩负义、阴险狡诈而且忘恩负义！除非迫不得已，不然我可不想跟她沾上关系。」\
+> ——巴罗姆
+>
+> 「轻度灼伤。专家建议：尾大，无需多炎。」\
+> ——一张外环破旧诊所内被揉烂的诊单
 
 ## 基础属性
 

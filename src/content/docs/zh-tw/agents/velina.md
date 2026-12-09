@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "3.0版本「某個夢遊者的自白」更新公告"
@@ -53,6 +61,22 @@ sources:
 | 日語配音 | 斋藤千和 |
 | 中文配音 | 張安琪 |
 | 韓語配音 | 신온유 |
+
+## 代理人介紹
+
+> 「歡迎來到羅斯凱利法，我是外務籌策局總務官，也是諸位此行的嚮導——維琳娜·艾嘉德。」
+
+> 「要是某件事讓我苦惱，盡快處理妥當就好。要是某個人讓我苦惱，呵……」\
+> ——聊到最近煩惱的話題，總務官小姐微笑回應
+>
+> 「不管是討厭的文書還是難纏的大人，要是遇到麻煩，就去找她擺平吧，小維的效率可是很高的！」\
+> ——導覽中的諾姆送上了錦囊一則
+>
+> 「你說長官？她當然很可靠！不過……要是你捅了什麼簍子，還是不要太依賴她為妙。她是可以幫你解決，可是具體的解決方式就……」\
+> ——外務籌策局的入職培訓會上，他們正在交換資訊
+>
+> 「嗡呢……嗡呢……（下一個就輪到我了……銀髮魔女……不要過來……天使大人……救救我……）」\
+> ——休眠中的邦布市民，邏輯核心中似乎產生了資料亂流
 
 ## 基礎屬性
 

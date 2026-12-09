@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Mellow Waveride Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "Ember-Crowned Overlord Channel Details"
@@ -62,6 +70,23 @@ sources:
 | Japanese voice | Kamio Shinichiro |
 | Chinese voice | 萧翟 |
 | Korean voice | 장서화 |
+
+## Introduction
+
+> Tough job? I got this!
+
+> **Leads Others in His Passion for Work**\
+> A senior staff member of Belobog\
+> Industries, he's an onsite project manager who's always ready to go.
+>
+> **Energetic and Reliable**\
+> He's full of vigor and always rises to the occasion.
+>
+> **Kind-Hearted Despite Appearances**\
+> With a sharp tongue but a soft heart, he can't say "no" to those in need.
+>
+> **Strong, Sincere & Straightforward**\
+> Open and honest, nothing can seem to upset him.
 
 ## Base stats
 

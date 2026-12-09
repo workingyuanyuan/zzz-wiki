@@ -17,6 +17,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「熱門卡司」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
@@ -44,6 +52,15 @@ sources:
 | 日語配音 | 藤井ゆきよ |
 | 中文配音 | 陳雨 |
 | 韓語配音 | 문유정 |
+
+## 代理人介紹
+
+> 我不關心你去了哪裡，但無論如何，請先給我指令。
+
+> 令行禁止，忠於使命的士兵楷模……至少11號是這麼要求自己的。\
+> 武器不需要情緒，只要確實執行命令……至少11號是這麼告誡自己的。\
+> 不論遭遇何種強敵，都只需要點火、舉劍、迎擊……至少11號一直是這麼做的。\
+> 軟弱已隨名字一起捨棄，只留下了堅定的內心……至少11號是這麼認為的。
 
 ## 基礎屬性
 

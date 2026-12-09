@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.0期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "Ver.3.0「ある夢に遊ぶ者の告白」アップデート詳細"
@@ -53,6 +61,26 @@ sources:
 | 日本語ボイス | 斋藤千和 |
 | 中国語ボイス | 张安琪 |
 | 韓国語ボイス | 신온유 |
+
+## エージェント紹介
+
+> 「ロスカリファへようこそ、私はヴェリナ・エガード。外務計策局の総務官――そしてあなたたちの案内役を務めるわ」
+
+> 「『何か』が煩わしいのなら、\
+> 適切に処理すればいいだけよ。もし、それが『誰か』なら、ふふ…」\
+> ——最近の悩みについて尋ねられた総務官。微笑みを浮かべて
+>
+> 「鬱陶しい書類も、厄介な大人も、困ったときは\
+> ぜーんぶまかせちゃえばいいのだ！ヴェリナってばすっげーのだ！」\
+> ——案内中のノルムーから、とっておきのアドバイス
+>
+> 「総務官？もちろん頼もしい方よ！ただ…もしあなたが何かやらかした時でも、\
+> あの方を頼るのはおすすめしないわ。もちろん解決してくれるけど…その、やり方が…」\
+> ——外務計策局の新規職員研修にて、質疑応答
+>
+> 「ウンナ…ウンナ…\
+> （次はボクの番だ…銀髪の魔女が来る…やだよ…天使様、助けて…）」\
+> ——休眠中のボンプ市民。論理コアにデータの乱れあり？
 
 ## 基礎ステータス
 

@@ -16,6 +16,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.3版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "2.3版本「可曾記得夢」更新說明"
@@ -51,6 +59,22 @@ sources:
 | 日語配音 | 興津和幸 |
 | 中文配音 | 李卓霆 |
 | 韓語配音 | 서정익 |
+
+## 代理人介紹
+
+> 「萬一有什麼麻煩，就站到我身後吧。」
+
+> 「你這傢伙怎麼就上了！要調查規則怪談的第一步，難道不是先聽完規則嗎？！」\
+> ——才交代完七分之三條注意事項的浮波柚葉
+>
+> 「是十分驚喜的口感！狛野先生，感謝你讓我知道了用泡麵也能做出如此美味的料理～」\
+> ——愛麗絲
+>
+> 「是員工折扣？還是積分折抵？難道說這小子對攤販們施了什麼術法！！」\
+> ——在菜市場砍價後意外得知自己並非最低出價的潘引壺
+>
+> 「還不明白嗎，我們之間的差距。我能純粹地為了『狛野真斗』揮劍，而你不能。」\
+> ——迷霧中折射的「夢」
 
 ## 基礎屬性
 

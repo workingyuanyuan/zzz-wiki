@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0版本「某個夢遊者的自白」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
@@ -37,6 +45,14 @@ sources:
 | 專屬音擎 | [日冕遺蛻](/zh-tw/w-engines/) |
 | 加入版本 | [3.0 版](/zh-tw/versions/3-0/) |
 | 取得方式 | 主線劇情免費取得（3.0 版） |
+
+## 代理人介紹
+
+> 攥緊天光淬過的韁繩，
+>
+> 被灼傷的事物不曾隱沒於皮膚——
+>
+> 直到重新踏上被允諾的金車。
 
 ## 基礎屬性
 

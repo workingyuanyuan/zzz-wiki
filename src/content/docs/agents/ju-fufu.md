@@ -13,6 +13,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.0 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/157218
   - title: "Version 2.0 \"Where Clouds Embrace the Dawn\" Update Details"
@@ -43,6 +51,22 @@ sources:
 | English voice | Lindsay Shppard |
 | Japanese voice | Suwa Ayaka |
 | Korean voice | 김예령 |
+
+## Introduction
+
+> "Fierce tigers prowl Yunkui Summit, where righteous heroes display their might!"
+
+> "Do I always listen to what she says? Maybe. I mean, who dares to disobey the 'Super Scary Tiger'?"\
+> — Yixuan
+>
+> "If you're hungry, just tell me and I'll make you some noodles. But whatever you do, don't touch Senior Fufu's snacks, no matter what!"\
+> — Pan Yinhu
+>
+> "One of our kind must always become another's first blood - that's the first stripe on the path to becoming king."\
+> \- A person whose barbed tongue is stained with blood and bone
+>
+> "Walking a tiger without a leash is like the tiger walking you!! Wait... actually, that's kinda true?"\
+> —The tough Thiren(..?) that's caught in the rampage of the "Hu Wei"
 
 ## Base stats
 

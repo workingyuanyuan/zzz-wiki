@@ -18,6 +18,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Untainted Jade Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "\"Moonlit Serenity\" Signal Search Details"
@@ -60,6 +68,16 @@ sources:
 | Japanese voice | Yuu Hayashi |
 | Chinese voice | 陈润秋 |
 | Korean voice | 이주승 |
+
+## Introduction
+
+> The Starlight Knights never lose\
+> Hahaha!
+
+> A handsome android with a casual and carefree personality.\
+> He's an avid fan of the Starlight Knight show, not only referring to himself as one of the Starlight Knights, but repeating many classic lines from the show.\
+> Refers to his pair of special custom-made high-caliber revolvers as "ladies." They appear to have been a gift from an old friend.\
+> He may look unreliable, but once he gets serious Billy can take on any challenge.
 
 ## Base stats
 

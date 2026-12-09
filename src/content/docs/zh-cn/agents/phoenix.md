@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.3版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/166926
   - title: "3.3版本「重返天空的旅程」更新公告"
@@ -51,6 +59,26 @@ sources:
 | 日语配音 | 藤田茜 |
 | 中文配音 | 宋媛媛 |
 | 韩语配音 | 송하림 |
+
+## 代理人介绍
+
+> 「我叫菲欧妮，黑枝的…算是裁决官吧。站着说话有点累，我能坐下吗？」
+
+> 「在黑枝内部——除了老大，没人打得过她。但要是颁发一定『不败神话』这样闪亮的冠冕，又很担心把本就站不稳的菲欧妮哐当砸倒…」\
+> ——照
+>
+> 「菲欧妮前辈是很有趣的人，和她出去玩从来都不会扫兴——你说…『意外情况』？开什么玩笑，要和菲欧妮前辈出去玩，当然得带上专门处理意外情况的照前辈\~(\*╹▽╹\*)」\
+> ——琉音
+>
+> 「嗯呢\~嗯呢嗯嗯！！（这位女士——马路上不让睡觉！！）」\
+> ——认真巡察布很慌张
+>
+> 「…根据现存实验数据推断，受试者无法『死亡』；生命体征指标一旦下滑，受试者的躯体便会被动调用富集的以太能，使其进入某种『超越』的状态…」\
+> ——关于◼◼◼◼◼◼◼的实验报告
+>
+> 坎卜斯黑枝\
+> 枝影所及，判席落座。\
+> 典范财团联合会
 
 ## 基础属性
 

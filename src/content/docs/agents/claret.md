@@ -18,6 +18,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.2 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
@@ -48,6 +56,22 @@ sources:
 | Japanese voice | Ueda Kana |
 | Chinese voice | 柳知萧 |
 | Korean voice | 이이로 |
+
+## Introduction
+
+> "Let me educate you on something — the 'Flint' in front of Porcelloy isn't just there for show."
+
+> "Five more minutes? Very well, I shall cancel the council meeting for you... You've changed your mind? Very well, I shall begin preparing your outfit at once, milady."\
+> — Roxy Ifrita Pryce
+>
+> "The funding for this batch of research projects is a bit on the hefty side, for sure... But you've got nothing to worry about. Our dear Lady Claret has always been easily swayed!"\
+> — A mentor at the Flint Workshop, counseling his apprentice who's determined to succeed
+>
+> "Miss Claret? More than an Administrative Director, she's more like... the biggest creditor in all of Roscaelifer."\
+> — Velina Airgid
+>
+> "Claret! SOS! Just lend me a teensy-weensy bit more Porcelloy, pretty please! The 50 Bangboo handling the transport are already on their way, so just hand the goods over to them. No need to fuss over entertaining them!"\
+> — An urgent letter from Lady Sunbringer that Roxy planned to pass along after the tea party.
 
 ## Base stats
 

@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『該当する人物なし』」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "Ver.1.1「ネズミ色のブルース」アップデート詳細"
@@ -62,6 +70,22 @@ sources:
 | 日本語ボイス | 高梨謙吾 |
 | 中国語ボイス | 修缘 |
 | 韓国語ボイス | 임채빈 |
+
+## エージェント紹介
+
+> 班長、犯人逮捕はオレに任してください！
+
+> 「少し時間は要ると思うけれど…きっと一人前になってくれると信じています」\
+> ——朱鳶
+>
+> 「路は漫々として、其は修めるに遠きかな」\
+> ——とある「捕吏」
+>
+> 「頑張り屋さんよね～…泣くもんか、って、歯を食いしばるのよ？」\
+> ——とある…「犯罪者」？
+>
+> 「へ？知らないのか？あいつのコネ採用は有名だぜ…」\
+> ——曖昧模糊とした人影
 
 ## 基礎ステータス
 

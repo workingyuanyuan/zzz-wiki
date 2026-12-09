@@ -19,6 +19,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.1 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "Version 3.1 \"The Long Goodbye\" Update Announcement"
@@ -50,6 +58,22 @@ sources:
 | Japanese voice | Kaida Yuhko |
 | Chinese voice | 贺若帆 |
 | Korean voice | 강해나 |
+
+## Introduction
+
+> "Glory guides us onward!"
+
+> "Sigrid's cookies are every bit as good as her grandmother's, her knitting as good as her mother's, and her combat skills blow every de L'Azur before her clean out of the water!"\
+> — Lindverne
+>
+> "Name: Away-From-Me-boo. Duty: To launch any and all 'little trinkets' that Sigrid might hand out immediately."\
+> — One of Norma's yet-to-succeed invention reports
+>
+> "With a single, effortless slash of cold steel, the Deputy Administrative Director shattered the Hollow that was charging like a wild beast — and in that instant, the storm parted, and the light of peace shone once more upon Roscaelifer!"\
+> — The Narratorboo in the Spotlight Theater, who rattled off the whole spiel in the few seconds it took Sigriboo to raise her hand
+>
+> "Sure, Void Hunters are practically invincible, but they're still a notch below Lady Sigrid! When she goes all out, her strength is ranked Tier 0 on all of New Eridu! Too bad no one's actually witnessed it firsthand, except for Lady Lindverne..."\
+> — Soldiers of the Airspace Patrol Department, shooting the breeze during their free time
 
 ## Base stats
 

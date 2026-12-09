@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「熱門卡司」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
@@ -48,6 +56,23 @@ sources:
 | 日語配音 | 白石晴香 |
 | 中文配音 | 小敢 |
 | 韓語配音 | 김예림 |
+
+## 代理人介紹
+
+> 這冷峻硬朗的線條，真美啊……\
+> 忍不住想拆開來看看呢。
+
+> 你說格莉絲？扳手搶著答道：\
+> 噢，她可是我遇到第一個會幫我按摩的好心人。
+>
+> 她真的好溫柔，螺絲緊接著補充：\
+> 比起被鎖得緊到不行，我更喜歡她的恰到好處。
+>
+> 齒輪這時也加入了進來：\
+> 她聰明的大腦簡直就像精準咬合一樣性感美麗！
+>
+> 而且非常理性，機油小聲嘀咕著：\
+> 她的字典裡可沒有「少許」或「適中」，都是精確的「毫升」。
 
 ## 基礎屬性
 

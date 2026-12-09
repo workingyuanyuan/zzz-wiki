@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.1 버전 기간 한정 채널"
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "3.1 버전 「기나긴 이별」 업데이트 공지"
@@ -51,6 +59,22 @@ sources:
 | 일본어 성우 | 大西沙織 |
 | 중국어 성우 | 醋醋 |
 | 한국어 성우 | 채림 |
+
+## 에이전트 소개
+
+> 「그러고 보니, 우리는… 『공범』인 거네요? 『파트너』라는 말보다 훨씬 더 심장이 빨리 뛰는 느낌이 들어요\~」
+
+> 「그 나쁜 여자에게 홀리면 안 돼! 다음에 그 여자를 만나면, 너, 널 데리고 도망갈 거야!」\
+> ——시시아
+>
+> 「웅나나나?!!(분홍머리의 수상한 여자? 그런 여자는 본 적 없어—— 아, 아니, 그 여자가 분홍머리라고 말한 적 없어!)」\
+> ——거짓말 모듈을 최적화할 필요가 있는 웅나파 멤버
+>
+> 「이 편지를 읽을 때면, 당신도 당신이 살아가는 세계도, 모두 변해버렸겠지」\
+> ——〈우리들의 바람직한 모습〉
+>
+> 「◼◼◼, 그리고 ◼◼◼◼, 두 초대 공허 사냥꾼은 백 년 전 고위험 공동 임무 중 사고로 인해 순직했다. 해당 임무 관련 문서 기록은 현재 소실되어 자세한 내용은 더 이상 찾아볼 수 없다」\
+> ——〈기적의 도시——에리두 창건사〉
 
 ## 기본 스탯
 

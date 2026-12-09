@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "\"No Match Found\" Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "Version 1.1 \"Undercover R&B\" Update Details"
@@ -55,6 +63,22 @@ sources:
 | Japanese voice | Shimamura Yu |
 | Chinese voice | 曾彤 |
 | Korean voice | 장예나 |
+
+## Introduction
+
+> Well, last time was last time! This time, I'm telling the truth. Trust me\~
+
+> "Oh, Frank... He's definitely a one-of-a-kind gentleman. Even the way he eats instant noodles is elegant."\
+> — Wealthy girl who is reluctant to undergo questioning
+>
+> "Anne is our top employee! She volunteers to take the night shifts that everyone dreads."\
+> — Convenience store owner who willingly accepts questioning
+>
+> "We have hundreds of Kellys here. Look, I'm in the middle of something. If you're looking for someone, come find them yourself."\
+> — Voice message on a Rookie Patrol Officer's cellphone
+>
+> "Hey Officer, heard you're looking for me?"\
+> — The person... standing in front of the Rookie Patrol Officer who calls herself "Emma"?
 
 ## Base stats
 

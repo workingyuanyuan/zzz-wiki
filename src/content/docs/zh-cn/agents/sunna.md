@@ -13,6 +13,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.6版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/162496
   - title: "2.6版本「旧梦的安可曲」更新公告"
@@ -47,6 +55,22 @@ sources:
 | 日语配音 | 森嶋优花 |
 | 中文配音 | 木雅瑞林 |
 | 韩语配音 | 이슬 |
+
+## 代理人介绍
+
+> 「啊啊啊！好、好紧张…好想找条地缝——把所有观众都捶进去！」
+
+> 「别着急，我来给你补充『偶！像！能！量！』」\
+> ——跑步赶到的南宫偷偷把刚买的冰饮料贴在了千夏的胳膊上
+>
+> 「啊？泡泡它…应该很幸福吧？毕竟每次出场都那么有干劲…比刚写完歌的千夏精神多了。」\
+> ——被突然问及「我的电子宠物小猫幸福吗」的爱芮
+>
+> 「有人吗？这个月练习室的租金还没交噢…哈，我看到灯开着了！有人吗——」\
+> ——而门内的少女已进入了谱曲的心流之中
+>
+> 「千夏弹着琴唱歌的时候，会让人情不自禁地露出微笑…练舞和被迫戴猫耳头饰的时候也是。」\
+> ——趁着天使们沉浸在排练中，她们的「老师」打开了购物软件
 
 ## 基础属性
 

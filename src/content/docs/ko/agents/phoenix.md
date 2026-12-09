@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.3 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/166926
   - title: "3.3 버전 「다시 하늘을 향해」 업데이트 공지"
@@ -51,6 +59,22 @@ sources:
 | 일본어 성우 | 藤田茜 |
 | 중국어 성우 | 宋媛媛 |
 | 한국어 성우 | 송하림 |
+
+## 에이전트 소개
+
+> 「내 이름은 피닉스, 검은 가지의… 심판관이라 할 수도 있겠네. 서서 얘기하니까 좀 피곤한데, 앉아도 될까?」
+
+> 「검은 가지 내부에서는——대장을 제외하면, 아무도 피닉스를 이길 수 없어요. 하지만 『불패의 신화』 같은 눈부신 왕관을 씌워주자니, 원래부터 제대로 서 있지도 못하는 피닉스가 무게를 못 이기고 쾅 쓰러질까 봐 걱정이에요…」\
+> ——자오
+>
+> 「피닉스 선배는 정말 재미있는 분이에요. 같이 놀러 나가면 절대 지루할 틈이 없거든요—— 네…? 『돌발 상황』이요? 농담도 참, 피닉스 선배랑 놀러 갈 땐 당연히 돌발 상황 처리 전문가인 자오 선배도 데려가야죠\~((x╹▽╹x)」\
+> ——다이아린
+>
+> 「웅나\~ 웅나웅웅!!(거기 숙녀분——도로에서 자면 안 돼요!!)」\
+> ——당황한 성실한 순찰부
+>
+> 「…현존하는 실험 데이터를 기반으로 도출된 추론은, 피험자는 『사망』에 이를 수 없다는 것이다. 활력 징후가 저하되기 시작하면, 피험자의 신체는 축적된 에테르 에너지를 끌어내어 일종의 『초월』 상태에 진입하게 된다…」\
+> ——███████████████에 관한 실험 보고서
 
 ## 기본 스탯
 

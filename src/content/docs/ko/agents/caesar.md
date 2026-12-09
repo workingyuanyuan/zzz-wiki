@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「광염의 월계관」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/126046
   - title: "1.2 버전 「불지옥 라이딩」 업데이트 안내"
@@ -52,6 +60,22 @@ sources:
 | 일본어 성우 | 佐藤利奈 |
 | 중국어 성우 | 苏子芜 |
 | 한국어 성우 | 김보민 |
+
+## 에이전트 소개
+
+> 칼리돈의 자손의 보스, 카이사르다
+
+> 「이름 그대로야, 샐러드처럼 단순한 뇌를 가지고 있지」\
+> ——루시아나 옥세시스 테오도로 드 몬테피오
+>
+> 「누님!!! 소개할게, 이쪽은 니콜 대… 크흠, 니콜이고, 이쪽은 엔비야!」\
+> ——빌리 키드
+>
+> 「카이사르는 열화의 대관식을 기다리고 있지. 그 아이의 아버지보다 잘할 거라고 믿어」\
+> ——빅대디
+>
+> 「어?」\
+> ——카이사르의 새끼손가락에 부딪혀 박살 난 탁자 다리(만약 말을 할 수 있다면 말이다)
 
 ## 기본 스탯
 

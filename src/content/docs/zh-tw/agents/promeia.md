@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.2版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "2.8版本「新·艾利都日落時」更新公告"
@@ -44,6 +52,22 @@ sources:
 | 日語配音 | 鬼頭明里 |
 | 中文配音 | 雲鶴追 |
 | 韓語配音 | 전해리 |
+
+## 代理人介紹
+
+> 「我早已做好折斷的準備了。」
+
+> 「不行不行，絕對不行！那可是座不能接近的冰山，再不趕緊逃走就要出事了……喂！停，我的小命可是很寶貴的！」\
+> ——希希芙
+>
+> 「一個秘密，也許她並沒有你想像中的那樣……呀，差點說漏嘴了，這可不是免費情報。」\
+> ——照
+>
+> 「女士，您打算點一杯茶奶嗎？……啊？抱、抱歉，我沒注意到您、您的手手手……」\
+> ——例行宣傳招牌飲品的可可手忙腳亂地解釋
+>
+> 「解開它吧！向所有人露出你的獠牙，你的本性……我的，『老朋友』。」\
+> ——空洞裡，鐵面下的利齒發出狂妄的冷笑
 
 ## 基礎屬性
 

@@ -13,6 +13,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.5期間限定チャンネル"
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "Ver.2.5「この身に『希望』を灯すとき」アップデート詳細"
@@ -42,6 +50,26 @@ sources:
 | 日本語ボイス | 大空直美 |
 | 中国語ボイス | 诺亚 |
 | 韓国語ボイス | 미소 |
+
+## エージェント紹介
+
+> 「せっかく来たんだから、照ちゃんと『取引』してみるのはどお？」
+
+> 「『常勝不敗』？あはは、先輩はただ筋を通す人ってだけです。\
+> そんな野暮ったい二つ名で飾りつけてあげる必要もないですよ」\
+> ——ダイアリン
+>
+> 「多少なりとも状況は好転したと言えますが、まだまだ予断を許しません。\
+> 幸い、彼女が課してきた条件なら…私の努力次第でどうとでもなります」\
+> ——ダミアン・ブラックウッド
+>
+> 「肉抜きのチンジャオロースに…トマトと卵炒めの卵抜き…？？\
+> 紅豆さん、これどうしたらいいんですか！」\
+> ――前代未聞の注文に戸惑う飲茶仙の見習い
+>
+> 「人は、大小の異なる分銅の集まりに過ぎん。十分な重さなくして、\
+> 天秤を自分の方に傾けよなどと…なぜ言えようか？」\
+> ――「公平」を常に信奉する、かの泥沼
 
 ## 基礎ステータス
 

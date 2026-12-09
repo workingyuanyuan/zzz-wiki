@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.6 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "2.6 버전 「오랜 꿈의 앙코르」 업데이트 공지"
@@ -49,6 +57,22 @@ sources:
 | 일본어 성우 | 前田佳織里 |
 | 중국어 성우 | 静宸 |
 | 한국어 성우 | 차영희 |
+
+## 에이전트 소개
+
+> 「우리 함께, 세상에서 가장——아름다운 무대를 만들어요!」
+
+> 「밤새 작곡하는 건 전혀 힘들지 않아! 내가 쓴 곡을 아리아의 목소리로 들을 수 있다고 생각하면… 100곡도 더 쓸 수 있어!」\
+> ——새벽에 팬 채팅방에서 소통하는 수나
+>
+> 「수나, 빨리 휴대폰 꺼내서 세시 씨나 베스퍼 씨의 노래 아무거나 한 곡 틀어 봐!」\
+> ——지친 아리아를 위한 남궁만의 노하우
+>
+> 「그룹 메인보컬인데도 이렇게 오랫동안 춤을 출 수 있다니——정말로 구조체가 아니라고?」\
+> ——응원하는 것만으로도 숨이 턱턱 막히는 관객이 무심코 내뱉은 말
+>
+> 「엄마! 방금 공동에서 엄청 예쁜 언니가… 춤추고 노래하면서 날 구해줬어!」\
+> ——에테리얼은 노래를 좋아하지 않지만, 다행히 아리아는 「물리적」으로 상대할 수 있는 것 같다
 
 ## 기본 스탯
 

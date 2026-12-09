@@ -17,6 +17,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「세상을 벼리는 시린 검」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/127414
   - title: "1.4 버전 「쏟아지는 별의 폭풍」 업데이트 안내"
@@ -52,6 +60,22 @@ sources:
 | 일본어 성우 | 小清水亜美 |
 | 중국어 성우 | 阮从青 |
 | 한국어 성우 | 김도희 |
+
+## 에이전트 소개
+
+> 질서를 어지럽히지 마
+
+> 「휴\~ 좋은 상사를 만나서 다행이네요. 그럭저럭 일할 만해요」\
+> ——아사바 하루마사
+>
+> 「미야비가 하는 말은 처음에는 이해하기 어려울 수도 있지만, 또 소문처럼 그렇게까지 어려운 건 아니라서… 직접 만나보면 알게 될 거예요」\
+> ——주연
+>
+> 「대장이 『멜론 맛 제품을 먹고 멜론 함량을 판단하는 수행』을 한지 며칠째야?」\
+> ——이미 멜론이 무슨 맛인지 잊어버렸다고 주장하는 소우카쿠
+>
+> 「정말 감사합니다, 미야비 님. 뒤에 계신 분은… 어… 눈동자 시렌인가요?」\
+> ——미야비의 부하가 공동에서 구조한 생존자
 
 ## 기본 스탯
 

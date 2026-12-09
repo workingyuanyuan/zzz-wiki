@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.3 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/166926
   - title: "Version 3.3 \"Journey to the Sky\" Update Announcement"
@@ -51,6 +59,22 @@ sources:
 | Japanese voice | Fujita Akane |
 | Chinese voice | 宋媛媛 |
 | Korean voice | 송하림 |
+
+## Introduction
+
+> "I'm Phoenix, one of Krampus's... judge, of sorts. Standing around's a little tiring — mind if I sit?"
+
+> "Aside from the boss, no one in the entire Krampus can beat her. But if we were to bestow her a shiny title like the 'Unbeaten Legend,' it'll probably knock Phoenix right off her already unsteady feet with a resounding thud..."\
+> — Zhao
+>
+> "Senior Phoenix is so fun, that going out with her is never a buzzkill. Hmm...? 'Unexpected situations'? Are you kidding me? If you're gonna hang out with Senior Phoenix, you obviously gotta bring along Senior Zhao, the specialist in handling all sorts of unexpected situations! (\*╹▽╹\*)"\
+> — Dialyn
+>
+> "Ehn-nu– Nhe na eh nu-nah!! (Excuse me, miss! You can't sleep in the middle of the road!!)"\
+> — A very serious yet flustered Patrolboo
+>
+> "...Based on existing experimental data, we can infer that the subject is unable to die. Once their vitals begin to decline, the subject's body passively draws upon concentrated Ether energy reserves, entering a state of 'transcendence'..."\
+> — Experimental report on ◼◼◼◼◼◼◼◼◼◼◼◼◼◼
 
 ## Base stats
 

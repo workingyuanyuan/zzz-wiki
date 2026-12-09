@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「気だるげな波」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「気だるげな波」変調詳細"
@@ -55,6 +63,22 @@ sources:
 | 日本語ボイス | 若山詩音 |
 | 中国語ボイス | 萧清源 |
 | 韓国語ボイス | 이지나 |
+
+## エージェント紹介
+
+> はぁ、まーたメンドーな依頼…やっぱシフト変えときゃよかった。
+
+> **二言三言、簡潔に**\
+> 面倒事は通さない。世の一切はシンプルであるべき。
+>
+> **ワークライフバランス、快適に**\
+> 適度な休憩は仕事のため…というか、仕事でイライラしないため。
+>
+> **全神経を集中、慎重に**\
+> 本気を出さないのも心配だが、出したら出したで心配。苦労するのは敵だとしても。
+>
+> **包みを剥がせば、甘口に**\
+> 棒付きアメをくわえて、少女の思いを胸に抱く
 
 ## 基礎ステータス
 

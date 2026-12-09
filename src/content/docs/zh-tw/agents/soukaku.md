@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「慵懒逐浪」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「礪世澄滄」調頻說明"
@@ -51,6 +59,23 @@ sources:
 | 日語配音 | Machico |
 | 中文配音 | 劉雯 |
 | 韓語配音 | 이지현 |
+
+## 代理人介紹
+
+> 只要能一直吃飽肚子，\
+> 蒼角就已經很幸福啦\~
+
+> **小蒼角，戰力強**\
+> 既是對空六課的隊員，也是「財產」。敢小看她的敵人已消失不見。物理上。
+>
+> **不挑食，吃光光**\
+> 貪吃，如果看到敵人浪費食物會很生氣。物理上。
+>
+> **冷僻字，不會講**\
+> 因為一些原因，似乎沒有受過太多的教育，常常念錯字，因此還鬧出過一些可愛的笑話。物理上。
+>
+> **赤子之心顯純良**\
+> 雖然只是個尚不成熟的孩子，但能如皇帝的新衣裡那位孩童般發現樸素的真理。物理上。
 
 ## 基礎屬性
 

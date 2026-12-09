@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.1.7期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/155886
   - title: "Ver.1.7「涙と過去を埋めて」アップデート詳細"
@@ -44,6 +52,25 @@ sources:
 | 英語ボイス | Jimmie Yamaguchi |
 | 日本語ボイス | 福山潤 |
 | 韓国語ボイス | 김혜성 |
+
+## エージェント紹介
+
+> 「親愛なる友よ。俺は必ずや、雪崩のように再来してみせよう」
+
+> 「災厄の時代だからこそ、彼の目に映る『正義』を私は認めません。たとえ\
+> 腫瘍でも…爪で抉り出せば、憎しみという名の傷跡となるだけですから」\
+> ——ライカン
+>
+> 「血筋は利益にも勝る鎖だ。だからこそ、\
+> お前の卑劣で狡猾な本性を信頼している」\
+> ——とある匿名の貴族
+>
+> 「チャリティーの晩餐会？偽善者どもにとっては体のいい隠れ蓑だ。\
+> そもそも犯罪者ってなんだよ？モッキンバードはむしろ英雄だろ！」\
+> ──とあるコレクション盗難事件の記事に書かれた高評価コメント
+>
+> 「偽札を見分け、都市から追い出そう。みんなでディニーを大切に！」\
+> ——新エリー都治安局の注意喚起
 
 ## 基礎ステータス
 

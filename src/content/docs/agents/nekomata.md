@@ -19,6 +19,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
@@ -47,6 +55,16 @@ sources:
 | Japanese voice | Hara Sayuri |
 | Chinese voice | 花玲 |
 | Korean voice | 이보희 |
+
+## Introduction
+
+> The best mackerel is always\
+> the one you haven't eaten yet\~
+
+> Spirited and mischievous, she likes to play tricks on others. Your wallet is her wallet. (Really... It's hers now.)\
+> Athletic and daring, no Hollow is too dangerous for her.\
+> "Cats love fish" is actually an incorrect stereotype. But Nekomata does love fish...\
+> She's seen a lot of cat-astrophy and "curiosity killed the cat" moments, and seen many a secret that can't be told.
 
 ## Base stats
 

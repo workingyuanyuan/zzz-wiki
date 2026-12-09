@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.3 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "Version 2.3 \"Memories of Dreams Bygone\" Update Details"
@@ -44,6 +52,22 @@ sources:
 | Japanese voice | Tsuchiya Rio |
 | Chinese voice | 梁爽 |
 | Korean voice | 손정민 |
+
+## Introduction
+
+> "Wanna hear a story about Ethereals? If you listen, we'll be friends! Listen to one more, and we'll be best friends!"
+
+> "Before meeting her in-person, I'd always wonder... if I was chatting with some fairy living in a Hollow\~"\
+> — Yidhari
+>
+> "Whether it's a story or a prank, you need the author's conviction to make it captivating. And her determined writing style can make even ghost stories and sleep-talking feel as real and powerful as a news report!"\
+> — Ukinami Yuzuha
+>
+> "Hold up! Let me get this straight. First, you say you're neither a ghost nor a criminal. Second, you're telling me that squatting on the AC unit outside the video store is some kind of necessary security measure?!"\
+> — Gerant, on patrol duty at Sixth Street in the dead of night
+>
+> "No fair!! That's not even a Starlight Knight move!"\
+> — The kid in the park whose every move gets blocked by the "Dullahan Chop"
 
 ## Base stats
 

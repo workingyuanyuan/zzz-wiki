@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.7期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "Ver.2.7「英雄は過去に死せず」アップデート詳細"
@@ -43,6 +51,28 @@ sources:
 | 日本語ボイス | ファイルーズあい |
 | 中国語ボイス | 降温 |
 | 韓国語ボイス | 김이안 |
+
+## エージェント紹介
+
+> 「『愛』とか『責任』とか…回りくどいのはやめやめ！
+好きなものにはガブっと噛みついて、
+もう離さない。それでいいじゃんね」
+
+> 「治安官！？どこ！？…え、あーしのこと？\
+> マジやめてよね、心臓が口から出ちゃうとこだったじゃん！」\
+> ——捜査官になった経緯を尋ねられたシーシィア
+>
+> 「今月の経費申請は…ガラス3枚、旧車1台、それから…オムライス27皿？はあ…\
+> 監察官の個人口座に回して。いいの。捜査官の出費に公金は使われないから」\
+> ——都市秩序部の経理担当、新人経理へのレクチャー
+>
+> 「彼女と組んでみてどうだったって？そうね…食い意地は張ってるし\
+> わがままだけど…まあ、『可愛い同僚』ってとこかしら」\
+> ——ジェーン
+>
+> 「彼女、会うたびに腰を抜かしていて心配になります。\
+> 私は元気な挨拶を心がけているだけなんですが…」\
+> ——朱鳶
 
 ## 基礎ステータス
 

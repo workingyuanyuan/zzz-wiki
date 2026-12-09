@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.2期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/159104
   - title: "Ver.2.2アップデート詳細"
@@ -45,6 +53,26 @@ sources:
 | 日本語ボイス | 安野希世乃/玄田哲章 |
 | 中国語ボイス | 苏婉/赵梓涵 |
 | 韓国語ボイス | 유혜지/구원 |
+
+## エージェント紹介
+
+> 「プロキシ君は…僕の『同類』だね。四つ葉のクローバーと菜の花みたいに」
+
+> 「彼女が見つからない時は、狭くて密閉された場所や格納庫を探してみてください。\
+> ですが最近は人との接触を避けるため、ホロウの中に『隠れ家』を作り始めたようで…」\
+> ——「トリガー」
+>
+> 「…私だ。はあ？また『シード』が合同作戦で指揮官の肋骨を折った！？そして、\
+> 反乱軍の首領を全身粉砕骨折状態で生け捕りにした？しかも、この二つは同時に起きた…？」\
+> ――電話を受け、何が起きたのか理解に苦しむ「鬼火」
+>
+> 「ン↘ナ↗！（かーっこよくて、オイラたーちとボンプ語ではーなせる人間！\
+> けど、なーんか訛りがつよくて、あーんまり何言ってるかわーからん！！）」\
+> ——よそ者ボンプ
+>
+> 「出身不明、危険な気配に満ちた冷徹な怪物。彼女は本当に、あなたが\
+> 命を懸けて守るほどの価値があったのかしら、『ビッグ・シード』？」\
+> ――手の中の黄ばんだ健康診断書をじっと見つめる女性
 
 ## 基礎ステータス
 

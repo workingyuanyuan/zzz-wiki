@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
@@ -48,6 +56,15 @@ sources:
 | 일본어 성우 | 小林親弘 |
 | 중국어 성우 | 王宇航 |
 | 한국어 성우 | 장민혁 |
+
+## 에이전트 소개
+
+> 집사 리카온, 귀하의 지명에 감사드립니다
+
+> 무슨 일이든 원만하게 해결하여 고객이 가장 신뢰하는 집사이자 파티에서 가장 든든한 방패이다.\
+> 이성적이면서도 현명하고 신사처럼 우아하며, 조금의 얼룩도 용납하지 않는다.\
+> 누군가를 따르기로 결정하면 그 사람에게 절대적으로 충성한다.\
+> 평소에는 우아하고 이성적이지만 모종의 위험이 닥치면 타고난 야성을 드러낸다.
 
 ## 기본 스탯
 

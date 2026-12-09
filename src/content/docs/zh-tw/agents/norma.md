@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "3.0版本「某個夢遊者的自白」更新公告"
@@ -52,6 +60,22 @@ sources:
 | 日語配音 | 和泉風花 |
 | 中文配音 | 王曉彤 |
 | 韓語配音 | 김윤채 |
+
+## 代理人介紹
+
+> 「質量相同的盜洞客和邦布從羅斯凱利法同時墜落，誰會先著地呢～」
+
+> 「諾姆，不可以說客人的頭髮像是『被電磁脈衝掃過的鳥窩』喔！下次你可以說——『您的造型很有生命力』。來，跟我再念一遍。」\
+> ——維琳娜正在增補《外務籌策局公務禮儀手冊》
+>
+> 「破壞是創造之母，技術長小姐常常這麼說。這也是我們在走廊處每三十公尺設置消防設施的原因——為了創造力的充分發揮……應該吧。」\
+> ——微微出汗的外策局員工
+>
+> 「嗯呢嗯呢嗯呢！（要是沒擋住那些花言巧語，失足掉入她的陷阱之中……）」\
+> ——語畢，互助會上的諾姆受害布們陷入深深的沉默
+>
+> 「作戰序列B——嗯呢彈幕！作戰序列A——隆隆鑽頭！作戰序列Z——你不會想知道的～」\
+> ——諾姆，正在炫耀自己引以為傲的武器庫存
 
 ## 基礎屬性
 

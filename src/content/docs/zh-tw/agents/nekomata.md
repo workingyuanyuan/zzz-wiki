@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「熱門卡司」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
@@ -47,6 +55,16 @@ sources:
 | 日語配音 | 原紗友里 |
 | 中文配音 | 花玲 |
 | 韓語配音 | 이보희 |
+
+## 代理人介紹
+
+> 最好吃的鯖魚，\
+> 永遠是還沒吃到的那一條\~
+
+> 活潑調皮會搞怪，你的錢包她也愛。（不開玩笑，她真的愛）\
+> 身手矯健，行事大膽。再危險的空洞也敢進去探一探。\
+> 「貓愛吃魚」其實是一種不正確的刻板印象。但貓又確實愛吃魚。\
+> 經歷過許多「好奇心害死貓」的瞬間，也見識過不少不能說的秘密。
 
 ## 基礎屬性
 

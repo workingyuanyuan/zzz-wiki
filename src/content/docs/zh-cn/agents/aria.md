@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.6版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "2.6版本「旧梦的安可曲」更新公告"
@@ -49,6 +57,22 @@ sources:
 | 日语配音 | 前田佳织里 |
 | 中文配音 | 静宸 |
 | 韩语配音 | 차영희 |
+
+## 代理人介绍
+
+> 「熬夜写歌不辛苦！光是想到…我写的谱子能被爱芮的歌声演绎，就感觉自己还能再写100首！」
+
+> 「熬夜写歌不辛苦！光是想到…我写的谱子能被爱芮的歌声演绎，就感觉自己还能再写100首！」\
+> ——千夏在凌晨的粉丝群里互动
+>
+> 「千夏快拿手机！随便播一首瑟汐大人或者薇斯珀姐姐的歌！！」\
+> ——面对疲惫的爱芮，南宫自有妙招
+>
+> 「说是组合里的主唱，却能连续完成这么长时间的舞蹈——她真的不是构造体假扮的吗？」\
+> ——光是应援就已经累到大喘气的听众无意间说出了什么
+>
+> 「妈妈！刚刚在空洞里，是一个特别漂亮的姐姐…唱着歌跳着舞地救了我！」\
+> ——以骸不爱听歌，好在爱芮也略懂一些「硬」功夫
 
 ## 基础属性
 

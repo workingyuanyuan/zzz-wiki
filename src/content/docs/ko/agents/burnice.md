@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「타고난 불꽃」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "1.2 버전 「불지옥 라이딩」 업데이트 안내"
@@ -45,6 +53,22 @@ sources:
 | 일본어 성우 | 高橋花林 |
 | 중국어 성우 | 葛子瑞 |
 | 한국어 성우 | 배하경 |
+
+## 에이전트 소개
+
+> 「열정이 부족해 보이네, 『불』 좀 붙여줄까?」
+
+> 「버니스! 크라운의 연료통에서 떨어져!」\
+> ——파이퍼 휠
+>
+> 「붙임성 좋은 녀석이지. 에테리얼이 와도 버니스랑 몇 잔 마시고 갈걸」\
+> ——라이터
+>
+> 「내 착각인가? 버니스가 올 때마다 새끼 멧돼지들이 더… 빨개지는 것 같은데?」\
+> ——루시아나 옥세시스 테오도로 드 몬테피오
+>
+> 「하하하! 시원하군! 버니스의 특제 칵테일은 절대 실망시키지 않지」\
+> ——카이사르 킹
 
 ## 기본 스탯
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Unswerving Bullet Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/155216
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
@@ -41,6 +49,19 @@ sources:
 | Japanese voice | Inoue Marina |
 | Chinese voice | Mace |
 | Korean voice | 이주은 |
+
+## Introduction
+
+> Leader of Public Security's Criminal Investigation team, Zhu Yuan, standing by.
+
+> **"My daughter is outstanding. I'd take her everywhere, even to the market, if I could!"**\
+> —From mom's voice message number 148\
+> **"In the pursuit of furthering perfection, one must be wary of stagnating."**\
+> —A more senior officer who acts like someone more junior\
+> **"Leave the furballs you can't handle to me, Captain!"**\
+> — Rookie Patrol Officer\
+> **"It's captain right now, but soon it'll be commissioner\~"**\
+> —Most exceptional night shift worker
 
 ## Base stats
 

@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Thousand Melodies Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/129524
   - title: "Version 1.5 \"Astra-nomical Moment\" Update Details"
@@ -49,6 +57,23 @@ sources:
 | Japanese voice | Endō Aya |
 | Chinese voice | 小N |
 | Korean voice | 윤아영 |
+
+## Introduction
+
+> This next song is\
+> dedicated to the world!
+
+> "Miss, it's time to get up. We're going to be late — Fine, just one more minute. Just one.\
+> —Evelyn Chevalier
+>
+> "Oh, my Queen, you're Ridu's brightest star! The monarch of music with an irresistibly powerful voice!"\
+> —An intelligent robot who gets overexcited when talking about their idol
+>
+> "Master, asking me to purchase tickets will be considered as an abuse of my powers, as no human can press the purchase button within 82 ms."\
+> —Fairy, recalling the experience of buying tickets for Astra Yao's concert
+>
+> "Don't you get it? In New Eridu, where money talks, they can even strike a match and claim that it is the one and only sun!"\
+> —A controversial Inter-Knot post with over a thousand comments
 
 ## Base stats
 

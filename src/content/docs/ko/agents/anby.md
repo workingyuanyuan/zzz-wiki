@@ -19,6 +19,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『신원 조회 불가』」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "「달빛 아래 휴식」 변조 설명"
@@ -57,6 +65,15 @@ sources:
 | 일본어 성우 | 種﨑敦美 |
 | 중국어 성우 | 宴宁 |
 | 한국어 성우 | 김보나 |
+
+## 에이전트 소개
+
+> 목표 확인, 행동 개시!
+
+> 마치 과거가 없는 것처럼 자신의 과거를 절대 밝히지 않는 수수께끼의 소녀이다.\
+> 침착하고 냉정한 성격에 노련하고 효율적인 전투 스타일은 과거에 오랫동안 훈련을 받은 것만 같다.\
+> 니콜이 우연히 그녀를 「주워」오며 「교활한 토끼굴」 소속이 됐다. 이로 인해 그녀는 새끼 새 같은 감정으로 니콜에게 의지한다.\
+> 평소 영화 보는 걸 좋아하지만, 부족한 상식으로 인해 항상… 영화를 실제로 착각한다.
 
 ## 기본 스탯
 

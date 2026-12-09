@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『查無此人』」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "1.1版本「臥底藍調」更新說明"
@@ -62,6 +70,22 @@ sources:
 | 日語配音 | 高梨謙吾 |
 | 中文配音 | 修緣 |
 | 韓語配音 | 임채빈 |
+
+## 代理人介紹
+
+> 隊長，逮捕犯人就交給我吧！
+
+> 「還需要一些時間，我相信賽斯有一天可以獨當一面。」\
+> ——朱鳶
+>
+> 「路漫漫其修遠兮。」\
+> ——一名「捕快」
+>
+> 「在咬牙不哭這件事上，小傢伙也是一樣努力啊\~」\
+> ——一位「罪犯」(？)
+>
+> 「啊……你不知道嗎？他可是出了名的關係戶……」\
+> ——一個模糊而又刺眼的身影
 
 ## 基礎屬性
 

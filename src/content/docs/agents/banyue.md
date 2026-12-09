@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.4 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/161417
   - title: "Version 2.4 \"On the Precipice of the Abyss\" Update Details"
@@ -43,6 +51,22 @@ sources:
 | Japanese voice | Hayami Show |
 | Chinese voice | 刘北辰 |
 | Korean voice | 김상백 |
+
+## Introduction
+
+> "How dare you vile creatures tread upon the lands under my protection!"
+
+> "Our heartbeats, our breaths, our hunger — aren't those just 'algorithms' written in flesh and blood? ...I trust him, because when he acts, there's warmth behind his actions."\
+> — Ye Shunguang
+>
+> "That day I was sweeping around the temple when Banyue shifu walked by and said my technique was weak and my focus scattered. Then suddenly he struck — crack! Just like that, super quick."\
+> — Ju Fufu, who has already accepted the apology
+>
+> "He was kept going 'Don't, don't...' like that, and with that expressionless face of his, for a second there I thought he was actually crying. Shoot! I forgot to get it on camera."\
+> — Dialyn, who once tried to give Banyue a "hair transplant"
+>
+> "...Your future choices can be the best declaration that you exist in this world, that you have a 'heart.'"\
+> — The faint whispers during the moment of "rebirth"
 
 ## Base stats
 

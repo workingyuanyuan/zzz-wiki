@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.4版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4版本「长日终尽」更新公告"
@@ -45,6 +53,22 @@ sources:
 | 日语配音 | 大原さやか |
 | 中文配音 | 张若瑜 |
 | 韩语配音 | 소연 |
+
+## 代理人介绍
+
+> 「『挽昼』——这个名字是世界的期许，也是我们三人并肩的承诺。」
+
+> 「那个，你们三个的账，我可记下了…谁说辉金的事了！我是说，你们这么多年藏着秘密不说，就知道逞强，擅自让自己陷入危险的事。等你们顺利解决危机，必须得全须全尾地回来，我是要一一跟你们算账的！」\
+> ——克拉蕾
+>
+> 「真像是她会做的事啊…总是沉默着，把苦难留给自己，把希望留给未来。你们当然不是她，但却是她的理想、她的期许、她的爱…所以，需要的时候尽管把我当作老友吧，我很乐意把这份希望送往更高的地方。」\
+> ——蕾米埃尔
+>
+> 「每个罗斯凯利法的孩子，都是听着挽昼大人的故事长大的，对挽昼大人的坚信，是一件不需要证明的事。哪怕天空倾毁在眼前，只要挽昼大人们的身影不曾离去，罗斯凯利法就不会坠落。」\
+> ——一位平凡的罗斯凯利法公民
+>
+> 「挽昼，你和教授一直都不一样，你一直都能看见，不是吗？」\
+> ——████████
 
 ## 基础属性
 

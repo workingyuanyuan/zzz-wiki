@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「慵懒逐浪」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「荣焰桂冠」调频说明"
@@ -62,6 +70,22 @@ sources:
 | 日语配音 | 神尾晋一郎 |
 | 中文配音 | 萧翟 |
 | 韩语配音 | 장서화 |
+
+## 代理人介绍
+
+> 有搞不定的活儿？让我来！
+
+> **热心工作，带队大哥**\
+> 白祇重工干部之一，工程现场负责人，随时整装待发。
+>
+> **血气方刚，中流砥柱**\
+> 全身的90%都由“干劲”组成，遇到困难，迎难而上型。
+>
+> **好心肠，不说破**\
+> 刀子嘴豆腐心，遇到需要帮助的人很难说“不”。
+>
+> **汉大心实，光明磊落**\
+> 为人坦荡无心事，很少见他心烦意乱。
 
 ## 基础属性
 

@@ -17,6 +17,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「循此苦旅」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/127412
   - title: "1.4版本「星流霆击」更新说明"
@@ -49,6 +57,22 @@ sources:
 | 日语配音 | 柿原彻也 |
 | 中文配音 | 徐翔 |
 | 韩语配音 | 정의택 |
+
+## 代理人介绍
+
+> 很高兴认识你，除非你是来叫我加班的。
+
+> 「他远比表现得更强大，像是红椒鸡汤面伪装成了一杯半糖的茶奶。」\
+> ——星见雅
+>
+> 「悠真他每次喝咖啡都把糖包丢一边！但没关系，苍角统统拿下\~」\
+> ——苍角
+>
+> 「天才？我看不过是个隔岸观火的胆小鬼。」\
+> ——正在骂骂咧咧的悠真「前同事」
+>
+> 「小时候的他对一切事情都有十足的干劲！哎，要不是师父他…」\
+> ——悠真的师兄？
 
 ## 基础属性
 

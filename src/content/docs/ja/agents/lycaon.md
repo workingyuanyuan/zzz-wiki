@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
@@ -48,6 +56,16 @@ sources:
 | 日本語ボイス | 小林親弘 |
 | 中国語ボイス | 王宇航 |
 | 韓国語ボイス | 장민혁 |
+
+## エージェント紹介
+
+> ご指名いただきありがとうございます、\
+> 執事のライカンと申します。
+
+> 万難を排するという点において、顧客が最も信頼する執事であり、チームを支える最も堅実な盾でもある。\
+> 理性的で賢明、紳士の優雅さを備え、一点の「汚れ」も見逃さない。\
+> 己が従うと決めた相手には、絶対の忠誠を示す。\
+> 普段は温厚で落ち着いているが、ある種の危険を前にしたとき、内なる狼の本質が首をもたげる。
 
 ## 基礎ステータス
 

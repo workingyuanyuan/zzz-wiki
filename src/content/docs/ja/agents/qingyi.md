@@ -13,6 +13,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「青氷が如き清白」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "Ver.1.1「ネズミ色のブルース」アップデート詳細"
@@ -44,6 +52,22 @@ sources:
 | 日本語ボイス | 阿保まりあ |
 | 中国語ボイス | 皛四白 |
 | 韓国語ボイス | 김순미 |
+
+## エージェント紹介
+
+> 予期せぬ出会いこそ、我が心の望むもの
+
+> 「先輩の落ち着きぶりは、豊かな人生の知恵からくるものです！」\
+> ——朱鳶
+>
+> 「青衣先輩ですか？そこに座ってますよ。ほら、湯気が立ち昇ってるでしょう…あれが彼女の狼煙です」\
+> ——治安局の見習い巡査
+>
+> 「ありがとう！それ、僕がなくした腕時計…なんだけど、いま時計を舐めてたのは、何か捜査の一環…？」\
+> ——なくした腕時計が見つかって嬉しい（？）市民
+>
+> 「どうやらあなた様は公理だけでなく、時務もよく識られているようですね」\
+> ——とある武侠映画のセリフから引用
 
 ## 基礎ステータス
 

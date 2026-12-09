@@ -18,6 +18,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「青如玉壺冰」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "「休心沐月」調頻說明"
@@ -60,6 +68,16 @@ sources:
 | 日語配音 | 林勇 |
 | 中文配音 | 陳潤秋 |
 | 韓語配音 | 이주승 |
+
+## 代理人介紹
+
+> 星徽騎士才不會輸呢\
+> 哈——哈哈哈！
+
+> 造型帥氣倜儻，個性吊兒郎當的智慧機器人。\
+> 是特攝劇《星徽騎士》的狂熱粉絲，不僅自稱星徽騎士，還常把劇中台詞掛在嘴邊。\
+> 手持一對特殊訂製的高威力左輪槍，比利稱其為「姑娘們」，似乎是故人所贈。\
+> 雖然看起來不太可靠，但一旦認真起來，比利應對任何挑戰都游刃有餘。
 
 ## 基礎屬性
 

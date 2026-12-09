@@ -13,6 +13,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.6 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/162496
   - title: "2.6 버전 「오랜 꿈의 앙코르」 업데이트 공지"
@@ -47,6 +55,23 @@ sources:
 | 일본어 성우 | 森嶋優花 |
 | 중국어 성우 | 木雅瑞林 |
 | 한국어 성우 | 이슬 |
+
+## 에이전트 소개
+
+> 「으아아아! 너, 너무 긴장해서 쥐구멍에라도——관객들을 모조리 때려 넣고 싶어!」
+
+> 「조급해하지 마\~ 내가 『아이돌! 에너지!』를\
+> 보충해 줄 테니까\~」\
+> ——막 달려와 도착한 남궁이 방금 산 차가운 음료를 수나의 팔에 슬쩍 갖다 댄다
+>
+> 「네? 방울이는…분명 행복하겠죠? 매번 등장할 때마다 기운이 넘치니까요. 막 작곡을 마친 수나보다도 더요…」\
+> ——갑자기 「내 전자 반려 고양이는 행복할까?」라는 질문을 받은 아리아
+>
+> 「계세요? 이번 달 연습실 월세가 아직 안 들어왔는데요… 어어, 불은 켜져 있는데! 누구 안 계세요——」\
+> ——문 안의 소녀는 이미 작곡에 몰입한 상태이다
+>
+> 「수나가 피아노를 치면서 노래할 때면 자연스레 미소가 지어져… 고양이 귀를 억지로 달고 춤 연습을 할 때도 그렇고」\
+> ——천사들이 연습에 몰두하는 동안, 천사들의 「선생님」은 쇼핑 앱을 켰다
 
 ## 기본 스탯
 

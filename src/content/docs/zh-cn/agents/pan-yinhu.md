@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.0版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "2.0版本「云霞同归处」更新说明"
@@ -53,6 +61,22 @@ sources:
 | 英语配音 | Phillip Sacremento |
 | 日语配音 | 竹内良太 |
 | 韩语配音 | 오건우 |
+
+## 代理人介绍
+
+> 「草木尚知食尘饮露，修炼术法断不可饿着肚子呀。」
+
+> 「『是故意的，为了师姐的营养均衡！』，这是我听过潘师弟除了讲价以外，音量最大的一句话。」\
+> ——指着碗里满满的西兰花并质问「是故意的，还是不小心？」的橘福福
+>
+> 「引壶，总是很有干劲，就是有时偏执了点。有次他以为捡到了燕窝，福福劝了他半个时辰，才相信是青溟鸟打盹时嘴巴漏了水。」\
+> ——仪玄
+>
+> 「气满不思食，若是腹中总装着五味，那这修炼之路不就如同揣着石臼登天梯？沉得很呐。」\
+> ——叶释渊
+>
+> 「免费卖他一头蒜我还得倒赔一根葱。劝不了这位师父收了他的神通，只求他别把攻略传到众口论坛中！」\
+> ——正在做各式促销活动的卫非地新店店长抱怨道
 
 ## 基础属性
 

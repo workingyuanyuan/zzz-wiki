@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
@@ -48,6 +56,23 @@ sources:
 | 일본어 성우 | 白石晴香 |
 | 중국어 성우 | 小敢 |
 | 한국어 성우 | 김예림 |
+
+## 에이전트 소개
+
+> 이 차갑고 단단한 선 좀 봐. 정말 아름다워…\
+> 빨리 해체해 보고 싶은걸
+
+> 그레이스를 말하는 거야? 스패너가 말한다.\
+> 어, 그레이스는 처음으로 나에게 마사지를 해준 좋은 사람이야
+>
+> 그녀는 정말 상냥해. 나사가 이어 말한다.\
+> 과할 정도로 꽉 조이는 것보다 그녀가 정확하게 해주는 게 좋아
+>
+> 이때 기어도 끼어든다.\
+> 그레이스의 똑똑한 머리는 톱니바퀴가 맞물려 돌아가는 것처럼 관능적이고 아름다워!
+>
+> 게다가 아주 이성적이지. 오일이 작은 소리로 속삭인다.\
+> 그레이스의 사전에 「약간」이라던가 「적당한」이라는 단어는 없어. 정확한 「밀리리터」만 있을 뿐이야
 
 ## 기본 스탯
 

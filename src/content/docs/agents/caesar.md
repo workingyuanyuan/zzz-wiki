@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ember-Crowned Overlord Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/126046
   - title: "Version 1.2 Tour de Inferno: Update Details"
@@ -52,6 +60,22 @@ sources:
 | Japanese voice | Rina Satō |
 | Chinese voice | 苏子芜 |
 | Korean voice | 김보민 |
+
+## Introduction
+
+> I'm Caesar herself, the leader of Sons of Calydon.
+
+> "Just like her name, she's as simple as a salad."\
+> – Luciana Auxesis Theodoro de Montefio
+>
+> "Big Sis!!! This is Nicole... Uhh... and this is Anby!"\
+> – Billy Kid
+>
+> "She's waiting for a coronation of flames. I know she'll do a better job than her father did."\
+> – Big Daddy
+>
+> "Ah?"\
+> – The table leg that was inadvertently smashed to smithereens by Caesar's pinky toe, if it could speak
 
 ## Base stats
 

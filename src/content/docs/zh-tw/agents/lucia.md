@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.3版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "2.3版本「可曾記得夢」更新說明"
@@ -44,6 +52,22 @@ sources:
 | 日語配音 | 土屋李央 |
 | 中文配音 | 梁爽 |
 | 韓語配音 | 손정민 |
+
+## 代理人介紹
+
+> 「想聽以骸的故事嗎？聽一個吧～聽了我們就是朋友，聽兩個就是好朋友！」
+
+> 「在和她見面之前，我也總會懷疑……自己是不是在和穴居於空洞裡的精靈聊天呢～」\
+> ——伊德海莉
+>
+> 「不管是故事還是惡作劇，想要引人入勝，少不了作者的信念感。而她堅定的筆觸，甚至可以把怪談夢囈變得像新聞報導一般真實有力！」\
+> ——浮波柚葉
+>
+> 「等等！讓我梳理一下！首先，你說你既不是鬼也不是罪犯。其次，你說蹲在錄影帶店的空調室外機上是保護治安的必要行動？！」\
+> ——在深夜的六分街執行巡邏任務的傑蘭特
+>
+> 「你賴皮！！這根本不是星徽騎士的招式啊！」\
+> ——不管搓什麼招都被「杜拉罕手刀」格擋掉的公園小男孩
 
 ## 基礎屬性
 

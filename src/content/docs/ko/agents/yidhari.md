@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.3 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/160694
   - title: "2.3 버전 「지난날의 꿈을 기억하는가」 업데이트 안내"
@@ -45,6 +53,22 @@ sources:
 | 일본어 성우 | 原由実 |
 | 중국어 성우 | 张晔 |
 | 한국어 성우 | 김서현 |
+
+## 에이전트 소개
+
+> 「모든 이야기에 결말이 없었으면 좋겠어. 그러면 계속해서 페이지를 넘길 용기가 생길 테니까」
+
+> 「세상에 새로운 일이 없다고요? 그녀에게 한 번 더 물어보는 건 어때요?」\
+> 우키나미 유즈하
+>
+> 「말할 때는 느긋해 보여도 채팅은 또 엄청 빨라서, 채팅방 세 개에서 동시에 열띤 대화를 나눈다니까!」\
+> ——루시아
+>
+> 「어느 날 밤 괴담 모임에서 갑자기 『난 공동에서 어릴 적의 너를 본 적 있어』라고 말하더라. 솔직히 말하자면, 처음으로 괴담을 듣고 식은땀을 흘렸어」\
+> 코마노 마나토
+>
+> 「모든 용골에는 귀로가 새겨져 있으니, 피로 물든 쪽은 결국 시작의 해안으로 돌아가리」\
+> ——비린내 가득한 바람도 수평선을 응시하는 사람을 밀어낼 수는 없었다
 
 ## 기본 스탯
 

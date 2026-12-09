@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.0「ある夢に遊ぶ者の告白」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
@@ -37,6 +45,14 @@ sources:
 | モチーフ音動機 | [太陽の抜け殻](/ja/w-engines/) |
 | 実装バージョン | [Ver.3.0](/ja/versions/3-0/) |
 | 入手方法 | メインストーリーで無料入手（Ver.3.0） |
+
+## エージェント紹介
+
+> 陽射しに焼かれた手綱を握りしめ、
+>
+> 刻まれた火傷の痕は今も消えない——
+>
+> 約束された黄金の馬車に、また足をかけるそのときまで。
 
 ## 基礎ステータス
 

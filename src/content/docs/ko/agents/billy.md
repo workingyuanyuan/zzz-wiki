@@ -18,6 +18,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「옥호빙처럼 푸른」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "「달빛 아래 휴식」 변조 설명"
@@ -60,6 +68,16 @@ sources:
 | 일본어 성우 | 林勇 |
 | 중국어 성우 | 陈润秋 |
 | 한국어 성우 | 이주승 |
+
+## 에이전트 소개
+
+> 별빛 기사는 절대 지지 않아!\
+> 하하하!
+
+> 멋진 디자인에 건들건들한 성격의 AI 로봇.\
+> 특수촬영물 〈별빛 기사〉의 광팬으로 자신을 별빛 기사라 부를 뿐만 아니라 극중 대사를 입에 달고 산다.\
+> 빌리는 특수 제작한 리볼버 한 쌍을 「아가씨들」이라고 부른다. 옛 친구가 선물한 것 같다.\
+> 못 미더워 보이지만, 진지해지면 어떤 어려움이 닥치든 모두 여유롭게 대처한다.
 
 ## 기본 스탯
 

@@ -18,6 +18,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「얽혀있는 빛과 그림자」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/129810
   - title: "1.5 버전 「반짝이는 이 순간」 업데이트 안내"
@@ -50,6 +58,22 @@ sources:
 | 일본어 성우 | 日笠陽子 |
 | 중국어 성우 | 李婵妃 |
 | 한국어 성우 | 장채연 |
+
+## 에이전트 소개
+
+> 「지금은 아가씨의 개인 시간이므로 어떠한 인터뷰에도 응하지 않습니다.」
+
+> 「엄청 예리한데! 매니저 하기 전엔 대체 어떤 일을 했던 거야…? 탐정? 치안관?」\
+> ——칭찬과 애교로 답을 얻길 바라는 아스트라
+>
+> 「논쟁에는 한 치의 양보도 없으며, 날카롭고 결단력 있어 반박의 여지조차 없죠. 이런 매니저가 길을 닦아주니 그 정도의 수익을 올릴 수 있는 것 아니겠습니까」\
+> ——비즈니스 협상 도중 열세에 몰린 투자자 측 대표
+>
+> 「여왕님! 이쪽, 이쪽 한 번 봐주세요! 잠깐… 이 언니도 엄청 예쁜데… 이 언니도 연예인인가?」\
+> ——처음으로 아스트라 오프라인 응원 이벤트에 참여한 뉴비 팬
+>
+> 「흠, 이 비밀을 이용해 꾀꼬리의 노래에 쉼표를 찍어줄까」\
+> ——신원불명의 메시지
 
 ## 기본 스탯
 

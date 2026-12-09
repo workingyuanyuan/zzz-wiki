@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.3期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/166926
   - title: "Ver.3.3「もう一度、空へと飛び立って」アップデート詳細"
@@ -51,6 +59,27 @@ sources:
 | 日本語ボイス | 藤田茜 |
 | 中国語ボイス | 宋媛媛 |
 | 韓国語ボイス | 송하림 |
+
+## エージェント紹介
+
+> 「私はフィオニー。黒枝の…裁決官、一応ね。あっ…立ちくらみ…♡」
+
+> 「ボスを除けば、フィオニーちゃんに勝てる子なんて組織にいないんじゃないかなあ。\
+> でも『常勝不敗』の看板は…あの子には重すぎるかもねえ。物理的に」\
+> ——照
+>
+> 「フィオニー先輩ですか？面白い人ですよ！一緒に遊んでつまんなかったことは一度もありません。\
+> ――え？色々とアクシデントがあって大変そう？ご心配なく！遊びに行くときは\
+> ちゃーんと、照ちゃん先輩にも来てもらいますからね～！(\*╹▽╹\*)」\
+> ——ダイアリン
+>
+> 「ンナ～ンナンン！！（そこのお嬢さん——往来は寝るところじゃないですよ！！）」\
+> ——あたふたする真面目なパトロルボンプ
+>
+> 「…現存する実験データから推察するに、被験者を『死』に至らしめるのは不可能だ。\
+> バイタルサインが低下すると、肉体に蓄積された莫大なエーテルエネルギーを呼び起こし、\
+> ある種の『超越』状態へと移行してしまう…」\
+> ——◼◼◼◼◼◼◼◼◼についての実験報告
 
 ## 基礎ステータス
 

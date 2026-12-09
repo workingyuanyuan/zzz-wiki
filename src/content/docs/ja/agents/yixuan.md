@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.0期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "Ver.2.0「雲霞の行き着く処」アップデート詳細"
@@ -45,6 +53,26 @@ sources:
 | 英語ボイス | Felicia Valenti |
 | 日本語ボイス | 能登麻美子 |
 | 韓国語ボイス | 수현 |
+
+## エージェント紹介
+
+> 「山門をくぐる以上、俗世の礼儀作法などは麓に置いて行け」
+
+> 「お師匠さまみたく強い人にとっては、孤独なんて大したことじゃないのかもって…\
+> そう考えるたび、なんだかしょんぼりしちゃいます」\
+> ――橘福福
+>
+> 「たまに青溟鳥が、お師さんとおんなじ目をしてるときがあるんだ…\
+> もちろんお師さんの真似と決まったわけじゃないが…なんだか妙にリアルでなあ」\
+> ——潘引壺
+>
+> 「師匠にあんな目で見られるくらいなら、自分で描いた符に\
+> 跡形もなく消し飛ばされた方がマシだぁ…」\
+> ——作った符を儀玄に一蹴された雲嶽山の弟子
+>
+> 「あの夜…空の半分が赤く燃え上がるなか、雲嶽山の先生方は\
+> 何も言わず、果てしない闇の中へと身を投じたんだ…」\
+> ——飲茶仙でよく聞く「あの時」の話
 
 ## 基礎ステータス
 

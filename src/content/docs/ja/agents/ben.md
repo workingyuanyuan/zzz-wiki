@@ -18,6 +18,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「栄光の残り火」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/127095
   - title: "「瞬雷に映る影」変調詳細"
@@ -56,6 +64,23 @@ sources:
 | 日本語ボイス | 浜田賢二 |
 | 中国語ボイス | 孟祥龍 |
 | 韓国語ボイス | 한복현 |
+
+## エージェント紹介
+
+> 俺は計算が好きだが、\
+> ならず者を張り倒すのも嫌いじゃない。
+
+> **屈強な体、温厚な心。**\
+> 骨にひびが入るほどの一撃を繰り出す大きな手で、いつも電卓を叩いている。
+>
+> **魚と熊掌、文武両道。**\
+> ならず者と渡り合うこともあれば、帳簿の計算をすることもある…キャビアがあれば尚よし。
+>
+> **毛皮はふわふわ、仕事はガチ。**\
+> 生まれつき数字に強く、真面目かつ几帳面。会社の帳簿58冊を全て暗記している。
+>
+> **伯楽と千里の「熊」。**\
+> 入社して1年と321日で財務責任者に抜擢されて以来、クレタには忠誠を誓っている。
 
 ## 基礎ステータス
 

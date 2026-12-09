@@ -18,6 +18,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.2版本限時頻道（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "3.2版本「她與她的隱秘往事」更新公告"
@@ -48,6 +56,22 @@ sources:
 | 日語配音 | 植田佳奈 |
 | 中文配音 | 柳知蕭 |
 | 韓語配音 | 이이로 |
+
+## 代理人介紹
+
+> 「就讓你們長長見識——輝金前面的『弗林特』三個字，可不是白叫的。」
+
+> 「再睡五分鐘？好的，這就為您取消議事會議……您改變主意了？好的，我馬上準備為小姐梳妝。」\
+> ——洛克茜·伊芙莉塔·普萊斯
+>
+> 「這批研究專案的經費數額……是大了點，但你完全不用擔心，誰讓我們家主大人耳根子軟呢！」\
+> ——弗林特工坊的導師勸導著學徒，他志在必得
+>
+> 「那位克拉蕾小姐？比起總務官，她更像是……整個羅斯凱利法的大債主吧。」\
+> ——維琳娜·艾嘉德
+>
+> 「克拉蕾！緊急——再借我一點點點點輝金就好！負責運輸的50隻邦布已經在路上了，你直接把貨交給他們就好，不用費心招待啦～」\
+> ——挽晝大人的加急郵件，洛克茜打算等茶會結束了再轉交。
 
 ## 基礎屬性
 

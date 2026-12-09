@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『查无此人』」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "「休心沐月」调频说明"
@@ -57,6 +65,15 @@ sources:
 | 日语配音 | 种﨑敦美 |
 | 中文配音 | 宴宁 |
 | 韩语配音 | 김보나 |
+
+## 代理人介绍
+
+> 目标确认，开始行动。
+
+> 从不谈起自己的故事，仿佛没有过去，是个谜一般的少女。\
+> 性格沉着冷静，战斗风格异常干练高效，像是经历过常年的训练。\
+> 在一次意外中，被妮可「捡」回了「狡兔屋」，从此对她产生了如同雏鸟情结般的感情依赖。\
+> 平时最喜欢干的事情是看电影，但由于某些常识的缺乏，似乎……总是会把故事当真。
 
 ## 基础属性
 

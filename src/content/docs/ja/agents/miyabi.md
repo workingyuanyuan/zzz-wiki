@@ -17,6 +17,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「世を正す清澄」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/127414
   - title: "Ver.1.4「星流れ、神鳴の奔るが如く」アップデート詳細"
@@ -51,6 +59,22 @@ sources:
 | 日本語ボイス | 小清水亜美 |
 | 中国語ボイス | 阮从青 |
 | 韓国語ボイス | 김도희 |
+
+## エージェント紹介
+
+> 秩序、乱すべからず。
+
+> 「いやぁ～いい上司に恵まれたなあ。この仕事、なんとか続けられそうだ」\
+> ――浅羽悠真
+>
+> 「確かに言うことが難解なときもありますが、噂は少し大げさというか…とにかく、本人に会えば分かります」\
+> ——朱鳶
+>
+> 「ボスったら、『メロン味に本当のメロンが入ってるか当てる修行』もう何日目～？」\
+> ――メロンの味がよくわからなくなった蒼角
+>
+> 「本当にありがとうございます、長官殿！ちなみに、その後ろにいらっしゃるのは…目玉のシリオンですか？」\
+> ――ホロウで雅に助けられた生存者
 
 ## 基礎ステータス
 

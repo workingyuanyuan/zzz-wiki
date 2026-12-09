@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
@@ -48,6 +56,24 @@ sources:
 | Japanese voice | Arai Satomi |
 | Chinese voice | 张若瑜 |
 | Korean voice | 이은조 |
+
+## Introduction
+
+> Are you the new master?\
+> Rina from Victoria\
+> Housekeeping, at your service.
+
+> **A Midsummer Night's Dance**\
+> A delicate and gentle melody flows naturally through Rina's movements.
+>
+> **Twisted Fate Concerto**\
+> Additional music performed by the dolls, best enjoyed with attentive ears.
+>
+> **New World Symphony**\
+> Stirring, powerful, and elegant. Rina is as elegant as ever, even when beating people up.
+>
+> **Silent Sonata Pathetique**\
+> The soundtrack that resonates in many people's minds when they see Rina step into the kitchen.
 
 ## Base stats
 

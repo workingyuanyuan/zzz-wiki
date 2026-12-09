@@ -17,6 +17,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「砺世澄沧」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/127414
   - title: "1.4版本「星流霆击」更新说明"
@@ -52,6 +60,22 @@ sources:
 | 日语配音 | 小清水亜美 |
 | 中文配音 | 阮从青 |
 | 韩语配音 | 김도희 |
+
+## 代理人介绍
+
+> 秩序，不可破。
+
+> 「呼\~幸好选到个好上司，这个班勉强还能上。」\
+> ——浅羽悠真
+>
+> 「她讲话乍听是有点难懂，但也没传说中那么夸张…总之，你见到她就明白了。」\
+> ——朱鸢
+>
+> 「这是头儿进行『通过吃蜜瓜制品判断蜜瓜含量的修行』的第几天了？」\
+> ——宣称自己已经忘记蜜瓜是什么味道的苍角
+>
+> 「真的太谢谢您了长官，您身后这位是呃…眼睛希人？」\
+> ——在空洞中从雅的手下获救的幸存平民
 
 ## 基础属性
 

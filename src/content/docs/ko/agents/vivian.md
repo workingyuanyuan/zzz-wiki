@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "1.7 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/155563
   - title: "1.7 버전 「눈물은 과거와 함께 묻으리」 업데이트 안내"
@@ -49,6 +57,22 @@ sources:
 | 영어 성우 | Sarah Wiedenheft |
 | 일본어 성우 | 水野朔 |
 | 한국어 성우 | 장미 |
+
+## 에이전트 소개
+
+> 「창문을 닫지 마. 새들이 사랑을 가져오고, 죽음을 가져갈 테니까」
+
+> 「이 탈출 장치는 비비안이 만든 거야. 정교하지? 내가 가르친 거야」\
+> ——휴고
+>
+> 「내 일자리는 다 비비안이 소개해 준 거야! 비비안은 하루에 아르바이트를 다섯 탕이나 뛸 수 있는 엄청난 선배라고!」\
+> ——숄
+>
+> 「요즘 그 파에톤 극성팬이 로프넷에 파에톤 광신도 같은 글을 안 올리더라? 좀 허전하기까지 하네…」\
+> ——이름 모를 로프넷 유저
+>
+> 웅나! 웅나웅나!(비비안은 뭘 주워도 치안국으로 가져와요! 심지어는 날아간 풍선도 가져온답니다!)\
+> ——루미나 광장 치안부
 
 ## 기본 스탯
 

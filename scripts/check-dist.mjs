@@ -32,6 +32,8 @@
 //     game's zh-cn edition writes otherwise (频道 for 频段, 讯号 for 信号; scripts/to-zh-cn.py GAME_TERMS).
 // 14. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
+// 15. Introductions as given: an agent page quotes the official site's introduction and line in its
+//     language's edition word for word (records/agents.json, and cache/official when present).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -485,6 +487,46 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 			const m = re.exec(text);
 			if (m) fail(id, `writes "${m[0]}": the game's zh-cn edition writes 频段 / 信号 (scripts/to-zh-cn.py GAME_TERMS)`);
 		}
+	}
+}
+
+// 15. Introductions as given: the quotations on each agent page hold exactly the words of the
+//     introduction and line in records/agents.json for that language's edition of the official site
+//     (white space aside), and, when cache/official holds the character list (a local run), the
+//     record holds exactly what the edition gives.
+{
+	const agents = JSON.parse(readFileSync(new URL('../records/agents.json', import.meta.url), 'utf8'));
+	const key = { '': 'en', 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja', ko: 'ko' };
+	const edition = { en: 'en-us', 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja-jp', ko: 'ko-kr' };
+	const textOf = (html) => {
+		const dom = jsdom(`<div>${html}</div>`);
+		return dom.window.document.body.textContent.replace(/\s+/g, '');
+	};
+	const cached = {};
+	for (const [k, e] of Object.entries(edition)) {
+		const file = new URL(`../cache/official/characters-${e}.json`, import.meta.url);
+		if (existsSync(file)) cached[k] = new Map(JSON.parse(readFileSync(file, 'utf8')).map((x) => [x.iInfoId, x]));
+	}
+	if (Object.keys(cached).length < 5) console.log('note: cache/official lacks a character list; introductions were checked against the records only');
+	for (const a of agents) {
+		if (!a.intro) continue;
+		for (const locale of LOCALES) {
+			const k = key[locale.dir];
+			const src = a.intro[k];
+			const id = (locale.dir ? `${locale.dir}/` : '') + `agents/${a.slug}`;
+			if (!src) {
+				fail(id, `no ${k} introduction in records/agents.json`);
+				continue;
+			}
+			const doc = jsdom(read((htmlPath(id) + 'index.html').slice(1))).window.document;
+			const quoted = [...doc.querySelectorAll('main blockquote')].map((b) => b.textContent).join('').replace(/\s+/g, '');
+			if (quoted !== textOf(src.line) + textOf(src.html)) fail(id, 'the quoted introduction differs from the edition\'s text in records/agents.json');
+			const entry = cached[k]?.get(a.art?.official_id);
+			if (cached[k] && (!entry || entry.sContent !== src.html || (JSON.parse(entry.sExt)['chara-line'] ?? '').trim() !== src.line)) {
+				fail('records/agents.json', `${a.slug}: the ${k} introduction differs from cache/official (run pipeline/build_entities.py)`);
+			}
+		}
+		await closeWindows();
 	}
 }
 

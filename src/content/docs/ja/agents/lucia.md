@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.3期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/160175
   - title: "Ver.2.3「いまでも夢を覚えていますか」アップデート詳細"
@@ -44,6 +52,25 @@ sources:
 | 日本語ボイス | 土屋李央 |
 | 中国語ボイス | 梁爽 |
 | 韓国語ボイス | 손정민 |
+
+## エージェント紹介
+
+> 「エーテリアスのお話、聞きたくない？お願いだから聞いてよ～ひとつ聞いたら友達、ふたつ聞いてくれたら親友だよ！」
+
+> 「わたしも、リアルであの子に会うまでは半信半疑だったわぁ…\
+> ホロウに住んでる妖精さんだったらどうしよう～…って」\
+> ——イドリー
+>
+> 「物語もイタズラも、人を惹きつけるのは説得力だもん。あの子の確かな筆にかかれば、\
+> 怪談から誰かの寝言まで、ニュース記事みたいにかっちり仕上げてくれるよ！」\
+> ——浮波柚葉
+>
+> 「えーと、つまり…？お前は幽霊でも犯罪者でもなく、ただ防犯対策として\
+> ビデオ屋の室外機に乗ってるだけだ…と…？」\
+> ——深夜の六分街でパトロール中のゲラント
+>
+> 「ズルいよそれ！！しかもスターライトナイトの技じゃないし！」\
+> ——どんな技を繰り出しても「デュラハンチョップ」でガードされる公園の子供
 
 ## 基礎ステータス
 

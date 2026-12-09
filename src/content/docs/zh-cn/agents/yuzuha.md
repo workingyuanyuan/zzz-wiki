@@ -18,6 +18,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.1版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/157675
   - title: "2.1版本「迟吟的浪涌」更新说明"
@@ -53,6 +61,22 @@ sources:
 | 日语配音 | 长谷川育美 |
 | 中文配音 | 金娜 |
 | 韩语配音 | 김선주 |
+
+## 代理人介绍
+
+> 「觉得自己霉运缠身吗，那不妨问问…狸猫的建议吧？」
+
+> 「喝柚叶递过来的东西要小心一点，某段时间，她请我的可乐全都被换成了蔬菜汁。但她没有恶意，因为那段时间我的确没钱吃蔬菜了。」\
+> ——狛野真斗
+>
+> 「一年后，要不是我亲眼看到她指使那只狸猫，我恐怕真会一辈子都以为是触怒了狸猫大仙，才被降下了诅咒呢！」\
+> ——某位改邪归正的小贩
+>
+> 「宝荣叔有一群很懂事的孩子呢，尤其是那个柚叶，能说会道的，店里生意也没少帮忙。宝荣叔也是好人有好报啊…」\
+> ——澄辉坪居民委员会副主任
+>
+> 「绝不能被他们发现…必须…离这里越远越好…」\
+> ——在「遗忘」中愈加清晰的过去
 
 ## 基础属性
 

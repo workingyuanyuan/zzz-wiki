@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.0 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "Version 3.0 \"A Sleepwalker's Confession\" Update Announcement"
@@ -52,6 +60,22 @@ sources:
 | Japanese voice | Izumi Fuka |
 | Chinese voice | 王晓彤 |
 | Korean voice | 김윤채 |
+
+## Introduction
+
+> "If a Hollow Raider and a Bangboo with the same mass both fell from Roscaelifer at the same time, which one would hit the ground first?"
+
+> "Norma, you can't tell customers their hair looks like 'a bird's nest that was hit by an EMP blast.' Next time, try saying: 'Your hairstyle is very dynamic.' Come on, repeat after me."\
+> — Velina, adding on to the External Strategy Department's Official Handbook
+>
+> "'Destruction is the mother of creation' — that's our Chief Technician's catchphrase. It's also why our hallways are fixed with fire suppression systems every thirty meters... All for encouraging the flourishing of creativity, I guess..."\
+> — An ESD employee, breaking out in cold sweat
+>
+> "Ehn nu, neh nu nah, ehn ne... (If only I hadn't fallen for those honeyed words and slipped right into her trap...)"\
+> — The Bangboo of the Norma's Victims Support Group, who all fell into a deep silence after hearing those words
+>
+> "Battle Sequence B: Ehn-nah Barrage! Battle Sequence A: Rumble Drill! Battle Sequence Z... You won't wanna know\~"\
+> — Norma, showing off her prized weapon stash
 
 ## Base stats
 

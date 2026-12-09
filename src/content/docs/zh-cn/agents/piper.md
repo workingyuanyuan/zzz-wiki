@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「荣焰桂冠」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/126046
   - title: "「砺世澄沧」调频说明"
@@ -61,6 +69,22 @@ sources:
 | 日语配音 | 石见舞菜香 |
 | 中文配音 | 吴哲茹 |
 | 韩语配音 | 손정민 |
+
+## 代理人介绍
+
+> 要载你一程吗？记得系好安全带哦。
+
+> 「本小姐不明白彩票有什么好买的？输赢完全不由自己控制不是吗？」\
+> ——露西亚娜·奥克希斯·提奥多·德·蒙特夫
+>
+> 「她的业余生活和她爱看的黑白报纸们一样缤纷多彩。」\
+> ——一位晕血？的佣兵
+>
+> 「字字珠玑，篇篇加精，是一个真的懂车爱车的好大哥！」\
+> ——某车迷论坛管理员
+>
+> 「挺…突然的。」\
+> ——惊魂未定的「大钢牙」乘客
 
 ## 基础属性
 

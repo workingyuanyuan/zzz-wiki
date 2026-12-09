@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.6 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/162981
   - title: "Version 2.6 \"Encore for an Old Dream\" Update Announcement"
@@ -49,6 +57,22 @@ sources:
 | Japanese voice | Maeda Kaori |
 | Chinese voice | 静宸 |
 | Korean voice | 차영희 |
+
+## Introduction
+
+> "Together, let's create the most bea\~utiful stage in the world!"
+
+> "Pulling all-nighters to write songs? No sweat! Just thinking about having my music brought to life by Aria's voice makes me feel like I could write a hundred more!"\
+> — Sunna, while interacting with her fan group late at night
+>
+> "Sunna, quick, grab your phone! Play any song from Lady Cersea or Miss Vesper!!"\
+> — Nangong has her own tricks for dealing with a tired Aria
+>
+> "She's the lead vocalist, but she can dance non-stop for so long... Are we sure she's not an intelligent construct in disguise?"\
+> — Blurted out unintentionally by an audience member, who's already out of breath just from cheering
+>
+> "Mom! There was this super pretty lady in the Hollow just now... She saved me while singing and dancing!"\
+> — Ethereals may not be into music, but luckily, Aria's got some pretty metal skills up her sleeve
 
 ## Base stats
 

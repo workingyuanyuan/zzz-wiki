@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/164735
   - title: "3.0版本「某个梦游者的自白」更新公告"
@@ -53,6 +61,22 @@ sources:
 | 日语配音 | 斋藤千和 |
 | 中文配音 | 张安琪 |
 | 韩语配音 | 신온유 |
+
+## 代理人介绍
+
+> 「欢迎来到罗斯凯利法，我是外务筹策局总务官，也是诸位此行的向导——维琳娜·艾嘉德。」
+
+> 「要是某件事让我苦恼，尽快处理妥当就好。要是某个人让我苦恼，呵…」\
+> ——聊到最近烦恼的话题，总务官小姐微笑回应
+>
+> 「不管是讨厌的文书还是难缠的大人，要是遇到麻烦，就去找她摆平吧，小维可是高性能的！」\
+> ——导览中的诺姆送上了锦囊一则
+>
+> 「你说长官？她当然很可靠！不过…要是你捅了什么篓子，还是不要太依赖她为妙。她是可以帮你解决，可是具体的解决方式就…」\
+> ——外务筹策局的入职培训会上，他们正在交换信息
+>
+> 「嗡呢…嗡呢…（下一个就轮到我了…银发魔女…不要过来…天使大人…救救我…）」\
+> ——休眠中的邦布市民，逻辑核心中似乎产生了数据乱流
 
 ## 基础属性
 

@@ -13,6 +13,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.6期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/162496
   - title: "Ver.2.6「いつかの妄想に、アンコール」アップデート詳細"
@@ -47,6 +55,26 @@ sources:
 | 日本語ボイス | 森嶋優花 |
 | 中国語ボイス | 木雅瑞林 |
 | 韓国語ボイス | 이슬 |
+
+## エージェント紹介
+
+> 「うぁぁぁ！き、緊張する…穴があったら、うちやのうてお客さんを全員そっちに…！」
+
+> 「はいはいクールダウンしよ～。ほら『アイドルエナジー注入』！」\
+> ——冷たい飲み物をすっと千夏の腕に当てる南宮羽
+>
+> 「えっと、その…きっと幸せだと思います！いつも元気いっぱいですから…\
+> それこそ、歌を書き終えたばっかりのちなつちゃんよりも…！」\
+> ——「うちのデジタル猫ちゃん、幸せやと思う？」と急に聞かれたアリア
+>
+> 「おい！練習室のレンタル料、今月分はまだ貰ってないぞ！\
+> おい、誰かいるんだろ！電気がついてるのは見えてるんだからな！」\
+> ——扉の向こうの少女は、作曲のためとっくに「ゾーン」に入っていた
+>
+> 「ピアノを弾きながら歌ってるときの千夏は、人を笑顔にする力があるわ。\
+> ダンスを練習してるときと、ネコミミを無理やりつけたときもだけど」\
+> ——天使たちがリハーサルに夢中になっている隙に、\
+> ショッピングアプリを開く彼女たちの「先生」
 
 ## 基礎ステータス
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.7 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/163213
   - title: "2.7 버전 「영웅은 과거에 스러지지 않는다」 업데이트 공지"
@@ -48,6 +56,22 @@ sources:
 | 일본어 성우 | 高尾奏音 |
 | 중국어 성우 | 杜晴晴 |
 | 한국어 성우 | 임지연 |
+
+## 에이전트 소개
+
+> 「이제부터는 착한 아이만 받을 수 있는 징. 벌. 시. 간이야—— 와아, 벌써부터 기대하고 있는 것 같네?」
+
+> 「풉—— 우! 너, 너 우는 거 맞아? 이건 완전 이목구비가 연기하고 있는 거잖아!」\
+> ——손가락에 묻은 칠리소스는 그녀를 눈물 흘리게 할 수도, 동료들을 웃게 할 수도 있다
+>
+> 「나, 남궁! 이 스텝은… 설마… 인간한테는 쉬운 건가요?! 그럴 리 없어요!」\
+> ——여유로운 천재 앞에서는, 구조체조차 허둥지둥 바쁠 수밖에 없다
+>
+> 「남궁이 정말 부럽네… 밤샐 때 날개가 떨어지지도 않고, 헤일로도 그대로야—— 이게 바로 진정한 『창작자로서의 이점』이겠지?」\
+> ——그룹 내 유일한 「진짜」 헤일로와 날개는 음악 선생님조차 감탄케 했다
+>
+> 「가장 큰 고민? 『두 멤버를 통제하는 방법』이겠지… 가장 큰 즐거움? 조금 전에 말했잖아\~」\
+> ——「AOD」에서는 모두가 각자의 역할을 맡고 있고, 그녀는 그 역할을 정하는 사람이다
 
 ## 기본 스탯
 

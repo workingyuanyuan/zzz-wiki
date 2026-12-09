@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.2版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "3.2版本「她與她的隱秘往事」更新公告"
@@ -49,6 +57,22 @@ sources:
 | 日語配音 | 赤﨑千夏 |
 | 中文配音 | 劉一蕾 |
 | 韓語配音 | 이보용 |
+
+## 代理人介紹
+
+> 「小姐，您說一切都在計畫之中……我想其中也一定包括『迷路』這一項。」
+
+> 「什麼叫『我的另外九個助手去哪了？』……洛克茜一個人就能頂十個！」\
+> ——克拉蕾·弗林特
+>
+> 「『最後一次』——第17次；『就一點點』——預算的3.2倍；『我自有分寸』——存疑。」\
+> ——洛克茜正在記錄克拉蕾的會議發言並備註
+>
+> 「從左往右，按出版年份排列，同一年按作者姓氏首字母，同一作者按系列編號……請不要自作主張，遇到困難請大喊洛克茜。」\
+> ——弗林特工坊的書架總是次序儼然
+>
+> 「如果你不慎闖入維爾烏姆的深夜，聽見了鏗然的錘聲……莫要東張西望、莫要竊竊私語……」\
+> ——跛腳烏鴉偵探社特別節目《維爾烏姆奇譚》
 
 ## 基礎屬性
 

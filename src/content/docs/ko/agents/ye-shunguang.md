@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.5 버전 기간 한정 채널"
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "2.5 버전 「밤을 비추는 불씨가 되어」 업데이트 안내"
@@ -46,6 +54,22 @@ sources:
 | 일본어 성우 | M・A・O |
 | 중국어 성우 | 陶典 |
 | 한국어 성우 | 김하루 |
+
+## 에이전트 소개
+
+> \[내가 쥔 검으로 모든 인과를 베어버리겠어\]
+
+> 「오늘은 사매가 수련을 마치고 돌아오는 날이야. 고생했으니 맛있는 걸 잔뜩 먹여야지! 사장님, 모처럼 이렇게 많이 샀는데 제철 과일 좀 덤으로 주면 안 될까?」\
+> ——아침 일찍 시장을 둘러보는 반인호
+>
+> 「천부적인 재능과 술법은 서로 닮아있지. 일부만 보고 판단하기 쉬우나, 그 뒤에 흐르는 암류를 알아채긴 어려운 법. 그 아이의 가냘픈 어깨 위에, 아무도 모르는 노력이 얼마나 쌓여왔을까…」\
+> ——의현
+>
+> 「제 동생은 항상 그래왔어요… 다른 사람의 안위를 자기 자신보다 더 중요하게 생각하죠」\
+> ——엽석연
+>
+> 「그 애의 일기장에 너에 대한 이야기가 많던데… 보고 싶어? 비밀은 지켜줄게\~」\
+> ——함정으로 가득 찬 위험한 속삭임
 
 ## 기본 스탯
 

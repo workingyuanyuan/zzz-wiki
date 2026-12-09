@@ -19,6 +19,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「찰나의 그림자」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/154645
   - title: "1.6 버전 「잊힌 폐허 위에서」 업데이트 안내"
@@ -61,6 +69,22 @@ sources:
 | 일본어 성우 | 藤原夏海 |
 | 중국어 성우 | 潘丹妮 |
 | 한국어 성우 | 손선영 |
+
+## 에이전트 소개
+
+> 「난 승자에게만 충성해, 그리고 승자는 항상 나야」
+
+> 「한때는 원한이 있었지만, 지금은 다 지난 일이야! 오버로드라면… 원수를 순대로 풀어야지!」\
+> ——카이사르 킹
+>
+> 「한 팀이 된 건 상관없어요. 그렇지만 온몸에 털로 뒤덮인 당신이 본녀의 샴푸를… 참\~ 내가 깜빡했네요, 고양이 시렌은 목욕을 잘 안 한다고 했었죠.」\
+> ——루시아나 옥세시스 테오도로 드 몬테피오
+>
+> 「펄크라를 조심해야 해! 아주 교활하고 배은망덕한 여자라고! 마지못해서가 아니라면 정말 조금도 엮이고 싶지 않아!」\
+> ——벨룸
+>
+> 「경도 화상. 전문가 의견: 꼬리가 크니 치료할 필요 없음.」\
+> ——외환선에 있는 허름한 진료소에서 찾은 구겨진 진단서
 
 ## 기본 스탯
 

@@ -13,6 +13,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.6 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/162496
   - title: "Version 2.6 \"Encore for an Old Dream\" Update Announcement"
@@ -47,6 +55,22 @@ sources:
 | Japanese voice | Morishima Yuuka |
 | Chinese voice | 木雅瑞林 |
 | Korean voice | 이슬 |
+
+## Introduction
+
+> "Aaaaaah! I'm so—so nervous... I just wish I could find a way... to make the entire audience disappear!"
+
+> "Don't worry, I'll give you a boost of I! DOL! POW! ER!"\
+> — Nangong, who came running and secretly pressed the cold drink she just bought against Sunna's arm
+>
+> "Huh? Bubblegum must be pretty happy... right? I mean, it's always so energetic whenever it shows up... It's way more spirited than Sunna after she finishes writing a song."\
+> — Aria, when suddenly asked "Is my virtual pet kitten happy?"
+>
+> "Hello? The rent for the practice room hasn't been paid this month... Hey, I can see that the lights are on! Can someone please answer?"\
+> — Meanwhile, the young lady behind the door had entered a flow state while composing music
+>
+> "When Sunna sings while playing the piano, you can't help but smile... Same goes for when she's practicing her dance steps or being forced to wear cat ear headsets."\
+> — Their teacher opening up a shopping app while the Angels were immersed in their rehearsals
 
 ## Base stats
 

@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「荣焰桂冠」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/126046
   - title: "1.2版本「火狱骑行」更新说明"
@@ -52,6 +60,22 @@ sources:
 | 日语配音 | 佐藤利奈 |
 | 中文配音 | 苏子芜 |
 | 韩语配音 | 김보민 |
+
+## 代理人介绍
+
+> 我就是凯撒，卡吕冬之子的老大。
+
+> 「人如其名，脑子跟沙拉一样简单。」\
+> ——露西亚娜·奥克希斯·提奥多·德·蒙特夫
+>
+> 「大姐头！！！介绍一下，这位是妮可老…呃…这位是安比！」\
+> ——比利·奇德
+>
+> 「她在等待一场加冕的烈火，我相信她会比她父亲做得更好。」\
+> ——大老爹
+>
+> 「啊？」\
+> ——不小心被凯撒的小拇指撞碎的桌腿如果能开口说话
 
 ## 基础属性
 

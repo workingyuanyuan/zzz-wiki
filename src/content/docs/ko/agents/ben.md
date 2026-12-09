@@ -18,6 +18,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「잿불의 챔피언」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/127095
   - title: "「찰나의 그림자」 변조 설명"
@@ -56,6 +64,23 @@ sources:
 | 일본어 성우 | 浜田賢二 |
 | 중국어 성우 | 孟祥龍 |
 | 한국어 성우 | 한복현 |
+
+## 에이전트 소개
+
+> 내가 산수를 좋아하긴 하지만,\
+> 그게 내가 악당들을 한방에 박살 내는 걸 막진 못해
+
+> **흉악한 신체, 온화한 영혼**\
+> 후려치기 한방에 뼈를 박살 낼 수 있는 손으로 항상 계산기를 두드린다.
+>
+> **생선과 곰 발바닥, 문무겸비**\
+> 악당들과 싸울 수도 있고 재무 일을 볼 수도 있다…. 그리고 위로할 캐비아 한 캔이 있으면 더 좋다.
+>
+> **장인 정신의 털북숭이**\
+> 선천적으로 숫자에 민감하여 아주 꼼꼼하게 장부를 계산한다. 심지어 회사 장부 58권의 내용을 모두 외우고 있다.
+>
+> **은혜 갚은 곰**\
+> 입사 1년 321일차에 콜레다가 그를 재무 책임자로 발탁한 이후부터 그녀에게 충성을 다한다.
 
 ## 기본 스탯
 

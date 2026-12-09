@@ -18,6 +18,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「光と影の網」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/129810
   - title: "Ver.1.5「輝きのモーメント」アップデート詳細"
@@ -50,6 +58,26 @@ sources:
 | 日本語ボイス | 日笠陽子 |
 | 中国語ボイス | 李婵妃 |
 | 韓国語ボイス | 장채연 |
+
+## エージェント紹介
+
+> 「お嬢様はプライベートです。いかなる取材も対応しかねます。」
+
+> 「イヴには何でもお見通しね！マネージャーの前は探偵でもしてたの？\
+> それとも…治安官だったり？うふっ」\
+> ——ヨイショして答えを引き出そうとするアストラ
+>
+> 「怒涛の理詰めと、妙な噂を広める隙さえない果断さ…\
+> たいしたマネージャーだ。稼いでるだけある」\
+> ——交渉で舌を巻くスポンサーの代理
+>
+> 「きゃー女王様ぁ！こっち向いて！…待って、あっちのお姉さんも\
+> すっごく美人なんだけど…！？もしかして女優さん？」\
+> ——アストラのオフラインイベントに初参戦した新規
+>
+> 「ふん…この秘密があれば、『ナイチンゲール』のラストソングに\
+> 休止符を打ってあげられるわ」\
+> ——謎めいたメッセージ
 
 ## 基礎ステータス
 

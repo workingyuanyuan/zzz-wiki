@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「慵懒逐浪」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「慵懒逐浪」调频说明"
@@ -55,6 +63,22 @@ sources:
 | 日语配音 | 若山诗音 |
 | 中文配音 | 萧清源 |
 | 韩语配音 | 이지나 |
+
+## 代理人介绍
+
+> 啊，又是麻烦的委托…果然该换个班表。
+
+> **三言两语，简单一点**\
+> 麻烦的事情在这里可行不通，一切从简。
+>
+> **劳逸结合，轻松一点**\
+> 适时休息，当然是为了工作…的时候少点心烦。
+>
+> **全神贯注，小心一点**\
+> 怕她不认真，也怕她过于认真，好在受苦的是敌人。
+>
+> **剥开糖纸，甜蜜一点**\
+> 把棒棒糖叼在嘴里，把少女的心思藏在怀里。
 
 ## 基础属性
 

@@ -17,6 +17,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Star-Studded Cast Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
@@ -43,6 +51,15 @@ sources:
 | Japanese voice | Fujii Yukiyo |
 | Chinese voice | 陳雨 |
 | Korean voice | 문유정 |
+
+## Introduction
+
+> I don't care where you've been, but whatever the case, I await my orders.
+
+> A model soldier who follows orders and stays loyal to the mission... At least that's what Soldier 11 demands of herself.\
+> Weapons don't need emotions, and need only follow orders... At least that's what Soldier 11 tells herself.\
+> No matter how strong the enemy, just get fired up and face it head on... At least that's what Soldier 11 does.\
+> She's shed her weakness along with her name, leaving only resolve... At least that's what Soldier 11 thinks.
 
 ## Base stats
 

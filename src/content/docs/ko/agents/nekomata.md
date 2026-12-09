@@ -19,6 +19,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
@@ -47,6 +55,22 @@ sources:
 | 일본어 성우 | 原紗友里 |
 | 중국어 성우 | 花玲 |
 | 한국어 성우 | 이보희 |
+
+## 에이전트 소개
+
+> 제일 맛있는 고등어는 항상\
+> 아직 먹지 않은 고등어야
+
+> 활발한 개구쟁이, 당신의 지갑을 좋아한다.\
+> (농담이 아니라 진짜로 좋아한다)\
+> 몸놀림이 민첩하고 대범하게 행동한다.\
+> 아무리 위험한 공동이라도 거리낌 없이\
+> 들어간다.\
+> 「고양이는 생선을 좋아한다」는 사실 잘못된\
+> 선입견이지만, 네코마타는 진짜로 생선을\
+> 좋아한다.\
+> 「호기심이 고양이를 죽이는」 순간을 수차례\
+> 겪었고 말할 수 없는 비밀도 많이 목격했다.
 
 ## 기본 스탯
 

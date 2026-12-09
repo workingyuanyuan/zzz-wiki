@@ -16,6 +16,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「休心沐月」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/126713
   - title: "1.3版本「虚拟杀机」更新说明"
@@ -48,6 +56,22 @@ sources:
 | 日语配音 | 名冢佳织 |
 | 中文配音 | 菊花花 |
 | 韩语配音 | 권다예 |
+
+## 代理人介绍
+
+> 对空六课副课长月城柳，向您问好。
+
+> 「红豆包有这么好吃吗？柳姐让我把她那份便当吃了，自己又去吃红豆包了。」\
+> ——苍角
+>
+> 「真是拿月城没办法，她的字典里压根没有『睁一只眼闭一只眼』吧。」\
+> ——浅羽悠真
+>
+> 「柳，报告真的只能课长来写吗…什么，申请修改这个制度也要写报告？」\
+> ——星见雅
+>
+> 「今天是月城副课长的生日吗？」\
+> ——母亲节当天看到柳桌上摆满鲜花的新晋对空部人员
 
 ## 基础属性
 

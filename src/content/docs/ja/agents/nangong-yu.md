@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.7期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/163213
   - title: "Ver.2.7「英雄は過去に死せず」アップデート詳細"
@@ -48,6 +56,27 @@ sources:
 | 日本語ボイス | 高尾奏音 |
 | 中国語ボイス | 杜晴晴 |
 | 韓国語ボイス | 임지연 |
+
+## エージェント紹介
+
+> 「さてイイ子のみんな～お待ちかねのお仕置きタイムだよん。
+——んふふ…そんなに楽しみだった？やっぱり～？」
+
+> 「ぷっ——あはは！羽、もはやそれ泣き顔ちゃうで！\
+> 顔芸の域に入ってもーてるやん！」\
+> ——指先のチリソースは、ときに彼女を涙させ、ときにチームメイトを笑顔にする
+>
+> 「ゆ…羽ちゃん！もしかしてこの振り付け、人間にとっては\
+> すっごく簡単なんですか…！？あ、アリアは信じませんからねっ…！」\
+> ——余裕の天才を前にすると、知能構造体さえ慌てふためく
+>
+> 「あの子が羨ましいわ。徹夜しても羽根が抜けたりしないし、\
+> 光輪だって消えない。『クリエイター適性』ってやつなのかしらね？」\
+> ——グループで唯一「本物」の光輪と翼。ボイトレ講師も思わず嘆息
+>
+> 「ボクの最大の悩み？『2人をどうやって管理するか』かなあ～。\
+> え、最大の楽しみ？たったいま答えたけど…」\
+> ——「妄想エンジェル」には、それぞれ役割がある。役割を決める役割も
 
 ## 基礎ステータス
 

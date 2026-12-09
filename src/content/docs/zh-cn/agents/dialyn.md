@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.4版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/161024
   - title: "2.4版本「将临未抵的深渊」更新说明"
@@ -45,6 +53,22 @@ sources:
 | 日语配音 | 竹达彩奈 |
 | 中文配音 | 蔡书瑾 |
 | 韩语配音 | 박이서 |
+
+## 代理人介绍
+
+> 「投诉？别生气呀～」「考虑到您气色不好，刚才那是特地为您准备的『红温』服务呢\~」
+
+> 「他们总说你『小嘴淬毒』是何缘故，可是最近暑气侵体，排毒不畅所致？」\
+> ——匆忙带来几味药方的般岳
+>
+> 「作为后辈，你逾矩了，请把手从我的耳朵上拿开。或者…再重新考虑下我开的条件呢\~」\
+> ——只见兔希人话锋一转
+>
+> 「感谢客服『Dialyn』推荐的『战神畅聊话费包』，现在总算可以继续我的第28次投诉，她的精心推荐给了我继续客诉TOPS的底气。」\
+> ——爱来自澄辉坪
+>
+> 「还差一点…一定要活着…活着回去…」\
+> ——时间那头传来的亡语未曾消融
 
 ## 基础属性
 

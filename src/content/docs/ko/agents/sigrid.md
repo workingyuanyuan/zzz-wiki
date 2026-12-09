@@ -19,6 +19,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.1 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "3.1 버전 「기나긴 이별」 업데이트 공지"
@@ -50,6 +58,22 @@ sources:
 | 일본어 성우 | 甲斐田裕子 |
 | 중국어 성우 | 贺若帆 |
 | 한국어 성우 | 강해나 |
+
+## 에이전트 소개
+
+> 「영광이여, 우리를 인도하라!」
+
+> 「시그리드가 만든 쿠키는 그녀 할머니 못지않고, 직접 짠 목도리에는 그녀 어머니의 손길이 느껴져. 그리고 전투 실력은 지금까지의 그 어떤 드라주르보다도 뛰어나지!」\
+> ——린드베른
+>
+> 「명칭: 무자비하게 날려부. 사명: 시그리드가 느닷없이 밀어대는 『작은 물건들』을 즉시 날려버리는 것」\
+> ——노르마의 아직 성공하지 못한 발명 보고서 중 하나
+>
+> 「부총무관님께서 차가운 빛을 가볍게 휘두르시자, 맹수처럼 덮쳐오던 공동이 산산이 갈라졌다—— 순식간에 구름과 비가 걷히고, 평화의 햇살이 다시 로스캘리퍼를 비추었다!」\
+> ——스포트라이트 극장의 내레이터부는 시그리부가 손을 드는 몇 초 사이에 빠르게 말을 마친다
+>
+> 「공허 사냥꾼이 아무리 강하고 무적이라 해도, 시그리드 님에 비해서는 아직 한 수 아래지! 전력을 다하시는 시그리드 님을 본 적 있어? 뉴에리두 전투력 0티어라는데, 아쉽게도 린드베른 님 말고는 직접 본 사람이 아무도 없대…」\
+> ——휴식 시간에 잡담을 나누는 공역순찰국 병사들
 
 ## 기본 스탯
 

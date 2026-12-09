@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "\"No Match Found\" Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "Version 1.1 \"Undercover R&B\" Update Details"
@@ -62,6 +70,22 @@ sources:
 | Japanese voice | Takanashi Kengo |
 | Chinese voice | 修缘 |
 | Korean voice | 임채빈 |
+
+## Introduction
+
+> Captain, I'll apprehend the perp!
+
+> "I believe it won't be long before Seth is able to handle his own."\
+> —Zhu Yuan
+>
+> "The road ahead is still long yet."\
+> —A "constable"
+>
+> "This kid tries as hard as ever when it comes to gritting his teeth and refusing to cry\~"\
+> —A "criminal" (?)
+>
+> "Huh... You didn't know? He's known around here for being pretty well connected if you get my drift..."\
+> —Some indistinct yet striking figures
 
 ## Base stats
 

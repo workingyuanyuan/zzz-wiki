@@ -17,6 +17,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「礪世澄滄」調頻說明"
     url: https://zenless.hoyoverse.com/en-us/news/127414
   - title: "1.4版本「星流霆擊」更新說明"
@@ -52,6 +60,22 @@ sources:
 | 日語配音 | 小清水亜美 |
 | 中文配音 | 阮從青 |
 | 韓語配音 | 김도희 |
+
+## 代理人介紹
+
+> 秩序，不可破。
+
+> 「呼\~幸好選到一個好上司，這個班勉強還能上。」\
+> ——淺羽悠真
+>
+> 「她講話乍聽之下是有點難懂，但也沒傳說中那麼誇張……總之，你見到她就明白了。」\
+> ——朱鳶
+>
+> 「這是老大進行『透過吃蜜瓜製品判斷蜜瓜含量的修行』的第幾天了？」\
+> ——宣稱自己已經忘記蜜瓜是什麼味道的蒼角
+>
+> 「真的太謝謝您了長官，您身後這位是呃……眼睛希人？」\
+> ——在空洞中從雅的手下獲救的倖存平民
 
 ## 基礎屬性
 

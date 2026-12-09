@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.2期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Ver.2.8「新・エリー都の落日」アップデート詳細"
@@ -44,6 +52,26 @@ sources:
 | 日本語ボイス | 鬼頭明里 |
 | 中国語ボイス | 云鹤追 |
 | 韓国語ボイス | 전해리 |
+
+## エージェント紹介
+
+> 「壊れる覚悟は、とっくにできている」
+
+> 「ダメダメ、絶対ダメだって！あれはぁ…近寄っちゃいけない氷柱ってゆーか！\
+> さっさと逃げないとって…ちょ、聞いてよ！あーしまだ死にたくないんだってばぁ！」\
+> ——シーシィア
+>
+> 「ここだけの話、彼女はキミが思ってるような子じゃないかもねえ？だって…\
+> あ、この情報はちょっと無料じゃ教えてあげらんないかなあ」\
+> ——照
+>
+> 「あの、ティーミルクはどうかな…って、あれ？\
+> ごごご、ごめんなさい…！て、手がそうなってるって気づかなくてっ…！」\
+> ——惰性で客引きをしようとして、慌てて釈明するココ
+>
+> 「そいつを外せ。テメェの牙を…本性を、\
+> あいつらに見せてやろうじゃねぇか。なあ、『昔馴染み』さんよ」\
+> ——ホロウにて、マスクの下の鋭い牙が、不遜な嘲笑を浮かべる
 
 ## 基礎ステータス
 

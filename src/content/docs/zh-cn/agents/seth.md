@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『查无此人』」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "1.1版本「卧底蓝调」更新说明"
@@ -62,6 +70,22 @@ sources:
 | 日语配音 | 高梨谦吾 |
 | 中文配音 | 修缘 |
 | 韩语配音 | 임채빈 |
+
+## 代理人介绍
+
+> 队长，逮捕犯人就交给我吧！
+
+> 「还需要一些时间，我相信赛斯有一天可以独当一面。」\
+> ——朱鸢
+>
+> 「路漫漫其修远兮。」\
+> ——一名「捕快」
+>
+> 「在咬牙不哭这件事上，小家伙也是一样努力呢\~」\
+> ——一位「罪犯」？
+>
+> 「啊…你不知道吗？他可是出了名的关系户…」\
+> ——一些模糊而又刺眼的身影
 
 ## 基础属性
 

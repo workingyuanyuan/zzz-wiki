@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.4 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/161024
   - title: "2.4 버전 「닿을 듯 닿지 않는 심연」 업데이트 안내"
@@ -45,6 +53,22 @@ sources:
 | 일본어 성우 | 竹達彩奈 |
 | 중국어 성우 | 蔡书瑾 |
 | 한국어 성우 | 박이서 |
+
+## 에이전트 소개
+
+> 「신고하겠다고요? 에이, 화내지 말아요\~」「안색이 좋지 않으시길래 특별히 준비해 드린 『얼굴 붉으락푸르락』 서비스였는데\~!」
+
+> 「사람들이 자네더러 『독설가』라고 하는 이유가 뭐지? 요즘 더위 때문에 몸에서 독소를 배출하지 못해서인가?」\
+> ——급히 약재를 싸 들고 온 반악
+>
+> 「후배로서 분수를 넘었어. 내 귀에서 손 좀 떼줄래? 아니면… 내가 제시한 조건을 다시 한번 생각해 보든가\~」\
+> ——말을 돌리는 토끼 시렌
+>
+> 「고객센터 『Dialyn』이 추천한 『전투의 신 무제한 통화 요금제』 덕분에 이제 28번째 민원을 넣을 수 있게 되었어요. 세심한 추천 덕에 TOPS에 계속해서 민원을 제기할 용기가 생겼답니다」\
+> ——칭파이 하이츠에서, 사랑을 담아
+>
+> 「조금만 더… 반드시 살아서… 살아서 돌아가야만…」\
+> ——시간 저편에서 들려온 죽은 자의 말은 사라진 적이 없다
 
 ## 기본 스탯
 

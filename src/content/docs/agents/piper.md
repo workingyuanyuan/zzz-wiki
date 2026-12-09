@@ -19,6 +19,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ember-Crowned Overlord Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/126046
   - title: "Honed Blade of Reflection Signal Search Details"
@@ -61,6 +69,22 @@ sources:
 | Japanese voice | Iwami Manaka |
 | Chinese voice | 吴哲茹 |
 | Korean voice | 손정민 |
+
+## Introduction
+
+> Need a lift? Don't forget to buckle up.
+
+> "Hmph, what in the world is so appealing about lottery tickets anyway? Victory and defeat are completely out of your own control!"\
+> —Luciana Auxesis Theodoro de Montefio
+>
+> "Her hobbies are about as vibrant and diverse as the black-and-white newspapers she reads."\
+> —A blood-averse (?) mercenary
+>
+> "Each word is a gem, each post — so refined! This guy is a master of all things car!"\
+> —A car-lover forum admin
+>
+> "That was... um... shocking."\
+> —A still-terrified passenger of the Steeltusk
 
 ## Base stats
 

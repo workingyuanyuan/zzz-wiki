@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.1.7期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/155563
   - title: "Ver.1.7「涙と過去を埋めて」アップデート詳細"
@@ -49,6 +57,26 @@ sources:
 | 英語ボイス | Sarah Wiedenheft |
 | 日本語ボイス | 水野朔 |
 | 韓国語ボイス | 장미 |
+
+## エージェント紹介
+
+> 「どうか窓は開けたままで。鳥は愛を運び、死を連れ去ってくれるのです」
+
+> 「この脱出のためのからくりは、ビビアンが作ったものだ。\
+> なかなかよく出来ているだろう？手ほどきをしたのは俺だがね」\
+> ——ヒューゴ
+>
+> 「ビビアンには何回かバイトを紹介してもらったんだ！\
+> 1日にバイトを5つも掛け持ちできる、私の先輩だよ！」\
+> ——ショウル
+>
+> 「あの『パエトーン』ガチ勢、最近めっきりインターノットで\
+> 愛を叫ばなくなったわね…なんか調子狂っちゃうわ」\
+> ——とあるインターノットユーザー
+>
+> ンナ！ンナンナ！（落し物を何でも治安局に届けてくれるんです！\
+> たとえそれが飛ばされた風船でも！）\
+> ——ルミナスクエアの治安ボンプ
 
 ## 基礎ステータス
 

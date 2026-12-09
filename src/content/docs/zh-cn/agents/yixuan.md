@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.0版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "2.0版本「云霞同归处」更新说明"
@@ -45,6 +53,22 @@ sources:
 | 英语配音 | Felicia Valenti |
 | 日语配音 | 能登麻美子 |
 | 韩语配音 | 수현 |
+
+## 代理人介绍
+
+> 「既入山门，那些俗务繁礼便留在山下吧。」
+
+> 「也许孤独对像师傅这样的强者来说并不是问题…每每想到这件事，我总有说不上来的沮丧。」\
+> ——橘福福
+>
+> 「青溟鸟的眼神，有时候和师父一模一样！虽然不知道是谁在模仿谁……但，还是挺传神的。」\
+> ——潘引壶
+>
+> 「比起被师父用那样的眼神再看一眼，我宁愿被自己亲手画的符驱散…」\
+> ——画出的符未能得到仪玄评价的云岿山弟子
+>
+> 「那夜，天火烧红半边云呐，云岿山的师父们沉默无言，走入了那无边无尽的黑夜里…」\
+> ——在饮茶仙总能听到关于「那时」的故事
 
 ## 基础属性
 

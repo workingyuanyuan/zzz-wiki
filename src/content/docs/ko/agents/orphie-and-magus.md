@@ -17,6 +17,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.2 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/159564
   - title: "2.2 버전 업데이트 안내"
@@ -49,6 +57,22 @@ sources:
 | 일본어 성우 | 宮本侑芽 |
 | 중국어 성우 | 刘十四 |
 | 한국어 성우 | 류지아 |
+
+## 에이전트 소개
+
+> 「전술 목표: 섬멸-4!」「네, 『도깨비불』 대장!」
+
+> 「대장은 자신이 무엇을 하고 있는지 잘 알고 계신 분이라 마음속 어두운 안개가 총구를 가리게 두지 않습니다. 설령 그런 순간이 온다 해도… 오피가 어떻게든 도와줄 수 있습니다」\
+> ——「11호」
+>
+> 「고객님, 정말 죄송하지만 저희 가게에서는 꼬리 관리 서비스를 제공하지 않고 있습니다. 그리고 꼬리 고객님\~ 가게 내에선 욕설을 삼가주세요\~」\
+> ——비버슨 뷰티 살롱 직원
+>
+> 「부모는 키를 조종하는 조타수가 아니라, 뒤에서 지켜보는 등대가 되어야 한다.」\
+> ——〈부모 자녀 관계를 동반 공동처럼 만들지 않기〉에서 발췌(2)
+>
+> 「이번에는 직접 저승의 강을 건너는 노를 잡아보렴」\
+> ——이졸데 대령
 
 ## 기본 스탯
 

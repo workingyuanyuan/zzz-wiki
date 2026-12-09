@@ -18,6 +18,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.1 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/157675
   - title: "Version 2.1 \"The Impending Crash of Waves\" Update Details"
@@ -53,6 +61,22 @@ sources:
 | Japanese voice | Hasegawa Ikumi |
 | Chinese voice | 金娜 |
 | Korean voice | 김선주 |
+
+## Introduction
+
+> "Feeling down on your luck? Why not... ask the tanuki for some advice?"
+
+> "Be careful with any drinks Yuzuha offers you. There was this time when she kept swapping all the cola she got me with veggie juice. But she meant well — I really couldn't afford vegetables back then."\
+> — Komano Manato
+>
+> "If I hadn't seen her commanding that tanuki with my own eyes a year later, I would've really spent my whole life thinking I was cursed because I offended some tanuki deity!"\
+> — A reformed street vendor
+>
+> "Uncle Baorong's got some really well-behaved kids, especially that Yuzuha. She's quite the smooth talker and helps out a lot with the store. Good things really do come to good people like Uncle Baorong..."\
+> — Deputy Director of Failume Heights Residents' Committee
+>
+> "They can't be allowed to discover... I have to... get as far away from here as possible..."\
+> — A "forgotten" past that's growing clearer
 
 ## Base stats
 

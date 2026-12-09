@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.2 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/159104
   - title: "2.2 버전 업데이트 안내"
@@ -45,6 +53,22 @@ sources:
 | 일본어 성우 | 安野希世乃/玄田哲章 |
 | 중국어 성우 | 苏婉/赵梓涵 |
 | 한국어 성우 | 유혜지/구원 |
+
+## 에이전트 소개
+
+> 「로프꾼… 은 『동류』야. 마치 네잎클로버와 유채꽃처럼…」
+
+> 「시드를 찾을 수 없을 때는 좁고 밀폐된 곳이나 기계 창고로 가보세요… 하지만 최근에는 사람들과의 접촉을 피하려고 공동 안에 『안전 가옥』을 만들기 시작한 것 같아요」\
+> ——「트리거」
+>
+> 「…여보세요, 나야. 뭐? 『시드』가 이번 연합작전 지휘관의 갈비뼈를 또 부러뜨렸다고? 근데 전신 분쇄성 골절 상태의 반란군 수장을 생포했다고? 게다가 이 두 가지 일이 동시에 일어났다고?」\
+> ——전화를 받고 사건의 경위를 전혀 이해할 수 없었던 「도깨비불」
+>
+> 「웅↗나↘!(점마는 내처럼 까리해가 빵부 말도 할 줄 아네! 근데 사투리가 너↘↗무 심해가 영 파이다!)」\
+> ——타지부
+>
+> 「정체를 알 수 없는, 위험한 기운으로 가득한 냉혈 괴물 『빅 시드』… 정말 그 사람을 위해 목숨을 바칠 가치가 있나요?」\
+> ——손에 쥔 빛바랜 검진 보고서를 응시하는 여성
 
 ## 기본 스탯
 

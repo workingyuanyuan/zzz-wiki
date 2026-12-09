@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「게으른 파도」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「광염의 월계관」 변조 안내"
@@ -62,6 +70,22 @@ sources:
 | 일본어 성우 | 神尾晋一郎 |
 | 중국어 성우 | 萧翟 |
 | 한국어 성우 | 장서화 |
+
+## 에이전트 소개
+
+> 어려운 일이 있다고? 나한테 맡겨!
+
+> **열심히 일하는 리더 형님**\
+> 벨로보그 중공업의 간부이자 공사 현장 책임자로 어떤 상황이든 빠르게 대처한다.
+>
+> **혈기 왕성, 듬직함**\
+> 신체의 90%가 「의욕」으로 이루어져 있다. 어려움에 굴하지 않고 정면으로 맞서는 타입이다.
+>
+> **내색하지 않는 착한 마음씨**\
+> 말은 매몰차게 해도 본성이 착한 그는 도움을 필요로 하는 사람에게 「NO」라고 하지 못한다.
+>
+> **훤칠함, 성실함, 호방함**\
+> 항상 당당하여 뭔가를 걱정하는 모습은 거의 볼 수 없다.
 
 ## 기본 스탯
 

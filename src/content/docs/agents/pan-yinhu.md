@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.0 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/156655
   - title: "Version 2.0 \"Where Clouds Embrace the Dawn\" Update Details"
@@ -53,6 +61,22 @@ sources:
 | English voice | Phillip Sacremento |
 | Japanese voice | Takeuchi Ryota |
 | Korean voice | 오건우 |
+
+## Introduction
+
+> "Even plants know to feed from the soil and drink dew — there's no way we can practice on an empty stomach!"
+
+> "'It's intentional, all for senior's balanced nutrition!' — That was the loudest I've ever heard junior Pan speak, aside from when he's haggling."\
+> — Ju Fufu, pointing at the bowl full of broccoli and questioning if it was on purpose, or an accident
+>
+> "Yinhu's always super energetic, just a bit stubborn sometimes. Once he thought he'd found a bird's nest delicacy, and it took Fufu an hour to convince him it was just water dripping from the Qingming bird's beak while it was dozing off."\
+> — Yixuan
+>
+> "When your qi is full, you don't think about food. If your belly's always stuffed with flavors, ain't your path to cultivation like climbing a ladder with a millstone? It's a heavy burden, I tell ya."\
+> — Ye Shiyuan
+>
+> "Even if I give him garlic for free, I'll still lose a scallion. Since I can't convince this master to dial back his negotiation powers, I just hope he won't post his strategies on the public forums!"\
+> — A complaint from a new manager of the Waifei Peninsula store who was running various promotional events
 
 ## Base stats
 

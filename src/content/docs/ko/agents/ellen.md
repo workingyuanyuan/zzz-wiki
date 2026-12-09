@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「게으른 파도」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「게으른 파도」 변조 설명"
@@ -55,6 +63,22 @@ sources:
 | 일본어 성우 | 若山詩音 |
 | 중국어 성우 | 萧清源 |
 | 한국어 성우 | 이지나 |
+
+## 에이전트 소개
+
+> 아, 또 귀찮은 의뢰네요… 역시 당직 스케줄표를 바꿔야겠어요
+
+> **두세 마디로 간단하게**\
+> 여기서 귀찮은 일은 통하지 않는다. 모든 것을 간략하게
+>
+> **일과 휴식을 병행하며 좀 수월하게**\
+> 적당한 휴식은 당연히 일…을 할 때 기분이 덜 나쁘기 위해서다
+>
+> **온 정신을 기울여 조심스럽게**\
+> 그녀가 성실하지 않을까 걱정이지만 또 너무 성실할까 봐도 걱정이다. 고통받는 게 적이라는 것이 다행이다
+>
+> **사탕 껍질을 까듯, 달콤하게**\
+> 막대 사탕을 입에 물고 어린 소녀의 마음을 깊이 감춘다
 
 ## 기본 스탯
 

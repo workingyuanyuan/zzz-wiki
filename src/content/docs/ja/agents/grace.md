@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
@@ -48,6 +56,23 @@ sources:
 | 日本語ボイス | 白石晴香 |
 | 中国語ボイス | 小敢 |
 | 韓国語ボイス | 김예림 |
+
+## エージェント紹介
+
+> このクールで力強いシルエット、なんて美しいんだろう…\
+> 今すぐ分解して、中を覗いてみたいなあ！
+
+> 「グレースだって？」スパナは食い気味に答えた。\
+> 「彼女は俺をマッサージしてくれる、あんな人に出会ったのは生まれて初めてだ！」
+>
+> 「本当に優しいよ」ネジが間髪入れずに言った。\
+> 「ガチガチに固定されるより、彼女みたく丁度いい具合に締めてくれる方が僕は好きだ。」
+>
+> ギアも会話に加わった。\
+> 「彼女の明晰な頭脳は、咬み合う歯車のようにセクシーで美しいぜ！」
+>
+> 「とても理性的ですしね」ガソリンがぼそっと呟いた。\
+> 「彼女の辞書に『少々』や『適量』といった文字はなく、あるのは精密な『ml』のみです。」
 
 ## 基礎ステータス
 

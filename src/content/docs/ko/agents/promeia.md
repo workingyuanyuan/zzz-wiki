@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.2 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "2.8 버전 「뉴: 에리두의 일몰」 업데이트 공지"
@@ -44,6 +52,22 @@ sources:
 | 일본어 성우 | 鬼頭明里 |
 | 중국어 성우 | 云鹤追 |
 | 한국어 성우 | 전해리 |
+
+## 에이전트 소개
+
+> 「부러질 각오는 이미 되어 있습니다」
+
+> 「안 돼, 안 돼, 절대 안 돼! 저 사람은 가까이하면 안 되는 얼음장 같은 존재라고, 당장 도망가지 않으면 큰일이 날지도 몰라… 정말이야! 멈춰, 난 아직 죽고 싶지 않다고!」\
+> ——시시아
+>
+> 「비밀 하나 알려드릴까요? 어쩌면 그녀는 당신이 생각하는 것처럼… 앗, 말해버릴 뻔했네요. 이건 무료로 제공하는 정보가 아니거든요」\
+> ——자오
+>
+> 「손님, 티밀크 주문하시겠어요? …어? 죄, 죄송합니다! 소, 소, 손을 미처 보지 못했네요…」\
+> ——평소처럼 시그니처 메뉴를 홍보하다가 당황해서 해명하는 코코
+>
+> 「풀어서 보여라! 네 송곳니와… 본성을 드러내어라! 나의, 『오랜 친구』여」\
+> ——공동 안, 철 가면 아래 날카로운 이빨이 오만한 웃음을 짓는다
 
 ## 기본 스탯
 

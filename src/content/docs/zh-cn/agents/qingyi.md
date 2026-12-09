@@ -13,6 +13,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「青如玉壶冰」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "1.1版本「卧底蓝调」更新说明"
@@ -44,6 +52,22 @@ sources:
 | 日语配音 | 阿保まりあ |
 | 中文配音 | 皛四白 |
 | 韩语配音 | 김순미 |
+
+## 代理人介绍
+
+> 邂逅相遇，适我愿兮。
+
+> 「前辈的从容是需要靠丰富的人生智慧堆砌的！」\
+> ——朱鸢
+>
+> 「青衣前辈吗？坐在那里哦。那缕灼热的水汽，是她的狼烟。」\
+> ——治安局实习巡查员
+>
+> 「谢谢！是我丢的手…表。您…舔这一下也是在流程内的吗？」\
+> ——带着失而复得喜悦？的民众
+>
+> 「如此看来，阁下真是，既知公理，也识时务。」\
+> ——一部古装武侠电影
 
 ## 基础属性
 

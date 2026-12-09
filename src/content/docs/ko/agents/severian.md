@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.3 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "3.3 버전 「다시 하늘을 향해」 업데이트 공지"
@@ -51,6 +59,22 @@ sources:
 | 일본어 성우 | 森川智之 |
 | 중국어 성우 | 杨超然 |
 | 한국어 성우 | 김민주 |
+
+## 에이전트 소개
+
+> 「치안국 관리 감찰관, 세베리안·로웰입니다. 인사치레는 생략하고, 지금 상황이 어떤지부터 알려주시죠」
+
+> 「너희는 대마왕이… 아니, 로웰 감찰관님이… 잠, 잠깐… 근처에 없는 거 확실하겠지? …좋아, 그럼 바로 말할게! 난 그 사람이 웃는 걸 본 적이 없어! 진짜, 진짜, 진짜 악마라니까!」\
+> ——시시아는 주변을 조심스레 살핀 뒤, 목소리를 점점 낮추다가 갑자기 크게 소리친다
+>
+> 「다들 『세베리안·로웰 감찰관님은 모든 치안관의 모범이다』라고 하지만, 저는… 좀 웃기게 들릴 수도 있겠지만, 전 그렇게 생각하지 않아요. 네? 『약속한 시간에 맞춰서 집에 들어온다면…』요? 그래도 아니에요!」\
+> ——세스
+>
+> 「검은 가지의 기록에 그의 자료가 있어. 어, 이건 좀 과한 거 아닌가… 『충돌을 피할 것』이라는 건 알겠는데, 굳이 제일 큰 글씨에 빨간색으로 굵게까지 표시해 가면서 세 번씩이나 강조해 놓을 필요는 없잖아?」\
+> ——피닉스
+>
+> 「감찰관님은… 모두 외근 나간 사이에 제 토마토랑 청의 선배의 식물에 물을 주시는 것 같지만, 증거는 없습니다. 아직은 그분과 업무 외의 이야기를 나눈다는 게 상상이 안 되네요…」\
+> ——주연
 
 ## 기본 스탯
 

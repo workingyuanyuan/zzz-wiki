@@ -13,6 +13,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.0期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/157218
   - title: "Ver.2.0「雲霞の行き着く処」アップデート詳細"
@@ -43,6 +51,27 @@ sources:
 | 英語ボイス | Lindsay Shppard |
 | 日本語ボイス | 諏訪彩花 |
 | 韓国語ボイス | 김예령 |
+
+## エージェント紹介
+
+> 「雲嶽山には虎が棲む！義を重んじる、威風堂々たる猛虎が！」
+
+> 「福福の言うことを聞いてやりすぎだと？そうかもな。\
+> だが、『おっかない虎』に誰が逆らえるというんだ」\
+> ――儀玄
+>
+> 「腹が減ったらおれに言え、ラーメンでも何でも作ってやるから。\
+> だから何があっても、福姐のおやつに手を出すんじゃないぞ…いいな！」\
+> ——潘引壺
+>
+> 「一族には必ず、糧となる者と、そいつを糧にする者がいる。\
+> それこそが王者への道筋における、一本目の縞となるからだ」\
+> ——舌に並ぶ棘を血と骨で汚した男
+>
+> 「手綱もなく虎を散歩させるなどと…虎が荒ぶる以上はトラブルになる！\
+> いや、あながち間違ってもいないようであるな？」\
+> ――暴走した『虎威』に巻き込まれた頑丈な…シリオン？\
+> ——在饮茶仙总能听到关于「那时」的故事
 
 ## 基礎ステータス
 

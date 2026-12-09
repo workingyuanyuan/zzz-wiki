@@ -17,6 +17,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「인기 출연진」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
@@ -44,6 +52,24 @@ sources:
 | 일본어 성우 | 藤井ゆきよ |
 | 중국어 성우 | 陳雨 |
 | 한국어 성우 | 문유정 |
+
+## 에이전트 소개
+
+> 당신의 행선지는 상관없으니\
+> 그저 명령을 내려주시기 바랍니다.
+
+> 명령에 따르고 사명에 충실한 군인으로서\
+> 모범이 되어야 한다…. 11호는 적어도 자신에게\
+> 이렇게 요구한다.\
+> 무기는 감정이 필요없고 명령만 잘 따르면\
+> 된다…. 11호는 적어도 자신을 이렇게\
+> 타이른다.\
+> 어떤 강적을 만나든 불을 지르고 검을 들며,\
+> 맞서 싸우면 된다…. 11호는 적어도 항상\
+> 이렇게 해왔다.\
+> 나약함은 이름과 함께 버리고 오직 강인한\
+> 의지만이 남았을 뿐…. 11호는 적어도 이렇게\
+> 여기고 있다.
 
 ## 기본 스탯
 

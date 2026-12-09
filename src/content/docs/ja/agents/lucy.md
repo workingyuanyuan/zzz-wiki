@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「高嶺の火花」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "「苦難の果てに」変調詳細"
@@ -56,6 +64,22 @@ sources:
 | 日本語ボイス | 朝井彩加 |
 | 中国語ボイス | 闲踏梧桐 |
 | 韓国語ボイス | 김미소 |
+
+## エージェント紹介
+
+> 来客？私がもてなしますわ！
+
+> 「若者は元気だなあ～」\
+> ——パイパー・ウィール
+>
+> 「センスはバツグンなんだけどぉ…あの子のお眼鏡にかなうドリンクって、あんまお財布に優しくないよねぇ～」\
+> ——情熱的なバーテンダー
+>
+> 「先見の明ある親は、子供がのびのびと育つために、次のような教育法を実践している——」\
+> ——『親子関係の共生ホロウ化を避けるには』から引用
+>
+> 「どんな情報でもお寄せください！謝礼はいくらでもお支払いいたします！」\
+> ——ゴールデンタイムに流れる尋ね人の広告
 
 ## 基礎ステータス
 

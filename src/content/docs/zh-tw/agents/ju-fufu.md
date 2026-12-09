@@ -13,6 +13,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.0版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/157218
   - title: "2.0版本「雲霞同歸處」更新說明"
@@ -43,6 +51,22 @@ sources:
 | 英語配音 | Lindsay Shppard |
 | 日語配音 | 諏訪彩花 |
 | 韓語配音 | 김예령 |
+
+## 代理人介紹
+
+> 「雲巋山上有猛虎，仗義行俠好威風！」
+
+> 「她的話我都聽嗎？或許吧，『超可怕大老虎』的話誰敢不從呢。」\
+> ——儀玄
+>
+> 「餓了就跟師兄說，師兄幫你煮麵。但千萬別去拿福福師姐的零食吃，千萬不要啊！」\
+> ——潘引壺
+>
+> 「總有一位同族要成為另一位的初乳，這才是成王路上的第一道斑紋。」\
+> ——他舌上的倒刺已皆是血骨
+>
+> 「遛虎不牽虎，等於虎遛虎！！欸？這麼說好像也沒錯？」\
+> ——被暴走中的「虎威」波及的堅硬……希人？
 
 ## 基礎屬性
 

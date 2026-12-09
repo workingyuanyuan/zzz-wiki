@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.7版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "2.7版本「英雄不死於往昔」更新公告"
@@ -43,6 +51,22 @@ sources:
 | 日語配音 | ファイルーズあい |
 | 中文配音 | 降溫 |
 | 韓語配音 | 김이안 |
+
+## 代理人介紹
+
+> 「你們說的『愛』和『責任』可真複雜。我只知道——喜歡的，就咬住不放～」
+
+> 「誰是治安局的？你說的是我？求求你，別說這種鬼故事！」\
+> ——被問起她成為案件專員的經過時
+>
+> 「她這個月的報銷款項是……3面櫥窗玻璃、1輛舊能源轎車、還有……27碗蛋包飯？別多問，轉至長官的個人帳戶即可，這些案件專員的花費從來不走公帳，也不需要理由。」\
+> ——都市秩序部的財務核算專員正在告知新來的同事
+>
+> 「對她的合作評價嗎？大概是絕對不會把飯分給別人吃的，自私又可愛的『同事』吧～」\
+> ——簡
+>
+> 「她總是一見到我就腿軟……難道是我向她打招呼的聲音太大了嗎？」\
+> ——朱鳶
 
 ## 基礎屬性
 

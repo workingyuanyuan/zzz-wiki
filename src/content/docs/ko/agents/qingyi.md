@@ -13,6 +13,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「옥호빙처럼 푸른」 변조 설명"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "1.1 버전 「언더커버 R&B」 업데이트 안내"
@@ -44,6 +52,22 @@ sources:
 | 일본어 성우 | 阿保まりあ |
 | 중국어 성우 | 皛四白 |
 | 한국어 성우 | 김순미 |
+
+## 에이전트 소개
+
+> 이렇게 만났다는 건 인연이란 뜻이겠지
+
+> 「선배의 여유는 풍부한 인생 경험에서 나오는 거예요!」\
+> ——주연
+>
+> 「청의 선배님이요? 저기 앉아계세요. 저 뜨거운 수증기는 선배님이 내뿜는 거예요」\
+> ——치안국 실습 순찰대원
+>
+> 「고맙습니다! 제가 잃어버린 시계가 맞… 저… 시계를 핥는 것도 절차에 필요한 건가요?」\
+> ——잃어버린 걸 되찾아 기쁜? 시민
+>
+> 「그대는 도리를 알고 정세를 읽을 줄 아는 자인 것 같군」\
+> ——고전 무협 영화
 
 ## 기본 스탯
 

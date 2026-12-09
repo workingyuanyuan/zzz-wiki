@@ -20,6 +20,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「『신원 조회 불가』」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "1.1 버전 「언더커버 R&B」 업데이트 안내"
@@ -62,6 +70,22 @@ sources:
 | 일본어 성우 | 高梨謙吾 |
 | 중국어 성우 | 修缘 |
 | 한국어 성우 | 임채빈 |
+
+## 에이전트 소개
+
+> 대장님, 범인 체포는 제게 맡기세요!
+
+> 「아직 시간이 좀 더 필요해. 그래도 나는 언젠가 세스가 홀로서기에 성공할 거라 믿어」\
+> ——주연
+>
+> 「갈 길이 머네」\
+> ——모 「포졸」
+>
+> 「이 악물고 울지 않으려 하다니, 이런 데서도 열심이구나\~」\
+> ——모 「범인」?
+>
+> 「아… 몰랐어? 인맥 좋기로 유명해…」\
+> ——흐릿하지만 눈부신 실루엣
 
 ## 기본 스탯
 

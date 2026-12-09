@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.2.3期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/160694
   - title: "Ver.2.3「いまでも夢を覚えていますか」アップデート詳細"
@@ -45,6 +53,26 @@ sources:
 | 日本語ボイス | 原由実 |
 | 中国語ボイス | 张晔 |
 | 韓国語ボイス | 김서현 |
+
+## エージェント紹介
+
+> 「全ての物語に、終わりがなければいいな。それならわたしも、ページをめくる勇気が持てるもの」
+
+> 「世の中のぜんぶを知り尽くしちゃった？ふーん、\
+> あの人に会ってもおんなじことが言えるかな～？」\
+> ——浮波柚葉
+>
+> 「ゆったりした話し方に騙されないで！あの人、チャットは超早いの！\
+> 三つのグルチャで同時に全然別の話できるんだよ！」\
+> ――リュシア
+>
+> 「怪談の朗読会で急に言われたんだ。『ホロウで、子供の頃のきみを見たわ』って…\
+> 思えば怪談で冷や汗をかいたのは、あれが初めてだったかもしんねぇな…」\
+> ——狛野真斗
+>
+> 「すべての竜骨には、帰り道が刻まれている。\
+> 血に染まった船首はやがて、船出した岸へと打ち付けられるだろう」\
+> ――生臭い海風を意に介さず、水平線を見つめる人物
 
 ## 基礎ステータス
 

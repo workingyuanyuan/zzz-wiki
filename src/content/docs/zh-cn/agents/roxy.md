@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.2版本限时频段（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "3.2版本「她与她的隐秘往事」更新公告"
@@ -49,6 +57,22 @@ sources:
 | 日语配音 | 赤﨑千夏 |
 | 中文配音 | 刘一蕾 |
 | 韩语配音 | 이보용 |
+
+## 代理人介绍
+
+> 「小姐，您说一切都在计划之中…我想其中也一定包括『迷路』这一项。」
+
+> 「什么叫『我的另外九个助手去哪了？』…洛克茜一个人就能顶十个！」\
+> ——克拉蕾·弗林特
+>
+> 「『最后一次』——第 17 次;『就一点点』——预算的 3.2 倍;『我自有分寸』——存疑。」\
+> ——洛克茜正在记录克拉蕾的会议发言并备注
+>
+> 「从左往右，按出版年份排列，同一年按作者姓氏首字母，同一作者按系列编号…请不要自作主张，遇到困难请大喊洛克茜。」\
+> ——弗林特工坊的书架总是俨然
+>
+> 「如果你不慎闯入维尔乌姆的深夜，听见了铿然的锤声…莫要东张西望、莫要窃窃私语…」\
+> ——跛脚乌鸦侦探社特别节目《维尔乌姆奇谭》
 
 ## 基础属性
 

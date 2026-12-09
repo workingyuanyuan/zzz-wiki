@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.4 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "Version 3.4 \"The Finality of the Day\" Update Announcement"
@@ -45,6 +53,22 @@ sources:
 | Japanese voice | Oohara Sayaka |
 | Chinese voice | 张若瑜 |
 | Korean voice | 소연 |
+
+## Introduction
+
+> "'Sunbringer'... That name carries the world's hope, and the promise the three of us made while standing side by side."
+
+> "You three better be paying me back for this... Who said anything about Porcelloy!? I'm talking about how you've been hiding secrets all these years, always playing tough and throwing yourselves into danger without telling anyone! Once you've dealt with this crisis, you three better come back in one piece, because I've got a bone to pick with each and every one of you!"\
+> — Claret
+>
+> "That's just like her... Always staying silent, keeping the suffering to yourselves and entrusting hope to the future. You're not her, of course, but you are her ideals, her aspirations, and her love... So whenever you need it, feel free to treat me like an old friend. I'd be more than happy to carry that hope to even greater heights."\
+> — Remielle
+>
+> "Every child of Roscaelifer grows up hearing stories of the Sunbringers. Our trust in them is something that needs no proof. Even if the sky itself were to shatter before our eyes, Roscaelifer will never fall so long as the Sunbringers stand among us."\
+> — An ordinary citizen of Roscaelifer
+>
+> "Sunbringer, you've always been different from the Professor. You've always been able to see, haven't you?"\
+> ——████████
 
 ## Base stats
 

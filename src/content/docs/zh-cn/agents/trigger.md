@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「冥目幽华」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/155217
   - title: "1.6版本「在被遗忘的废墟之上」更新说明"
@@ -46,6 +54,22 @@ sources:
 | 日语配音 | 南条爱乃 |
 | 中文配音 | 秦紫翼 |
 | 韩语配音 | 임은지 |
+
+## 代理人介绍
+
+> 「我，看到你了。」
+
+> 「她不怎么提起过去的事…但我绝对相信她的意志、能力、直觉以及打理宿舍的能力。」\
+> ——「11号」
+>
+> 「好动听的口琴声…不对，这附近没人啊？有、有鬼？！」\
+> ——丝毫没发现附近草垛里趴着个人的防卫军士兵
+>
+> 「正因深知苦海尽头并无彼岸，所以我等撑桨渡河之举，才是存在的证明。」\
+> ——某个曾被标注阵亡之人的合成音
+>
+> 「20个红豆包在8秒前瞬间售罄，而街头已经难以寻到红豆包的香气，看来…遇到对手了。」\
+> ——月城柳
 
 ## 基础属性
 

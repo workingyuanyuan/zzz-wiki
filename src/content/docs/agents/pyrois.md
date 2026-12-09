@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Version 3.0 \"A Sleepwalker's Confession\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
@@ -37,6 +45,14 @@ sources:
 | Signature W-Engine | [Sol Exuvia](/w-engines/) |
 | Added in | [Version 3.0](/versions/3-0/) |
 | Obtained | Free from the main story (version 3.0) |
+
+## Introduction
+
+> Grip tight the reins tempered by the light of dawn.
+>
+> What's scorched never fades beneath the skin —
+>
+> Until they step onto the promised golden chariot once more.
 
 ## Base stats
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "1.7版本限時頻道（下期）"
     url: https://zenless.hoyoverse.com/en-us/news/155886
   - title: "1.7版本「將眼淚與過往一同埋葬」更新說明"
@@ -44,6 +52,22 @@ sources:
 | 英語配音 | Jimmie Yamaguchi |
 | 日語配音 | 福山潤 |
 | 韓語配音 | 김혜성 |
+
+## 代理人介紹
+
+> 「親愛的朋友，我必如雪崩再來。」
+
+> 「正因身處這個飽經災難的時代，我才更加無法認可他眼中的『正義』。用利爪剜去的惡瘤最終只會留下名為仇恨的疤。」\
+> ——萊卡恩
+>
+> 「血脈是比利益更堅固的鎖鏈，也正因如此，我對你的卑鄙和陰險非常放心。」\
+> ——一位匿名的貴族人士
+>
+> 「慈善晚會？實際上不過是那些道貌岸然的傢伙暗通款曲的手段罷了。罪犯？反舌鳥難道不應該是英雄嗎？！」\
+> ——又一起藏品失竊案新聞下方的熱門留言
+>
+> 「認識假幣，防範假幣。愛護丁尼，人人有責。」\
+> ——新艾利都治安局提醒您
 
 ## 基礎屬性
 

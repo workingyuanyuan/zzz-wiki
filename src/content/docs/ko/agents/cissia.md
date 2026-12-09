@@ -14,6 +14,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.7 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/163500
   - title: "2.7 버전 「영웅은 과거에 스러지지 않는다」 업데이트 공지"
@@ -43,6 +51,22 @@ sources:
 | 일본어 성우 | ファイルーズあい |
 | 중국어 성우 | 降温 |
 | 한국어 성우 | 김이안 |
+
+## 에이전트 소개
+
+> 「치안국 사람이 누구야? 나를 말하는 거야? 제발, 그런 무서운 이야기는 하지 마!」
+
+> 「치안국 사람이 누구야? 나를 말하는 거야? 제발, 그런 무서운 이야기는 하지 마!」\
+> ——그녀가 담당 조사관이 된 경위를 물었을 때
+>
+> 「이번 달 시시아 씨의 경비 청구 내역은… 쇼윈도 유리 3장, 구형 승용차 1대, 그리고… 오므라이스 27그릇…입니다. 자세한 건 묻지 말고, 선임의 개인 계좌로 입금해 주시면 돼요. 담당 조사관의 지출은 공금에서 처리되지 않으니, 사유를 적을 필요 없습니다」\
+> ——도시 관리부의 재무 회계 담당자가 새로 온 동료에게 알려주고 있다
+>
+> 「시시아와의 협업에 대한 평가? 음, 절대 밥을 남에게 나눠주지 않는, 이기적이지만 귀여운 『동료』라고 할 수 있지\~」\
+> ——제인
+>
+> 「절 보기만 하면 다리에 힘이 풀리는 것 같던데… 혹시 제가 인사할 때 목소리가 너무 컸던 걸까요?」\
+> ——주연
 
 ## 기본 스탯
 

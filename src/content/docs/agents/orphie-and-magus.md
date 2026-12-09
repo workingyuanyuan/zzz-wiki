@@ -17,6 +17,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.2 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/159564
   - title: "Version 2.2 Update Details"
@@ -48,6 +56,22 @@ sources:
 | Japanese voice | Miyamoto Yume |
 | Chinese voice | 刘十四 |
 | Korean voice | 류지아 |
+
+## Introduction
+
+> "Tactical strategy: Annihilation-Delta!""Yes, Captain Magus!"
+
+> "The Captain knows exactly what she's doing — emotional unrest won't cloud her scope. And even in moments like these... Orphie's always there to back her up."\
+> — Soldier 11
+>
+> "I apologize, dear customer, but we are unable to provide grooming services for your tail. And please, she's not allowed to use foul language in here."\
+> — Beaverson Beauty Salon Staff
+>
+> "Parents should be the lighthouse that guides, not the captain who steers."\
+> — Another selection from "Don't Let Your Parental Relationship Become a Companion Hollow"
+>
+> "This time, let's take up the oars and row across the River Styx with our own hands."\
+> — Colonel Isolde
 
 ## Base stats
 

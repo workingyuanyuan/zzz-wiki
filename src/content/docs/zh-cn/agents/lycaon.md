@@ -20,6 +20,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「热门卡司」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
@@ -48,6 +56,15 @@ sources:
 | 日语配音 | 小林亲弘 |
 | 中文配音 | 王宇航 |
 | 韩语配音 | 장민혁 |
+
+## 代理人介绍
+
+> 执事莱卡恩，感谢您的指名。
+
+> 不管什么事都能妥善解决，是顾客最信赖的执事，是团队最坚实的后盾。\
+> 理性又明智，优雅如绅士，容不得一点污渍。\
+> 认定自己跟随的人之后，会向ta献上绝对的忠诚。\
+> 虽然表面上优雅理性，但面对某些危险时会流露出与生俱来的野性。
 
 ## 基础属性
 

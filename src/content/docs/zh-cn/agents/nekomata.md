@@ -19,6 +19,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「热门卡司」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
@@ -47,6 +55,16 @@ sources:
 | 日语配音 | 原纱友里 |
 | 中文配音 | 花玲 |
 | 韩语配音 | 이보희 |
+
+## 代理人介绍
+
+> 最好吃的青花鱼，\
+> 永远是还没吃到的那一条\~
+
+> 活泼调皮会耍坏，你的钱包她也爱。（没开玩笑，她真的爱）\
+> 身手矫健，行事大胆。再危险的空洞也敢往里钻。\
+> 「猫爱吃鱼」其实是一种不正确的刻板印象。但猫又确实爱吃鱼。\
+> 经历过许多「好奇心害死猫」的瞬间，也见识过不少不能说的秘密。
 
 ## 基础属性
 

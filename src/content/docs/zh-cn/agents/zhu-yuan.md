@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「直如朱丝绳」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/155216
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
@@ -41,6 +49,19 @@ sources:
 | 日语配音 | 井上麻里奈 |
 | 中文配音 | Mace |
 | 韩语配音 | 이주은 |
+
+## 代理人介绍
+
+> 都市秩序部刑侦组下属分队长朱鸢，随时待命。
+
+> **「我那个优秀的女儿啊，去菜市场都想带着！」**\
+> ——选自妈妈的第148条语音\
+> **「精益求精者，患在不变。」**\
+> ——宛如后辈的前辈\
+> **「队长搞不定的毛茸茸，统统交给我！」**\
+> ——新晋治安巡查\
+> **「现在叫队长，以后可是要叫局长哦\~」**\
+> ——夜班首席担当
 
 ## 基础属性
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V2.2 Limited-Time Channels (Phase I)"
     url: https://zenless.hoyoverse.com/en-us/news/159104
   - title: "Version 2.2 Update Details"
@@ -45,6 +53,22 @@ sources:
 | Japanese voice | Yasuno Kiyono/Genda Tessyo |
 | Chinese voice | 苏婉/赵梓涵 |
 | Korean voice | 유혜지/구원 |
+
+## Introduction
+
+> "Proxies are like... our 'kindred spirits.' Just like four-leaf clovers and canola flowers."
+
+> "When you can't find her, try checking narrow, enclosed spaces or the mechanical storage... though lately, I heard she's been setting up 'safe houses' in the Hollows to avoid people."\
+> — Trigger
+>
+> "...Yes, speaking. What? Seed broke the joint operation commander's ribs again? But captured the rebel leader who suffered multiple bone fractures? And these two incidents happened at the same time?"\
+> — Magus, puzzled by the entire sequence of events upon receiving the phone call
+>
+> "Ehnn↘ Nah↗! (A human who's baith guid keekin 'n' speaks bangboo wi' me, bit that accent's wey tae thick. Ah kin barely mak' oot whit they're sayin'!)"\
+> — Bangboonie
+>
+> "A mysterious, dangerous, cold-blooded monster... Is she really worth risking your life to protect, Seed Sr.?"\
+> — The woman gazing at the yellowed medical report in her hand
 
 ## Base stats
 

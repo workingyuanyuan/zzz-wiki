@@ -18,6 +18,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Untainted Jade Channel Details"
     url: https://zenless.hoyoverse.com/en-us/news/125222
   - title: "\"Champion of Embers\" Signal Search Details"
@@ -62,6 +70,22 @@ sources:
 | Japanese voice | Igarashi Hiromi |
 | Chinese voice | 沐霏 |
 | Korean voice | 조경이 |
+
+## Introduction
+
+> Can someone like me really manage?
+
+> **Domestic work or not, leave everything to her!**\
+> (Oh, uhh? B-but I'm not that good!)
+>
+> **She's obedient, diligent and responsible, and not afraid of a little hard work!**\
+> (One moment please! That's really not me!)
+>
+> **She'll never let her companions suffer, and always takes responsibility!**\
+> (Please listen to me! Such exaggeration will make customers misunderstand!)
+>
+> **You'll find no better housekeeper than Corin!**\
+> (Oooh, please, please don't send this report out! This isn't the real me!)
 
 ## Base stats
 

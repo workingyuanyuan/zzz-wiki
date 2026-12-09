@@ -18,6 +18,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.1 버전 기간 한정 채널(상반기)"
     url: https://zenless.hoyoverse.com/en-us/news/157675
   - title: "2.1 버전 「서서히 밀려드는 파도」 업데이트 안내"
@@ -53,6 +61,22 @@ sources:
 | 일본어 성우 | 長谷川育美 |
 | 중국어 성우 | 金娜 |
 | 한국어 성우 | 김선주 |
+
+## 에이전트 소개
+
+> 「불운이 따라다니는 것 같나요? 그렇다면… 너구리의 조언을 한번 들어보는 건 어때요?」
+
+> 「유즈하가 건네주는 건 조심해서 마시는 게 좋아. 한동안 그 애가 나한테 사준 콜라는 전부 채소 주스로 바꿔치기해 둔 거였으니까. 물론 악의는 없긴 해. 그땐 확실히 채소를 사 먹을 돈이 없었거든」\
+> ——코마노 마나토
+>
+> 「1년이 지난 뒤 제 눈으로 그녀가 너구리를 조종하는 모습을 직접 보지 못했다면, 너구리 신령님을 화나게 해서 저주받은 거라고 평생 믿고 살 뻔했다고요!」\
+> ——개과천선한 어느 상인
+>
+> 「보영 아저씨 댁 아이들은 하나같이 참 착하더라고요. 특히 유즈하라는 아이는 말주변이 좋아서 가게 일도 많이 도와줬대요. 보영 아저씨도 참 좋으신 분이니 그런 복을 받으신 거겠죠…」\
+> ——칭파이 하이츠 주민위원회 부위원장
+>
+> 「절대 그들에게 들켜선 안 돼… 반드시… 이곳에서 멀리 떨어져야 해…」\
+> ——「망각」 속에서 점점 선명해지는 과거
 
 ## 기본 스탯
 

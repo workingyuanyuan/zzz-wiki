@@ -19,6 +19,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "\"No Match Found\" Signal Search Details"
     url: https://zenless.hoyoverse.com/en-us/news/125645
   - title: "\"Moonlit Serenity\" Signal Search Details"
@@ -57,6 +65,15 @@ sources:
 | Japanese voice | Atsumi Tanezaki |
 | Chinese voice | 宴宁 |
 | Korean voice | 김보나 |
+
+## Introduction
+
+> Target confirmed. Commencing the operation.
+
+> A mysterious young girl who never talks about her past, almost as if she didn't have one.\
+> She is calm and collected, and unusually competent and efficient in combat, almost as if she'd had years of training.\
+> In an unexpected incident, Nicole brought her back to the Cunning Hares, and she's has an emotional independence on her ever since.\
+> She loves watching movies, but due to certain lack of common sense she seems to almost think them real-life stories.
 
 ## Base stats
 

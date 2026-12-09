@@ -20,6 +20,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.3期間限定チャンネル（後半）"
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "Ver.3.3「もう一度、空へと飛び立って」アップデート詳細"
@@ -51,6 +59,28 @@ sources:
 | 日本語ボイス | 森川智之 |
 | 中国語ボイス | 杨超然 |
 | 韓国語ボイス | 김민주 |
+
+## エージェント紹介
+
+> 「治安局都市秩序部、セヴェリアン・ローウェル上級監察官だ。挨拶は結構、状況は？」
+
+> 「はあ？大魔お…じゃなくて、ローウェル監察官のマル秘情報？…シッ！\
+> ちゃんとまわりチェックした？誰もいない？じゃあ言うけど…あいつほんっと笑わないかんね！\
+> まーじ鉄面皮！ブリキでできてんじゃない！？やっぱ人間じゃないんだってば…！」\
+> ——慎重に周囲を観察した後、急に叫び出したシーシィア
+>
+> 「みんな『ローウェル監察官は治安官の模範』だって言うけど…オレはそうは思わない！\
+> …はあ？『約束した時間にちゃんと帰ってくるだろ』なんて…そんなのは、当たり前のことだっ！」\
+> ——セス
+>
+> 「彼のこと？黒枝のアーカイブにも、あるよ…『当該人物との衝突を避けろ』って、\
+> 真っ赤な太字で、三回も書いてある。さすがに大げさ、だよね…？」\
+> ——フィオニー
+>
+> 「監察官は…みんなが長時間の外勤に出ている間、私のトマトと青衣先輩の鉢植えに\
+> お水をあげてくれているみたいなんです。確証はありません…その、彼と\
+> 仕事以外の雑談をするところが、なんだか想像できない自分がいまして」\
+> ——朱鳶
 
 ## 基礎ステータス
 

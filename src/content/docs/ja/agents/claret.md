@@ -18,6 +18,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.2期間限定チャンネル（前半）"
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "Ver.3.2「秘密と、過去と、彼女たちと」アップデート詳細"
@@ -48,6 +56,30 @@ sources:
 | 日本語ボイス | 植田佳奈 |
 | 中国語ボイス | 柳知萧 |
 | 韓国語ボイス | 이이로 |
+
+## エージェント紹介
+
+> 「知ることになるわよ――伊達や酔狂で
+『フリンツ合金』なんて名前になってるわけじゃないってことをね」
+
+> 「あと5分寝たい？では会議には欠席と伝えますので\
+> どうぞ好きなだけおやすみくださ…おや？やっぱり起きるんですか？」\
+> ——ロクシー・イフリータ・プライス
+>
+> 「この研究は多額の予算を要するが…よく聞け弟子よ、\
+> うちの当主様はたいへんチョロ…押しに弱い…！」\
+> ——確かな自信を持って諭す、フリンツ工房のマイスター
+>
+> 「ロスカリファ全体が、クラレッタに大きな『借り』があるのよ。\
+> 文字通り、債務的な側面で…ね」\
+> ——ヴェリナ・エガード
+>
+> 「クラレッタへ。今いい感じ…とってもいい感じだけど、\
+> もうちょっとだけ合金が欲しいかも。運搬担当のボンプ\
+> 50匹が向かってるから、そのまま渡してちょうだい。\
+> おもてなしはしなくて大丈夫！」\
+> ——ミス・サンブリンガーからの速達郵便。\
+> ロクシーは少なくとも、お茶会の間に渡すのはやめようと決めた
 
 ## 基礎ステータス
 

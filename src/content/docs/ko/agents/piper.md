@@ -19,6 +19,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「광염의 월계관」 변조 안내"
     url: https://zenless.hoyoverse.com/en-us/news/126046
   - title: "「세상을 벼리는 시린 검」 변조 설명"
@@ -61,6 +69,22 @@ sources:
 | 일본어 성우 | 石見舞菜香 |
 | 중국어 성우 | 吴哲茹 |
 | 한국어 성우 | 손정민 |
+
+## 에이전트 소개
+
+> 태워줄까? 안전벨트 착용하는 거 잊지 말라고
+
+> 「복권 따위를 왜 사는지 모르겠네요? 승패를 내가 좌지우지할 수도 없잖아요」\
+> ——  루시아나 옥세시스 테오도로 드 몬테피오
+>
+> 「파이퍼의 여가 시간은 그 녀석이 보는 흑백 신문들만큼이나 다채롭지」\
+> ——피를 싫어하는? 용병
+>
+> 「코멘트가 정확한 데다, 한마디 한마디가 아름답고 섬세해요. 차를 잘 알고 아낄 줄 아는 정말 좋은 분이세요!」\
+> ——모 자동차 마니아 커뮤니티 관리자
+>
+> 「정말… 갑작스러웠죠」\
+> ——넋이 나간 「크라운」 승객
 
 ## 기본 스탯
 

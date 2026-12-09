@@ -20,6 +20,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.3 Limited-Time Channels (Phase II)"
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "Version 3.3 \"Journey to the Sky\" Update Announcement"
@@ -51,6 +59,22 @@ sources:
 | Japanese voice | Morikawa Toshiyuki |
 | Chinese voice | 杨超然 |
 | Korean voice | 김민주 |
+
+## Introduction
+
+> "Public Security Commissioner, Severian Lowell. No need for pleasantries — what's the situation?"
+
+> "You mean that demo... uh, Commissioner Lowell? Wait, wait... He's not around, is he? You sure? ...Okay, I'll just say it out! I've never once seen him smile! He's a real, genuine, absolute demon lord!"\
+> — Cissia, who cautiously looked around, her voice getting softer and softer before suddenly bursting out.
+>
+> "Everyone says, 'Commissioner Severian Lowell is a role model for all Public Security officers.' But to me... okay, this might sound ridiculous, but he's not my role model. Huh? What if 'he would come home at the time he said he would'? He still wouldn't be, either!"\
+> — Seth
+>
+> "Krampus has his information on file. Uh, isn't this a bit of an overkill...? I get that we should 'avoid conflict with this individual,' but did they really need to put it in the biggest font, red text, bolded, and repeated three times?"\
+> — Phoenix
+>
+> "The commissioner... seems to be watering my tomatoes and Senior Qingyi's plants when everyone's out on field duty? Though I can't exactly prove it. I still can't imagine discussing anything with him beyond work..."\
+> — Zhu Yuan
 
 ## Base stats
 

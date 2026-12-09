@@ -17,6 +17,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「話題のキャスト」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124564
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
@@ -43,6 +51,16 @@ sources:
 | 日本語ボイス | 藤井ゆきよ |
 | 中国語ボイス | 陳雨 |
 | 韓国語ボイス | 문유정 |
+
+## エージェント紹介
+
+> あなたの行き先に興味はない。\
+> ただ、命令だけは残していって。
+
+> 命令に従い、使命に忠実な兵士の鑑…少なくとも「11号」はそれを自らに課した。\
+> 「兵器」に感情は必要ない、堅実に命令を遂行すべし…少なくとも11号はそう自分に言い聞かせてきた。\
+> いかなる強敵が立ちはだかろうとも、火をつけ、剣を振り上げ、迎撃すればいい…少なくとも「11号」はそうしてきた。\
+> 弱さは名前と共に捨て、己が持つのは強固たる意志のみである…少なくとも11号はそう信じていた。
 
 ## 基礎ステータス
 

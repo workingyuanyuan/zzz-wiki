@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「天生丽炽」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/126371
   - title: "1.2版本「火狱骑行」更新说明"
@@ -45,6 +53,22 @@ sources:
 | 日语配音 | 高桥花林 |
 | 中文配音 | 葛子瑞 |
 | 韩语配音 | 배하경 |
+
+## 代理人介绍
+
+> 「你看起来不太热烈呢，要『燃』一下吗\~」
+
+> 「柏妮思！你离大钢牙的油箱远一点！」\
+> ——派派·韦尔
+>
+> 「是个自来熟的家伙，以骸来了都得先陪她喝两杯再走。」\
+> ——莱特
+>
+> 「是我的错觉吗？柏妮思每次来了之后，小猪们都变得更…红了？」\
+> ——露西亚娜·奥克希斯·提奥多·德·蒙特夫
+>
+> 「哈哈哈！痛快！柏妮思的特调从不让人失望。」\
+> ——凯撒·金
 
 ## 基础属性
 

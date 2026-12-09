@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "1.7版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/155563
   - title: "1.7版本「将眼泪与过往一同埋葬」更新说明"
@@ -49,6 +57,22 @@ sources:
 | 英语配音 | Sarah Wiedenheft |
 | 日语配音 | 水野朔 |
 | 韩语配音 | 장미 |
+
+## 代理人介绍
+
+> 「不要关上窗，飞鸟会衔来爱意，衔走死亡。」
+
+> 「这个逃脱装置是薇薇安制作的，很精巧吧？我教她的。」\
+> ——雨果
+>
+> 「我的好几份工作都是薇薇安介绍的！她一天最多能打五份工，是我的前辈呢！」\
+> ——丝琪
+>
+> 「那个法厄同忠粉最近没有在绳网上发疯狂示爱贴，我都有点不习惯了…」\
+> ——一位不知名的绳网用户
+>
+> 嗯呢！嗯呢嗯呢！（不管捡到什么东西她都会送来治安局呢！哪怕是飞丢的气球，她也会送来！）\
+> ——光映广场治安布
 
 ## 基础属性
 

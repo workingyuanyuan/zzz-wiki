@@ -14,6 +14,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "2.5版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/161695
   - title: "2.5版本「微光引灯时」更新说明"
@@ -46,6 +54,22 @@ sources:
 | 日语配音 | M・A・O |
 | 中文配音 | 陶典 |
 | 韩语配音 | 김하루 |
+
+## 代理人介绍
+
+> 「我愿执剑，碎尽万般因果。」
+
+> 「今天是师妹出关的日子，闭关清苦，自然是得好好补补！大娘，难得今儿买这么多，那应季的蔬果再送我点呗。」\
+> ——起大早逛菜市的潘引壶
+>
+> 「天资和术法相似，最是容易教人管中窥豹，却难察其下暗涌。那孩子单薄的肩头，不知早已承载了多少无人知晓的砥砺。」\
+> ——仪玄
+>
+> 「我的妹妹总是这样…把他人的安危看得比自己更加重要。」\
+> ——叶释渊
+>
+> 「她的日记里可有不少关于你的事喔…想看吗？我会帮你保密的\~」\
+> ——危险的耳语布满陷阱
 
 ## 基础属性
 

@@ -14,6 +14,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「気だるげな波」変調詳細"
     url: https://zenless.hoyoverse.com/en-us/news/124566
   - title: "「世を正す清澄」変調詳細"
@@ -51,6 +59,23 @@ sources:
 | 日本語ボイス | Machico |
 | 中国語ボイス | 劉雯 |
 | 韓国語ボイス | 이지현 |
+
+## エージェント紹介
+
+> ずっとお腹いっぱいでいられたら、\
+> 蒼角は幸せだよ～
+
+> **リトル蒼角、バトルパワフル。**\
+> 対ホロウ6課の一員であり、「財産」でもある。彼女を見くびった敵は消える。物理的に。
+>
+> **何でも食べる、家計を助ける。**\
+> 食べることが大好きで、食べ物を粗末にする敵を見ると激怒する。暴力的に。
+>
+> **マニアックな単語に、四苦八苦。**\
+> 訳あってあまり教育を受けていないらしく、よく漢字を読み間違えたり、可愛いミスをする。大々的に。
+>
+> **ピュアなハート、まるで赤子。**\
+> まだ幼いが、「王様はハダカだ」と叫んだ子供のように、素朴な真理をつく。突発的に。
 
 ## 基礎ステータス
 
