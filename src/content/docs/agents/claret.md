@@ -129,6 +129,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 5034 | 567 | 392 |
 | Lv. 60 | 5 | 5651 | 626 | 441 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Armorer Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Armorer Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Armorer Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Bladebearer Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Bladebearer Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.

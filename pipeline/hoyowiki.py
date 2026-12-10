@@ -13,10 +13,11 @@ editions or the agents agree, and is left out ("unknown") where they do not:
   edition (a Spanish name in the Korean edition, Traditional characters in the Simplified one) leaves
   that edition's group out.
 - Mindscape Cinema: six names per edition; a name given twice in one edition is left out in both places.
-- Promotion materials depend on rank and specialty alone. Each agent's own reading is the count most of
-  its editions give; a rank and specialty takes the counts most of its agents give (at least three of
-  them, and three in four), and an item's name in each edition is the name most agents of that specialty
-  give in that edition. An agent's own reading that differs is reported and its page shows none.
+- Promotion materials depend on specialty alone (every rank and specialty read gave the same counts).
+  Each agent's own reading is the count most of its editions give; a specialty takes the counts most of
+  its agents give (at least three of them, and three in four; both, where it has two), and an item's
+  name in each edition is the name most agents of that specialty give in that edition (three at least;
+  both, where it has two). An agent's own reading that differs is reported and its page shows none.
 - Enemies: an enemy whose entry several editions list; its weaknesses and resistances are the list that
   at least three editions give (an empty list is unknown, not "none"). Only enemies whose entry id is not
   above the newest entry that a released version's notice names are kept, as HoYoWiki adds an enemy
@@ -282,24 +283,27 @@ def main():
         per = {k: counts(v, k) for k, v in steps.items()}
         own[a["id"]] = (majority([v for v in per.values() if v], 2), steps)
 
-    # Promotion: rank and specialty.
+    # Promotion: specialty. Every rank and specialty read gave the same counts, and an
+    # item's name follows the specialty, so A- and S-Rank agents of one specialty are one group.
     groups = collections.defaultdict(list)
     for a in agents:
         if a["id"] in own and own[a["id"]][0]:
-            groups[(a["rarity"], a["specialty"])].append(a["id"])
+            groups[a["specialty"]].append(a["id"])
     promotion = {}
-    for (rank, spec), ids in sorted(groups.items()):
+    for spec, ids in sorted(groups.items()):
         vals = [own[i][0] for i in ids]
-        v = majority(vals, 3)
+        least = min(3, len(vals))
+        v = majority(vals, least) if least >= 2 else None
         agree = sum(1 for x in vals if x == v)
-        if not v or agree * 4 < len(vals) * 3:
-            report.append(f"promotion {rank} {spec}: no count most agents give ({agree} of {len(vals)})")
+        if not v or (len(vals) < 3 and agree < len(vals)) or agree * 4 < len(vals) * 3:
+            report.append(f"promotion {spec}: no count most agents give ({agree} of {len(vals)})")
             continue
-        promotion[f"{rank} {spec}"] = {"steps": [{"level": l, "denny": d, "count": c} for l, d, c in v], "agents": len(vals), "agree": agree}
+        promotion[spec] = {"steps": [{"level": l, "denny": d, "count": c} for l, d, c in v], "agents": len(vals), "agree": agree}
         for i in ids:
             if own[i][0] != v:
-                report.append(f"{rec_agents[i]['slug']}: promotion counts differ from most {rank}-Rank {spec} agents; left out")
-    # Item names per specialty, step and edition: the name most agents of that specialty give.
+                report.append(f"{rec_agents[i]['slug']}: promotion counts differ from most {spec} agents; left out")
+    # Item names per specialty, step and edition: the name most agents of that specialty give (three at
+    # least; every one of them where the specialty has two).
     names = {}
     for a in agents:
         if a["id"] not in own:
@@ -309,21 +313,20 @@ def main():
                 for n, c in pairs:
                     if n != DENNY[k] and script_ok(n, k):
                         names.setdefault((a["specialty"], level, k), []).append(n)
-    for key, p in promotion.items():
-        rank, spec = key.split(" ", 1)
+    for spec, p in promotion.items():
         for s in p["steps"]:
             s["item"] = {}
             for k in EDITIONS:
                 got = collections.Counter(names.get((spec, s["level"], k), []))
-                if got and got.most_common(1)[0][1] >= 3:
+                if got and got.most_common(1)[0][1] >= min(3, p["agents"]):
                     s["item"][k] = got.most_common(1)[0][0]
                 else:
                     s["item"][k] = None
-                    report.append(f"promotion {key} Lv. {s['level']}: no item name most agents give in {k}")
+                    report.append(f"promotion {spec} Lv. {s['level']}: no item name most agents give in {k}")
     for a in agents:
-        g = promotion.get(f"{a['rarity']} {a['specialty']}")
+        g = promotion.get(a["specialty"])
         if a["id"] in rec_agents and g and own[a["id"]][0] == [[s["level"], s["denny"], s["count"]] for s in g["steps"]]:
-            rec_agents[a["id"]]["promotion"] = f"{a['rarity']} {a['specialty']}"
+            rec_agents[a["id"]]["promotion"] = a["specialty"]
 
     # Enemies.
     lists = {k: {x["id"]: x for x in reading["enemies"].get(e, {}).get("list", []) if x["id"]} for k, e in EDITIONS.items()}

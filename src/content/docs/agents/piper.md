@@ -149,6 +149,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6215 | 619 | 545 |
 | Lv. 60 | 5 | 6976 | 683 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.

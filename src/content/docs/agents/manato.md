@@ -135,6 +135,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6881 | 616 | 395 |
 | Lv. 60 | 5 | 7724 | 680 | 443 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Rupture Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Rupture Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Rupture Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Arbiter Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Arbiter Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.

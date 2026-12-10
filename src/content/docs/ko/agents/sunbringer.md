@@ -126,6 +126,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 5110 | 567 | 392 |
 | Lv.60 | 5 | 5736 | 626 | 441 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Armorer Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Armorer Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Armorer Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Bladebearer Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Bladebearer Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.

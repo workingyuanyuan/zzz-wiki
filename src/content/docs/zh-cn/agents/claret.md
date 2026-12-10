@@ -129,6 +129,16 @@ sources:
 | Lv.50 | 5 | 5034 | 567 | 392 |
 | Lv.60 | 5 | 5651 | 626 | 441 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Armorer Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Armorer Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Armorer Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Bladebearer Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Bladebearer Certification Seal ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。

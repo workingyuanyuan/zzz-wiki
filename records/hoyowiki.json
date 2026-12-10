@@ -1,6 +1,6 @@
 {
  "_about": "Facts read from HoYoWiki (wiki.hoyolab.com) in a browser, written by pipeline/hoyowiki.py. Keys of skills and Mindscape names: record keys of the five editions; null is unknown.",
- "read": "2026-12-09",
+ "read": "2026-12-10",
  "agents": {
   "1011": {
    "slug": "anby",
@@ -191,7 +191,7 @@
      "충전 전기장"
     ]
    },
-   "promotion": null
+   "promotion": "Stun"
   },
   "1031": {
    "slug": "nicole",
@@ -382,7 +382,7 @@
      "침식 에너지장"
     ]
    },
-   "promotion": "A Support"
+   "promotion": "Support"
   },
   "1061": {
    "slug": "corin",
@@ -568,7 +568,7 @@
      "내실 다지기"
     ]
    },
-   "promotion": "A Attack"
+   "promotion": "Attack"
   },
   "1081": {
    "slug": "billy",
@@ -754,7 +754,7 @@
      "스타라이트-영웅의 순간"
     ]
    },
-   "promotion": "A Attack"
+   "promotion": "Attack"
   },
   "1121": {
    "slug": "ben",
@@ -940,7 +940,7 @@
      "야성의 투지"
     ]
    },
-   "promotion": "A Defense"
+   "promotion": "Defense"
   },
   "1151": {
    "slug": "lucy",
@@ -1141,7 +1141,7 @@
      "열화를 뚫는 송곳니"
     ]
    },
-   "promotion": "A Support"
+   "promotion": "Support"
   },
   "1241": {
    "slug": "zhu-yuan",
@@ -1337,7 +1337,7 @@
      "확장 에너지팩-3형"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1281": {
    "slug": "piper",
@@ -1533,7 +1533,7 @@
      "가벼운 설렘"
     ]
    },
-   "promotion": null
+   "promotion": "Anomaly"
   },
   "1021": {
    "slug": "nekomata",
@@ -1724,7 +1724,7 @@
      "포식자의 혈통"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1041": {
    "slug": "soldier-11",
@@ -1890,7 +1890,7 @@
      "작열하는 몰입"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1101": {
    "slug": "koleda",
@@ -2076,7 +2076,7 @@
      "포화 폭파"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1111": {
    "slug": "anton",
@@ -2282,7 +2282,7 @@
      "한계 돌파"
     ]
    },
-   "promotion": "A Attack"
+   "promotion": "Attack"
   },
   "1131": {
    "slug": "soukaku",
@@ -2483,7 +2483,7 @@
      "북풍의 습격"
     ]
    },
-   "promotion": "A Support"
+   "promotion": "Support"
   },
   "1141": {
    "slug": "lycaon",
@@ -2634,7 +2634,7 @@
      "냉혹한 사냥꾼"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1181": {
    "slug": "grace",
@@ -2790,7 +2790,7 @@
      "기폭 방아쇠"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1191": {
    "slug": "ellen",
@@ -2976,7 +2976,7 @@
      "연회의 시간"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1211": {
    "slug": "rina",
@@ -3167,7 +3167,7 @@
      "뇌우가 내리는 밤의 공포"
     ]
    },
-   "promotion": "S Support"
+   "promotion": "Support"
   },
   "1251": {
    "slug": "qingyi",
@@ -3328,7 +3328,7 @@
      "기경팔맥"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1261": {
    "slug": "jane",
@@ -3539,7 +3539,7 @@
      "「지저분한」 수단"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1271": {
    "slug": "seth",
@@ -3730,7 +3730,7 @@
      "이상주의"
     ]
    },
-   "promotion": "A Defense"
+   "promotion": "Defense"
   },
   "1071": {
    "slug": "caesar",
@@ -3936,7 +3936,7 @@
      "오버로드의 의지"
     ]
    },
-   "promotion": "S Defense"
+   "promotion": "Defense"
   },
   "1171": {
    "slug": "burnice",
@@ -4097,7 +4097,7 @@
      "타오르는 불꽃의 초대"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1221": {
    "slug": "yanagi",
@@ -4283,7 +4283,7 @@
      "인간의 것이 아닌 피"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1161": {
    "slug": "lighter",
@@ -4469,7 +4469,7 @@
      "생존자"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1091": {
    "slug": "miyabi",
@@ -4660,7 +4660,7 @@
      "천부적인 재능"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1201": {
    "slug": "harumasa",
@@ -4836,7 +4836,7 @@
      "회심"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1311": {
    "slug": "astra-yao",
@@ -5042,7 +5042,7 @@
      "우리가 곧 세계"
     ]
    },
-   "promotion": "S Support"
+   "promotion": "Support"
   },
   "1321": {
    "slug": "evelyn",
@@ -5253,7 +5253,7 @@
      "빛과 그림자의 유대"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1351": {
    "slug": "pulchra",
@@ -5449,7 +5449,7 @@
      "마스크 아래"
     ]
    },
-   "promotion": null
+   "promotion": "Stun"
   },
   "1381": {
    "slug": "soldier-0-anby",
@@ -5605,7 +5605,7 @@
      "프리퀄 주인공"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1361": {
    "slug": "trigger",
@@ -5806,7 +5806,7 @@
      "스틱스의 피안"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1331": {
    "slug": "vivian",
@@ -6012,7 +6012,7 @@
      "〈비비안〉"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1291": {
    "slug": "hugo",
@@ -6203,7 +6203,7 @@
      "가시 왕관"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1371": {
    "slug": "yixuan",
@@ -6424,7 +6424,7 @@
      "동요와 고요"
     ]
    },
-   "promotion": "S Rupture"
+   "promotion": "Rupture"
   },
   "1421": {
    "slug": "pan-yinhu",
@@ -6615,7 +6615,7 @@
      "기혈론"
     ]
    },
-   "promotion": "A Defense"
+   "promotion": "Defense"
   },
   "1391": {
    "slug": "ju-fufu",
@@ -6791,7 +6791,7 @@
      "내 안의 호랑이의 포효"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1411": {
    "slug": "yuzuha",
@@ -7017,7 +7017,7 @@
      "뿌리를 내리다"
     ]
    },
-   "promotion": "S Support"
+   "promotion": "Support"
   },
   "1401": {
    "slug": "alice",
@@ -7213,7 +7213,7 @@
      "마음속 백리향"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1461": {
    "slug": "seed",
@@ -7414,7 +7414,7 @@
      "「유심론」"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1301": {
    "slug": "orphie-and-magus",
@@ -7620,7 +7620,7 @@
      "마법의 씨앗"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1441": {
    "slug": "manato",
@@ -7816,7 +7816,7 @@
      "지난날의 꿈을 넘어서"
     ]
    },
-   "promotion": null
+   "promotion": "Rupture"
   },
   "1451": {
    "slug": "lucia",
@@ -8002,7 +8002,7 @@
      "영원히 끝나지 않는 여정"
     ]
    },
-   "promotion": "S Support"
+   "promotion": "Support"
   },
   "1051": {
    "slug": "yidhari",
@@ -8213,7 +8213,7 @@
      "마침내 평안을 만난 꿈"
     ]
    },
-   "promotion": "S Rupture"
+   "promotion": "Rupture"
   },
   "1481": {
    "slug": "dialyn",
@@ -8389,7 +8389,7 @@
      "진심 어린 말"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1471": {
    "slug": "banyue",
@@ -8640,7 +8640,7 @@
      "명왕의 강림"
     ]
    },
-   "promotion": "S Rupture"
+   "promotion": "Rupture"
   },
   "1341": {
    "slug": "zhao",
@@ -8836,7 +8836,7 @@
      "무가치도 가치다"
     ]
    },
-   "promotion": "S Defense"
+   "promotion": "Defense"
   },
   "1431": {
    "slug": "ye-shunguang",
@@ -9102,7 +9102,7 @@
      "등불의 바람"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1491": {
    "slug": "sunna",
@@ -9298,7 +9298,7 @@
      "〈공동 대폭발〉"
     ]
    },
-   "promotion": "S Support"
+   "promotion": "Support"
   },
   "1501": {
    "slug": "aria",
@@ -9499,7 +9499,7 @@
      "구조체의 꿈"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1511": {
    "slug": "nangong-yu",
@@ -9690,7 +9690,7 @@
      "천사의 망상"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1521": {
    "slug": "cissia",
@@ -9886,7 +9886,7 @@
      "집과 6단지 거리"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1541": {
    "slug": "promeia",
@@ -10102,7 +10102,7 @@
      "계속될 이야기"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1531": {
    "slug": "starlight-billy",
@@ -10318,7 +10318,7 @@
      "별빛 기사"
     ]
    },
-   "promotion": "S Rupture"
+   "promotion": "Rupture"
   },
   "1551": {
    "slug": "pyrois",
@@ -10725,7 +10725,7 @@
      "수석 천사"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1571": {
    "slug": "norma",
@@ -10926,7 +10926,7 @@
      "천재의 제1원인"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1581": {
    "slug": "remielle",
@@ -11333,7 +11333,7 @@
      "하늘의 기사"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1611": {
    "slug": "claret",
@@ -11559,7 +11559,7 @@
      "열야의 꿈"
     ]
    },
-   "promotion": null
+   "promotion": "Armorer"
   },
   "1621": {
    "slug": "roxy",
@@ -11765,7 +11765,7 @@
      "영원과 자동 태엽 인형"
     ]
    },
-   "promotion": "S Stun"
+   "promotion": "Stun"
   },
   "1641": {
    "slug": "phoenix",
@@ -11976,7 +11976,7 @@
      "감금실 노트"
     ]
    },
-   "promotion": "S Anomaly"
+   "promotion": "Anomaly"
   },
   "1631": {
    "slug": "severian",
@@ -12157,7 +12157,7 @@
      "작은 별 아래"
     ]
    },
-   "promotion": "S Attack"
+   "promotion": "Attack"
   },
   "1601": {
    "slug": "sunbringer",
@@ -12257,7 +12257,7 @@
      null
     ]
    },
-   "promotion": null
+   "promotion": "Armorer"
   },
   "1661": {
    "slug": "robin",
@@ -12463,209 +12463,11 @@
      "하늘은 새들이 돌아갈 곳"
     ]
    },
-   "promotion": "S Defense"
+   "promotion": "Defense"
   }
  },
  "promotion": {
-  "A Attack": {
-   "steps": [
-    {
-     "level": 10,
-     "denny": 24000,
-     "count": 4,
-     "item": {
-      "en": "Basic Offense Certification Seal",
-      "zh-tw": "初階強攻認證章",
-      "zh-cn": "初阶强攻认证章",
-      "ja": "初級強攻認証バッジ",
-      "ko": "초급 강공 휘장"
-     }
-    },
-    {
-     "level": 20,
-     "denny": 56000,
-     "count": 12,
-     "item": {
-      "en": "Advanced Offense Certification Seal",
-      "zh-tw": "高階強攻認證章",
-      "zh-cn": "高阶强攻认证章",
-      "ja": "高級強攻認証バッジ",
-      "ko": "고급 강공 휘장"
-     }
-    },
-    {
-     "level": 30,
-     "denny": 120000,
-     "count": 20,
-     "item": {
-      "en": "Advanced Offense Certification Seal",
-      "zh-tw": "高階強攻認證章",
-      "zh-cn": "高阶强攻认证章",
-      "ja": "高級強攻認証バッジ",
-      "ko": "고급 강공 휘장"
-     }
-    },
-    {
-     "level": 40,
-     "denny": 200000,
-     "count": 10,
-     "item": {
-      "en": "Pioneer's Certification Seal",
-      "zh-tw": "先行者認證章",
-      "zh-cn": "先行者认证章",
-      "ja": "バンガード認証バッジ",
-      "ko": "선구자 휘장"
-     }
-    },
-    {
-     "level": 50,
-     "denny": 400000,
-     "count": 20,
-     "item": {
-      "en": "Pioneer's Certification Seal",
-      "zh-tw": "先行者認證章",
-      "zh-cn": "先行者认证章",
-      "ja": "バンガード認証バッジ",
-      "ko": "선구자 휘장"
-     }
-    }
-   ],
-   "agents": 3,
-   "agree": 3
-  },
-  "A Defense": {
-   "steps": [
-    {
-     "level": 10,
-     "denny": 24000,
-     "count": 4,
-     "item": {
-      "en": "Basic Defense Certification Seal",
-      "zh-tw": "初階防護認證章",
-      "zh-cn": "初阶防护认证章",
-      "ja": "初級防護認証バッジ",
-      "ko": null
-     }
-    },
-    {
-     "level": 20,
-     "denny": 56000,
-     "count": 12,
-     "item": {
-      "en": "Advanced Defense Certification Seal",
-      "zh-tw": "高階防護認證章",
-      "zh-cn": "高阶防护认证章",
-      "ja": "高級防護認証バッジ",
-      "ko": null
-     }
-    },
-    {
-     "level": 30,
-     "denny": 120000,
-     "count": 20,
-     "item": {
-      "en": "Advanced Defense Certification Seal",
-      "zh-tw": "高階防護認證章",
-      "zh-cn": "高阶防护认证章",
-      "ja": "高級防護認証バッジ",
-      "ko": null
-     }
-    },
-    {
-     "level": 40,
-     "denny": 200000,
-     "count": 10,
-     "item": {
-      "en": "Defender Certification Seal",
-      "zh-tw": "捍衛者認證章",
-      "zh-cn": "捍卫者认证章",
-      "ja": "ガードナー認証バッジ",
-      "ko": null
-     }
-    },
-    {
-     "level": 50,
-     "denny": 400000,
-     "count": 20,
-     "item": {
-      "en": "Defender Certification Seal",
-      "zh-tw": "捍衛者認證章",
-      "zh-cn": "捍卫者认证章",
-      "ja": "ガードナー認証バッジ",
-      "ko": null
-     }
-    }
-   ],
-   "agents": 3,
-   "agree": 3
-  },
-  "A Support": {
-   "steps": [
-    {
-     "level": 10,
-     "denny": 24000,
-     "count": 4,
-     "item": {
-      "en": "Basic Support Certification Seal",
-      "zh-tw": "初階支援認證章",
-      "zh-cn": "初阶支援认证章",
-      "ja": "初級支援認証バッジ",
-      "ko": "초급 지원 휘장"
-     }
-    },
-    {
-     "level": 20,
-     "denny": 56000,
-     "count": 12,
-     "item": {
-      "en": "Advanced Support Certification Seal",
-      "zh-tw": "高階支援認證章",
-      "zh-cn": "高阶支援认证章",
-      "ja": "高級支援認証バッジ",
-      "ko": null
-     }
-    },
-    {
-     "level": 30,
-     "denny": 120000,
-     "count": 20,
-     "item": {
-      "en": "Advanced Support Certification Seal",
-      "zh-tw": "高階支援認證章",
-      "zh-cn": "高阶支援认证章",
-      "ja": "高級支援認証バッジ",
-      "ko": null
-     }
-    },
-    {
-     "level": 40,
-     "denny": 200000,
-     "count": 10,
-     "item": {
-      "en": "Ruler Certification Seal",
-      "zh-tw": "統御者認證章",
-      "zh-cn": "统御者认证章",
-      "ja": "コマンダー認証バッジ",
-      "ko": null
-     }
-    },
-    {
-     "level": 50,
-     "denny": 400000,
-     "count": 20,
-     "item": {
-      "en": "Ruler Certification Seal",
-      "zh-tw": "統御者認證章",
-      "zh-cn": "统御者认证章",
-      "ja": "コマンダー認証バッジ",
-      "ko": null
-     }
-    }
-   ],
-   "agents": 3,
-   "agree": 3
-  },
-  "S Anomaly": {
+  "Anomaly": {
    "steps": [
     {
      "level": 10,
@@ -12728,10 +12530,76 @@
      }
     }
    ],
-   "agents": 12,
-   "agree": 11
+   "agents": 13,
+   "agree": 12
   },
-  "S Attack": {
+  "Armorer": {
+   "steps": [
+    {
+     "level": 10,
+     "denny": 24000,
+     "count": 4,
+     "item": {
+      "en": "Basic Armorer Certification Seal",
+      "zh-tw": "初階鋒御認證章",
+      "zh-cn": null,
+      "ja": "初級鋭御認証バッジ",
+      "ko": null
+     }
+    },
+    {
+     "level": 20,
+     "denny": 56000,
+     "count": 12,
+     "item": {
+      "en": "Advanced Armorer Certification Seal",
+      "zh-tw": "高階鋒御認證章",
+      "zh-cn": null,
+      "ja": "高級鋭御認証バッジ",
+      "ko": null
+     }
+    },
+    {
+     "level": 30,
+     "denny": 120000,
+     "count": 20,
+     "item": {
+      "en": "Advanced Armorer Certification Seal",
+      "zh-tw": "高階鋒御認證章",
+      "zh-cn": null,
+      "ja": "高級鋭御認証バッジ",
+      "ko": null
+     }
+    },
+    {
+     "level": 40,
+     "denny": 200000,
+     "count": 10,
+     "item": {
+      "en": "Bladebearer Certification Seal",
+      "zh-tw": "執鋒者認證章",
+      "zh-cn": null,
+      "ja": "アーマラー認証バッジ",
+      "ko": null
+     }
+    },
+    {
+     "level": 50,
+     "denny": 400000,
+     "count": 20,
+     "item": {
+      "en": "Bladebearer Certification Seal",
+      "zh-tw": "執鋒者認證章",
+      "zh-cn": null,
+      "ja": "アーマラー認証バッジ",
+      "ko": null
+     }
+    }
+   ],
+   "agents": 2,
+   "agree": 2
+  },
+  "Attack": {
    "steps": [
     {
      "level": 10,
@@ -12794,10 +12662,10 @@
      }
     }
    ],
-   "agents": 15,
-   "agree": 14
+   "agents": 18,
+   "agree": 17
   },
-  "S Defense": {
+  "Defense": {
    "steps": [
     {
      "level": 10,
@@ -12860,10 +12728,10 @@
      }
     }
    ],
-   "agents": 3,
-   "agree": 3
+   "agents": 6,
+   "agree": 6
   },
-  "S Rupture": {
+  "Rupture": {
    "steps": [
     {
      "level": 10,
@@ -12926,10 +12794,10 @@
      }
     }
    ],
-   "agents": 4,
-   "agree": 4
+   "agents": 5,
+   "agree": 5
   },
-  "S Stun": {
+  "Stun": {
    "steps": [
     {
      "level": 10,
@@ -12992,10 +12860,10 @@
      }
     }
    ],
-   "agents": 10,
-   "agree": 10
+   "agents": 12,
+   "agree": 12
   },
-  "S Support": {
+  "Support": {
    "steps": [
     {
      "level": 10,
@@ -13058,8 +12926,8 @@
      }
     }
    ],
-   "agents": 5,
-   "agree": 5
+   "agents": 8,
+   "agree": 8
   }
  },
  "enemies": [

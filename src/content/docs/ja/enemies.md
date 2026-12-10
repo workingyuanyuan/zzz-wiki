@@ -3,7 +3,7 @@ title: "エネミー一覧"
 description: "『ゼンレスゾーンゼロ』のエネミーの弱点属性と耐性属性、181種。"
 appliesTo: "『ゼンレスゾーンゼロ』グローバル版、Ver.3.4"
 caveat: "同じエネミーの派生（ミアズミック、電離体、要警戒など）は別の項目で、弱点と耐性が異なることがある。"
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 aliases:
   - "Enemy list"
   - "敵人列表"
