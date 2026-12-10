@@ -38,6 +38,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "Happy Birthday Pan Yinhu | Long Noodles, Long Life"
     url: https://zenless.hoyoverse.com/en-us/news/163875
+  - title: "Agent Record | Pan Yinhu"
+    url: https://zenless.hoyoverse.com/en-us/news/155647
+  - title: "HoYoWiki, Pan Yinhu (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=en-us
+  - title: "HoYoWiki, Pan Yinhu (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=zh-tw
+  - title: "HoYoWiki, Pan Yinhu (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=zh-cn
+  - title: "HoYoWiki, Pan Yinhu (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=ja-jp
+  - title: "HoYoWiki, Pan Yinhu (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -81,6 +93,15 @@ sources:
 > "Even if I give him garlic for free, I'll still lose a scallion. Since I can't convince this master to dial back his negotiation powers, I just hope he won't post his strategies on the public forums!"\
 > — A complaint from a new manager of the Waifei Peninsula store who was running various promotional events
 
+## Agent Record
+
+> "Even plants know to feed from the soil and drink dew — there's no way we can practice on an empty stomach!"\
+> Pan Yinhu
+>
+> "Fiber clears the murky air, protein guards the primal spirit."\
+> "Being picky with your food will mess up your breathing and make your training twice as hard for half the results."\
+> "I've learned a new technique that can help reduce the ingredients' nutrient loss when cooking. Skip the takeout and come help me test these dishes!"
+
 ## Base stats
 
 Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
@@ -116,6 +137,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7531 | 532 | 635 |
 | Lv. 60 | 5 | 8453 | 586 | 712 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Defender Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -128,6 +159,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Unyielding Strikes |
+| Dodge | Dodge: Light as a Swallow / Dash Attack: Sizzling Oil Supreme / Dodge Counter: Moving Mountains and Seas |
+| Assist | Quick Assist: Lift Your Gaze to Good Fortune / Defensive Assist: Intimidating Presence / Assist Follow-Up: Ride the Momentum |
+| Special Attack | Special Attack: Sonic Pressure-Point Strike / Special Attack: Touch of Death / EX Special Attack: Mountainous Pulse Strike |
+| Chain Attack and Ultimate | Chain Attack: Anointed with Wok Steam / Ultimate: A Feast Fit for an Emperor! |
+| Core Skill | Core Passive: Meridian Enlightenment / Additional Ability: Iron Stomach |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Qi Shield |
+| 2 | Yunkui Pressure-Point Strike |
+| 3 | Non-Meridian Pressure Point |
+| 4 | First-Class Head Chef |
+| 5 | "Thiren" |
+| 6 | Meridian Theory |
 
 ## Signal Search channels
 

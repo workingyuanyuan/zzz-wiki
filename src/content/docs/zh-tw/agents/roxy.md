@@ -31,6 +31,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "3.2版本「她與她的隱秘往事」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "代理人檔案｜洛克茜"
+    url: https://zenless.hoyoverse.com/en-us/news/165574
+  - title: "HoYoWiki：洛克茜（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=en-us
+  - title: "HoYoWiki：洛克茜（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=zh-tw
+  - title: "HoYoWiki：洛克茜（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=zh-cn
+  - title: "HoYoWiki：洛克茜（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=ja-jp
+  - title: "HoYoWiki：洛克茜（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -74,6 +86,15 @@ sources:
 > 「如果你不慎闖入維爾烏姆的深夜，聽見了鏗然的錘聲……莫要東張西望、莫要竊竊私語……」\
 > ——跛腳烏鴉偵探社特別節目《維爾烏姆奇譚》
 
+## 代理人檔案
+
+> 「小姐，您說一切都在計畫之中……我想其中也一定包括『迷路』這一項。」\
+> 洛克茜·伊芙莉塔·普萊斯
+>
+> 「棺材的功用雖說單一，但使用者評價向來穩定。」\
+> 「我暫時不曾有幸，受用如此無憂的安眠。」\
+> 「所以我也很期待——您的體驗回饋。」
+
 ## 基礎屬性
 
 60 級數值為突破 5 次、核心技強化 6 次後的數值，不含音擎與驅動光碟。
@@ -109,6 +130,16 @@ sources:
 | Lv.50 | 5 | 7491 | 603 | 572 |
 | Lv.60 | 5 | 8418 | 666 | 641 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階擊破認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階擊破認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階擊破認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 破陣者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 破陣者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -121,6 +152,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊率 +9.6%、基礎攻擊力 +50 |
 | 5 | 暴擊率 +4.8% | 暴擊率 +14.4%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊率 +14.4%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：煩請留步 |
+| 閃避 | 閃避：失陪 / 衝刺攻擊：失禮 / 閃避反擊：禮尚往來 |
+| 支援技 | 支援技：還要加班？ / 快速支援：聽憑差遣 / 招架支援：為您分憂 / 支援突擊：午夜守則 |
+| 特殊技 | 特殊技：勞駕 / 特殊技：恕不遠送 / 強化特殊技：小心風寒 / 強化特殊技：敬請安息 / 風眼 |
+| 連攜技與終結技 | 連攜技：葬風巨錘 / 終結技：葬夜安魂曲 |
+| 核心技 | 核心被動：熱夜初擁 / 額外能力：輝金心臟 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 全能執事 |
+| 2 | 下班神話 |
+| 3 | 失眠奇譚 |
+| 4 | R.I.P. |
+| 5 | 第二次心跳 |
+| 6 | 永遠與自動發條人偶 |
 
 ## 調頻頻道
 

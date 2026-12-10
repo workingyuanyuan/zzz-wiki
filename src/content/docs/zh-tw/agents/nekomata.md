@@ -35,6 +35,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165427
   - title: "無法拒絕的條件｜《絕區零》貓又角色展示"
     url: https://zenless.hoyoverse.com/en-us/news/122977
+  - title: "HoYoWiki：貓又（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=en-us
+  - title: "HoYoWiki：貓又（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=zh-tw
+  - title: "HoYoWiki：貓又（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=zh-cn
+  - title: "HoYoWiki：貓又（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=ja-jp
+  - title: "HoYoWiki：貓又（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -114,6 +124,16 @@ sources:
 | Lv.50 | 5 | 6735 | 755 | 523 |
 | Lv.60 | 5 | 7560 | 835 | 587 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -126,6 +146,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊率 +9.6%、基礎攻擊力 +50 |
 | 5 | 暴擊率 +4.8% | 暴擊率 +14.4%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊率 +14.4%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：貓貓爪刺 / 普通攻擊：赤色之刃 |
+| 閃避 | 閃避：打不到喵\~ / 衝刺攻擊：你在看哪裡？ / 閃避反擊：虛影雙刺 |
+| 支援技 | 快速支援：借用貓爪 / 招架支援：壓力防禦 / 支援突擊：迅影 |
+| 特殊技 | 特殊技：奇襲 / 強化特殊技：超\~凶奇襲！ |
+| 連攜技與終結技 | 連攜技：刃爪揮擊 / 終結技：刃爪強襲 |
+| 核心技 | 核心被動：貓步詭影 / 額外能力：貓步秀 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 獵鳥技巧 |
+| 2 | 貓鼠遊戲 |
+| 3 | 好奇的左尾 |
+| 4 | 磨爪 |
+| 5 | 幸運的右尾 |
+| 6 | 捕食者血統 |
 
 ## 調頻頻道
 

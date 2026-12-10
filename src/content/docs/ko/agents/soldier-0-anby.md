@@ -31,6 +31,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162207
   - title: "0호·엔비 캐릭터 플레이 「제0 적격자」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/154611
+  - title: "HoYoWiki: 0호·엔비 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=en-us
+  - title: "HoYoWiki: 0호·엔비 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=zh-tw
+  - title: "HoYoWiki: 0호·엔비 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=zh-cn
+  - title: "HoYoWiki: 0호·엔비 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=ja-jp
+  - title: "HoYoWiki: 0호·엔비 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -115,6 +125,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 6836 | 773 | 545 |
 | Lv.60 | 5 | 7673 | 854 | 612 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 강공 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 강공 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 강공 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 선구자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 선구자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -127,6 +147,26 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 확률 +9.6%, 기본 공격력 +50 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 확률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 꿰뚫는 전격 |
+| 회피 | 회피: 섬전 / 대시 공격: 단류 / 회피 반격: 접지 회격 |
+| 지원 스킬 | 빠른 지원: 운간 방전 / 패링 지원: 역극성 반격 / 지원 돌격: 벽력 돌진 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 치닫는 낙뢰 / 궁극기: 창공을 베는 전광 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 정전하 |
+| 2 | 이중화 프로토콜 |
+| 3 | 지난날의 영광 |
+| 4 | 실버의 잔향 |
+| 5 | 감독판 |
+| 6 | 프리퀄 주인공 |
 
 ## 변조 채널
 

@@ -30,6 +30,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165347
   - title: "반악 캐릭터 플레이「무도 심사」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/161522
+  - title: "에이전트 파일 | 반악"
+    url: https://zenless.hoyoverse.com/en-us/news/160114
+  - title: "HoYoWiki: 반악 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=en-us
+  - title: "HoYoWiki: 반악 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=zh-tw
+  - title: "HoYoWiki: 반악 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=zh-cn
+  - title: "HoYoWiki: 반악 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=ja-jp
+  - title: "HoYoWiki: 반악 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -73,6 +85,15 @@ sources:
 > 「…미래의 네 선택은, 네가 이 세상에 『마음』을 가지고 존재한다는 가장 훌륭한 선언이 될 수 있지」\
 > ——「새로운 시작」의 때에 들려오는 희미한 속삭임
 
+## 에이전트 파일
+
+> 「이 몸이 수호하는 대지에, 네놈들의 걸음을 허락하지 않겠다!」\
+> 반악
+>
+> 「뭣이? 사람들이 칭파이 하이츠에 새로 생긴 간식 가게에서… 지뢰를 밟았다고?」\
+> 「인명 피해는 없나!? 어서 안내를!!!」\
+> 「대낮에 이런 악행을 저지르다니, 용납할 수 없다!」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -114,6 +135,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7570 | 710 | 397 |
 | Lv.60 | 5 | 8497 | 784 | 445 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Rupture Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Rupture Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Rupture Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Arbiter Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Arbiter Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -126,6 +157,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 확률 +9.6%, 기본 공격력 +50 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 확률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 험준한 산 / 일반 공격: 웅장한 산 / 일반 공격: 분신 / 일반 공격: 인화 / 일반 공격: 무너진 산 / 일반 공격: 산악 분쇄 |
+| 회피 | 회피: 산처럼 굳건한 / 회피: 산맥 넘기 / 회피: 도발 / 대시 공격: 휘날리는 모래 / 회피 반격: 흩날리는 자갈 |
+| 지원 스킬 | 빠른 지원: 반암 / 패링 지원: 철벽 / 지원 돌격: 높이 솟은 하늘 / 지원 돌격: 하늘을 향한 돌진 |
+| 특수 스킬 | 강화 특수 스킬: 흔들리는 땅 / 강화 특수 스킬: 요동치는 산 / 강화 특수 스킬: 진리의 말 / 강화 특수 스킬: 사자후 / 강화 특수 스킬: 요동치는 산·분노 / 강화 특수 스킬: 사자후·분노 / 캔슬 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 진노의 화염 / 궁극기: 천지를 뒤흔들다 |
+| 핵심 스킬 | 핵심 패시브: 뭇 산과 같이 / 추가 능력: 드높은 산꼭대기 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 탐욕은 불과 같다 |
+| 2 | 증오는 칼과 같다 |
+| 3 | 우둔함은 족쇄와 같다 |
+| 4 | 섬멸 유닛·타입 제로 |
+| 5 | 학도 |
+| 6 | 명왕의 강림 |
 
 ## 변조 채널
 

@@ -37,6 +37,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167088
   - title: "Orphie & Magus Character Demo - \"Overheated Barrel\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/159622
+  - title: "Agent Record | Orphie Magnusson & \"Magus\""
+    url: https://zenless.hoyoverse.com/en-us/news/157827
+  - title: "HoYoWiki, Orphie & Magus (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/902?lang=en-us
+  - title: "HoYoWiki, Orphie & Magus (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/902?lang=zh-tw
+  - title: "HoYoWiki, Orphie & Magus (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/902?lang=zh-cn
+  - title: "HoYoWiki, Orphie & Magus (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/902?lang=ja-jp
+  - title: "HoYoWiki, Orphie & Magus (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/902?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -80,6 +92,16 @@ sources:
 > "This time, let's take up the oars and row across the River Styx with our own hands."\
 > — Colonel Isolde
 
+## Agent Record
+
+> "Tactical strategy: Annihilation-Delta!""Yes, Captain Magus!"\
+> Orphie Magnusson & "Magus"
+>
+> "Stop staring at those flashy action figure ads! Or I'll confiscate all those ones you've got stashed in your drawer!"\
+> "That won't do, Captain! Unless you want to wake up tomorrow with pink holsters!"\
+> "Tch... Get me two boxes of gun oil and I'll pretend I didn't see anything."\
+> "Thanks Captain! You want the Nitro-Fuel flavored ones again, right?"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -121,6 +143,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6938 | 773 | 545 |
 | Lv. 60 | 5 | 7788 | 854 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -133,6 +165,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: High-Pressure Flamethrower |
+| Dodge | Dodge: Flickering Flames / Dash Attack: Rush Command / Dodge Counter: Counter Strike Opportunity |
+| Assist | Quick Assist: Searing Slash / Defensive Assist: Blazing Gunblade / Assist Follow-Up: Boiling Pierce |
+| Special Attack | Special Attack: Blazing Chamber / Special Attack: Corrosive Flash / EX Special Attack: Watch Your Step / EX Special Attack: Crimson Vortex / EX Special Attack: Heat Charge / EX Special Attack: Fiery Eruption |
+| Chain Attack and Ultimate | Chain Attack: Overheated Barrel / Ultimate: Dance with Fire |
+| Core Skill | Core Passive: Taming Wind and Fire / Additional Ability: Forged in Flames |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Luxurious Cat House |
+| 2 | Weird Food List |
+| 3 | Tactics Manual |
+| 4 | Pink Holster |
+| 5 | Ferry Toll |
+| 6 | Magic Seed |
 
 ## Signal Search channels
 

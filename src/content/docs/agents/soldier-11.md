@@ -33,6 +33,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163205
   - title: "Soldier 11 Character Demo - \"Achievements Completion Rate... 100%\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/124271
+  - title: "HoYoWiki, Soldier 11 (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=en-us
+  - title: "HoYoWiki, Soldier 11 (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=zh-tw
+  - title: "HoYoWiki, Soldier 11 (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=zh-cn
+  - title: "HoYoWiki, Soldier 11 (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=ja-jp
+  - title: "HoYoWiki, Soldier 11 (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -109,6 +119,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 736 | 545 |
 | Lv. 60 | 5 | 7673 | 813 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -121,6 +141,26 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Dodge | Dodge: Tempered Fire / Dash Attack: Blazing Fire / Dash Attack: Fire Suppression / Dodge Counter: Backdraft |
+| Assist | Quick Assist: Covering Fire / Defensive Assist: Hold the Line / Assist Follow-Up: Reignition |
+| Special Attack | Special Attack: Raging Fire / EX Special Attack: Fervent Fire |
+| Chain Attack and Ultimate | Chain Attack: Uplifting Flame / Ultimate: Bellowing Flame |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Rapid Heat |
+| 2 | Scorching Convergence |
+| 3 | Elite Soldier |
+| 4 | Indulgent Blaze |
+| 5 | Perfect Soldier |
+| 6 | Scorching Flow |
 
 ## Signal Search channels
 

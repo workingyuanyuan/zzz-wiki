@@ -33,6 +33,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165274
   - title: "《絕區零》千夏角色展示｜築夢取樣"
     url: https://zenless.hoyoverse.com/en-us/news/162478
+  - title: "代理人檔案｜千夏"
+    url: https://zenless.hoyoverse.com/en-us/news/161811
+  - title: "HoYoWiki：千夏（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=en-us
+  - title: "HoYoWiki：千夏（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=zh-tw
+  - title: "HoYoWiki：千夏（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=zh-cn
+  - title: "HoYoWiki：千夏（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=ja-jp
+  - title: "HoYoWiki：千夏（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -77,6 +89,15 @@ sources:
 > 「千夏彈著琴唱歌的時候，會讓人情不自禁地露出微笑……練舞和被迫戴貓耳頭飾的時候也是。」\
 > ——趁著天使們沉浸在排練中，她們的「老師」打開了購物軟體
 
+## 代理人檔案
+
+> 「啊啊啊！好、好緊張……好想找條地縫——把所有觀眾都捶進去！」\
+> 千夏
+>
+> 「左跨步、右轉圈、抬手……欸？從哪裡開始又慢了半拍——」\
+> 「嗚，不許笑！我的手臂和小腿只是有自己的想法……」\
+> 「我再練一遍，不……再練十遍！我一定行！」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -118,6 +139,16 @@ sources:
 | Lv.50 | 5 | 7552 | 612 | 535 |
 | Lv.60 | 5 | 8477 | 675 | 600 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階支援認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階支援認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階支援認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 統御者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 統御者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -130,6 +161,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 攻擊力百分比 +14%、基礎攻擊力 +50 |
 | 5 | 攻擊力百分比 +7% | 攻擊力百分比 +21%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 攻擊力百分比 +21%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：鬼馬流星錘 / 普通攻擊：壞貓出沒 |
+| 閃避 | 閃避：打不到我 / 衝刺攻擊：沖天錘 / 閃避反擊：妄想三振 |
+| 支援技 | 快速支援：狂音連打 / 招架支援：上台恐懼症 / 支援突擊：彈跳練習 |
+| 特殊技 | 特殊技：星星發射 / 強化特殊技：泡泡糖轟炸 / 強化特殊技：特別拍照技巧 |
+| 連攜技與終結技 | 連攜技：別惹貓咪 / 終結技：通通砸碎！ |
+| 核心技 | 核心被動：可愛即正義 / 額外能力：白日夢對位法 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 《孤獨侵蝕症》 |
+| 2 | 《貓的隨波逐流》 |
+| 3 | 《變身蘋果》 |
+| 4 | 《妄想調查隊》 |
+| 5 | 《銀河電車》 |
+| 6 | 《空洞大爆炸》 |
 
 ## 調頻頻道
 

@@ -35,6 +35,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125137
   - title: "《絕區零》青衣角色展示 | 青童與白叟"
     url: https://zenless.hoyoverse.com/en-us/news/125185
+  - title: "代理人檔案｜青衣"
+    url: https://zenless.hoyoverse.com/en-us/news/124671
+  - title: "HoYoWiki：青衣（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=en-us
+  - title: "HoYoWiki：青衣（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=zh-tw
+  - title: "HoYoWiki：青衣（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=zh-cn
+  - title: "HoYoWiki：青衣（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=ja-jp
+  - title: "HoYoWiki：青衣（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -78,6 +90,17 @@ sources:
 > 「如此看來，閣下真是，既知公理，也識時務。」\
 > ——一部古裝武俠電影
 
+## 代理人檔案
+
+> 「邂逅相遇，適我願兮。」\
+> 青衣
+>
+> 「上班摸魚？不太明白……年輕人的用詞還有很多要學。」\
+> 「我雖處於自動模式，然工作亦有進展。」\
+> 「好了，既無他務，我先告辭。」
+>
+> 中文CV——皛四白
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -120,6 +143,16 @@ sources:
 | Lv.50 | 5 | 7350 | 618 | 545 |
 | Lv.60 | 5 | 8250 | 683 | 612 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階擊破認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階擊破認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階擊破認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 破陣者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 破陣者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -132,6 +165,26 @@ sources:
 | 4 | 基礎攻擊力 +25 | 基礎衝擊力 +12、基礎攻擊力 +50 |
 | 5 | 基礎衝擊力 +6 | 基礎衝擊力 +18、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 基礎衝擊力 +18、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 閃避 | 閃避：雁過聲 / 衝刺攻擊：入破 / 閃避反擊：意不盡 |
+| 支援技 | 快速支援：風入松 / 招架支援：錦上花 / 支援突擊：清江引 |
+| 連攜技與終結技 | 連攜技：太平令 / 終結技：八聲甘州 |
+| 核心技 | 核心被動：千秋歲 / 額外能力：陽關三疊 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 介電擊穿 |
+| 2 | 四兩撥千斤 |
+| 3 | 多喝熱水 |
+| 4 | 穩態電弧屏障 |
+| 5 | 童心未泯 |
+| 6 | 奇經八脈 |
 
 ## 調頻頻道
 

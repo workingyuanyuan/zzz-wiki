@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163171
   - title: "이드하리 캐릭터 플레이 「자작극」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/160720
+  - title: "에이전트 파일 | 이드하리"
+    url: https://zenless.hoyoverse.com/en-us/news/158970
+  - title: "HoYoWiki: 이드하리 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=en-us
+  - title: "HoYoWiki: 이드하리 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=zh-tw
+  - title: "HoYoWiki: 이드하리 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=zh-cn
+  - title: "HoYoWiki: 이드하리 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=ja-jp
+  - title: "HoYoWiki: 이드하리 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -75,6 +87,15 @@ sources:
 > 「모든 용골에는 귀로가 새겨져 있으니, 피로 물든 쪽은 결국 시작의 해안으로 돌아가리」\
 > ——비린내 가득한 바람도 수평선을 응시하는 사람을 밀어낼 수는 없었다
 
+## 에이전트 파일
+
+> 「모든 이야기에 결말이 없었으면 좋겠어. 그러면 계속해서 페이지를 넘길 용기가 생길 테니까」\
+> 이드하리
+>
+> 「이야기란, 작가가 낭만으로 현실을 침식시킨 거야」\
+> 「확고한 진실이든 허황한 야담이든, 진실과의 거리가 이야기의 좋고 나쁨을 결정짓지는 않아」\
+> 「넘치는 위화감은 이야기가 전개되며 물밀듯 빠져나갈 테니, 안심하고 내 이야기 속으로 몸을 던져」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -116,6 +137,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7570 | 710 | 399 |
 | Lv.60 | 5 | 8497 | 784 | 448 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Rupture Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Rupture Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Rupture Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Arbiter Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Arbiter Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -128,6 +159,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 확률 +9.6%, 기본 공격력 +50 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 확률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 망연함을 깨부수는 침격 / 일반 공격: 서릿발의 포옹 / 짓누르는 서리 |
+| 회피 | 회피: 움직이는 꿈 / 대시 공격: 요동치는 서릿발 / 회피 반격: 얼음의 잔향 |
+| 지원 스킬 | 빠른 지원: 서리를 뒤흔드는 돌격 / 패링 지원: 벼락 같은 방어 / 지원 돌격: 한기 서린 통격 |
+| 특수 스킬 | 특수 스킬: 단상 / 강화 특수 스킬: 서리감기 / 특수 스킬: 추격하는 한기 / 강화 특수 스킬: 극한의 중압 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 한랭의 맹세 / 에테르 장막·용천 / 궁극기: 종막·망연한 꿈을 건너 |
+| 핵심 스킬 | 핵심 패시브: 꿈을 줍는 공상 / 추가 능력: 완성형 서사 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 심연 아래 잠긴 과거 |
+| 2 | 누가 이곳에서 사색하는가 |
+| 3 | 듣는 이가 없는 이야기 |
+| 4 | 고요 속에 피어나다 |
+| 5 | 허구가 아닌 위로 |
+| 6 | 마침내 평안을 만난 꿈 |
 
 ## 변조 채널
 

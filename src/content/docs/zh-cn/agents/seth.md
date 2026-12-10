@@ -48,6 +48,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155381
   - title: "生日快乐赛斯｜只是恰好路过"
     url: https://zenless.hoyoverse.com/en-us/news/163437
+  - title: "代理人档案｜赛斯·洛威尔"
+    url: https://zenless.hoyoverse.com/en-us/news/124698
+  - title: "HoYoWiki：赛斯（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=en-us
+  - title: "HoYoWiki：赛斯（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=zh-tw
+  - title: "HoYoWiki：赛斯（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=zh-cn
+  - title: "HoYoWiki：赛斯（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=ja-jp
+  - title: "HoYoWiki：赛斯（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -92,6 +104,16 @@ sources:
 > 「啊…你不知道吗？他可是出了名的关系户…」\
 > ——一些模糊而又刺眼的身影
 
+## 代理人档案
+
+> 「队长，逮捕犯人就交给我吧！」\
+> 赛斯·洛威尔
+>
+> 「首先，假装自己是一只人畜无害的…」\
+> 「啊…还是被看穿了吗？！」\
+> 「算了算了，那就只好用拳头来说话啦！」\
+> 中文CV——修缘
+
 ## 基础属性
 
 60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
@@ -127,6 +149,16 @@ sources:
 | Lv.50 | 5 | 7751 | 515 | 664 |
 | Lv.60 | 5 | 8701 | 568 | 746 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶防护认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶防护认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶防护认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 捍卫者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 捍卫者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -139,6 +171,28 @@ sources:
 | 4 | 基础攻击力 +25 | 基础能量自动回复 +0.24、基础攻击力 +50 |
 | 5 | 基础能量自动回复 +0.12 | 基础能量自动回复 +0.36、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础能量自动回复 +0.36、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：雷霆击 / 普通攻击：雷霆击-感电 |
+| 闪避 | 闪避：避障 / 冲刺攻击：电光突袭 / 闪避反击：以退为进 |
+| 支援技 | 快速支援：武力支援 / 招架支援：迅雷盾 / 支援突击：治安裁决 |
+| 特殊技 | 特殊技：电光盾冲 / 强化特殊技：电光盾冲-高伏特 |
+| 连携技与终结技 | 连携技：最终制裁 / 终结技：正义必胜 |
+| 核心技 | 核心被动：守望者 / 额外能力：意气风发 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 英雄主义 |
+| 2 | 年少轻狂 |
+| 3 | 钝感力 |
+| 4 | 初心 |
+| 5 | 憧憬的距离 |
+| 6 | 理想主义 |
 
 ## 调频频段
 

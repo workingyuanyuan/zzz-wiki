@@ -35,6 +35,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163609
   - title: "Trigger Character Demo - \"Special Rescue\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/155234
+  - title: "Agent Record | \"Trigger\""
+    url: https://zenless.hoyoverse.com/en-us/news/129653
+  - title: "HoYoWiki, Trigger (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=en-us
+  - title: "HoYoWiki, Trigger (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=zh-tw
+  - title: "HoYoWiki, Trigger (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=zh-cn
+  - title: "HoYoWiki, Trigger (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=ja-jp
+  - title: "HoYoWiki, Trigger (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -78,6 +90,15 @@ sources:
 > "Twenty red bean buns sold out in an instant just 8 seconds ago, and the streets no longer carry their sweet aroma. It seems... I've encountered a worthy rival."\
 > —Tsukishiro Yanagi
 
+## Agent Record
+
+> "I see you."\
+> Trigger
+>
+> "I will find the true culprit behind the fall of the old capital and make them pay for what they've done."\
+> "If the ferrier guiding me to the truth demands a price... I am willing to stake my very life."\
+> "By letting the will to protect steer my hatred, I gain the crosshairs fixed on the truth."
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -119,6 +140,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7058 | 612 | 535 |
 | Lv. 60 | 5 | 7923 | 675 | 600 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Stun Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Stun Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Stun Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Buster Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Buster Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -131,6 +162,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
 | 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
 | 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Cold-Bore Shot / Basic Attack: Silenced Shot / Basic Attack: Harmonizing Shot / Basic Attack: Harmonizing Shot - Tartarus |
+| Dodge | Dodge: Phantom Concealment / Dash Attack: Vengeful Specter / Dodge Counter: Condemned Soul |
+| Assist | Quick Assist: Cold-Bore Cover Fire / Defensive Assist: Delaying Demise / Assist Follow-Up: Piercing Thunder |
+| Special Attack | Special Attack: Spectral Flash / EX Special Attack: Flash Burial |
+| Chain Attack and Ultimate | Chain Attack: Stygian Guide / Ultimate: Underworld Requiem |
+| Core Skill | Core Passive: Soul-Searching Gaze / Additional Ability: Silver Lantern's Gaze |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Sharpened Senses |
+| 2 | Ether Vision |
+| 3 | Homecoming |
+| 4 | Concealment |
+| 5 | Locked In |
+| 6 | Beyond the River of the Dead |
 
 ## Signal Search channels
 

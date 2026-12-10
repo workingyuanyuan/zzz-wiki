@@ -42,6 +42,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161815
   - title: "Ellen Character Demo - \"Uniform, Shark Tail, Scissors\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/124567
+  - title: "HoYoWiki, Ellen (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=en-us
+  - title: "HoYoWiki, Ellen (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=zh-tw
+  - title: "HoYoWiki, Ellen (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=zh-cn
+  - title: "HoYoWiki, Ellen (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=ja-jp
+  - title: "HoYoWiki, Ellen (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -128,6 +138,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 780 | 540 |
 | Lv. 60 | 5 | 7673 | 863 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -140,6 +160,26 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Dodge | Dodge: Vortex / Dash: Roaming Hunt / Dash Attack: Arctic Ambush / Flash Freeze / Dash Attack: Monstrous Wave / Dash Attack: Cold Snap / Dodge Counter: Reef Rock |
+| Assist | Quick Assist: Shark Sentinel / Defensive Assist: Wavefront Impact / Assist Follow-Up: Shark Cruiser |
+| Special Attack | Special Attack: Drift / EX Special Attack: Tail Swipe / EX Special Attack: Sharknami |
+| Chain Attack and Ultimate | Chain Attack: Avalanche / Ultimate: Endless Winter |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Glacial Omen |
+| 2 | Arctic Ocean Predator |
+| 3 | Overtime-Intolerant |
+| 4 | Endless Hoarfrost |
+| 5 | Adequate Sleep |
+| 6 | The Feast Begins |
 
 ## Signal Search channels
 

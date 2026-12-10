@@ -27,6 +27,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4版本「长日终尽」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "代理人档案｜挽昼"
+    url: https://zenless.hoyoverse.com/en-us/news/166997
+  - title: "HoYoWiki：挽昼（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=en-us
+  - title: "HoYoWiki：挽昼（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-tw
+  - title: "HoYoWiki：挽昼（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-cn
+  - title: "HoYoWiki：挽昼（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ja-jp
+  - title: "HoYoWiki：挽昼（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -69,6 +81,15 @@ sources:
 >
 > 「挽昼，你和教授一直都不一样，你一直都能看见，不是吗？」\
 > ——████████
+
+## 代理人档案
+
+> 「『挽昼』——这个名字是世界的期许，也是我们三人并肩的承诺。」\
+> 挽昼
+>
+> 「哪怕天空注定沉寂，罗斯凯利法也绝不俯首。」\
+> 「所以，抬头吧。让人类看见我们仍立于此处。」\
+> 「若黎明不至，我们便踏碎长夜。」
 
 ## 基础属性
 

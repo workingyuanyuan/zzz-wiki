@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164361
   - title: "Dialyn Character Demo - \"Read & Replied Randomly\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/161079
+  - title: "Agent Record | Dialyn"
+    url: https://zenless.hoyoverse.com/en-us/news/160113
+  - title: "HoYoWiki, Dialyn (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=en-us
+  - title: "HoYoWiki, Dialyn (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=zh-tw
+  - title: "HoYoWiki, Dialyn (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=zh-cn
+  - title: "HoYoWiki, Dialyn (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=ja-jp
+  - title: "HoYoWiki, Dialyn (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -75,6 +87,16 @@ sources:
 > "Almost... I have to... Survive..."\
 > — Dying words from the other side that have yet to melt away
 
+## Agent Record
+
+> "A complaint? Hey, don't get too worked up\~"\
+> "Considering you looked a bit pale, that was a special service to get some color back in your face\~"\
+> Dialyn
+>
+> "Ha! You've managed to find the super hidden customer service portal!"\
+> "There's an old saying in Waifei Peninsula: 'Rats are born to burrow.' Ever heard of it?"\
+> "If you ask me, even the craftiest rat can't dig as deep as you can \~\~(･ω\<)☆"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -116,6 +138,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7350 | 618 | 545 |
 | Lv. 60 | 5 | 8250 | 683 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Stun Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Stun Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Stun Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Buster Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Buster Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -128,6 +160,27 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Happy to Be of Service / Basic Attack: Rock, Paper, Scissors |
+| Dodge | Dodge: Line Busy / Dash Attack: Sudden Call / Dodge Counter: Number Unavailable |
+| Assist | Quick Assist: Forward Call / Defensive Assist: Decline Call / Assist Follow-Up: Back-to-Back Calls |
+| Chain Attack and Ultimate | Chain Attack: Welcome Mat / Ultimate: Service Stopped for Number Dialed |
+| Core Skill | Core Passive: Five-Star Service Hotline / Additional Ability: External Line |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Boundless Hospitality |
+| 2 | 24/7 Hotline |
+| 3 | Call From the Hollow |
+| 4 | The Past Never Fades |
+| 5 | Lies |
+| 6 | Truth |
 
 ## Signal Search channels
 

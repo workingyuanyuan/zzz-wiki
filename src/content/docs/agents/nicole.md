@@ -53,6 +53,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167305
   - title: "When Business Comes Knocking | Zenless Zone Zero Nicole Character Demo"
     url: https://zenless.hoyoverse.com/en-us/news/113831
+  - title: "HoYoWiki, Nicole (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=en-us
+  - title: "HoYoWiki, Nicole (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=zh-tw
+  - title: "HoYoWiki, Nicole (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=zh-cn
+  - title: "HoYoWiki, Nicole (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=ja-jp
+  - title: "HoYoWiki, Nicole (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -134,6 +144,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7257 | 520 | 554 |
 | Lv. 60 | 5 | 8145 | 574 | 622 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Support Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -146,6 +166,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Cunning Combo / Basic Attack: Do As I Please |
+| Dodge | Dodge: Speed Demon / Dash Attack: Jack in the Box / Dodge Counter: Diverted Bombard |
+| Assist | Quick Assist: Emergency Bombard / Defensive Assist: The Hare Strikes Back! / Assist Follow-Up: Window of Opportunity |
+| Special Attack | Special Attack: Sugarcoated Bullet / EX Special Attack: Stuffed Sugarcoated Bullet |
+| Chain Attack and Ultimate | Chain Attack: Ether Shellacking / Ultimate: Ether Grenade |
+| Core Skill | Core Passive: Mechanical Case / Additional Ability: Hare of Many Burrows |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Supercharged Bomb |
+| 2 | Charging Device |
+| 3 | A Hare's Cunning |
+| 4 | Field Expansion |
+| 5 | Industry Star |
+| 6 | Corrupting Energy Field |
 
 ## Signal Search channels
 

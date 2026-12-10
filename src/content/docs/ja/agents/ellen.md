@@ -42,6 +42,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161815
   - title: "エレン実戦紹介「制服・ハサミ・サメのしっぽ」 | 『ゼンレスゾーンゼロ』"
     url: https://zenless.hoyoverse.com/en-us/news/124567
+  - title: "HoYoWiki：エレン（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=en-us
+  - title: "HoYoWiki：エレン（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=zh-tw
+  - title: "HoYoWiki：エレン（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=zh-cn
+  - title: "HoYoWiki：エレン（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=ja-jp
+  - title: "HoYoWiki：エレン（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -128,6 +138,16 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | Lv.50 | 5 | 6836 | 780 | 540 |
 | Lv.60 | 5 | 7673 | 863 | 606 |
 
+## 突破素材
+
+| 突破 | レベル | ディニー | 素材 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初級強攻認証バッジ ×4 |
+| 2 | Lv.20 | 56,000 | 高級強攻認証バッジ ×12 |
+| 3 | Lv.30 | 120,000 | 高級強攻認証バッジ ×20 |
+| 4 | Lv.40 | 200,000 | バンガード認証バッジ ×10 |
+| 5 | Lv.50 | 400,000 | バンガード認証バッジ ×20 |
+
 ## コアスキル強化
 
 6回の強化はそれぞれ1つのステータスを上げる。累計はその強化までの上昇量の合計。
@@ -140,6 +160,26 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 会心率 +9.6%、基礎攻撃力 +50 |
 | 5 | 会心率 +4.8% | 会心率 +14.4%、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 会心率 +14.4%、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 回避 | 回避：渦 / ダッシュ：狩り遊ぶ / ダッシュ攻撃：薄氷（はくひょう）の急襲 / 急凍 / ダッシュ攻撃：荒波 / ダッシュ攻撃：寒潮 / 回避反撃：暗礁 |
+| 支援スキル | クイック支援：護衛シャーク / パリィ支援：向かい波 / 支援突撃：巡洋シャーク |
+| 特殊スキル | 特殊スキル：尾びれビンタ / 強化特殊スキル：一掃 / 強化特殊スキル：シャーク・トルネード |
+| 連携スキル・終結スキル | 連携スキル：雪崩 / 終結スキル：終わりなき冬の狂宴 |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | 寒冬の先触れ |
+| 2 | 極海の捕食者 |
+| 3 | 残業ゼロ |
+| 4 | 休みなき寒潮 |
+| 5 | 十分な睡眠 |
+| 6 | 盛宴の時 |
 
 ## 変調チャンネル
 

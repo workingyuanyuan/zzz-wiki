@@ -42,6 +42,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127527
   - title: "生日快乐本｜沉淀一套打法"
     url: https://zenless.hoyoverse.com/en-us/news/161613
+  - title: "HoYoWiki：本（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=en-us
+  - title: "HoYoWiki：本（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=zh-tw
+  - title: "HoYoWiki：本（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=zh-cn
+  - title: "HoYoWiki：本（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=ja-jp
+  - title: "HoYoWiki：本（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -121,6 +131,16 @@ sources:
 | Lv.50 | 5 | 7641 | 524 | 645 |
 | Lv.60 | 5 | 8577 | 578 | 724 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶防护认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶防护认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶防护认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 捍卫者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 捍卫者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -133,6 +153,28 @@ sources:
 | 4 | 基础攻击力 +25 | 基础能量自动回复 +0.24、基础攻击力 +50 |
 | 5 | 基础能量自动回复 +0.12 | 基础能量自动回复 +0.36、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础能量自动回复 +0.36、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：对账 |
+| 闪避 | 闪避：发票漏洞 / 冲刺攻击：前来报销 / 闪避反击：清算 |
+| 支援技 | 快速支援：联合追债 / 招架支援：分摊风险 / 支援突击：违约惩罚 |
+| 特殊技 | 特殊技：拳债统计 / 强化特殊技：到期还拳 |
+| 连携技与终结技 | 连携技：盖章，结算 / 终结技：拳债，全面清偿 |
+| 核心技 | 核心被动：守卫 / 额外能力：协议合同 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 反作用力 |
+| 2 | 以守为攻 |
+| 3 | 精打细算 |
+| 4 | 灵活应变 |
+| 5 | 巨细靡遗 |
+| 6 | 野性斗志 |
 
 ## 调频频段
 

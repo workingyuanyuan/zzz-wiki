@@ -33,6 +33,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/158539
   - title: "生日快乐珂蕾妲｜工地下午茶"
     url: https://zenless.hoyoverse.com/en-us/news/165612
+  - title: "HoYoWiki：珂蕾妲（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=en-us
+  - title: "HoYoWiki：珂蕾妲（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=zh-tw
+  - title: "HoYoWiki：珂蕾妲（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=zh-cn
+  - title: "HoYoWiki：珂蕾妲（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=ja-jp
+  - title: "HoYoWiki：珂蕾妲（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -112,6 +122,16 @@ sources:
 | Lv.50 | 5 | 7240 | 598 | 529 |
 | Lv.60 | 5 | 8127 | 660 | 594 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶击破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶击破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶击破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 破阵者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 破阵者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -124,6 +144,28 @@ sources:
 | 4 | 基础攻击力 +25 | 基础冲击力 +12、基础攻击力 +50 |
 | 5 | 基础冲击力 +6 | 基础冲击力 +18、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础冲击力 +18、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：砸扁，粉碎 |
+| 闪避 | 闪避：走着瞧 / 冲刺攻击：给我颤抖 / 闪避反击：别小看我 |
+| 支援技 | 快速支援：让我来 / 招架支援：护身锤 / 支援突击：锤钟 |
+| 特殊技 | 特殊技：爆破！铁锤时间 / 强化特殊技：沸腾熔炉 |
+| 连携技与终结技 | 连携技：天崩-地裂 / 终结技：锤进地心 |
+| 核心技 | 核心被动：爆破锤 / 额外能力：白祇管理学 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 锤击节奏 |
+| 2 | 动能回收 |
+| 3 | 「别惹我！」 |
+| 4 | 熔炉余温 |
+| 5 | 「敢小瞧我？」 |
+| 6 | 饱和爆破 |
 
 ## 调频频段
 

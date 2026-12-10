@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167598
   - title: "《绝区零》仪玄角色展示｜决战武道之巅"
     url: https://zenless.hoyoverse.com/en-us/news/156643
+  - title: "代理人档案｜仪玄"
+    url: https://zenless.hoyoverse.com/en-us/news/155646
+  - title: "HoYoWiki：仪玄（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=en-us
+  - title: "HoYoWiki：仪玄（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=zh-tw
+  - title: "HoYoWiki：仪玄（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=zh-cn
+  - title: "HoYoWiki：仪玄（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=ja-jp
+  - title: "HoYoWiki：仪玄（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -77,6 +89,16 @@ sources:
 > 「那夜，天火烧红半边云呐，云岿山的师父们沉默无言，走入了那无边无尽的黑夜里…」\
 > ——在饮茶仙总能听到关于「那时」的故事
 
+## 代理人档案
+
+> 「既入山门，那些俗务繁礼便留在山下吧。」\
+> 仪玄
+>
+> 「想要学习预知天象的术法吗？」\
+> 「明白了。这些随手画的符你拿去用就好。」\
+> 「你且将其拍下，换成手机壁纸，最后点击天气预报，便可知晓阴晴云雨。」\
+> 「另外，保持网络通畅。」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -118,6 +140,16 @@ sources:
 | Lv.50 | 5 | 7111 | 784 | 392 |
 | Lv.60 | 5 | 7953 | 872 | 441 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶命破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶命破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶命破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 裁决者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 裁决者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -130,6 +162,28 @@ sources:
 | 4 | 基础生命值 +140 | 暴击率 +9.6%、基础生命值 +280 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础生命值 +280 |
 | 6 | 基础生命值 +140 | 暴击率 +14.4%、基础生命值 +420 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：霄云劲 / 普通攻击：墨影凝云 / 普通攻击：玄墨极阵 / 普通攻击：青溟震击 |
+| 闪避 | 闪避：隐云身法 / 冲刺攻击：凌云破 / 闪避：清霄同游 / 闪避反击：除祟一击 |
+| 支援技 | 快速支援：流云影身 / 招架支援：清霄劲 / 支援突击：霄云迅击 |
+| 特殊技 | 特殊技：烬影诀 / 强化特殊技：墨痕化形 / 强化特殊技：凝云术 / 强化特殊技：墨烬影消 |
+| 连携技与终结技 | 连携技：玄墨迅击 / 终结技：青溟云影 / 终结技：符法千重 |
+| 核心技 | 核心被动：术法宗师 / 额外能力：玄墨暗涌 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 清灵道心 |
+| 2 | 消灾渡厄 |
+| 3 | 阴阳相生 |
+| 4 | 术道归一 |
+| 5 | 静观流云 |
+| 6 | 动静相宜 |
 
 ## 调频频段
 

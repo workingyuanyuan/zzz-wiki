@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "3.3版本「重返天空的旅程」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "代理人檔案｜賽維里安"
+    url: https://zenless.hoyoverse.com/en-us/news/166054
+  - title: "HoYoWiki：賽維里安（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=en-us
+  - title: "HoYoWiki：賽維里安（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=zh-tw
+  - title: "HoYoWiki：賽維里安（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=zh-cn
+  - title: "HoYoWiki：賽維里安（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=ja-jp
+  - title: "HoYoWiki：賽維里安（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -76,6 +88,14 @@ sources:
 > 「長官他……好像會在大家出外勤的時候，幫我的番茄和青衣前輩的盆栽澆水？雖然我沒有證據。我暫時還無法想像和他討論任何工作以外的問題……」\
 > ——朱鳶
 
+## 代理人檔案
+
+> 「治安局秩序督察，賽維里安·洛威爾。不必寒暄了，現在情況如何？」\
+> 賽維里安·洛威爾
+>
+> 「上次的聯合行動，先鋒部隊朱鳶小隊在突破過程中表現得很好——但這不意味著，你們可以在火力支援到來前貿然行動。」\
+> 「全組……帶薪停職兩天，回去整頓好了再來報到吧。」
+
 ## 基礎屬性
 
 60 級數值為突破 5 次、核心技強化 6 次後的數值，不含音擎與驅動光碟。
@@ -111,6 +131,16 @@ sources:
 | Lv.50 | 5 | 6972 | 776 | 540 |
 | Lv.60 | 5 | 7826 | 858 | 606 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -123,6 +153,27 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊傷害 +19.2%、基礎攻擊力 +50 |
 | 5 | 暴擊傷害 +9.6% | 暴擊傷害 +28.8%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊傷害 +28.8%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：疾鋒 / 普通攻擊：烈旋 / 普通攻擊：蒼風影獵 |
+| 閃避 | 閃避：飄折 / 衝刺攻擊：凜襲 / 閃避反擊：梢殺 / 閃避：寫意 |
+| 特殊技 | 特殊技：瞬風斬破 / 強化特殊技：瞬風裂毀 |
+| 連攜技與終結技 | 連攜技：冽刃收割 / 終結技：戮滅的風災 |
+| 核心技 | 核心被動：風迴無終 / 額外能力：最優編配 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 雙份濃縮 |
+| 2 | 理性的韁繩 |
+| 3 | 最後一盞燈 |
+| 4 | 光與影的界限 |
+| 5 | 非零度的心 |
+| 6 | 在一顆小星星下 |
 
 ## 調頻頻道
 

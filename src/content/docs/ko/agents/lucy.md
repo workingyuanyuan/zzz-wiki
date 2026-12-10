@@ -42,6 +42,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/158603
   - title: "생일 축하해, 루시 | 꿀꿀! 보고합니다!"
     url: https://zenless.hoyoverse.com/en-us/news/165652
+  - title: "에이전트 파일 | 루시"
+    url: https://zenless.hoyoverse.com/en-us/news/124273
+  - title: "HoYoWiki: 루시 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=en-us
+  - title: "HoYoWiki: 루시 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=zh-tw
+  - title: "HoYoWiki: 루시 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=zh-cn
+  - title: "HoYoWiki: 루시 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=ja-jp
+  - title: "HoYoWiki: 루시 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -86,6 +98,15 @@ sources:
 > 「행방을 아는 분이 있다면 연락주세요. 보상은 두! 둑! 이! 챙겨드리겠습니다」\
 > ——황금시간대 「사람을 찾습니다」 광고
 
+## 에이전트 파일
+
+> 「귀한 손님이 오셨군요. 본녀가 상대해 드리죠!」\
+> 루시아나 옥세시스 테오도로 드 몬테피오
+>
+> 「안녕하세요. 본녀의 도움이 필요하신가요?」\
+> 「이게 뭐야!? 맞고 싶은가 보지!」\
+> 「매도우, 우디, 브릭! 어서 준비해!」
+
 ## 기본 스탯
 
 Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진과 디스크는 포함하지 않는다.
@@ -121,6 +142,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7150 | 529 | 545 |
 | Lv.60 | 5 | 8025 | 583 | 612 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 지원 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -133,6 +164,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.24, 기본 공격력 +50 |
 | 5 | 기본 에너지 자동 회복 +0.12 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 숙녀의 방망이 / 친위대 새끼 멧돼지: 무기를 들자! / 친위대 새끼 멧돼지: 회전 타법! |
+| 회피 | 회피: 볼! / 대시 공격: 저돌적으로! / 회피 반격: 송곳니 반응! |
+| 지원 스킬 | 빠른 지원: 사구! / 패링 지원: 세이프! / 지원 돌격: 홈인! |
+| 특수 스킬 | 특수 스킬: 안타! / 강화 특수 스킬: 홈런! / 파이팅! |
+| 콤보 스킬·궁극기 | 콤보 스킬: 만루 홈런! / 궁극기: 끝내기 홈런! |
+| 핵심 스킬 | 핵심 패시브: 붉은 갈기 친위대 / 추가 능력: 타격 준비! |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 대형 연습 |
+| 2 | 새끼 멧돼지 대장 |
+| 3 | 강경한 후견인 |
+| 4 | 규칙 없는 경기 |
+| 5 | 황야의 귀공주 |
+| 6 | 열화를 뚫는 송곳니 |
 
 ## 변조 채널
 

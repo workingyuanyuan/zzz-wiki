@@ -49,6 +49,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160421
   - title: "생일 축하해 파이퍼 | 선셋 드라이브"
     url: https://zenless.hoyoverse.com/en-us/news/166966
+  - title: "에이전트 파일 | 파이퍼"
+    url: https://zenless.hoyoverse.com/en-us/news/124274
+  - title: "HoYoWiki: 파이퍼 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=en-us
+  - title: "HoYoWiki: 파이퍼 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=zh-tw
+  - title: "HoYoWiki: 파이퍼 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=zh-cn
+  - title: "HoYoWiki: 파이퍼 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=ja-jp
+  - title: "HoYoWiki: 파이퍼 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -92,6 +104,15 @@ sources:
 >
 > 「정말… 갑작스러웠죠」\
 > ——넋이 나간 「크라운」 승객
+
+## 에이전트 파일
+
+> 「태워줄까? 안전벨트 착용하는 거 잊지 말라고」\
+> 파이퍼 휠
+>
+> 「멀미 날 땐 창밖의 경치를 봐, 도움이 될 거야」\
+> 「그럼 난 출근하러 가볼게」\
+> 「꽉\~ 잡아\~!」
 
 ## 기본 스탯
 
@@ -140,6 +161,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.24, 기본 공격력 +50 |
 | 5 | 기본 에너지 자동 회복 +0.12 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 운전 준비 |
+| 회피 | 회피: 핸드 브레이크 드리프트 / 대시 공격: 가속 페달 / 회피 반격: 파워 드리프트 |
+| 지원 스킬 | 빠른 지원: 탭 브레이크 / 패링 지원: 급브레이크 / 지원 돌격: 코너 추월 |
+| 특수 스킬 | 특수 스킬: 타이어 스핀 / 특수 스킬: 아주 무거워 / 강화 특수 스킬: 엔진 스핀 / 강화 특수 스킬: 아주아주 무거워 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 안전벨트는 필수 / 궁극기: 꽉\~ 잡아\~ |
+| 핵심 스킬 | 핵심 패시브: 파워 차지 / 추가 능력: 함께 질주하자 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 여유 시간 |
+| 2 | 향상심 |
+| 3 | 트럭 전문가 |
+| 4 | 숙련된 기교 |
+| 5 | 개인적인 취미 |
+| 6 | 가벼운 설렘 |
 
 ## 변조 채널
 

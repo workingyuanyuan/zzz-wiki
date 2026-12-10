@@ -45,6 +45,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162670
   - title: "천둥의 빛과 그림자 | 엔비 캐릭터 플레이"
     url: https://zenless.hoyoverse.com/en-us/news/114224
+  - title: "HoYoWiki: 엔비 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=en-us
+  - title: "HoYoWiki: 엔비 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=zh-tw
+  - title: "HoYoWiki: 엔비 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=zh-cn
+  - title: "HoYoWiki: 엔비 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=ja-jp
+  - title: "HoYoWiki: 엔비 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -135,6 +145,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 충격력 +12, 기본 공격력 +50 |
 | 5 | 기본 충격력 +6 | 기본 충격력 +18, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 충격력 +18, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 볼트 속공 / 일반 공격: 낙뢰 |
+| 회피 | 회피: 슬라이드 스텝 / 대시 공격: 아크 블라스트 / 회피 반격: 전광석화 |
+| 지원 스킬 | 빠른 지원: 내려치는 번개 / 패링 지원: 번개가 번쩍 / 지원 돌격: 회오리 번개 |
+| 특수 스킬 | 특수 스킬: 전광 베기 / 강화 특수 스킬: 창뢰 베기 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 전자 엔진 / 궁극기: 엔진 과부하 |
+| 핵심 스킬 | 핵심 패시브: 파동 전압 / 추가 능력: 병렬 회로 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 고속 충전 모드 |
+| 2 | 정밀 방전 |
+| 3 | 훈련의 성과 |
+| 4 | 전하 전도 |
+| 5 | 길거리에서 쌓은 경험 |
+| 6 | 충전 전기장 |
 
 ## 변조 채널
 

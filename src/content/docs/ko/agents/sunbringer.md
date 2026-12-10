@@ -27,6 +27,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4 버전 「긴 나날의 끝자락」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "에이전트 파일 | 태양을 가져온 자"
+    url: https://zenless.hoyoverse.com/en-us/news/166997
+  - title: "HoYoWiki: 태양을 가져온 자 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=en-us
+  - title: "HoYoWiki: 태양을 가져온 자 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-tw
+  - title: "HoYoWiki: 태양을 가져온 자 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-cn
+  - title: "HoYoWiki: 태양을 가져온 자 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ja-jp
+  - title: "HoYoWiki: 태양을 가져온 자 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -69,6 +81,15 @@ sources:
 >
 > 「태양을 가져온 자, 넌 교수와 달라. 넌 언제나 볼 수 있었잖아, 안 그래?」\
 > ——████████
+
+## 에이전트 파일
+
+> 「『태양을 가져온 자』——이 이름은 세상의 바람이자, 우리 셋이 어깨를 나란히 하겠다는 약속이야」\
+> 태양을 가져온 자
+>
+> 「하늘이 침묵할지라도, 로스캘리퍼는 절대 굴복하지 않아」\
+> 「그러니, 고개를 들어. 인류에게 보여주는 거야, 우린 아직도 이 자리에 서 있다고」\
+> 「여명이 오지 않는다면, 우리가 이 긴 밤을 깨부숴버리는 거야」
 
 ## 기본 스탯
 

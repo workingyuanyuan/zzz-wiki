@@ -47,6 +47,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157103
   - title: "Happy Birthday Pulchra 丨 Cat Photography Tutorial"
     url: https://zenless.hoyoverse.com/en-us/news/164895
+  - title: "Agent Record | Pulchra"
+    url: https://zenless.hoyoverse.com/en-us/news/129608
+  - title: "HoYoWiki, Pulchra (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=en-us
+  - title: "HoYoWiki, Pulchra (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=zh-tw
+  - title: "HoYoWiki, Pulchra (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=zh-cn
+  - title: "HoYoWiki, Pulchra (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=ja-jp
+  - title: "HoYoWiki, Pulchra (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -89,6 +101,16 @@ sources:
 >
 > "Minor burns. Doctor's advice: No more BBQ for the big tail."\
 > —A crumpled medical record from a dingy Outer Ring clinic
+
+## Agent Record
+
+> "My loyalty lies with the winner. And the winner? That's always me."\
+> Pulchra Fellini
+>
+> "I, Pulchra, might just consider joining your little Sons of Calydon."\
+> "Betrayal? No need to make it sound so harsh."\
+> "I just made a reasonable choice."\
+> "Don't celebrate just yet. You're still on probation. Whether you make the cut or not? That's up to me."
 
 ## Base stats
 
@@ -137,6 +159,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
 | 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
 | 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Swift Strike / Basic Attack: Leaping Strike |
+| Dodge | Dodge: Reversal Shot / Dash Attack: First Strike Advantage / Dodge Counter: Relentless Retribution |
+| Assist | Quick Assist: Contract - Bodyguard / Evasive Assist: Contract - Outsourced Combat / Assist Follow-Up: Independent Pricing |
+| Special Attack | Special Attack: Rending Claw / Special Attack: Rending Claw - Nightmare Shadow / EX Special Attack: Rending Claw - Flashstep |
+| Chain Attack and Ultimate | Chain Attack: Hey, Didn't Expect That, Right? / Ultimate: Oh, Time to Play? |
+| Core Skill | Core Passive: Hunter's Instinct / Additional Ability: Business Partner |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Self-Interest |
+| 2 | Opportunistic |
+| 3 | Territorial |
+| 4 | Joy of the Hunt |
+| 5 | Tail Game |
+| 6 | Behind the Mask |
 
 ## Signal Search channels
 

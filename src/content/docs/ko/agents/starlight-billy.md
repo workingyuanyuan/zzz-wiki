@@ -29,6 +29,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163836
   - title: "스타라이트·빌리 캐릭터 플레이 「기사 등장! (소장판)」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/164316
+  - title: "에이전트 파일 | 스타라이트·빌리"
+    url: https://zenless.hoyoverse.com/en-us/news/163281
+  - title: "HoYoWiki: 스타라이트·빌리 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=en-us
+  - title: "HoYoWiki: 스타라이트·빌리 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=zh-tw
+  - title: "HoYoWiki: 스타라이트·빌리 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=zh-cn
+  - title: "HoYoWiki: 스타라이트·빌리 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=ja-jp
+  - title: "HoYoWiki: 스타라이트·빌리 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -71,6 +83,16 @@ sources:
 > 「오직 선택받은 자들만이 별빛 기사가 될 수 있다고 생각하나? 아니, 어둠 앞에서도 용기를 품고 있다면——별빛은 너의 부름에 응답할지니!」\
 > ——〈별빛 기사〉 시즌 2 제7화
 
+## 에이전트 파일
+
+> 「그저 지나가던——별빛 기사일 뿐이야!」\
+> 스타라이트·빌리
+>
+> 「너도 엄청 궁금하지? 반칙급으로 멋진 이 바이크의 라이더가 대체 누구인지 말이야!」\
+> 「맞아——바로 나야! 언\~빌리·키드!」\
+> 「윽, 오프닝 멘트가 좀 썰렁했나… 사실은 더 멋지고 화끈하게, 폭발 효과까지 맞춰서 가려 했는데, 아아앗! 벌써 시간 다 된 거야?」\
+> 「그, 그럼 제일 멋진 포즈를 취해볼까!」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -112,6 +134,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7570 | 710 | 397 |
 | Lv.60 | 5 | 8497 | 784 | 445 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Rupture Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Rupture Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Rupture Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Arbiter Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Arbiter Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -124,6 +156,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 확률 +9.6%, 기본 공격력 +50 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 확률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 기사의 기예 / 일반 공격: 최고 마력 별빛 |
+| 회피 | 회피: 아슬아슬했어! / 회피: 은하 횡단 / 대시 공격: 별-빛-징-벌 / 회피 반격: 결투의 왕 / 회피 반격: 애프터파이어 스핀 |
+| 지원 스킬 | 빠른 지원: 스타라이트-인연의 힘 / 패링 지원: 영웅 출현 / 지원 돌격: 악당 퇴장 |
+| 특수 스킬 | 특수 스킬: 동력 제어 / 특수 스킬: 벗어던진 고삐 / 강화 특수 스킬: 윌리 스턴트 / 강화 특수 스킬: 이게 「그립」이다! / 강화 특수 스킬: 요동치는 발걸음 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 기사의 발걸음 / 궁극기: 기사의 플라잉킥 |
+| 핵심 스킬 | 핵심 패시브: 기사의 결의 / 추가 능력: 타오르는 별빛 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 영웅 등장 |
+| 2 | 황야의 기계 병사 |
+| 3 | 기사도 정신 |
+| 4 | 정의의 불꽃 |
+| 5 | 빛나는 무기 |
+| 6 | 별빛 기사 |
 
 ## 변조 채널
 

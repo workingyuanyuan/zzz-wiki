@@ -31,6 +31,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161817
   - title: "Ju Fufu Character Demo - \"Heroic Roar of the Tiger\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/157209
+  - title: "Agent Record | Ju Fufu"
+    url: https://zenless.hoyoverse.com/en-us/news/155648
+  - title: "HoYoWiki, Ju Fufu (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=en-us
+  - title: "HoYoWiki, Ju Fufu (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=zh-tw
+  - title: "HoYoWiki, Ju Fufu (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=zh-cn
+  - title: "HoYoWiki, Ju Fufu (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=ja-jp
+  - title: "HoYoWiki, Ju Fufu (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -73,6 +85,16 @@ sources:
 > "Walking a tiger without a leash is like the tiger walking you!! Wait... actually, that's kinda true?"\
 > —The tough Thiren(..?) that's caught in the rampage of the "Hu Wei"
 
+## Agent Record
+
+> "Fierce tigers prowl Yunkui Summit, where righteous heroes display their might!"\
+> Ju Fufu
+>
+> "Mastering techniques ain't easy - let your dear senior lend you a paw!"\
+> "No, no... no need to be so formal! And fluffy catnip is definitely out of the question!"\
+> "I'm not an orange cat Thiren... and definitely not a tabby either!"\
+> "I'll devour the little ones, the naughty and the sly! Not a bone left behind, not a soul to deny!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -114,6 +136,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7350 | 625 | 532 |
 | Lv. 60 | 5 | 8250 | 690 | 597 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Stun Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Stun Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Stun Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Buster Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Buster Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -126,6 +158,27 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Tiger Seven Forms - Flaming Claw / Basic Attack: Hu Wei |
+| Assist | Quick Assist: Decisive Stomp / Defensive Assist: Steadfast Crouching Tiger / Assist Follow-Up: Feral Blazing Maw |
+| Special Attack | Special Attack: Tiger Seven Forms - Mountain-Descending Tiger / EX Special Attack: Tiger Seven Forms Alt - Mountain-Descending Savage Tiger |
+| Chain Attack and Ultimate | Chain Attack: Tiger Cauldron Collapse / Chain Attack: Suppressing Tiger Cauldron / Ultimate: Tiger Seven Forms - Raging Tiger Explosion |
+| Core Skill | Core Passive: Fu-rocious Might / Additional Ability: Aura of Authority |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Super Scary Little Tiger |
+| 2 | Almighty Qingming Warrior |
+| 3 | Righteous Young Hero |
+| 4 | Monster-Slaying Tiger Mystic |
+| 5 | Unrivaled Almighty Senior |
+| 6 | Roar of My Inner Tiger |
 
 ## Signal Search channels
 

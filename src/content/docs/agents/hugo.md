@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165798
   - title: "Hugo Character Demo - \"Leading Man of the Apocalypse\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/155814
+  - title: "Agent Record | Hugo"
+    url: https://zenless.hoyoverse.com/en-us/news/154600
+  - title: "HoYoWiki, Hugo (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=en-us
+  - title: "HoYoWiki, Hugo (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=zh-tw
+  - title: "HoYoWiki, Hugo (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=zh-cn
+  - title: "HoYoWiki, Hugo (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=ja-jp
+  - title: "HoYoWiki, Hugo (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -76,6 +88,14 @@ sources:
 > "Know your counterfeit currency to prevent counterfeit scams. Everyone has a responsibility to protect your Dennies."\
 > — Reminder from the New Eridu Public Security
 
+## Agent Record
+
+> "My dear friend, I'll be back, like an avalanche."\
+> Hugo
+>
+> "This world isn't fair. That's precisely why we must take certain necessary measures..."\
+> "Haha, I was just joking around. A gentleman as powerless as myself would naturally never do anything improper... wouldn't you agree?"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -117,6 +137,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7074 | 763 | 549 |
 | Lv. 60 | 5 | 7940 | 844 | 616 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -129,6 +159,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Dark Abyss Quartet / Basic Attack: Dark Abyss Concerto |
+| Dodge | Dodge: Phantasm / Dash Attack: Phantasm - Shatter / Dodge Counter: Phantasm - Slash |
+| Assist | Quick Assist: Elegy / Defensive Assist: The End Has Not Come / Assist Follow-Up: Ace Reversal |
+| Special Attack | Special Attack: Soul Hunter - Judgment / EX Special Attack: Soul Hunter - Punishment |
+| Chain Attack and Ultimate | Chain Attack: Trick of Fate / Ultimate: Blaspheme |
+| Core Skill | Core Passive: Terminating Verdict / Additional Ability: Prelude to Finality |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Child of Hatred |
+| 2 | The Child Within |
+| 3 | Fruit of the Poisonous Tree |
+| 4 | Dramatic Theory |
+| 5 | Nirvana |
+| 6 | Crown of Thorns |
 
 ## Signal Search channels
 

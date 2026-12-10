@@ -49,6 +49,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160421
   - title: "ハッピーバースデー、パイパー｜サンセット・ドリフト"
     url: https://zenless.hoyoverse.com/en-us/news/166966
+  - title: "エージェント| パイパー"
+    url: https://zenless.hoyoverse.com/en-us/news/124274
+  - title: "HoYoWiki：パイパー（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=en-us
+  - title: "HoYoWiki：パイパー（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=zh-tw
+  - title: "HoYoWiki：パイパー（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=zh-cn
+  - title: "HoYoWiki：パイパー（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=ja-jp
+  - title: "HoYoWiki：パイパー（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -92,6 +104,16 @@ sources:
 >
 > 「い、いつの間に…」\
 > ——放心状態になった「アイアンタスク」の乗客
+
+## エージェントファイル
+
+> 「乗ってくかぁ？シートベルトは締めとけよっ！」\
+> パイパー・ウィール
+>
+> 「気持ち悪くなったら、外の景色でも眺めてろ～\
+> 少しはマシになるぜい」\
+> 「んじゃ、仕事を始めるぜい～」\
+> 「しっかり掴まってろ～！」
 
 ## 基礎ステータス
 
@@ -140,6 +162,28 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 基礎エネルギー自動回復 +0.24、基礎攻撃力 +50 |
 | 5 | 基礎エネルギー自動回復 +0.12 | 基礎エネルギー自動回復 +0.36、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 基礎エネルギー自動回復 +0.36、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：発車するぜい |
+| 回避 | 回避：ハンドブレーキ・ドリフト / ダッシュ攻撃：アクセルひと踏み / 回避反撃：パワー・ドリフト |
+| 支援スキル | クイック支援：ポンピングブレーキ / パリィ支援：極限ブレーキ / 支援突撃：コーナーで差をつけるぜい |
+| 特殊スキル | 特殊スキル：タイヤくるくる / 特殊スキル：億劫（おっくう）な重さ / 強化特殊スキル：エンジンぶんぶん / 強化特殊スキル：兆、重たい |
+| 連携スキル・終結スキル | 連携スキル：シートベルト！ / 終結スキル：しっかり掴まってろ～！ |
+| コアスキル | コアパッシブ：パワーチャージ / 追加能力：一緒に飛ばそうぜい |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | のんびりとしたひと時 |
+| 2 | 向上心 |
+| 3 | トラックのプロ |
+| 4 | 熟練のドラテク |
+| 5 | 個人的な趣味 |
+| 6 | 軽い興奮 |
 
 ## 変調チャンネル
 

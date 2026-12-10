@@ -19,6 +19,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4 버전 「긴 나날의 끝자락」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "에이전트 파일 | 로빈"
+    url: https://zenless.hoyoverse.com/en-us/news/166646
+  - title: "HoYoWiki: 로빈 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=en-us
+  - title: "HoYoWiki: 로빈 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=zh-tw
+  - title: "HoYoWiki: 로빈 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=zh-cn
+  - title: "HoYoWiki: 로빈 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=ja-jp
+  - title: "HoYoWiki: 로빈 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -45,6 +57,15 @@ sources:
 | 일본어 성우 | 名塚佳織 / 歌：Chevy |
 | 중국어 성우 | 钱琛 / 歌：Chevy |
 | 한국어 성우 | 신온유/ 노래: Chevy |
+
+## 에이전트 파일
+
+> 「무대를 두려워하지 말고, 느껴봐요. 일단 호흡부터 가다듬고, 하나, 둘, 셋… 좀 나아졌나요?」\
+> 로빈
+>
+> 「촬영장에서 『선배』의 도움이 필요한 일이 있으면, 부담 갖지 말고 언제든 저를 찾아오세요!」\
+> 「전 믿어요… 멋진 공연은 결코 한 사람의 독주가 아니라, 모두가 함께 만들어 가는 악장이라는 것을요」\
+> 「여러분과 함께하는 공연을 기대할게요」
 
 ## 기본 스탯
 
@@ -81,6 +102,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7799 | 612 | 629 |
 | Lv.60 | 5 | 8754 | 675 | 706 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Defender Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -93,6 +124,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | HP 백분율 +12%, 기본 공격력 +50 |
 | 5 | HP 백분율 +6% | HP 백분율 +18%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | HP 백분율 +18%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 가벼운 연음 |
+| 회피 | 회피: 살랑이는 춤사위 / 대시 공격: 흩날리는 스텝 / 회피 반격: 반짝이는 박자 |
+| 지원 스킬 | 등장 스킬: 별빛의 순간 / 빠른 지원: 임시 등장 / 패링 지원: 메아리치는 음파 / 지원 돌격: 반짝이는 응원 / 반격 지원: 끝나지 않는 화음 / 지원 돌격: 완벽한 박자 |
+| 특수 스킬 | 특수 스킬: 만물이 나와 노래하네 / 특수 스킬: 조화로운 노래 / 강화 특수 스킬: 음률의 공명 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 강렬한 비트 / 궁극기: 별의 협주곡 |
+| 핵심 스킬 | 핵심 패시브: 폴리포닉 공명 / 추가 능력: 강음 공진 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 노래와 같은 삶 |
+| 2 | 재능과 노력 |
+| 3 | 우리가 노래하는 이유 |
+| 4 | 무대 위와 무대 뒤 |
+| 5 | 노래가 끝나도, 우리는 제자리에 |
+| 6 | 하늘은 새들이 돌아갈 곳 |
 
 ## 변조 채널
 

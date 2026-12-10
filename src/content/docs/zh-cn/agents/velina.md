@@ -38,6 +38,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166193
   - title: "《绝区零》维琳娜角色展示｜茶会一如既往"
     url: https://zenless.hoyoverse.com/en-us/news/164714
+  - title: "代理人档案｜维琳娜"
+    url: https://zenless.hoyoverse.com/en-us/news/163753
+  - title: "HoYoWiki：维琳娜（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=en-us
+  - title: "HoYoWiki：维琳娜（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=zh-tw
+  - title: "HoYoWiki：维琳娜（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=zh-cn
+  - title: "HoYoWiki：维琳娜（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=ja-jp
+  - title: "HoYoWiki：维琳娜（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -83,6 +95,15 @@ sources:
 > 「嗡呢…嗡呢…（下一个就轮到我了…银发魔女…不要过来…天使大人…救救我…）」\
 > ——休眠中的邦布市民，逻辑核心中似乎产生了数据乱流
 
+## 代理人档案
+
+> 「欢迎来到罗斯凯利法，我是外务筹策局总务官，也是诸位此行的向导——维琳娜·艾嘉德。」\
+> 维琳娜·艾嘉德
+>
+> 「是吗，这批邦布还是拒绝接受例行年检…」\
+> 「别担心，我会妥善处理。」\
+> 「毕竟，也是时候举办下一席茶会了。」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -124,6 +145,16 @@ sources:
 | Lv.50 | 5 | 6938 | 721 | 545 |
 | Lv.60 | 5 | 7788 | 797 | 612 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶异常认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶异常认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶异常认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -136,6 +167,28 @@ sources:
 | 4 | 基础攻击力 +25 | 异常精通 +36、基础攻击力 +50 |
 | 5 | 异常精通 +18 | 异常精通 +54、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 异常精通 +54、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：扇舞 |
+| 闪避 | 闪避：拂岚 / 冲刺攻击：踏风 / 闪避反击：折云 |
+| 支援技 | 快速支援：紧急预案 / 招架支援：裁量干预 / 支援突击：谈判技巧 |
+| 特殊技 | 特殊技：风切变·激浊 / 强化特殊技：风切变·扬清 / 强化特殊技：风切变·三重绝息 / 强化特殊技：风切变·风暴眼 |
+| 连携技与终结技 | 连携技：旋舞华章 / 终结技：聆听呼啸 |
+| 核心技 | 核心被动：风华盈袖 / 额外能力：茶会礼仪 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 秩序化优雅 |
+| 2 | 饱和式计划 |
+| 3 | 礼仪性征服 |
+| 4 | 茶话即审判 |
+| 5 | 告死魔女 |
+| 6 | 首席天使 |
 
 ## 调频频段
 

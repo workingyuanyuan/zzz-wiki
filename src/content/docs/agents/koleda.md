@@ -33,6 +33,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/158539
   - title: "Happy Birthday Koleda | Construction Site Afternoon Tea"
     url: https://zenless.hoyoverse.com/en-us/news/165612
+  - title: "HoYoWiki, Koleda (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=en-us
+  - title: "HoYoWiki, Koleda (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=zh-tw
+  - title: "HoYoWiki, Koleda (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=zh-cn
+  - title: "HoYoWiki, Koleda (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=ja-jp
+  - title: "HoYoWiki, Koleda (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -113,6 +123,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7240 | 598 | 529 |
 | Lv. 60 | 5 | 8127 | 660 | 594 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Stun Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Stun Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Stun Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Buster Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Buster Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -125,6 +145,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
 | 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
 | 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Smash 'n' Bash |
+| Dodge | Dodge: Wait 'n' See / Dash Attack: Tremble! / Dodge Counter: Don't Look Down on Me |
+| Assist | Quick Assist: Coming Thru! / Defensive Assist: Protective Hammer / Assist Follow-Up: Hammer Bell |
+| Special Attack | Special Attack: Hammer Time / EX Special Attack: Boiling Furnace |
+| Chain Attack and Ultimate | Chain Attack: Natural Disaster / Ultimate: Hammerquake |
+| Core Skill | Core Passive: Demolition Hammer / Additional Ability: Belobog Management |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Beat of the Hammer |
+| 2 | Kinetic Recovery |
+| 3 | "Mind Your Own!" |
+| 4 | Furnace's Glow |
+| 5 | "You Dare Underestimate Me?" |
+| 6 | Saturated Blast |
 
 ## Signal Search channels
 

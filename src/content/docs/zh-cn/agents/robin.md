@@ -19,6 +19,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4版本「长日终尽」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "代理人档案｜知更鸟"
+    url: https://zenless.hoyoverse.com/en-us/news/166646
+  - title: "HoYoWiki：知更鸟（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=en-us
+  - title: "HoYoWiki：知更鸟（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=zh-tw
+  - title: "HoYoWiki：知更鸟（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=zh-cn
+  - title: "HoYoWiki：知更鸟（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=ja-jp
+  - title: "HoYoWiki：知更鸟（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -45,6 +57,15 @@ sources:
 | 日语配音 | 名冢佳织 / 歌：Chevy |
 | 中文配音 | 钱琛 / 歌：Chevy |
 | 韩语配音 | 신온유/ 노래: Chevy |
+
+## 代理人档案
+
+> 「别害怕舞台，试着感受它。先数数自己的呼吸，一、二、三…有没有好一点？」\
+> 知更鸟
+>
+> 「如果在片场有什么需要『前辈』帮忙的，请不要客气！随时都可以找我\~」\
+> 「我相信…精彩的演出从来都不是一个人的独奏，而是大家共同的乐章。」\
+> 「期待与诸位的共演。」
 
 ## 基础属性
 
@@ -81,6 +102,16 @@ sources:
 | Lv.50 | 5 | 7799 | 612 | 629 |
 | Lv.60 | 5 | 8754 | 675 | 706 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶防护认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶防护认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶防护认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 捍卫者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 捍卫者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -93,6 +124,28 @@ sources:
 | 4 | 基础攻击力 +25 | 生命值百分比 +12%、基础攻击力 +50 |
 | 5 | 生命值百分比 +6% | 生命值百分比 +18%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 生命值百分比 +18%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：轻奏连音 |
+| 闪避 | 闪避：摇曳轻舞 / 冲刺攻击：飘羽踏音 / 闪避反击：闪烁节拍 |
+| 支援技 | 登场技：星耀时刻 / 快速支援：临时登场 / 招架支援：音浪回荡 / 支援突击：闪耀应援 / 反制支援：不息和鸣 / 支援突击：完美节拍 |
+| 特殊技 | 特殊技：万籁与我同歌 / 特殊技：弦歌相和 / 强化特殊技：震律齐鸣 |
+| 连携技与终结技 | 连携技：强音重拍 / 终结技：星辰协奏曲 |
+| 核心技 | 核心被动：复调共鸣 / 额外能力：重音共振 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 生活宛如一支歌 |
+| 2 | 天赋与努力 |
+| 3 | 我们为何而高唱 |
+| 4 | 台前与幕后 |
+| 5 | 曲终人未散 |
+| 6 | 天空是鸟儿的归宿 |
 
 ## 调频频段
 

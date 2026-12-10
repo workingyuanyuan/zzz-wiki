@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "3.1 버전 「기나긴 이별」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "에이전트 파일 | 레미엘"
+    url: https://zenless.hoyoverse.com/en-us/news/164908
+  - title: "HoYoWiki: 레미엘 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=en-us
+  - title: "HoYoWiki: 레미엘 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=zh-tw
+  - title: "HoYoWiki: 레미엘 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=zh-cn
+  - title: "HoYoWiki: 레미엘 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=ja-jp
+  - title: "HoYoWiki: 레미엘 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -75,6 +87,14 @@ sources:
 >
 > 「◼◼◼, 그리고 ◼◼◼◼, 두 초대 공허 사냥꾼은 백 년 전 고위험 공동 임무 중 사고로 인해 순직했다. 해당 임무 관련 문서 기록은 현재 소실되어 자세한 내용은 더 이상 찾아볼 수 없다」\
 > ——〈기적의 도시——에리두 창건사〉
+
+## 에이전트 파일
+
+> 「그러고 보니, 우리는… 『공범』인 거네요? 『파트너』라는 말보다 훨씬 더 심장이 빨리 뛰는 느낌이 들어요\~」\
+> 레미엘 댄
+>
+> 「아쉽지만, 오늘의 문답 게임은 여기까지예요\~」\
+> 「신비함을 간직하는 건, 다음 만남을 위한 여지를 남겨 두기 위해서예요—— 기쁘지 않나요?」
 
 ## 기본 스탯
 
@@ -123,6 +143,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 이상 마스터리 +36, 기본 공격력 +50 |
 | 5 | 이상 마스터리 +18 | 이상 마스터리 +54, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 이상 마스터리 +54, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 나풀나풀 / 일반 공격: 독무 / 일반 공격: 드리운 무지개 / 일반 공격: 우아한 날갯짓 |
+| 회피 | 회피: 거두어진 빛 / 대시 공격: 예리한 빛 / 회피 반격: 마주한 그림자 |
+| 지원 스킬 | 빠른 지원: 다시 태어난 깃털 / 패링 지원: 덧없는 빛 / 지원 돌격: 희미하게 깨어난 빛 / 지원 스킬: 꽃깃의 춤 |
+| 특수 스킬 | 특수 스킬: 희미한 빛 / 강화 특수 스킬: 여명의 찬가 / 특수 스킬: 여명의 찬가·광변 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 겹치는 춤사위 / 궁극기: 현란한 피날레 |
+| 핵심 스킬 | 핵심 패시브: 시서·만색의 정체 / 추가 능력: 향기로운 초대 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 풋풋한 약속 |
+| 2 | 소란 속으로 |
+| 3 | 시간이 갈라지는 정원 |
+| 4 | 기나긴 이별 |
+| 5 | 망각을 마신 귀환자 |
+| 6 | 홀로 선 깃털의 날갯짓 |
 
 ## 변조 채널
 

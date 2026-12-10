@@ -50,6 +50,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167430
   - title: "It's Showtime! | Zenless Zone Zero Billy Character Demo"
     url: https://zenless.hoyoverse.com/en-us/news/113729
+  - title: "HoYoWiki, Billy (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=en-us
+  - title: "HoYoWiki, Billy (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=zh-tw
+  - title: "HoYoWiki, Billy (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=zh-cn
+  - title: "HoYoWiki, Billy (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=ja-jp
+  - title: "HoYoWiki, Billy (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -129,6 +139,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6153 | 644 | 540 |
 | Lv. 60 | 5 | 6907 | 712 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -141,6 +161,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Full Firepower |
+| Dodge | Dodge: Risky Business / Dash Attack: Starlight Sanction / Dodge Counter: Fair Fight |
+| Assist | Quick Assist: Power of Teamwork / Evasive Assist: Flash Spin / Assist Follow-Up: Fatal Shot |
+| Special Attack | Special Attack: Stand Still / EX Special Attack: Clearance Time |
+| Chain Attack and Ultimate | Chain Attack: Starlight Mirage / Ultimate: Starlight, Shine Bright |
+| Core Skill | Core Passive: Steady Shot / Additional Ability: Team Starlight |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Dazzling Entrance |
+| 2 | Roaming Gunslinger |
+| 3 | Teachings of the Starlight Knights |
+| 4 | Starlight Ballistics |
+| 5 | Lost Technological Construct |
+| 6 | Starlight Hero |
 
 ## Signal Search channels
 

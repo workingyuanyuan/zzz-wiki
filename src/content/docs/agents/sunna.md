@@ -33,6 +33,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165274
   - title: "Sunna Character Demo - \"Sampling Dreams\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/162478
+  - title: "Agent Record | Sunna"
+    url: https://zenless.hoyoverse.com/en-us/news/161811
+  - title: "HoYoWiki, Sunna (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=en-us
+  - title: "HoYoWiki, Sunna (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=zh-tw
+  - title: "HoYoWiki, Sunna (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=zh-cn
+  - title: "HoYoWiki, Sunna (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=ja-jp
+  - title: "HoYoWiki, Sunna (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -77,6 +89,15 @@ sources:
 > "When Sunna sings while playing the piano, you can't help but smile... Same goes for when she's practicing her dance steps or being forced to wear cat ear headsets."\
 > — Their teacher opening up a shopping app while the Angels were immersed in their rehearsals
 
+## Agent Record
+
+> "Aaaaaah! I'm so—so nervous... I just wish I could find a way... to make the entire audience disappear!"\
+> Sunna
+>
+> "Step left, spin to the right, raise my hand... Huh? Where did I start falling behind the beat again—"\
+> "Ugh, stop laughing! My arms and legs just have a mind of their own..."\
+> "I'll practice it one more time... no, ten more times! I can definitely do this!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -118,6 +139,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7552 | 612 | 535 |
 | Lv. 60 | 5 | 8477 | 675 | 600 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Support Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -130,6 +161,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Percent ATK +14%, Base ATK +50 |
 | 5 | Percent ATK +7% | Percent ATK +21%, Base ATK +50 |
 | 6 | Base ATK +25 | Percent ATK +21%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Mischief Meteor Hammer / Basic Attack: Naughty Cat Spotted |
+| Dodge | Dodge: Can't Hit Me / Dash Attack: Skyward Hammer / Dodge Counter: Delusion Strikeout |
+| Assist | Quick Assist: Sonic Beatdown / Defensive Assist: Stage Fright / Assist Follow-Up: Jump Training |
+| Special Attack | Special Attack: Star Shooter / EX Special Attack: Bubblegum Barrage / EX Special Attack: Special Photography Technique |
+| Chain Attack and Ultimate | Chain Attack: Don't Mess With the Cat / Ultimate: Smash It All! |
+| Core Skill | Core Passive: Cuteness Is Justice / Additional Ability: Daydreamer's Counterpoint |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Loneliness Corruption Symptoms |
+| 2 | Feline Go-With-the-Flow |
+| 3 | Transformation Apple |
+| 4 | Delusion Investigation Team |
+| 5 | Galaxy Tramway |
+| 6 | Hollow Big Bang |
 
 ## Signal Search channels
 

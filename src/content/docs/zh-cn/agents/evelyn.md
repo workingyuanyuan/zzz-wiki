@@ -40,6 +40,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/129753
   - title: "《绝区零》伊芙琳角色展示｜以我之名"
     url: https://zenless.hoyoverse.com/en-us/news/129782
+  - title: "代理人档案｜伊芙琳"
+    url: https://zenless.hoyoverse.com/en-us/news/127383
+  - title: "HoYoWiki：伊芙琳（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=en-us
+  - title: "HoYoWiki：伊芙琳（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=zh-tw
+  - title: "HoYoWiki：伊芙琳（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=zh-cn
+  - title: "HoYoWiki：伊芙琳（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=ja-jp
+  - title: "HoYoWiki：伊芙琳（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -84,6 +96,15 @@ sources:
 > 「哼，不如就用这个秘密来给那只夜莺的绝唱画上休止符吧。」\
 > ——一段语焉不详的神秘留言
 
+## 代理人档案
+
+> 「现在是小姐的私人时间，不接受任何形式的采访。」\
+> 伊芙琳·舒瓦利耶
+>
+> 「十点钟方向，一名黑衣男子形迹可疑，我去处理。」\
+> 「你们注意周围，别让其他人靠近小姐。」\
+> 「我所在之处，就是其他人和小姐的极限距离。」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -126,6 +147,16 @@ sources:
 | Lv.50 | 5 | 6938 | 773 | 545 |
 | Lv.60 | 5 | 7788 | 854 | 612 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶强攻认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶强攻认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶强攻认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -138,6 +169,28 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：割弦 / 被动：绑缚 / 普通攻击：绞勒式·I型 / 普通攻击：绞勒式·II型 |
+| 闪避 | 闪避：弧步 / 冲刺攻击：穿梭潜袭 / 闪避反击：绞缢反制 |
+| 支援技 | 快速支援：烈锋 / 招架支援：静默掩护 / 支援突击：轨迹干涉 |
+| 特殊技 | 特殊技：锁系控位 / 特殊技：束裂式·I型 / 强化特殊技：束裂式·终型 |
+| 连携技与终结技 | 连携技：月辉丝·绊 / 终结技：月辉丝·弦音 / 终结技：月辉丝·弦影 |
+| 核心技 | 核心被动：缠丝 / 额外能力：潜袭支点 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 织梦 |
+| 2 | 赴火之舞 |
+| 3 | 破茧 |
+| 4 | 命运的弦音 |
+| 5 | 丹缕如霞 |
+| 6 | 光与影的牵绊 |
 
 ## 调频频段
 

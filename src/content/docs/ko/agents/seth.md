@@ -48,6 +48,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155381
   - title: "생일 축하해, 세스 | 그냥 지나가는 길에"
     url: https://zenless.hoyoverse.com/en-us/news/163437
+  - title: "에이전트 파일 | 세스 로웰"
+    url: https://zenless.hoyoverse.com/en-us/news/124698
+  - title: "HoYoWiki: 세스 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=en-us
+  - title: "HoYoWiki: 세스 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=zh-tw
+  - title: "HoYoWiki: 세스 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=zh-cn
+  - title: "HoYoWiki: 세스 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=ja-jp
+  - title: "HoYoWiki: 세스 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -92,6 +104,15 @@ sources:
 > 「아… 몰랐어? 인맥 좋기로 유명해…」\
 > ——흐릿하지만 눈부신 실루엣
 
+## 에이전트 파일
+
+> 「대장님, 범인 체포는 제게 맡기세요!」\
+> 세스 로웰
+>
+> 「일단은 무해한 척을 하면서…」\
+> 「앗… 들켰잖아!?」\
+> 「에이 모르겠다, 그럼 주먹으로 대화를 시도할 수밖에!」
+
 ## 기본 스탯
 
 Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진과 디스크는 포함하지 않는다.
@@ -127,6 +148,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7751 | 515 | 664 |
 | Lv.60 | 5 | 8701 | 568 | 746 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Defender Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -139,6 +170,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.24, 기본 공격력 +50 |
 | 5 | 기본 에너지 자동 회복 +0.12 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 뇌정 참격 / 일반 공격: 뇌정 참격-감전 |
+| 회피 | 회피: 장애물 회피 / 대시 공격: 전광 기습 / 회피 반격: 전진을 위한 후퇴 |
+| 지원 스킬 | 빠른 지원: 무력 지원 / 패링 지원: 뇌음 방패 / 지원 돌격: 치안 판결 |
+| 특수 스킬 | 특수 스킬: 전광 방패 돌격 / 강화 특수 스킬: 전광 방패 돌격-고압 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 최종 제재 / 궁극기: 정의는 반드시 승리한다 |
+| 핵심 스킬 | 핵심 패시브: 수호자 / 추가 능력: 왕성한 기합 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 영웅주의 |
+| 2 | 무모한 젊음 |
+| 3 | 둔감력 |
+| 4 | 초심 |
+| 5 | 동경의 거리 |
+| 6 | 이상주의 |
 
 ## 변조 채널
 

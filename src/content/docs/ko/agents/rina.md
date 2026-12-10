@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166194
   - title: "리나 캐릭터 플레이 「방문객 안전 수칙」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/124213
+  - title: "HoYoWiki: 리나 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=en-us
+  - title: "HoYoWiki: 리나 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=zh-tw
+  - title: "HoYoWiki: 리나 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=zh-cn
+  - title: "HoYoWiki: 리나 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=ja-jp
+  - title: "HoYoWiki: 리나 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -124,6 +134,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7669 | 581 | 535 |
 | Lv.60 | 5 | 8609 | 642 | 600 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 지원 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -136,6 +156,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 관통률 +9.6%, 기본 공격력 +50 |
 | 5 | 관통률 +4.8% | 관통률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 관통률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 바보 때리기 / 일반 공격: 바보 쫓아내기 |
+| 회피 | 회피: 치맛자락 정리 / 대시 공격: 깜짝 서프라이즈 / 회피 반격: 「Bangboo」 회생 |
+| 지원 스킬 | 빠른 지원: 두 박자의 알망드 / 회피 지원: 세 박자의 쿠랑트 / 지원 돌격: 네 박자의 가보트 |
+| 특수 스킬 | 특수 스킬: 바보 묵사발 만들기 / 강화 특수 스킬: 바보가 사라지는 마법 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 시종의 수칙 / 궁극기: 여왕의 시종들 |
+| 핵심 스킬 | 핵심 패시브: 미니 파괴 파트너 / 추가 능력: 완벽한 무도회 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 리드 댄서x2 |
+| 2 | 주인의 모범 |
+| 3 | 메이드장의 특기 |
+| 4 | 바늘과 망치 |
+| 5 | 완벽주의 메이드장 |
+| 6 | 뇌우가 내리는 밤의 공포 |
 
 ## 변조 채널
 

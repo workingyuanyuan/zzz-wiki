@@ -30,6 +30,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "Agent Record | Claret"
+    url: https://zenless.hoyoverse.com/en-us/news/165573
+  - title: "HoYoWiki, Claret (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=en-us
+  - title: "HoYoWiki, Claret (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=zh-tw
+  - title: "HoYoWiki, Claret (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=zh-cn
+  - title: "HoYoWiki, Claret (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=ja-jp
+  - title: "HoYoWiki, Claret (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -72,6 +84,15 @@ sources:
 >
 > "Claret! SOS! Just lend me a teensy-weensy bit more Porcelloy, pretty please! The 50 Bangboo handling the transport are already on their way, so just hand the goods over to them. No need to fuss over entertaining them!"\
 > — An urgent letter from Lady Sunbringer that Roxy planned to pass along after the tea party.
+
+## Agent Record
+
+> "Let me educate you on something — the 'Flint' in front of Porcelloy isn't just there for show."\
+> Claret Flint
+>
+> "You think some limited-edition dessert is gonna get you Porcelloy...? The same trick won't work on me twice, you know!"\
+> "Wh—What? Two servings?"\
+> "Hmph, I'm not that easy to get rid of..."
 
 ## Base stats
 
@@ -120,6 +141,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | CRIT Rate +4.8% | CRIT Rate +19.2% |
 | 5 | CRIT Rate +4.8% | CRIT Rate +24% |
 | 6 | CRIT Rate +4.8% | CRIT Rate +28.8% |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Bloodforging Four Forms / Basic Attack: Bloodbloom Oath - Starforging / Basic Attack: Bloodbloom Oath - Subduing Axe |
+| Dodge | Dodge: Night Vision / Dash Attack: Tempering / Dodge Counter: Returning Edge / Dodge Counter: Bloodbloom Oath - Returning Edge |
+| Assist | Quick Assist: Return of the Dire Moon / Quick Assist: Bloodbloom Oath - Return of the Dire Moon / Defensive Assist: Unyielding Heart of the Furnace / Assist Follow-Up: Bloodbloom Oath - Pureforged Edge / Counter Assist: Give Not an Inch of Steel / Assist Follow-Up: Bloodbloom Oath - Hammer Into Shape |
+| Special Attack | Special Attack: Porcelume's First Call / EX Special Attack: Bloodbloom Oath - Secret Forging Techniques / Special Attack: Bloodbloom Oath - Cleaving Gold and Iron / Special Attack: Bloodbloom Oath - Blood Burial Assault |
+| Chain Attack and Ultimate | Chain Attack: Bloodbloom Oath - Resonant Blood Pact / Ultimate: Bloodbloom Oath - Trial After Trial |
+| Core Skill | Core Passive: Banquet of Pale Blood / Additional Ability: Bloodline Legacy |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Bloodstained Chronicle |
+| 2 | Crown of Inherited Flame |
+| 3 | Oath Written in Frosting |
+| 4 | Crimson Moon Wanderer |
+| 5 | Duskblood Furnace |
+| 6 | Warm Night's Dream |
 
 ## Signal Search channels
 

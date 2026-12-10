@@ -27,6 +27,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4版本「長日終盡」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "代理人檔案｜挽晝"
+    url: https://zenless.hoyoverse.com/en-us/news/166997
+  - title: "HoYoWiki：挽晝（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=en-us
+  - title: "HoYoWiki：挽晝（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-tw
+  - title: "HoYoWiki：挽晝（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-cn
+  - title: "HoYoWiki：挽晝（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ja-jp
+  - title: "HoYoWiki：挽晝（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -69,6 +81,15 @@ sources:
 >
 > 「挽晝，你和教授一直都不一樣，你一直都能看見，不是嗎？」\
 > ——████████
+
+## 代理人檔案
+
+> 「『挽晝』——這個名字是世界的期許，也是我們三人並肩的承諾。」\
+> 挽晝
+>
+> 「哪怕天空注定沉寂，羅斯凱利法也絕不俯首。」\
+> 「所以，抬頭吧。讓人類看見我們仍立於此處。」\
+> 「若黎明不至，我們便踏碎長夜。」
 
 ## 基礎屬性
 

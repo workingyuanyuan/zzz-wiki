@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166536
   - title: "Lycaon Character Demo - \"Wolfishly Charming\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/123832
+  - title: "HoYoWiki, Lycaon (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=en-us
+  - title: "HoYoWiki, Lycaon (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=zh-tw
+  - title: "HoYoWiki, Lycaon (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=zh-cn
+  - title: "HoYoWiki, Lycaon (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=ja-jp
+  - title: "HoYoWiki, Lycaon (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -117,6 +127,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7498 | 592 | 540 |
 | Lv. 60 | 5 | 8416 | 653 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Stun Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Stun Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Stun Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Buster Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Buster Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -129,6 +149,26 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
 | 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
 | 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Moon Hunter |
+| Dodge | Dodge: Suitable Positioning / Dash Attack: Keep it Clean / Dodge Counter: Etiquette Manual |
+| Special Attack | Special Attack: Time to Hunt / EX Special Attack: Thrill of the Hunt |
+| Chain Attack and Ultimate | Chain Attack: As You Wish / Ultimate: Mission Complete |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Full Moon Momentum |
+| 2 | Energy Feedback |
+| 3 | Attendant Training |
+| 4 | Graceful Demeanor |
+| 5 | Alpha Nature |
+| 6 | Ruthless Hunter |
 
 ## Signal Search channels
 

@@ -52,6 +52,7 @@ sources:
 | [Version list](/versions/) | 22 versions, 1.0 to 3.4 |
 | [Attributes and specialties](/systems/attributes/) | 7 attributes, 7 specialties |
 | [Factions](/systems/factions/) | 22 factions |
+| [Enemy list](/enemies/) | 181 enemies |
 | [Glossary](/glossary/) | 51 terms in five languages |
 | [Signal Search](/systems/signal-search/) |  |
 | [Servers and time](/systems/servers-and-time/) |  |

@@ -32,6 +32,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165922
   - title: "Zhu Yuan Character Demo - \"Captain Overtime!\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/124942
+  - title: "HoYoWiki, Zhu Yuan (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=en-us
+  - title: "HoYoWiki, Zhu Yuan (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=zh-tw
+  - title: "HoYoWiki, Zhu Yuan (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=zh-cn
+  - title: "HoYoWiki, Zhu Yuan (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=ja-jp
+  - title: "HoYoWiki, Zhu Yuan (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -113,6 +123,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6666 | 763 | 535 |
 | Lv. 60 | 5 | 7482 | 844 | 600 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -125,6 +145,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT DMG +19.2%, Base ATK +50 |
 | 5 | CRIT DMG +9.6% | CRIT DMG +28.8%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT DMG +28.8%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Don't Move! / Basic Attack: Please Do Not Resist |
+| Dodge | Dodge: Tactical Detour / Dash Attack: Firepower Offensive / Dash Attack: Overwhelming Firepower / Dodge Counter: Fire Blast |
+| Assist | Quick Assist: Covering Shot / Evasive Assist: Guarded Backup / Assist Follow-Up: Defensive Counter |
+| Special Attack | Special Attack: Buckshot Blast / EX Special Attack: Full Barrage |
+| Chain Attack and Ultimate | Chain Attack: Eradication Mode / Ultimate: Max Eradication Mode |
+| Core Skill | Core Passive: Special Ops Ammunition / Additional Ability: Tactical Coordination |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Quick Reload |
+| 2 | Ether Ember |
+| 3 | Public Security Special Training |
+| 4 | Ether Perforation |
+| 5 | Special Ops Experience |
+| 6 | Expanded Energy Pack III |
 
 ## Signal Search channels
 

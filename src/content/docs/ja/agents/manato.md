@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "ハッピーバースデー、狛野真斗｜見せかけサプライズ"
     url: https://zenless.hoyoverse.com/en-us/news/161816
+  - title: "【キャラクター紹介】 エージェント | 狛野真斗"
+    url: https://zenless.hoyoverse.com/en-us/news/158969
+  - title: "HoYoWiki：狛野真斗（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=en-us
+  - title: "HoYoWiki：狛野真斗（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=zh-tw
+  - title: "HoYoWiki：狛野真斗（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=zh-cn
+  - title: "HoYoWiki：狛野真斗（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=ja-jp
+  - title: "HoYoWiki：狛野真斗（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -82,6 +94,15 @@ sources:
 > 一点の曇りもなく『狛野真斗』のために剣を振るえんだ。アンタと違ってなぁ！」\
 > ——霧の中で屈折する「夢」
 
+## エージェントファイル
+
+> 「面倒ごとか？オレの後ろに隠れとけ」\
+> 狛野真斗
+>
+> 「怪啖屋なんて名前だし、どいつもこいつも怪談で盛り上がってるが…」\
+> 「みんな気のいいダチばっかなんだぜ」\
+> 「割のいいバイトも、ちょくちょく紹介してくれるしな！」
+
 ## 基礎ステータス
 
 Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動機とドライバディスクを含まない。
@@ -129,6 +150,28 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | HP（割合） +12%、基礎攻撃力 +50 |
 | 5 | HP（割合） +6% | HP（割合） +18%、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | HP（割合） +18%、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：焔風（えんぷう）斬（ぎ）り / 通常攻撃：焔風・朧（おぼろ）斬り |
+| 回避 | 回避：耀刃 / ダッシュ攻撃：耀刃・残心 / 回避反撃：耀刃・撹乱 |
+| 支援スキル | クイック支援：孤影・帰陣 / パリィ支援：孤影・不動 / 支援突撃：孤影（こえい）・断牙（だんが） |
+| 特殊スキル | 特殊スキル：帰燼（きじん） / 特殊スキル・帰燼・捨身（すてみ） / 強化特殊スキル：帰燼・天墜（てんつい） |
+| 連携スキル・終結スキル | 連携スキル：熾烈な爆炎 / 終結スキル：無想荒魂（むそうあらたま） |
+| コアスキル | コアパッシブ：焔刃の勢 / 追加能力：蘇る心 |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | 浮浪生存戦略 |
+| 2 | 昼夜、キッチンと愛 |
+| 3 | 怪談世界へいらっしゃい |
+| 4 | 幼き日の誓い |
+| 5 | 影は群れへと帰る |
+| 6 | 乗り越えた夢 |
 
 ## 変調チャンネル
 

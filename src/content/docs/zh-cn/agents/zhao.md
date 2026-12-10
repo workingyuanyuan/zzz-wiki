@@ -29,6 +29,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166760
   - title: "《绝区零》照角色展示｜兔兔解忧室"
     url: https://zenless.hoyoverse.com/en-us/news/161782
+  - title: "代理人档案｜照"
+    url: https://zenless.hoyoverse.com/en-us/news/160862
+  - title: "HoYoWiki：照（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=en-us
+  - title: "HoYoWiki：照（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=zh-tw
+  - title: "HoYoWiki：照（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=zh-cn
+  - title: "HoYoWiki：照（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=ja-jp
+  - title: "HoYoWiki：照（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -72,6 +84,16 @@ sources:
 > 「人不过是大小有别的砝码，若没有足够的重量，又怎敢要求天平向你倾斜？」\
 > ——那片泥沼向来信奉「公平」
 
+## 代理人档案
+
+> 「既然来了，不妨和我做个交易？」\
+> 照
+>
+> 「你把这些来路不明的丁尼解释为『命运的馈赠』？」\
+> 「还真是浪漫，但命运可不是任你予取予求的冤大头。」\
+> 「它只注视有价值的灵魂，赐予奖赏；反之，则收回一切。」\
+> 「准备好足够的筹码，迎接裁决了吗？」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -113,6 +135,16 @@ sources:
 | Lv.50 | 5 | 8122 | 625 | 625 |
 | Lv.60 | 5 | 9117 | 690 | 701 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶防护认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶防护认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶防护认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 捍卫者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 捍卫者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -125,6 +157,28 @@ sources:
 | 4 | 基础攻击力 +25 | 生命值百分比 +12%、基础攻击力 +50 |
 | 5 | 生命值百分比 +6% | 生命值百分比 +18%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 生命值百分比 +18%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：凛冽裁决 / 普通攻击：最终裁决 |
+| 闪避 | 闪避：脱兔踏 / 冲刺攻击：弹跳冲刺 / 闪避反击：倏忽闪 |
+| 支援技 | 登场技：霜迸 / 快速支援：查漏补缺 / 招架支援：霜婵镇场 / 支援突击：凛光返照 |
+| 特殊技 | 特殊技：碎冰溢寒 / 强化特殊技：流霜冻土 |
+| 连携技与终结技 | 连携技：临时合作 / 终结技：兔兔连斩 |
+| 核心技 | 核心被动：最佳同事 / 额外能力：凝聚力 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 凛然裁决 |
+| 2 | 黑枝前辈 |
+| 3 | 霜婵冰刃 |
+| 4 | 轻盈踏痕 |
+| 5 | 毛茸茸聆听者 |
+| 6 | 无价亦是价值 |
 
 ## 调频频段
 

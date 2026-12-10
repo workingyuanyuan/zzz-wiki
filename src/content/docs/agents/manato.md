@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "Happy Birthday Komano Manato | Surprise Behind the Scam"
     url: https://zenless.hoyoverse.com/en-us/news/161816
+  - title: "Agent Record | Komano Manato"
+    url: https://zenless.hoyoverse.com/en-us/news/158969
+  - title: "HoYoWiki, Manato (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=en-us
+  - title: "HoYoWiki, Manato (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=zh-tw
+  - title: "HoYoWiki, Manato (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=zh-cn
+  - title: "HoYoWiki, Manato (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=ja-jp
+  - title: "HoYoWiki, Manato (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -78,6 +90,15 @@ sources:
 >
 > "You still don't understand the difference between us, do you? I can wield my sword purely for 'Komano Manato,' while you can't."\
 > — The "dream" refracted in the mist
+
+## Agent Record
+
+> "If any trouble comes up, just get behind me."\
+> Komano Manato
+>
+> "Even though the Spook Shack sounds scary, and its members keep talking about all sorts of bizarre stuff..."\
+> "But honestly, everyone's such a warm and caring friend."\
+> "Oh, and the part-time jobs they recommend are totally worth it!"
 
 ## Base stats
 
@@ -126,6 +147,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Percent HP +12%, Base ATK +50 |
 | 5 | Percent HP +6% | Percent HP +18%, Base ATK +50 |
 | 6 | Base ATK +25 | Percent HP +18%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Blazing Wind Slash / Bassic Attack: Blazing Wind - Misty Slash |
+| Dodge | Dodge: Radiant Blade / Dash Attack: Radiant Blade - Zanshin / Dodge Counter: Radiant Blade - Battle Sweep |
+| Assist | Quick Assist: Lone Shadow - Regroup / Defensive Assist: Lone Shadow - Mountain Stand / Assist Follow-Up: Lone Shadow - Breaking Fang |
+| Special Attack | Special Attack: Return to Ashes / Special Attack: Return to Ashes - Sacrifice / EX Special Attack: Return to Ashes - Fall |
+| Chain Attack and Ultimate | Chain Attack: Blazing Eruption / Ultimate: Musou Aratama |
+| Core Skill | Core Passive: Mighty Molten Edge Skill / Additional Ability: Rekindled Heart |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Drifter's Rules of Survival |
+| 2 | Day & Night, Kitchen & Love |
+| 3 | Enter the Realm of Urban Legends |
+| 4 | Childhood Oath |
+| 5 | Lone Shadow Returns to the Pack |
+| 6 | Beyond Dreams of the Past |
 
 ## Signal Search channels
 

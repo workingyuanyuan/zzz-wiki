@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "Ver.3.1「ロング・グッドバイ」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "エージェントファイル丨レミエール"
+    url: https://zenless.hoyoverse.com/en-us/news/164908
+  - title: "HoYoWiki：レミエール（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=en-us
+  - title: "HoYoWiki：レミエール（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=zh-tw
+  - title: "HoYoWiki：レミエール（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=zh-cn
+  - title: "HoYoWiki：レミエール（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=ja-jp
+  - title: "HoYoWiki：レミエール（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -80,6 +92,14 @@ sources:
 > 共に殉職。当該任務に関する記録は紛失しており、これ以上の詳細は不明」\
 > ——『奇跡の都——エリー都建創史』
 
+## エージェントファイル
+
+> 「私たち、もう『共犯者』だもんね？『ダンスパートナー』よりドキドキしちゃう」\
+> レミエール・ダン
+>
+> 「残念だけど、今日のターン制バトルはここまでかな」\
+> 「謎めいたままにしておくのは、次の再会に楽しみを取っておきたいからだよ――その方がワクワクするよね？」
+
 ## 基礎ステータス
 
 Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動機とドライバディスクを含まない。
@@ -127,6 +147,28 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 異常マスタリー +36、基礎攻撃力 +50 |
 | 5 | 異常マスタリー +18 | 異常マスタリー +54、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 異常マスタリー +54、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：羽根のように軽く / 通常攻撃：ソロ・ピルエット / 通常攻撃：虹が立つ / 通常攻撃：泡沫に舞う |
+| 回避 | 回避：暗転 / ダッシュ攻撃：光芒 / 回避反撃：影と踊る |
+| 支援スキル | クイック支援：片翼の息吹 / パリィ支援：流光の一閃 / 支援突撃：目覚めの残光 / 支援スキル：花と翼のロンド |
+| 特殊スキル | 特殊スキル：薄明 / 強化特殊スキル：黎明のオード / 特殊スキル：黎明のオード・転輝 |
+| 連携スキル・終結スキル | 連携スキル：交差するステップ / 終結スキル：繚乱のフィナーレ |
+| コアスキル | コアパッシブ：時序＝色褪せる万象 / 追加能力：芳しき花々の誘い |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | 無垢なる誓い |
+| 2 | 喧噪に傾倒 |
+| 3 | あまたの時を分かつ庭 |
+| 4 | ロング・グッドバイ |
+| 5 | 忘却を飲み干す帰客 |
+| 6 | 孤独な翼と幾千の羽ばたき |
 
 ## 変調チャンネル
 

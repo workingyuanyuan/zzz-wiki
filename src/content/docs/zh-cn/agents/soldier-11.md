@@ -33,6 +33,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163205
   - title: "《绝区零》「11号」角色展示｜成就达成率……100%"
     url: https://zenless.hoyoverse.com/en-us/news/124271
+  - title: "HoYoWiki：「11号」（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=en-us
+  - title: "HoYoWiki：「11号」（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=zh-tw
+  - title: "HoYoWiki：「11号」（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=zh-cn
+  - title: "HoYoWiki：「11号」（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=ja-jp
+  - title: "HoYoWiki：「11号」（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -110,6 +120,16 @@ sources:
 | Lv.50 | 5 | 6836 | 736 | 545 |
 | Lv.60 | 5 | 7673 | 813 | 612 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶强攻认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶强攻认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶强攻认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -122,6 +142,26 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 闪避 | 闪避：退火 / 冲刺攻击：炽火 / 冲刺攻击：火力镇压 / 闪避反击：逆火 |
+| 支援技 | 快速支援：火力掩护 / 招架支援：巩固防线 / 支援突击：重燃 |
+| 特殊技 | 特殊技：烈火 / 强化特殊技：盛燃烈火 |
+| 连携技与终结技 | 连携技：昂扬烈焰 / 终结技：轰鸣烈焰 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 快速升温 |
+| 2 | 高温汇聚 |
+| 3 | 精锐士兵 |
+| 4 | 纵情燃烧 |
+| 5 | 完美士兵 |
+| 6 | 炽热心流 |
 
 ## 调频频段
 

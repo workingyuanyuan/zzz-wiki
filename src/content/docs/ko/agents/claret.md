@@ -30,6 +30,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "3.2 버전 「그녀들의 숨겨진 과거」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "에이전트 파일 | 클라렛"
+    url: https://zenless.hoyoverse.com/en-us/news/165573
+  - title: "HoYoWiki: 클라렛 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=en-us
+  - title: "HoYoWiki: 클라렛 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=zh-tw
+  - title: "HoYoWiki: 클라렛 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=zh-cn
+  - title: "HoYoWiki: 클라렛 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=ja-jp
+  - title: "HoYoWiki: 클라렛 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -72,6 +84,15 @@ sources:
 >
 > 「\[긴급 요청\] 클라렛! 포르셀로이를 조금만 더 빌려줘! 운송 담당 「Bangboo」 50마리는 이미 출발했어, 걔네한테 물건만 넘겨주면 돼. 번거롭게 대접해 줄 필요는 없어\~」\
 > ——태양을 가져온 자의 긴급 메일이지만, 록시는 다과회가 끝난 후에 전달할 생각이다
+
+## 에이전트 파일
+
+> 「두 눈 똑바로 뜨고 봐—— 포르셀로이 앞에 붙은 『플린트』 세 글자는 괜히 붙은 게 아니거든」\
+> 클라렛·플린트
+>
+> 「고작 한정 디저트로 포르셀로이를 바꾸려고 한다니… 같은 수에 두 번 당할 거라고 생각한 건 아니겠지?」\
+> 「뭐, 뭐라고? 2인분이라고?」\
+> 「흥, 그런 거에 넘어갈 리가…」
 
 ## 기본 스탯
 
@@ -120,6 +141,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 치명타 확률 +4.8% | 치명타 확률 +19.2% |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +24% |
 | 6 | 치명타 확률 +4.8% | 치명타 확률 +28.8% |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 피의 단조·4식 / 일반 공격: 피의 맹세·단조의 별 / 일반 공격: 피의 맹세·도끼의 처단 |
+| 회피 | 회피: 야간 시야 / 대시 공격: 담금질 / 회피 반격: 되받는 칼날 / 회피 반격: 피의 맹세·되받는 칼날 |
+| 지원 스킬 | 빠른 지원: 액월의 재림 / 빠른 지원: 피의 맹세·액월의 재림 / 패링 지원: 불굴의 노심 / 지원 돌격: 피의 맹세·무구한 칼날 / 반격 지원: 꿋꿋한 쇠붙이 / 지원 돌격: 피의 맹세·단조의 형태 |
+| 특수 스킬 | 특수 스킬: 포르셀룸의 첫음 / 강화 특수 스킬: 피의 맹세·단조비술 / 특수 스킬: 피의 맹세·금과 철 / 특수 스킬: 피의 맹세·묻힌 피 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 피의 맹세·혈맥의 공명 / 궁극기: 피의 맹세·수천 번의 재련 |
+| 핵심 스킬 | 핵심 패시브: 창백한 피의 연회 / 추가 능력: 혈맥 계승 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 피로 물든 숙원 |
+| 2 | 전승의 왕관 |
+| 3 | 달콤한 선언 |
+| 4 | 붉은 달의 방황 |
+| 5 | 황혼색 용광로 |
+| 6 | 열야의 꿈 |
 
 ## 변조 채널
 

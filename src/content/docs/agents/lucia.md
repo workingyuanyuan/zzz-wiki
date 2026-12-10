@@ -31,6 +31,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163166
   - title: "Lucia Character Demo - \"Identifying Popular Ethereals on Inter-Knot\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/160112
+  - title: "Agent Record | Lucia"
+    url: https://zenless.hoyoverse.com/en-us/news/158968
+  - title: "HoYoWiki, Lucia (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=en-us
+  - title: "HoYoWiki, Lucia (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=zh-tw
+  - title: "HoYoWiki, Lucia (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=zh-cn
+  - title: "HoYoWiki, Lucia (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=ja-jp
+  - title: "HoYoWiki, Lucia (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -74,6 +86,18 @@ sources:
 > "No fair!! That's not even a Starlight Knight move!"\
 > — The kid in the park whose every move gets blocked by the "Dullahan Chop"
 
+## Agent Record
+
+> "Wanna hear a story about Ethereals?"\
+> "If you listen, we'll be friends! Listen to one more, and we'll be best friends!"\
+> Lucia
+>
+> "My tribe lives on the edge of the Hollow, far from civilization."\
+> "For us, the ever-changing city feels more distant than the wild cosmos."\
+> "Though, just because we don't have all your fancy metal boxes from the city doesn't mean we're writing on turtle shells!"\
+> "What did you say? Parch...ment?!"\
+> "What kind of horrifying creation is that?!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -115,6 +139,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7552 | 618 | 529 |
 | Lv. 60 | 5 | 8477 | 683 | 594 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Support Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -127,6 +161,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Orbital Combo |
+| Dodge | Dodge: Fading Silhouette / Dash Attack: Refraction / Dodge Counter: Stardust Echo |
+| Assist | Quick Assist: Crushing Mist / Defensive Assist: Voice of Illusory Dreams / Assist Follow-Up: Harmony of Painted Dreams |
+| Special Attack | Special Attack: Symphony of the Reaper - Storm / EX Special Attack: Symphony of the Reaper - Daybreak |
+| Chain Attack and Ultimate | Chain Attack: Stage of Brilliance / Ultimate: Charge, Great Armor! |
+| Core Skill | Core Passive: Lost Nocturne / Additional Ability: Ballad of the Long Night |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Secret Friend |
+| 2 | Great Magician |
+| 3 | The Best Partner |
+| 4 | Late-Night Hours |
+| 5 | Dream Watcher |
+| 6 | The Never-Ending Journey |
 
 ## Signal Search channels
 

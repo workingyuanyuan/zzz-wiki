@@ -49,6 +49,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160421
   - title: "Happy Birthday Piper 丨 Sunset Cruising"
     url: https://zenless.hoyoverse.com/en-us/news/166966
+  - title: "Agent Record | Piper"
+    url: https://zenless.hoyoverse.com/en-us/news/124274
+  - title: "HoYoWiki, Piper (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=en-us
+  - title: "HoYoWiki, Piper (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=zh-tw
+  - title: "HoYoWiki, Piper (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=zh-cn
+  - title: "HoYoWiki, Piper (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=ja-jp
+  - title: "HoYoWiki, Piper (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -92,6 +104,15 @@ sources:
 >
 > "That was... um... shocking."\
 > —A still-terrified passenger of the Steeltusk
+
+## Agent Record
+
+> "Ya need a lift? Then buckle up, buddy."\
+> Piper Wheel
+>
+> "If you get carsick, look out the window at the view, and you'll feel better."\
+> "Next, it's time for lil ol' me to clock in and get to work."\
+> "Buckle\~ Up\~!"
 
 ## Base stats
 
@@ -140,6 +161,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Load Up and Roll Out |
+| Dodge | Dodge: Handbrake Drift / Dash Attack: Pedal to the Metal / Dodge Counter: Power Drift |
+| Assist | Quick Assist: Brake Tap / Defensive Assist: Emergency Brake / Assist Follow-Up: Overtaking Maneuver |
+| Special Attack | Special Attack: Tire Spin / Special Attack: One Trillion Tons / EX Special Attack: Engine Spin / EX Special Attack: Really Heavy |
+| Chain Attack and Ultimate | Chain Attack: Buckle Up / Ultimate: Hold\~ On\~ Tight\~ |
+| Core Skill | Core Passive: Power Charge / Additional Ability: Synced Acceleration |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Leisure Moment |
+| 2 | Motivation |
+| 3 | Truck Expert |
+| 4 | Refined Techniques |
+| 5 | Personal Hobbies |
+| 6 | Mild Excitement |
 
 ## Signal Search channels
 

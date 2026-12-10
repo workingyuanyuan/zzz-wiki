@@ -42,6 +42,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127527
   - title: "Happy Birthday Ben | Refining a Style"
     url: https://zenless.hoyoverse.com/en-us/news/161613
+  - title: "HoYoWiki, Ben (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=en-us
+  - title: "HoYoWiki, Ben (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=zh-tw
+  - title: "HoYoWiki, Ben (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=zh-cn
+  - title: "HoYoWiki, Ben (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=ja-jp
+  - title: "HoYoWiki, Ben (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -122,6 +132,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7641 | 524 | 645 |
 | Lv. 60 | 5 | 8577 | 578 | 724 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Defender Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -134,6 +154,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Debt Reconciliation |
+| Dodge | Dodge: Missing Invoice / Dash Attack: Incoming Expense / Dodge Counter: Accounts Settled |
+| Assist | Quick Assist: Joint Account / Defensive Assist: Risk Allocation / Assist Follow-Up: Don't Break Contract |
+| Special Attack | Special Attack: Fiscal Fist / EX Special Attack: Cashflow Counter |
+| Chain Attack and Ultimate | Chain Attack: Signed and Sealed / Ultimate: Complete Payback |
+| Core Skill | Core Passive: Guardian / Additional Ability: Contractual Agreement |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Reacting Force |
+| 2 | Offense Through Defense |
+| 3 | Careful Accounting |
+| 4 | Agile Adaptation |
+| 5 | Meticulous Detail |
+| 6 | Wild Spirit |
 
 ## Signal Search channels
 

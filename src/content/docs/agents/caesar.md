@@ -42,6 +42,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125984
   - title: "Caesar Character Demo - \"Calydon's Ride\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/126012
+  - title: "Agent Record | Caesar King"
+    url: https://zenless.hoyoverse.com/en-us/news/125202
+  - title: "HoYoWiki, Caesar (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=en-us
+  - title: "HoYoWiki, Caesar (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=zh-tw
+  - title: "HoYoWiki, Caesar (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=zh-cn
+  - title: "HoYoWiki, Caesar (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=ja-jp
+  - title: "HoYoWiki, Caesar (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -86,6 +98,15 @@ sources:
 > "Ah?"\
 > – The table leg that was inadvertently smashed to smithereens by Caesar's pinky toe, if it could speak
 
+## Agent Record
+
+> "I'm Caesar herself, the leader of Sons of Calydon."\
+> Caesar King
+>
+> "Take a seat anywhere you like. Make yourself at home."\
+> "As you've come all the way to the Outer Ring, consider yourself a guest of the Sons of Calydon!"\
+> "Uhh... Big Daddy, what does she mean by 'the exchange of gifts'?"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -128,6 +149,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 8486 | 577 | 671 |
 | Lv. 60 | 5 | 9526 | 636 | 753 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Defender Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -140,6 +171,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
 | 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
 | 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Rampaging Slash / Basic Attack: Dead End |
+| Dodge | Dodge: Adrift / Dash Attack: Hog Rush / Dodge Counter: Eye For an Eye |
+| Assist | Quick Assist: Lane Change / Defensive Assist: Aegis Shield / Assist Follow-Up: Aiding Blade |
+| Special Attack | Special Attack: Shockwave Shield Bash / Special Attack: Roaring Thrust / EX Special Attack: Parry Counter / EX Special Attack: Overpowered Shield Bash / Stance Switch |
+| Chain Attack and Ultimate | Chain Attack: Road Rage Slam / Ultimate: Savage Smash |
+| Core Skill | Core Passive: Barrier of Resilience / Additional Ability: Battle Spirit |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Spearhead Advance |
+| 2 | Legacy of the Far Lands |
+| 3 | Absolute Trust |
+| 4 | Aries the Battering-Ram |
+| 5 | Romantic Conquest |
+| 6 | Overlord's Will |
 
 ## Signal Search channels
 

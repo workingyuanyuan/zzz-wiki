@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165798
   - title: "《絕區零》雨果角色展示｜末日領銜主犯"
     url: https://zenless.hoyoverse.com/en-us/news/155814
+  - title: "代理人檔案｜雨果"
+    url: https://zenless.hoyoverse.com/en-us/news/154600
+  - title: "HoYoWiki：雨果（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=en-us
+  - title: "HoYoWiki：雨果（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=zh-tw
+  - title: "HoYoWiki：雨果（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=zh-cn
+  - title: "HoYoWiki：雨果（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=ja-jp
+  - title: "HoYoWiki：雨果（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -76,6 +88,14 @@ sources:
 > 「認識假幣，防範假幣。愛護丁尼，人人有責。」\
 > ——新艾利都治安局提醒您
 
+## 代理人檔案
+
+> 「親愛的朋友，我必如雪崩再來。」\
+> 雨果
+>
+> 「這個世界並不公平。正因如此，我們才需要採取一些必要的手段——」\
+> 「哈哈，只是隨意說笑而已。像我這樣手無縛雞之力的紳士，自然不會做出什麼失禮的行為……您說對吧？」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -117,6 +137,16 @@ sources:
 | Lv.50 | 5 | 7074 | 763 | 549 |
 | Lv.60 | 5 | 7940 | 844 | 616 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -129,6 +159,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊率 +9.6%、基礎攻擊力 +50 |
 | 5 | 暴擊率 +4.8% | 暴擊率 +14.4%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊率 +14.4%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：暗淵四重奏 / 普通攻擊：暗淵協奏曲 |
+| 閃避 | 閃避：詭影 / 衝刺攻擊：詭影·破 / 閃避反擊：詭影·斬 |
+| 支援技 | 快速支援：葬歌 / 招架支援：死期未至 / 支援突擊：王牌反轉 |
+| 特殊技 | 特殊技：魂狩·斷罪 / 強化特殊技：魂狩·懲戒 |
+| 連攜技與終結技 | 連攜技：命運戲法 / 終結技：瀆神者 |
+| 核心技 | 核心被動：終末裁決 / 額外能力：終焉序曲 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 仇恨之子 |
+| 2 | 內在小孩 |
+| 3 | 毒樹之果 |
+| 4 | 擬劇論 |
+| 5 | 涅槃 |
+| 6 | 荊棘王冠 |
 
 ## 調頻頻道
 

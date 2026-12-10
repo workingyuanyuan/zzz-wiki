@@ -33,6 +33,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/158539
   - title: "ハッピーバースデー、クレタ丨現場のアフタヌーンティー"
     url: https://zenless.hoyoverse.com/en-us/news/165612
+  - title: "HoYoWiki：クレタ（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=en-us
+  - title: "HoYoWiki：クレタ（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=zh-tw
+  - title: "HoYoWiki：クレタ（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=zh-cn
+  - title: "HoYoWiki：クレタ（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=ja-jp
+  - title: "HoYoWiki：クレタ（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -113,6 +123,16 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | Lv.50 | 5 | 7240 | 598 | 529 |
 | Lv.60 | 5 | 8127 | 660 | 594 |
 
+## 突破素材
+
+| 突破 | レベル | ディニー | 素材 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初級撃破認証バッジ ×4 |
+| 2 | Lv.20 | 56,000 | 高級撃破認証バッジ ×12 |
+| 3 | Lv.30 | 120,000 | 高級撃破認証バッジ ×20 |
+| 4 | Lv.40 | 200,000 | ブレイカー認証バッジ ×10 |
+| 5 | Lv.50 | 400,000 | ブレイカー認証バッジ ×20 |
+
 ## コアスキル強化
 
 6回の強化はそれぞれ1つのステータスを上げる。累計はその強化までの上昇量の合計。
@@ -125,6 +145,28 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 基礎衝撃力 +12、基礎攻撃力 +50 |
 | 5 | 基礎衝撃力 +6 | 基礎衝撃力 +18、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 基礎衝撃力 +18、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：打ち砕いて、ぶちのめす |
+| 回避 | 回避：今に見てな！ / ダッシュ攻撃：震えろ / 回避反撃：見くびるな！ |
+| 支援スキル | クイック支援：あたしがやる！ / パリィ支援：護身槌 / 支援突撃：鐘打 |
+| 特殊スキル | 特殊スキル：爆破！ハンマータイム / 強化特殊スキル：沸騰溶炉 |
+| 連携スキル・終結スキル | 連携スキル：天崩・地裂 / 終結スキル：地の底にぶちこんでやる！ |
+| コアスキル | コアパッシブ：爆砕槌 / 追加能力：白祇式経営学 |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | ハンマリングリズム |
+| 2 | 運動エネルギー回生 |
+| 3 | 「あたしを怒らせるな」 |
+| 4 | 溶炉の余熱 |
+| 5 | 「あたしを見くびるな！」 |
+| 6 | 飽和爆発 |
 
 ## 変調チャンネル
 

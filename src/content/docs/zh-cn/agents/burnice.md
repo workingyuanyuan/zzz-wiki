@@ -36,6 +36,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126294
   - title: "《绝区零》柏妮思角色展示｜伤心的人来杯特调"
     url: https://zenless.hoyoverse.com/en-us/news/126407
+  - title: "代理人档案｜柏妮思·怀特"
+    url: https://zenless.hoyoverse.com/en-us/news/125203
+  - title: "HoYoWiki：柏妮思（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=en-us
+  - title: "HoYoWiki：柏妮思（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=zh-tw
+  - title: "HoYoWiki：柏妮思（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=zh-cn
+  - title: "HoYoWiki：柏妮思（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=ja-jp
+  - title: "HoYoWiki：柏妮思（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -79,6 +91,15 @@ sources:
 > 「哈哈哈！痛快！柏妮思的特调从不让人失望。」\
 > ——凯撒·金
 
+## 代理人档案
+
+> 「你看起来不太热烈呢，要『燃』一下吗\~」\
+> 柏妮思·怀特
+>
+> 「味道不错吧\~这杯全新口味的燃油饮可是加入了从城里带回来的特别配料噢。」\
+> 「什么？等会儿要回车上打个盹，不想喝完太兴奋是吗？」\
+> 「这么说来…你有车啊！我这里也有独家调配的超节能机用燃油，拿去试试吧！」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -121,6 +142,16 @@ sources:
 | Lv.50 | 5 | 6564 | 713 | 535 |
 | Lv.60 | 5 | 7368 | 788 | 600 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶异常认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶异常认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶异常认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -133,6 +164,26 @@ sources:
 | 4 | 基础攻击力 +25 | 基础能量自动回复 +0.24、基础攻击力 +50 |
 | 5 | 基础能量自动回复 +0.12 | 基础能量自动回复 +0.36、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础能量自动回复 +0.36、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：炽焰直调式 / 普通攻击：炽焰搅拌式 |
+| 闪避 | 闪避：焰影疾行 / 冲刺攻击：危险发酵式 / 闪避反击：摇荡闪 |
+| 支援技 | 快速支援：提神特饮 / 招架支援：烟熏油盅 / 支援突击：灼焰甘露 |
+| 连携技与终结技 | 连携技：燃油熔焰 / 终结技：纵享盛焰 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 热络同心 |
+| 2 | 加量不加价 |
+| 3 | 天性乐观 |
+| 4 | 超绝燃油补给 |
+| 5 | 火与冰之舞 |
+| 6 | 盛焰邀约 |
 
 ## 调频频段
 

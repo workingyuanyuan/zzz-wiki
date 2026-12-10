@@ -45,6 +45,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162670
   - title: "キネマティック・サンダー|『ゼンレスゾーンゼロ』アンビー実戦紹介"
     url: https://zenless.hoyoverse.com/en-us/news/114224
+  - title: "HoYoWiki：アンビー（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=en-us
+  - title: "HoYoWiki：アンビー（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=zh-tw
+  - title: "HoYoWiki：アンビー（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=zh-cn
+  - title: "HoYoWiki：アンビー（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=ja-jp
+  - title: "HoYoWiki：アンビー（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -135,6 +145,28 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 基礎衝撃力 +12、基礎攻撃力 +50 |
 | 5 | 基礎衝撃力 +6 | 基礎衝撃力 +18、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 基礎衝撃力 +18、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：ボルトターボ / 通常攻撃：落雷 |
+| 回避 | 回避：スライドステップ / ダッシュ攻撃：電弧斬り / 回避反撃：迅雷 |
+| 支援スキル | クイック支援：雷呼（らいこ） / パリィ支援：電光一閃 / 支援突撃：スピニングサンダー |
+| 特殊スキル | 特殊スキル：電光斬り / 強化特殊スキル：蒼雷斬り |
+| 連携スキル・終結スキル | 連携スキル：ソレノイドエンジン / 終結スキル：オーバードライブエンジン |
+| コアスキル | コアパッシブ：波動電圧 / 追加能力：並列回路 |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | 急速充電モード |
+| 2 | 精密放電 |
+| 3 | 訓練の成果 |
+| 4 | 電荷伝導 |
+| 5 | ストリートの経験 |
+| 6 | フィールドチャージ |
 
 ## 変調チャンネル
 

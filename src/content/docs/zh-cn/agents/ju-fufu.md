@@ -31,6 +31,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161817
   - title: "《绝区零》橘福福角色展示｜绝世豪虎"
     url: https://zenless.hoyoverse.com/en-us/news/157209
+  - title: "代理人档案｜橘福福"
+    url: https://zenless.hoyoverse.com/en-us/news/155648
+  - title: "HoYoWiki：橘福福（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=en-us
+  - title: "HoYoWiki：橘福福（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=zh-tw
+  - title: "HoYoWiki：橘福福（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=zh-cn
+  - title: "HoYoWiki：橘福福（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=ja-jp
+  - title: "HoYoWiki：橘福福（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/750?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -73,6 +85,16 @@ sources:
 > 「遛虎不牵虎，等于虎遛虎！！诶？这么说好像也没错？」\
 > ——被暴走中的『虎威』波及的坚硬…希人？
 
+## 代理人档案
+
+> 「云岿山上有猛虎，仗义行侠好威风！」\
+> 橘福福
+>
+> 「修炼术法着实不易，师姐助你一爪之力！」\
+> 「不用不用…用不着这么客气啦！浮啦飞的猫薄荷什么的更是不必！」\
+> 「我不是橘猫希人…当然也不是狸花的！」\
+> 「我要吃小孩了！只吃坏的！还不吐骨头！」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -114,6 +136,16 @@ sources:
 | Lv.50 | 5 | 7350 | 625 | 532 |
 | Lv.60 | 5 | 8250 | 690 | 597 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶击破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶击破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶击破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 破阵者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 破阵者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -126,6 +158,27 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：恶虎七式·燎身爪 / 普通攻击：「虎威」 |
+| 支援技 | 快速支援：怒决蹯 / 招架支援：岿然虎踞 / 支援突击：彪形焰颌 |
+| 特殊技 | 特殊技：恶虎七式·下山虎 / 强化特殊技：恶虎七式改·下山猛虎 |
+| 连携技与终结技 | 连携技：虎釜崩 / 连携技：虎釜震煞 / 终结技：恶虎七式·猛虎炸开花 |
+| 核心技 | 核心被动：虎虎生威 / 额外能力：八面威风 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 超级可怕小老虎 |
+| 2 | 神通广大青溟客 |
+| 3 | 仗义行侠少年郎 |
+| 4 | 降妖伏魔虎修者 |
+| 5 | 神威盖世大师姐 |
+| 6 | 知我心中虎啸声 |
 
 ## 调频频段
 

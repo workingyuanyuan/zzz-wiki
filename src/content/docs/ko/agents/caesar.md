@@ -42,6 +42,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125984
   - title: "카이사르 캐릭터 플레이 「칼리돈의 라이딩」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/126012
+  - title: "에이전트 파일 | 카이사르 킹"
+    url: https://zenless.hoyoverse.com/en-us/news/125202
+  - title: "HoYoWiki: 카이사르 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=en-us
+  - title: "HoYoWiki: 카이사르 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=zh-tw
+  - title: "HoYoWiki: 카이사르 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=zh-cn
+  - title: "HoYoWiki: 카이사르 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=ja-jp
+  - title: "HoYoWiki: 카이사르 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -86,6 +98,15 @@ sources:
 > 「어?」\
 > ——카이사르의 새끼손가락에 부딪혀 박살 난 탁자 다리(만약 말을 할 수 있다면 말이다)
 
+## 에이전트 파일
+
+> 「칼리돈의 자손의 보스, 카이사르다」\
+> 카이사르 킹
+>
+> 「편하게 앉아! 너희 집이라고 생각하고」\
+> 「외환선에 왔으니, 넌 칼리돈의 자손의 손님이지!」\
+> 「어… 빅대디, 저 녀석이 말한 결초보은이… 무슨 뜻이에요?」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -128,6 +149,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 8486 | 577 | 671 |
 | Lv.60 | 5 | 9526 | 636 | 753 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Defender Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -140,6 +171,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 충격력 +12, 기본 공격력 +50 |
 | 5 | 기본 충격력 +6 | 기본 충격력 +18, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 충격력 +18, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 광란의 타격 / 일반 공격: 통행금지! |
+| 회피 | 회피: 드리프트 / 대시 공격: 저돌맹진 / 회피 반격: 눈에는 눈 이에는 이 |
+| 지원 스킬 | 빠른 지원: 차선 변경 / 패링 지원: 수호의 방패 / 지원 돌격: 지원의 선봉 |
+| 특수 스킬 | 특수 스킬: 뒤흔드는 방패 / 특수 스킬: 굉음의 직격 / 강화 특수 스킬: 패링 반격 / 강화 특수 스킬: 초강력 방패 공격 / 공수 전환 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 난폭운전 / 궁극기: 폭군의 맹격 |
+| 핵심 스킬 | 핵심 패시브: 강인한 벽 / 추가 능력: 치솟는 전의 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 쐐기를 박는 진군 |
+| 2 | 이역 계승 |
+| 3 | 절대적인 신뢰 |
+| 4 | 아레스의 공성 망치 |
+| 5 | 낭만적인 정벌 |
+| 6 | 오버로드의 의지 |
 
 ## 변조 채널
 

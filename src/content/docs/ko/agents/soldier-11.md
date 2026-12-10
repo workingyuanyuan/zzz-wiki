@@ -33,6 +33,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163205
   - title: "11호 캐릭터 플레이 -「업적 달성률……100%」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/124271
+  - title: "HoYoWiki: 「11호」 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=en-us
+  - title: "HoYoWiki: 「11호」 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=zh-tw
+  - title: "HoYoWiki: 「11호」 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=zh-cn
+  - title: "HoYoWiki: 「11호」 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=ja-jp
+  - title: "HoYoWiki: 「11호」 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -119,6 +129,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 6836 | 736 | 545 |
 | Lv.60 | 5 | 7673 | 813 | 612 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 강공 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 강공 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 강공 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 선구자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 선구자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -131,6 +151,26 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 확률 +9.6%, 기본 공격력 +50 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 확률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 회피 | 회피: 어닐링 / 대시 공격: 이글거리는 불꽃 / 대시 공격: 화력 진압 / 회피 반격: 역화 |
+| 지원 스킬 | 빠른 지원: 화력 엄호 / 패링 지원: 방어선 다지기 / 지원 돌격: 재점화 |
+| 특수 스킬 | 특수 스킬: 맹렬한 불꽃 / 강화 특수 스킬: 타오르는 맹렬한 불꽃 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 드높은 불꽃 / 궁극기: 터지는 불꽃 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 급격한 온도 상승 |
+| 2 | 고온 응축 |
+| 3 | 정예 사병 |
+| 4 | 드세지는 불길 |
+| 5 | 완벽한 사병 |
+| 6 | 작열하는 몰입 |
 
 ## 변조 채널
 

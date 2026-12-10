@@ -31,6 +31,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "Agent Record | Roxy"
+    url: https://zenless.hoyoverse.com/en-us/news/165574
+  - title: "HoYoWiki, Roxy (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=en-us
+  - title: "HoYoWiki, Roxy (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=zh-tw
+  - title: "HoYoWiki, Roxy (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=zh-cn
+  - title: "HoYoWiki, Roxy (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=ja-jp
+  - title: "HoYoWiki, Roxy (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1186?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -74,6 +86,15 @@ sources:
 > "If you stumble into Vyrium late at night and hear the clang of hammers... don't look around, don't talk in hushed whispers..."\
 > — The Hobbling Crow Detective Agency's Special Program: Tales of Vyrium
 
+## Agent Record
+
+> "Milady, you said everything was going according to plan... I assume 'getting lost' is also a part of that plan, too."\
+> Roxy Ifrita Pryce
+>
+> "Coffins may serve a simple and single purpose, but their user reviews have always been consistent."\
+> "I haven't had the fortune of enjoying such a worry-free slumber in quite some time."\
+> "So I'm really looking forward to your feedback on the experience."
+
 ## Base stats
 
 Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
@@ -109,6 +130,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7491 | 603 | 572 |
 | Lv. 60 | 5 | 8418 | 666 | 641 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Stun Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Stun Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Stun Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Buster Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Buster Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -121,6 +152,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Do Stay a While |
+| Dodge | Dodge: Excuse Me / Dash Attack: Forgive My Rudeness / Dodge Counter: Returned Courtesy |
+| Assist | Assist: More Overtime? / Quick Assist: At Your Service / Defensive Assist: Allow Me to Assist / Assist Follow-Up: Midnight Code |
+| Special Attack | Special Attack: Much Obliged / Special Attack: Forgive Me for Not Seeing You Off / EX Special Attack: Don't Catch a Chill / EX Special Attack: Kindly Rest in Peace / Eye of the Storm |
+| Chain Attack and Ultimate | Chain Attack: Gale-Burial Great Hammer / Ultimate: Requiem for the Night-Burial |
+| Core Skill | Core Passive: Warm Night's Embrace / Additional Ability: Porcelloy Heart |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Versatile Attendant |
+| 2 | Clocking Out Myth |
+| 3 | Tales of Insomnia |
+| 4 | R.I.P. |
+| 5 | Second Heartbeat |
+| 6 | Eternity and the Clockwork Doll |
 
 ## Signal Search channels
 

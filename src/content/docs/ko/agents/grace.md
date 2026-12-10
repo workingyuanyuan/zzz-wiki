@@ -36,6 +36,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163528
   - title: "그레이스 캐릭터 플레이 -「기계를 향해 뛰는 심장」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/124144
+  - title: "HoYoWiki: 그레이스 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=en-us
+  - title: "HoYoWiki: 그레이스 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=zh-tw
+  - title: "HoYoWiki: 그레이스 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=zh-cn
+  - title: "HoYoWiki: 그레이스 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=ja-jp
+  - title: "HoYoWiki: 그레이스 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -122,6 +132,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 6666 | 679 | 535 |
 | Lv.60 | 5 | 7482 | 750 | 600 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 이상 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 이상 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 이상 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 지배자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 지배자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -134,6 +154,26 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 이상 장악력 +24, 기본 공격력 +50 |
 | 5 | 이상 장악력 +12 | 이상 장악력 +36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 이상 장악력 +36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 고압 네일 슈팅 |
+| 회피 | 회피: 안전 조항 / 대시 공격: 돌격 점검 / 회피 반격: 규정 위반 처벌 |
+| 지원 스킬 | 빠른 지원: 사고 해결 방법 / 회피 지원: 빠른 리스크 대응 / 지원 돌격: 전기침 반격 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 건설 합작 / 궁극기: 폭파 작업 중 접근 금지 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 약실 재충전 |
+| 2 | 절연 파괴 |
+| 3 | 수석 엔지니어 |
+| 4 | 폭파 축전기 |
+| 5 | 「냉정한 철의 마녀」 |
+| 6 | 기폭 방아쇠 |
 
 ## 변조 채널
 

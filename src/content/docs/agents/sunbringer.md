@@ -27,6 +27,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "Version 3.4 \"The Finality of the Day\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "Agent Record | Sunbringer"
+    url: https://zenless.hoyoverse.com/en-us/news/166997
+  - title: "HoYoWiki, Sunbringer (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=en-us
+  - title: "HoYoWiki, Sunbringer (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-tw
+  - title: "HoYoWiki, Sunbringer (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-cn
+  - title: "HoYoWiki, Sunbringer (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ja-jp
+  - title: "HoYoWiki, Sunbringer (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -69,6 +81,15 @@ sources:
 >
 > "Sunbringer, you've always been different from the Professor. You've always been able to see, haven't you?"\
 > ——████████
+
+## Agent Record
+
+> "'Sunbringer'... That name carries the world's hope, and the promise the three of us made while standing side by side."\
+> Sunbringer
+>
+> "Even if the sky is destined to fall silent, Roscaelifer will never bow down."\
+> "So lift your head. Let the people see that we still stand."\
+> "If dawn won't arrive, we'll shatter the night ourselves."
 
 ## Base stats
 

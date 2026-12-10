@@ -52,6 +52,7 @@ sources:
 | [バージョン一覧](/ja/versions/) | 22バージョン、1.0〜3.4 |
 | [属性と特性](/ja/systems/attributes/) | 7属性・7特性 |
 | [陣営](/ja/systems/factions/) | 22陣営 |
+| [エネミー一覧](/ja/enemies/) | 181種 |
 | [用語集](/ja/glossary/) | 51語、5言語 |
 | [変調](/ja/systems/signal-search/) |  |
 | [サーバーと時間](/ja/systems/servers-and-time/) |  |

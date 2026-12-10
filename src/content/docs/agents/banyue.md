@@ -30,6 +30,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165347
   - title: "Banyue Character Demo - \"Martial Arts Review\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/161522
+  - title: "Agent Record | Banyue"
+    url: https://zenless.hoyoverse.com/en-us/news/160114
+  - title: "HoYoWiki, Banyue (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=en-us
+  - title: "HoYoWiki, Banyue (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=zh-tw
+  - title: "HoYoWiki, Banyue (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=zh-cn
+  - title: "HoYoWiki, Banyue (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=ja-jp
+  - title: "HoYoWiki, Banyue (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -73,6 +85,15 @@ sources:
 > "...Your future choices can be the best declaration that you exist in this world, that you have a 'heart.'"\
 > — The faint whispers during the moment of "rebirth"
 
+## Agent Record
+
+> "How dare you vile creatures tread upon the lands under my protection!"\
+> Banyue
+>
+> "What?! Citizens are getting totally scammed at that new dessert shop in Failume Heights?!"\
+> "Are there any casualties? Take me there ASAP!!"\
+> "How can we let these thugs run wild like this in broad daylight?!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -114,6 +135,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7570 | 710 | 397 |
 | Lv. 60 | 5 | 8497 | 784 | 445 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Rupture Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Rupture Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Rupture Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Arbiter Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Arbiter Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -126,6 +157,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Towering Peaks / Basic Attack: Majestic Summit / Basic Attack: Immolate / Basic Attack: Inflame / Basic Attack: Toppling Mountain / Basic Attack: Crushing Peaks |
+| Dodge | Dodge: Immovable Mountain / Dodge: Overcome Peaks / Dodge: Battle Cry / Dash Attack: Scattering Sands / Dodge Counter: Stoneburst |
+| Assist | Quick Assist: Batholith / Defensive Assist: Iron Bastion / Assist Follow-Up: Lofty Ascent / Assist Follow-Up: Pierce Heavens |
+| Special Attack | EX Special Attack: Earth Shaker / EX Special Attack: Mountain Tremor / EX Special Attack: One's Path / EX Special Attack: Lion's Roar / EX Special Attack: Mountain Tremor - Wrath / EX Special Attack: Lion's Roar - Wrath / Cancel |
+| Chain Attack and Ultimate | Chain Attack: Blazing Wrath / Ultimate: The World Trembles |
+| Core Skill | Core Passive: One With the Mountains / Additional Ability: Mountain's Zenith |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Greed Burns Like Fire |
+| 2 | Anger Cuts Like a Blade |
+| 3 | Ignorance Binds Like Chains |
+| 4 | Purge Unit - Type Zero |
+| 5 | Student |
+| 6 | Descended Vidyaraja |
 
 ## Signal Search channels
 

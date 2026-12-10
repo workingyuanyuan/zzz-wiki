@@ -37,6 +37,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127003
   - title: "라이터 캐릭터 플레이 「TKO」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/127085
+  - title: "에이전트 파일 | 라이터"
+    url: https://zenless.hoyoverse.com/en-us/news/126030
+  - title: "HoYoWiki: 라이터 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=en-us
+  - title: "HoYoWiki: 라이터 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=zh-tw
+  - title: "HoYoWiki: 라이터 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=zh-cn
+  - title: "HoYoWiki: 라이터 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=ja-jp
+  - title: "HoYoWiki: 라이터 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -80,6 +92,15 @@ sources:
 > 「환호와 박수 소리가 없더라도 진정한 챔피언입니다」\
 > ——퇴역한 용병
 
+## 에이전트 파일
+
+> 「무패의 챔피언에게 도전할 사람?」\
+> 라이터
+>
+> 「어차피 나한테 상대도 안 되는 실력이라면, 그 피 나는 것 좀 어떻게 할 수 없어?」\
+> 「나도 알아. 『무패의 챔피언』에게 피 공포증이 안 어울린다는 것쯤은」\
+> 「설마, 물귀신 작전이라도 쓰겠다는 거야?」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -122,6 +143,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7335 | 659 | 545 |
 | Lv.60 | 5 | 8253 | 722 | 612 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 격파 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 격파 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 격파 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 파괴자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 파괴자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -134,6 +165,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 충격력 +12, 기본 공격력 +50 |
 | 5 | 기본 충격력 +6 | 기본 충격력 +18, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 충격력 +18, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: L식 포효하는 주먹 |
+| 회피 | 회피: 쉐도우 스텝 / 대시 공격: 분쇄 주먹 / 회피 반격: 섬광 |
+| 지원 스킬 | 빠른 지원: 섬광-수비 / 패링 지원: 순간 파괴 / 지원 돌격: 분쇄 주먹-찌르기 |
+| 특수 스킬 | 특수 스킬: V식 태양 승권 / 강화 특수 스킬: V식 태양 승권-풀파워 |
+| 콤보 스킬·궁극기 | 콤보 스킬: V식 작열하는 태양 / 궁극기: W식 챔피언의 염화 |
+| 핵심 스킬 | 핵심 패시브: 조연제 / 추가 능력: 드높은 투지 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 무패의 챔피언 |
+| 2 | 빨간 스카프 |
+| 3 | 용병 단장 |
+| 4 | 선글라스 |
+| 5 | 결정권자 |
+| 6 | 생존자 |
 
 ## 변조 채널
 

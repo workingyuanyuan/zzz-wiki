@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "3.3版本「重返天空的旅程」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "代理人档案｜赛维里安"
+    url: https://zenless.hoyoverse.com/en-us/news/166054
+  - title: "HoYoWiki：赛维里安（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=en-us
+  - title: "HoYoWiki：赛维里安（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=zh-tw
+  - title: "HoYoWiki：赛维里安（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=zh-cn
+  - title: "HoYoWiki：赛维里安（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=ja-jp
+  - title: "HoYoWiki：赛维里安（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -76,6 +88,14 @@ sources:
 > 「长官他…好像会在大家出外勤的时候，给我的番茄和青衣前辈的绿植浇水？虽然我没有证据。我暂时还无法想象和他讨论任何工作以外的问题…」\
 > ——朱鸢
 
+## 代理人档案
+
+> 「治安局秩序督察，赛维里安·洛威尔。不必寒暄了，现在情况如何？」\
+> 赛维里安·洛威尔
+>
+> 「上次的联合行动，朱鸢小队作为先锋部队，在突入过程中表现得很好——但这不意味着，你们可以在火力支援到来前贸然行动。」\
+> 「全组…带薪停职两天，回去休整好了再来报到吧。」
+
 ## 基础属性
 
 60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
@@ -111,6 +131,16 @@ sources:
 | Lv.50 | 5 | 6972 | 776 | 540 |
 | Lv.60 | 5 | 7826 | 858 | 606 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶强攻认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶强攻认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶强攻认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -123,6 +153,27 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击伤害 +19.2%、基础攻击力 +50 |
 | 5 | 暴击伤害 +9.6% | 暴击伤害 +28.8%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击伤害 +28.8%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：疾锋 / 普通攻击：烈旋 / 普通攻击：苍风影猎 |
+| 闪避 | 闪避：飘折 / 冲刺攻击：凛袭 / 闪避反击：梢杀 / 闪避：写意 |
+| 特殊技 | 特殊技：瞬风斩破 / 强化特殊技：瞬风裂毁 |
+| 连携技与终结技 | 连携技：冽刃收割 / 终结技：戮灭的风灾 |
+| 核心技 | 核心被动：风回无终 / 额外能力：最优编配 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 双份浓缩 |
+| 2 | 理性的缰绳 |
+| 3 | 最后一盏灯 |
+| 4 | 光与影的界限 |
+| 5 | 非零度的心 |
+| 6 | 在一颗小星星下 |
 
 ## 调频频段
 

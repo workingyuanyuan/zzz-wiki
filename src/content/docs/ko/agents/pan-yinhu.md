@@ -38,6 +38,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "생일 축하해, 반인호 | 장수면"
     url: https://zenless.hoyoverse.com/en-us/news/163875
+  - title: "에이전트 파일 | 반인호"
+    url: https://zenless.hoyoverse.com/en-us/news/155647
+  - title: "HoYoWiki: 반인호 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=en-us
+  - title: "HoYoWiki: 반인호 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=zh-tw
+  - title: "HoYoWiki: 반인호 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=zh-cn
+  - title: "HoYoWiki: 반인호 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=ja-jp
+  - title: "HoYoWiki: 반인호 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/751?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -81,6 +93,15 @@ sources:
 > 「마늘 공짜 서비스만 드렸는데 공짜 파까지 공략해 가실 줄이야! 수행자님의 재간을 당해낼 수 없어서 드리긴 했지만… 인터넷 게시판에 공짜 서비스 꿀팁 같은 걸 올리시지 않기만을 바라요!」\
 > ——각종 프로모션을 진행 중인 와이페이 반도 신규 매장 점장의 불평
 
+## 에이전트 파일
+
+> 「풀과 나무도 흙먼지와 이슬을 먹고 마시는데, 술법 수련할 때 절대 배고픈 채로 있으면 안 되지」\
+> 반인호
+>
+> 「섬유소는 탁한 기운을 없애고, 단백질은 원기와 정신을 보호해 줘」\
+> 「평소에 편식하면 운기조식이 안 되어서, 수련해도 효율이 뚝 떨어진다고」\
+> 「이 사형이 새로운 술법을 배웠는데, 잘 활용하면 식재료를 조리할 때 영양소 손실을 줄일 수 있대. 그러니까 배달 그만 시키고 빨리 와서 내 요리 맛 좀 봐줘」
+
 ## 기본 스탯
 
 Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진과 디스크는 포함하지 않는다.
@@ -116,6 +137,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7531 | 532 | 635 |
 | Lv.60 | 5 | 8453 | 586 | 712 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Defender Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -128,6 +159,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.24, 기본 공격력 +50 |
 | 5 | 기본 에너지 자동 회복 +0.12 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 궁극의 연타 |
+| 회피 | 회피: 제비처럼 가벼운 몸짓 / 대시 공격: 부글부글 끓는 기름 / 회피 반격: 산과 바다를 뒤엎다 |
+| 지원 스킬 | 빠른 지원: 고개를 들면 행운이 있을지니 / 패링 지원: 위협적인 존재감 / 지원 돌격: 기세를 몰아 |
+| 특수 스킬 | 특수 스킬: 폭음점혈지 / 특수 스킬: 단맥파혈수 / 강화 특수 스킬: 첩산진맥고 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 요리사의 기합 / 궁극기: 진수성찬! |
+| 핵심 스킬 | 핵심 패시브: 기맥건곤 / 추가 능력: 판다의 위장 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 기공 호신 |
+| 2 | 운규점혈수 |
+| 3 | 경외기혈 |
+| 4 | 최고의 요리사 |
+| 5 | 「희귀한 시렌」 |
+| 6 | 기혈론 |
 
 ## 변조 채널
 

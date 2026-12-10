@@ -29,6 +29,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163836
   - title: "Promeia Character Demo - \"Fatal Auction\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/163837
+  - title: "Agent Record | Promeia"
+    url: https://zenless.hoyoverse.com/en-us/news/163280
+  - title: "HoYoWiki, Promeia (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=en-us
+  - title: "HoYoWiki, Promeia (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=zh-tw
+  - title: "HoYoWiki, Promeia (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=zh-cn
+  - title: "HoYoWiki, Promeia (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=ja-jp
+  - title: "HoYoWiki, Promeia (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -71,6 +83,15 @@ sources:
 > "Unleash them! Show everyone your fangs, your true nature... my 'old friend.'"\
 > — Words uttered from sharp fangs beneath an iron mask in the Hollows, followed by a cold, arrogant laugh
 
+## Agent Record
+
+> "I've been prepared to crash and burn for a long time now."\
+> Promeia
+>
+> "Moths are destined to fade away in a lightless night... but I don't see that as tragic."\
+> "I'm waiting... for judgment."\
+> "Death isn't my enemy, it's... my salvation."
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -112,6 +133,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6938 | 721 | 545 |
 | Lv. 60 | 5 | 7788 | 797 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -124,6 +155,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Mastery +24, Base ATK +50 |
 | 5 | Anomaly Mastery +12 | Anomaly Mastery +36, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Mastery +36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Sweeping Edge / Basic Attack: Whirling Blade / Bound Absolution |
+| Dodge | Dodge: Veiled Step / Dash Attack: Grim Reap / Dodge Counter: Soaring Bat |
+| Assist | Quick Assist: Ambushing Strike / Defensive Assist: Injunction / Assist Follow-Up: Intercepting Strike |
+| Special Attack | Special Attack: Execution - Cold Flash / EX Special Attack: Execution - Glacial Death / EX Special Attack: Execution - Shrouded in Shadow / Special Attack: Execution - Descending Frost / Special Attack: Execution - Layered Frost / EX Special Attack: Execution - Merciless Judgment |
+| Chain Attack and Ultimate | Chain Attack: Hanging Judgment / Ultimate: Glaciating Impalement |
+| Core Skill | Core Passive: Thief of Flames / Additional Ability: Vessel of Ice |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Innocent Idealism |
+| 2 | Faltering Conviction |
+| 3 | Cruel Moonlight |
+| 4 | Ruthless Accusation |
+| 5 | The Dying Moth |
+| 6 | To Be Continued |
 
 ## Signal Search channels
 

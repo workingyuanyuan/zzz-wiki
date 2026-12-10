@@ -27,6 +27,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "Ver.3.4「ついには長き、日の終わり」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "エージェントファイル｜サンブリンガー"
+    url: https://zenless.hoyoverse.com/en-us/news/166997
+  - title: "HoYoWiki：サンブリンガー（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=en-us
+  - title: "HoYoWiki：サンブリンガー（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-tw
+  - title: "HoYoWiki：サンブリンガー（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-cn
+  - title: "HoYoWiki：サンブリンガー（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ja-jp
+  - title: "HoYoWiki：サンブリンガー（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -76,6 +88,15 @@ sources:
 >
 > 「なあ、お前には『見えてる』。教授と違ってな…だろ？」\
 > ——████████
+
+## エージェントファイル
+
+> 「『サンブリンガー』——この名は世界の希望であり、我ら三人が肩を並べて歩むという誓いでもある」\
+> サンブリンガー
+>
+> 「たとえ空が沈黙に包まれるさだめだとしても、ロスカリファは決して屈しない」\
+> 「顔を上げ、人類へと示そう。私たちは今も、ここに立っていると」\
+> 「夜明けが来ないのなら、長き夜をみずから踏み砕くまでだ」
 
 ## 基礎ステータス
 

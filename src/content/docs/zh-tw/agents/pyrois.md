@@ -24,6 +24,18 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0版本「某個夢遊者的自白」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/164775
+  - title: "代理人檔案｜佩洛伊斯"
+    url: https://zenless.hoyoverse.com/en-us/news/163752
+  - title: "HoYoWiki：佩洛伊斯（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=en-us
+  - title: "HoYoWiki：佩洛伊斯（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=zh-tw
+  - title: "HoYoWiki：佩洛伊斯（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=zh-cn
+  - title: "HoYoWiki：佩洛伊斯（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=ja-jp
+  - title: "HoYoWiki：佩洛伊斯（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -52,6 +64,12 @@ sources:
 >
 > 被灼傷的事物不曾隱沒於皮膚——
 >
+> 直到重新踏上被允諾的金車。
+
+## 代理人檔案
+
+> 攥緊天光淬過的韁繩，\
+> 被灼傷的事物不曾隱沒於皮膚——\
 > 直到重新踏上被允諾的金車。
 
 ## 基礎屬性
@@ -101,6 +119,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊率 +9.6%、基礎攻擊力 +50 |
 | 5 | 暴擊率 +4.8% | 暴擊率 +14.4%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊率 +14.4%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：餘暉 / 普通攻擊：天光 |
+| 閃避 | 閃避：薄暮 / 衝刺攻擊：旭日 / 閃避反擊：朝暉 |
+| 支援技 | 快速支援：黃昏禁衛 / 支援突擊：重睹天日 / 招架支援：悍獸鐵御 |
+| 特殊技 | 特殊技：殘照 / 強化特殊技：日華 / 特殊技：強襲訓令 |
+| 連攜技與終結技 | 連攜技：行軍儀仗 / 終結技：萬軍誅絕 / 終結技：凱旋坦途 / 終結技：無拘劍勢 / 終結技：永陷幽囚 |
+| 核心技 | 核心被動：煊赫車輦 / 額外能力：輝煌軍勢 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 黃昏舊章 |
+| 2 | 煜焰鐵騎 |
+| 3 | 命定枷鎖 |
+| 4 | 焚晝孽火 |
+| 5 | 稚子禁衛 |
+| 6 | 拂曉晨星 |
 
 ## 各語言名稱
 

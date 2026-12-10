@@ -31,6 +31,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163166
   - title: "루시아 캐릭터 플레이 「로프넷 인기 에테리얼 감정」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/160112
+  - title: "에이전트 파일 | 루시아"
+    url: https://zenless.hoyoverse.com/en-us/news/158968
+  - title: "HoYoWiki: 루시아 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=en-us
+  - title: "HoYoWiki: 루시아 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=zh-tw
+  - title: "HoYoWiki: 루시아 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=zh-cn
+  - title: "HoYoWiki: 루시아 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=ja-jp
+  - title: "HoYoWiki: 루시아 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/907?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -74,6 +86,18 @@ sources:
 > 「치사해!! 이건 별빛 기사의 스킬이 아니잖아!」\
 > ——어떤 스킬을 써도 「듀라한의 손날」에 가드당하고 마는 공원 꼬마
 
+## 에이전트 파일
+
+> 「에테리얼 이야기 들어볼래?」\
+> 「하나만 들어봐\~ 하나 들으면 우린 친구, 두 개 들으면 좋은 친구!」\
+> 루시아
+>
+> 「우리 부족은 인적이 드문 공동의 가장자리에 살고 있어」\
+> 「하루가 다르게 변화하는 도시의 모습은 우리에게는 광야의 은하보다도 더 멀게만 느껴져」\
+> 「도시처럼 복잡한 금속 상자는 없다지만 그렇다고 우리가 거북이 등껍질에 글자를 새긴다고 생각하면 안 돼!」\
+> 「뭐라고? 양…피지!?」\
+> 「이 무슨 끔찍한 창조물이란 말인가!!!」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -115,6 +139,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7552 | 618 | 529 |
 | Lv.60 | 5 | 8477 | 683 | 594 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 지원 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -127,6 +161,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.24, 기본 공격력 +50 |
 | 5 | 기본 에너지 자동 회복 +0.12 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 별 궤적 콤보 |
+| 회피 | 회피: 그림자 끌기 / 대시 공격: 빛의 굴절 / 회피 반격: 별가루 메아리 |
+| 지원 스킬 | 빠른 지원: 안개의 충격 / 패링 지원: 환몽의 목소리 / 지원 돌격: 꿈을 그리는 화음 |
+| 특수 스킬 | 특수 스킬: 사신 협주곡·폭풍 / 강화 특수 스킬: 사신 협주곡·여명 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 영롱한 무대 / 궁극기: 거대한 갑옷, 진격! |
+| 핵심 스킬 | 핵심 패시브: 길 잃은 밤의 찬가 / 추가 능력: 긴 밤의 시집 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 비밀 친구 |
+| 2 | 마술의 대가 |
+| 3 | 최고의 파트너 |
+| 4 | 심야 시간 |
+| 5 | 꿈세계 파수꾼 |
+| 6 | 영원히 끝나지 않는 여정 |
 
 ## 변조 채널
 

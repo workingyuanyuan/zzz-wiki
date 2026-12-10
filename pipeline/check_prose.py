@@ -16,11 +16,13 @@ Each hit is one of:
            it covers, how many pages a section has. The header's "unofficial" label and
            llms.txt say it is unofficial; the description says what the page is about.
 With no argument (as in `pnpm verify`), checks every page except zh-cn/, which a script writes
-from zh-tw/. The site shows none of the game's own text, so every body line is checked except
-footnote lines.
+from zh-tw/. Every body line is checked except footnote lines, with the names read from HoYoWiki
+(records/hoyowiki.json: skill, Mindscape Cinema, material and enemy names, as each edition writes
+them) taken out of the line first.
 A line that must keep a hit carries the marker <!-- keep --> nowhere: rewrite it instead, or
 add the page to ALLOW below with the reason.
 """
+import json
 import os
 import pathlib
 import re
@@ -69,15 +71,42 @@ def body_of(text):
     return text[m.end():] if m else text
 
 
+HW_PATH = pathlib.Path(__file__).resolve().parent.parent / 'records' / 'hoyowiki.json'
+HW = json.loads(HW_PATH.read_text(encoding='utf8')) if HW_PATH.exists() else None
+
+
+def source_names(rel, key):
+    """The names a page gives as HoYoWiki's edition writes them (longest first), or the English ones it falls back to."""
+    if not HW:
+        return []
+    keys = [key, 'en']
+    if rel == 'enemies.md':
+        names = [e['name'].get(k) for e in HW['enemies'] for k in keys]
+    else:
+        m = re.fullmatch(r'agents/([a-z0-9-]+)\.md', rel)
+        r = next((a for a in HW['agents'].values() if m and a['slug'] == m.group(1)), None)
+        if not r:
+            return []
+        names = [n for g in r['skills'].values() for k in keys for n in (g.get(k) or [])]
+        names += [n for k in keys for n in (r['mindscapes'].get(k) or [])]
+        if r.get('promotion'):
+            names += [st['item'].get(k) for st in HW['promotion'][r['promotion']]['steps'] for k in keys]
+    return sorted({n for n in names if n}, key=len, reverse=True)
+
+
 def check(path):
     norm = path.replace(os.sep, '/')
     rel = re.sub(r'^.*?src/content/docs/(zh-tw/|ja/|ko/)?', '', norm)
+    lang = re.search(r'src/content/docs/(zh-tw|ja|ko)/', norm)
+    names = source_names(rel, lang.group(1) if lang else 'en')
     allowed = ALLOW.get(rel, set())
     jako = re.search(r'src/content/docs/(ja|ko)/', norm) is not None
     hits = []
     for n, line in enumerate(body_of(open(path, encoding='utf8').read()).split('\n'), 1):
         if re.match(r'\[\^\w+\]:', line) or line.startswith('>'):
             continue
+        for name in names:
+            line = line.replace(name, ' ')
         for kind, pats in PATTERNS.items():
             if kind in allowed:
                 continue

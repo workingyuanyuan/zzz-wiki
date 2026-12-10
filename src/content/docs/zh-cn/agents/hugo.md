@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165798
   - title: "《绝区零》雨果角色展示｜末日领衔主犯"
     url: https://zenless.hoyoverse.com/en-us/news/155814
+  - title: "代理人档案｜雨果"
+    url: https://zenless.hoyoverse.com/en-us/news/154600
+  - title: "HoYoWiki：雨果（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=en-us
+  - title: "HoYoWiki：雨果（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=zh-tw
+  - title: "HoYoWiki：雨果（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=zh-cn
+  - title: "HoYoWiki：雨果（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=ja-jp
+  - title: "HoYoWiki：雨果（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/707?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -76,6 +88,14 @@ sources:
 > 「认识假币，防范假币。爱护丁尼，人人有责。」\
 > ——新艾利都治安局提醒您
 
+## 代理人档案
+
+> 「亲爱的朋友，我必如雪崩再来。」\
+> 雨果
+>
+> 「这个世界并不公平。正因如此，我们才需要采取一些必要的手段——」\
+> 「哈哈，只是随意说笑而已。像我这样手无缚鸡之力的绅士，自然不会做出什么失礼的行为…您说对吧？」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -117,6 +137,16 @@ sources:
 | Lv.50 | 5 | 7074 | 763 | 549 |
 | Lv.60 | 5 | 7940 | 844 | 616 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶强攻认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶强攻认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶强攻认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -129,6 +159,28 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：暗渊四重奏 / 普通攻击：暗渊协奏曲 |
+| 闪避 | 闪避：诡影 / 冲刺攻击：诡影·破 / 闪避反击：诡影·斩 |
+| 支援技 | 快速支援：葬歌 / 招架支援：死期未至 / 支援突击：王牌反转 |
+| 特殊技 | 特殊技：魂狩·断罪 / 强化特殊技：魂狩·惩戒 |
+| 连携技与终结技 | 连携技：命运戏法 / 终结技：渎神者 |
+| 核心技 | 核心被动：终末裁决 / 额外能力：终焉序曲 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 仇恨之子 |
+| 2 | 内在小孩 |
+| 3 | 毒树之果 |
+| 4 | 拟剧论 |
+| 5 | 涅槃 |
+| 6 | 荆棘王冠 |
 
 ## 调频频段
 

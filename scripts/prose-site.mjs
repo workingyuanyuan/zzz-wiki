@@ -2,21 +2,37 @@
 //
 // - derived: locales a script writes from another (Simplified Chinese from Traditional);
 //   their prose is the source locale's, converted, and is read there.
-// - skip(path, lang): text a page shows as its source gives it. The agents' introductions are in
+// - skip(path, lang): text a page shows as its source gives it. The agents' introductions and Agent Records are in
 //   blockquotes, which prose-review.mjs leaves out already; the titles of the official video posts,
 //   which an agent page links as its edition gives them (records/agents.json, pipeline/news.py), are
-//   skipped here.
+//   skipped here, and so are the names read from HoYoWiki (records/hoyowiki.json): skill, Mindscape Cinema,
+//   material and enemy names, which the pages give as each edition writes them.
 
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 
 const AGENTS = JSON.parse(readFileSync(new URL('../records/agents.json', import.meta.url), 'utf8'));
 const KEY = { 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja', ko: 'ko' };
+const HW_FILE = new URL('../records/hoyowiki.json', import.meta.url);
+const HW = existsSync(HW_FILE) ? JSON.parse(readFileSync(HW_FILE, 'utf8')) : null;
+// Every name HoYoWiki gives for one agent, or for the enemy list, in one edition.
+const hwNames = (slug, k) => {
+	if (!HW) return [];
+	if (!slug) return HW.enemies.map((e) => e.name[k]).filter(Boolean);
+	const r = Object.values(HW.agents).find((a) => a.slug === slug);
+	if (!r) return [];
+	const skills = Object.values(r.skills).flatMap((g) => g[k] ?? []);
+	const items = r.promotion ? HW.promotion[r.promotion].steps.map((st) => st.item[k]).filter(Boolean) : [];
+	return [...skills, ...(r.mindscapes[k] ?? []).filter(Boolean), ...items];
+};
 
 export default {
 	derived: ['zh-cn'],
 	skip(path) {
+		const e = String(path).match(/^(?:(zh-tw|zh-cn|ja|ko)\/)?enemies\/?$/);
+		if (e) return hwNames(null, KEY[e[1]] ?? 'en');
 		const m = String(path).match(/^(?:(zh-tw|zh-cn|ja|ko)\/)?agents\/([a-z0-9-]+)\/?$/);
 		const agent = m && AGENTS.find((a) => a.slug === m[2]);
-		return agent ? agent.videos.map((v) => v.title[KEY[m[1]] ?? 'en']) : [];
+		const k = m ? KEY[m[1]] ?? 'en' : 'en';
+		return agent ? [...agent.videos.map((v) => v.title[k]), ...hwNames(agent.slug, k)] : [];
 	},
 };

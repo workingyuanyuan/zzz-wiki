@@ -35,6 +35,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125137
   - title: "Qingyi Character Demo - \"Youthful Appearance, Old Soul\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/125185
+  - title: "Agent Record | Qingyi"
+    url: https://zenless.hoyoverse.com/en-us/news/124671
+  - title: "HoYoWiki, Qingyi (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=en-us
+  - title: "HoYoWiki, Qingyi (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=zh-tw
+  - title: "HoYoWiki, Qingyi (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=zh-cn
+  - title: "HoYoWiki, Qingyi (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=ja-jp
+  - title: "HoYoWiki, Qingyi (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -78,6 +90,15 @@ sources:
 > "It seems, Master, that you are well-versed in not only principles but also current affairs."\
 > — Quote from a historical martial arts movie
 
+## Agent Record
+
+> "A chance encounter, just as I had hoped."\
+> Qingyi
+>
+> "Slacking off? I don't get it... There's still so much I have yet to learn about youth slang."\
+> "I may be on autopilot, but I'm still making progress at work."\
+> "Well, since there's nothing left to do, I shall take my leave."
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -120,6 +141,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7350 | 618 | 545 |
 | Lv. 60 | 5 | 8250 | 683 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Stun Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Stun Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Stun Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Buster Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Buster Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -132,6 +163,26 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
 | 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
 | 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Dodge | Dodge: Swan Song / Dash Attack: Breach / Dodge Counter: Lingering Sentiments |
+| Assist | Quick Assist: Wind Through the Pines / Defensive Assist: Graceful Embellishment / Assist Follow-Up: Song of the Clear River |
+| Chain Attack and Ultimate | Chain Attack: Tranquil Serenade / Ultimate: Eight Sounds of Ganzhou |
+| Core Skill | Core Passive: Eternal Seasons / Additional Ability: Three Verses of Farewell at Yang Pass |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Insulation Breakdown |
+| 2 | Minimal Effort, Maximum Impact |
+| 3 | Drink Hot Water |
+| 4 | Stable Arc Barrier |
+| 5 | Youthful Spirit |
+| 6 | Eight Meridians |
 
 ## Signal Search channels
 

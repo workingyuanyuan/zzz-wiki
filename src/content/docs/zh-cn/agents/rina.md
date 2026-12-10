@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166194
   - title: "《绝区零》丽娜角色展示｜访客安全守则"
     url: https://zenless.hoyoverse.com/en-us/news/124213
+  - title: "HoYoWiki：丽娜（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=en-us
+  - title: "HoYoWiki：丽娜（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=zh-tw
+  - title: "HoYoWiki：丽娜（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=zh-cn
+  - title: "HoYoWiki：丽娜（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=ja-jp
+  - title: "HoYoWiki：丽娜（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -124,6 +134,16 @@ sources:
 | Lv.50 | 5 | 7669 | 581 | 535 |
 | Lv.60 | 5 | 8609 | 642 | 600 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶支援认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶支援认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶支援认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 统御者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 统御者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -136,6 +156,28 @@ sources:
 | 4 | 基础攻击力 +25 | 穿透率 +9.6%、基础攻击力 +50 |
 | 5 | 穿透率 +4.8% | 穿透率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 穿透率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：痛打呆子 / 普通攻击：赶走傻瓜 |
+| 闪避 | 闪避：抚平裙摆 / 冲刺攻击：突然惊吓 / 闪避反击：邦布回魂 |
+| 支援技 | 快速支援：二拍的阿勒芒德 / 回避支援：三拍的库朗特 / 支援突击：四拍的加沃特 |
+| 特殊技 | 特殊技：砸扁笨蛋 / 强化特殊技：笨蛋消失魔法 |
+| 连携技与终结技 | 连携技：侍者守则 / 终结技：女王的侍从们 |
+| 核心技 | 核心被动：迷你毁灭拍档 / 额外能力：完美舞会 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 双人领舞 |
+| 2 | 主人的典范 |
+| 3 | 女仆长的专长 |
+| 4 | 针与锤 |
+| 5 | 完美主义女仆长 |
+| 6 | 雷雨夜惊魂 |
 
 ## 调频频段
 

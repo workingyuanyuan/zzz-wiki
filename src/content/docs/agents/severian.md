@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "Version 3.3 \"Journey to the Sky\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "Agent Record | Severian"
+    url: https://zenless.hoyoverse.com/en-us/news/166054
+  - title: "HoYoWiki, Severian (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=en-us
+  - title: "HoYoWiki, Severian (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=zh-tw
+  - title: "HoYoWiki, Severian (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=zh-cn
+  - title: "HoYoWiki, Severian (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=ja-jp
+  - title: "HoYoWiki, Severian (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1202?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -76,6 +88,14 @@ sources:
 > "The commissioner... seems to be watering my tomatoes and Senior Qingyi's plants when everyone's out on field duty? Though I can't exactly prove it. I still can't imagine discussing anything with him beyond work..."\
 > — Zhu Yuan
 
+## Agent Record
+
+> "Public Security Commissioner, Severian Lowell. No need for pleasantries — what's the situation?"\
+> Severian Lowell
+>
+> "During the last joint operation, your squad served as the vanguard unit and performed admirably during the breach, Zhu Yuan. But that does not mean you all can act recklessly before the support unit arrives."\
+> "The whole team shall receive two days' paid suspension. Go home, get yourselves sorted, then report back."
+
 ## Base stats
 
 Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
@@ -111,6 +131,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6972 | 776 | 540 |
 | Lv. 60 | 5 | 7826 | 858 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -123,6 +153,27 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT DMG +19.2%, Base ATK +50 |
 | 5 | CRIT DMG +9.6% | CRIT DMG +28.8%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT DMG +28.8%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Swift Edge / Basic Attack: Raging Whirlwind / Basic Attack: Azure Wind's Shadowhunt |
+| Dodge | Dodge: Windshift / Dash Attack: Sheer Assault / Dodge Counter: Fatal End / Dodge: Spontaneity |
+| Special Attack | Special Attack: Gale Rend / EX Special Attack: Swiftwind Rupture |
+| Chain Attack and Ultimate | Chain Attack: Coldblade Reap / Ultimate: Annihilating Windstorm |
+| Core Skill | Core Passive: Endless Breeze / Additional Ability: Optimal Setup |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Double Espresso |
+| 2 | Reins of Reason |
+| 3 | The Last Light |
+| 4 | Between Light and Shadow |
+| 5 | A Heart Above 0°C |
+| 6 | Beneath a Little Star |
 
 ## Signal Search channels
 

@@ -32,6 +32,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165922
   - title: "주연 캐릭터 플레이 「전천후 치안관, 주연!」 | 〈젠레스 존 제로〉"
     url: https://zenless.hoyoverse.com/en-us/news/124942
+  - title: "HoYoWiki: 주연 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=en-us
+  - title: "HoYoWiki: 주연 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=zh-tw
+  - title: "HoYoWiki: 주연 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=zh-cn
+  - title: "HoYoWiki: 주연 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=ja-jp
+  - title: "HoYoWiki: 주연 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -113,6 +123,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 6666 | 763 | 535 |
 | Lv.60 | 5 | 7482 | 844 | 600 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 강공 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 강공 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 강공 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 선구자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 선구자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -125,6 +145,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 피해 +19.2%, 기본 공격력 +50 |
 | 5 | 치명타 피해 +9.6% | 치명타 피해 +28.8%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 피해 +28.8%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 꼼짝 마! / 일반 공격: 저항 금지 |
+| 회피 | 회피: 우회 / 대시 공격: 화력 기습 / 대시 공격: 화력 제압 / 회피 반격: 화력 폭발 |
+| 지원 스킬 | 빠른 지원: 엄호 사격 / 회피 지원: 경계 지원 / 지원 돌격: 정당 방위 |
+| 특수 스킬 | 특수 스킬: 벅샷 사격 / 강화 특수 스킬: 벅샷 연사 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 섬멸 모드 / 궁극기: 섬멸 모드 MAX |
+| 핵심 스킬 | 핵심 패시브: 특수 탄약 / 추가 능력: 무장 협력 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 빠른 장전 |
+| 2 | 에테르 잔해 |
+| 3 | 치안관 특훈 |
+| 4 | 에테르 침투 |
+| 5 | 특근 경력 |
+| 6 | 확장 에너지팩-3형 |
 
 ## 변조 채널
 

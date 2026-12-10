@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/129605
   - title: "생일 축하해, 소우카쿠 | 단짠단짠 무한동력"
     url: https://zenless.hoyoverse.com/en-us/news/162249
+  - title: "HoYoWiki: 소우카쿠 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=en-us
+  - title: "HoYoWiki: 소우카쿠 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=zh-tw
+  - title: "HoYoWiki: 소우카쿠 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=zh-cn
+  - title: "HoYoWiki: 소우카쿠 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=ja-jp
+  - title: "HoYoWiki: 소우카쿠 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -117,6 +127,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7150 | 535 | 532 |
 | Lv.60 | 5 | 8025 | 590 | 597 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 지원 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -129,6 +149,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.24, 기본 공격력 +50 |
 | 5 | 기본 에너지 자동 회복 +0.12 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 모치츠키 / 일반 공격: 모치츠키(서리로 물든 깃발) |
+| 회피 | 회피: 한입만 / 대시 공격: 반띵 / 대시 공격: 반띵(서리로 물든 깃발) / 회피 반격: 내 간식이거든! |
+| 지원 스킬 | 빠른 지원: 2인 세트 / 패링 지원: 방어 전술 / 지원 돌격: 휘몰아치는 타격 |
+| 특수 스킬 | 특수 스킬: 도시락 후\~ 후\~ / 강화 특수 스킬: 벌레 쫓기 / 특수 스킬: 모두 모여! |
+| 콤보 스킬·궁극기 | 콤보 스킬: 닭죽탕 / 궁극기: 닭죽탕 곱빼기 |
+| 핵심 스킬 | 핵심 패시브: 고주파 칼날 / 추가 능력: 단체급식 세트 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 격려의 합류 |
+| 2 | 실험형 충전 모듈 |
+| 3 | 식대 |
+| 4 | 저체온증 |
+| 5 | 야식 복지 |
+| 6 | 북풍의 습격 |
 
 ## 변조 채널
 

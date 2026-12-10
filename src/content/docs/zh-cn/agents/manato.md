@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "生日快乐狛野真斗｜骗局下的惊喜"
     url: https://zenless.hoyoverse.com/en-us/news/161816
+  - title: "代理人档案｜狛野真斗"
+    url: https://zenless.hoyoverse.com/en-us/news/158969
+  - title: "HoYoWiki：真斗（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=en-us
+  - title: "HoYoWiki：真斗（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=zh-tw
+  - title: "HoYoWiki：真斗（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=zh-cn
+  - title: "HoYoWiki：真斗（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=ja-jp
+  - title: "HoYoWiki：真斗（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -78,6 +90,15 @@ sources:
 >
 > 「还不明白吗，我们之间的差距。我能纯粹地为了『狛野真斗』挥剑，而你不能。」\
 > ——迷雾中折射的「梦」
+
+## 代理人档案
+
+> 「万一有什么麻烦，就站到我身后吧。」\
+> 狛野真斗
+>
+> 「虽然怪啖屋的名字听着吓人，成员们还总谈论一些不着边际的怪事…」\
+> 「但其实大家都是很温暖的伙伴。」\
+> 「噢，他们帮忙推荐的兼职也很有性价比！」
 
 ## 基础属性
 
@@ -126,6 +147,28 @@ sources:
 | 4 | 基础攻击力 +25 | 生命值百分比 +12%、基础攻击力 +50 |
 | 5 | 生命值百分比 +6% | 生命值百分比 +18%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 生命值百分比 +18%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：炽风斩 / 普通攻击：炽风·胧切 |
+| 闪避 | 闪避：曜刃 / 冲刺攻击：曜刃·残心 / 闪避反击：曜刃·掠阵 |
+| 支援技 | 快速支援：孤影·归阵 / 招架支援：孤影·岳峙 / 支援突击：孤影·断獠 |
+| 特殊技 | 特殊技：归烬 / 特殊技：归烬·舍身 / 强化特殊技：归烬·天坠 |
+| 连携技与终结技 | 连携技：极炽炎爆 / 终结技：无想荒魂 |
+| 核心技 | 核心被动：熔锋之势 / 额外能力：复燃之心 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 流浪生存法则 |
+| 2 | 昼夜、厨房与爱 |
+| 3 | 踏入怪谈世界 |
+| 4 | 幼年的誓言 |
+| 5 | 孤影归群 |
+| 6 | 越过昔年梦 |
 
 ## 调频频段
 

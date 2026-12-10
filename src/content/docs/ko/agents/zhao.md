@@ -29,6 +29,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166760
   - title: "자오 캐릭터 플레이 「토끼 아가씨의 고민 상담소」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/161782
+  - title: "에이전트 파일 | 자오"
+    url: https://zenless.hoyoverse.com/en-us/news/160862
+  - title: "HoYoWiki: 자오 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=en-us
+  - title: "HoYoWiki: 자오 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=zh-tw
+  - title: "HoYoWiki: 자오 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=zh-cn
+  - title: "HoYoWiki: 자오 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=ja-jp
+  - title: "HoYoWiki: 자오 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/960?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -72,6 +84,16 @@ sources:
 > 「인간은 크기가 다른 추에 불과해. 충분한 무게를 가지고 있지 않다면, 저울이 네 쪽으로 기울 리 없잖아?」\
 > ——언제나 「공평함」을 신봉하는, 그 늪
 
+## 에이전트 파일
+
+> 「이왕 오셨으니, 저랑 거래 하나 하실래요?」\
+> 자오
+>
+> 「출처가 불분명한 이 데니들을 『운명의 선물』이라고 생각하셨나요?」\
+> 「정말 낭만적인 생각이네요. 하지만 운명은 당신 마음대로 이용할 수 있는 호구 같은 게 아니에요」\
+> 「운명은 가치 있는 영혼만을 주목하여 보상을 내리죠. 그렇지 않으면, 모든 걸 회수할 뿐이에요」\
+> 「심판을 맞이할, 충분한 칩을 준비하셨나요?」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -113,6 +135,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 8122 | 625 | 625 |
 | Lv.60 | 5 | 9117 | 690 | 701 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Defender Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -125,6 +157,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | HP 백분율 +12%, 기본 공격력 +50 |
 | 5 | HP 백분율 +6% | HP 백분율 +18%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | HP 백분율 +18%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 냉엄한 심판 / 일반 공격: 최후의 심판 |
+| 회피 | 회피: 날쌘 토끼 걸음 / 대시 공격: 깡총 대시 / 회피 반격: 찰나의 섬광 |
+| 지원 스킬 | 등장 스킬: 서리 폭발 / 빠른 지원: 보완 / 패링 지원: 압도적인 서리달 / 지원 돌격: 차가운 빛의 반조 |
+| 특수 스킬 | 특수 스킬: 쇄빙의 한기 / 강화 특수 스킬: 얼어붙은 땅 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 임시 협력 / 궁극기: 토끼 연참 |
+| 핵심 스킬 | 핵심 패시브: 최고의 동료 / 추가 능력: 응집력 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 냉혹한 심판 |
+| 2 | 검은 가지 선배 |
+| 3 | 서리달의 얼음날 |
+| 4 | 가벼운 발자국 |
+| 5 | 털북숭이 청취자 |
+| 6 | 무가치도 가치다 |
 
 ## 변조 채널
 

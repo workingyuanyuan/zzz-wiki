@@ -35,6 +35,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163609
   - title: "《绝区零》「扳机」角色展示｜特别营救"
     url: https://zenless.hoyoverse.com/en-us/news/155234
+  - title: "代理人档案｜「扳机」"
+    url: https://zenless.hoyoverse.com/en-us/news/129653
+  - title: "HoYoWiki：「扳机」（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=en-us
+  - title: "HoYoWiki：「扳机」（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=zh-tw
+  - title: "HoYoWiki：「扳机」（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=zh-cn
+  - title: "HoYoWiki：「扳机」（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=ja-jp
+  - title: "HoYoWiki：「扳机」（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -78,6 +90,15 @@ sources:
 > 「20个红豆包在8秒前瞬间售罄，而街头已经难以寻到红豆包的香气，看来…遇到对手了。」\
 > ——月城柳
 
+## 代理人档案
+
+> 「我，看到你了。」\
+> 扳机
+>
+> 「我会找到引发旧都陷落的真正罪魁祸首，让他们得到应有的报应。」\
+> 「如果引渡我前往真相的船夫要向我收取代价…我可以押上我的这条性命。」\
+> 「让守护的意志驾驭仇恨，我便拥有了瞄向真相的准心。」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -119,6 +140,16 @@ sources:
 | Lv.50 | 5 | 7058 | 612 | 535 |
 | Lv.60 | 5 | 7923 | 675 | 600 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶击破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶击破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶击破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 破阵者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 破阵者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -131,6 +162,28 @@ sources:
 | 4 | 基础攻击力 +25 | 基础冲击力 +12、基础攻击力 +50 |
 | 5 | 基础冲击力 +6 | 基础冲击力 +18、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础冲击力 +18、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：冷膛射击 / 普通攻击：无音狙杀 / 普通攻击：协奏狙杀 / 普通攻击：协奏狙杀·冥狱 |
+| 闪避 | 闪避：魂隐 / 冲刺攻击：怨魂返 / 闪避反击：极魂罚 |
+| 支援技 | 快速支援：冷枪援护 / 招架支援：死线偏移 / 支援突击：殛雷穿心 |
+| 特殊技 | 特殊技：幽闪 / 强化特殊技：幽闪花葬 |
+| 连携技与终结技 | 连携技：冥河之引 / 终结技：冥府挽歌 |
+| 核心技 | 核心被动：破隙幽瞳 / 额外能力：灵目银灯 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 精准感知 |
+| 2 | 「以太视域」 |
+| 3 | 《归乡》 |
+| 4 | 匿息隐踪 |
+| 5 | 锁定的意志 |
+| 6 | 冥河彼岸 |
 
 ## 调频频段
 

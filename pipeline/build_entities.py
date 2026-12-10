@@ -229,15 +229,16 @@ def main() -> int:
                 sys.exit(f"{a['name']['en']}: {s_} by promotion does not add up to the Lv. 1 / Lv. 60 values")
     agents.sort(key=lambda a: (tuple(int(x) for x in a["release"]["version"].split(".")), a["release"]["date"] or "", a["id"]))
 
-    # Birthdays and official videos from the news channel (pipeline/news.py), in five editions.
+    # Birthdays, official videos and Agent Records from the news channel (pipeline/news.py), in five editions.
     news_items = {k: load(OFFICIAL / f"news-{e}.json") for k, e in news.EDITIONS.items()}
     official_names = {(json.loads(x["sExt"]).get(f) or "").strip().lower() for x in chars["en"] for f in ("chara-name-en", "chara-name")}
     official_names |= {locs["en"].get(v["Name"], "").lower() for v in avatars.values()}
     official_names.discard("")
-    birthdays, videos, news_left_out = news.posts(news_items, agents, unreleased, official_names)
+    birthdays, videos, records, news_left_out = news.posts(news_items, agents, unreleased, official_names)
     for a in agents:
         a["birthday"] = birthdays.get(a["id"])
         a["videos"] = videos.get(a["id"], [])
+        a["record"] = records.get(a["id"])
 
     sig = {a["signature_w_engine"]: a["id"] for a in agents if a["signature_w_engine"]}
     wengines = []
@@ -275,7 +276,8 @@ def main() -> int:
     print("introduction left out, names an unreleased entry:", left_out)
     print("no birthday post:", [a["name"]["en"] for a in agents if not a["birthday"]])
     print("videos:", sum(len(a["videos"]) for a in agents), "for", sum(bool(a["videos"]) for a in agents), "agents")
-    print("news post left out, names an unreleased entry:", news_left_out)
+    print("Agent Records:", sum(bool(a["record"]) for a in agents), "agents; none for", [a["name"]["en"] for a in agents if not a["record"]])
+    print("news post left out (names an unreleased entry, or a name no official post ties to an agent):", news_left_out)
     print("no faction:", sorted({(a["name"]["en"], a["faction_channel"]) for a in agents if not a["faction"]}))
     return 0
 

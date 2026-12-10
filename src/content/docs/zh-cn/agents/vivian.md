@@ -36,6 +36,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163441
   - title: "《绝区零》薇薇安角色展示｜花束般的眷恋"
     url: https://zenless.hoyoverse.com/en-us/news/155580
+  - title: "代理人档案｜薇薇安"
+    url: https://zenless.hoyoverse.com/en-us/news/154599
+  - title: "HoYoWiki：薇薇安（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=en-us
+  - title: "HoYoWiki：薇薇安（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=zh-tw
+  - title: "HoYoWiki：薇薇安（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=zh-cn
+  - title: "HoYoWiki：薇薇安（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=ja-jp
+  - title: "HoYoWiki：薇薇安（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -79,6 +91,15 @@ sources:
 > 嗯呢！嗯呢嗯呢！（不管捡到什么东西她都会送来治安局呢！哪怕是飞丢的气球，她也会送来！）\
 > ——光映广场治安布
 
+## 代理人档案
+
+> 「不要关上窗，飞鸟会衔来爱意，衔走死亡。」\
+> 薇薇安
+>
+> 「强盗？小偷？随你怎么叫，我从不和垃圾争辩。」\
+> 「我的阳伞，只会与『法厄同』大人共撑。」\
+> 「真希望『法厄同』大人的目光只在我身上停留。」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -120,6 +141,16 @@ sources:
 | Lv.50 | 5 | 6836 | 728 | 540 |
 | Lv.60 | 5 | 7673 | 805 | 606 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶异常认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶异常认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶异常认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -132,6 +163,28 @@ sources:
 | 4 | 基础攻击力 +25 | 异常掌控 +24、基础攻击力 +50 |
 | 5 | 异常掌控 +12 | 异常掌控 +36、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 异常掌控 +36、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：翎羽拂击 / 普通攻击：淑女礼仪 · 舞步 / 普通攻击：裙裾浮游 · 悬落 / 普通攻击：落羽生花 |
+| 闪避 | 闪避：流光 / 冲刺攻击：银刺舞曲 / 闪避反击：羽刃反振 / 闪避：淑女滑步 |
+| 支援技 | 快速支援：凛羽之护 / 招架支援：银伞列阵 / 支援突击：裁决羽刃 |
+| 特殊技 | 特殊技：银羽咏叹 / 强化特殊技：堇花悼亡 |
+| 连携技与终结技 | 连携技：星羽和声 / 终结技：飞鸟鸣颂 |
+| 核心技 | 核心被动：命运悲歌 / 额外能力：预言之泪 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 《在春天走进果园》 |
+| 2 | 《暴风雨夜，暴风雨夜》 |
+| 3 | 《另一个，同一个》 |
+| 4 | 《苇间风》 |
+| 5 | 《十四行诗》 |
+| 6 | 《薇薇安》 |
 
 ## 调频频段
 

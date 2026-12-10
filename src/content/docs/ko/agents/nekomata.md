@@ -35,6 +35,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165427
   - title: "거절할 수 없는 제안 | 〈젠레스 존 제로〉 네코마타 캐릭터 플레이"
     url: https://zenless.hoyoverse.com/en-us/news/122977
+  - title: "HoYoWiki: 네코마타 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=en-us
+  - title: "HoYoWiki: 네코마타 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=zh-tw
+  - title: "HoYoWiki: 네코마타 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=zh-cn
+  - title: "HoYoWiki: 네코마타 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=ja-jp
+  - title: "HoYoWiki: 네코마타 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -120,6 +130,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 6735 | 755 | 523 |
 | Lv.60 | 5 | 7560 | 835 | 587 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 강공 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 강공 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 강공 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 선구자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 선구자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -132,6 +152,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 확률 +9.6%, 기본 공격력 +50 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 확률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 냥냥 할퀴기 / 일반 공격: 적색 칼날 |
+| 회피 | 회피: 안 맞지옹\~ / 대시 공격: 어디 보는 거냐? / 회피 반격: 허영의 발톱 |
+| 지원 스킬 | 빠른 지원: 발톱 좀 빌릴게 / 패링 지원: 스트레스 방어 / 지원 돌격: 재빠른 그림자 |
+| 특수 스킬 | 특수 스킬: 기습 / 강화 특수 스킬: 앙\~칼진 기습! |
+| 콤보 스킬·궁극기 | 콤보 스킬: 발톱 휘두르기 / 궁극기: 발톱 강습 |
+| 핵심 스킬 | 핵심 패시브: 살금살금 고양이 걸음 / 추가 능력: 캣워크 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 새 사냥 기술 |
+| 2 | 쥐와 고양이 |
+| 3 | 호기심 많은 왼쪽 꼬리 |
+| 4 | 발톱 갈기 |
+| 5 | 행운의 오른쪽 꼬리 |
+| 6 | 포식자의 혈통 |
 
 ## 변조 채널
 

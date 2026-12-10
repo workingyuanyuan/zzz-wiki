@@ -35,6 +35,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164610
   - title: "Aria Character Demo - \"Prelude: Mechanical Desire\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/162972
+  - title: "Agent Record | Aria"
+    url: https://zenless.hoyoverse.com/en-us/news/161813
+  - title: "HoYoWiki, Aria (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=en-us
+  - title: "HoYoWiki, Aria (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=zh-tw
+  - title: "HoYoWiki, Aria (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=zh-cn
+  - title: "HoYoWiki, Aria (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=ja-jp
+  - title: "HoYoWiki, Aria (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -79,6 +91,15 @@ sources:
 > "Mom! There was this super pretty lady in the Hollow just now... She saved me while singing and dancing!"\
 > — Ethereals may not be into music, but luckily, Aria's got some pretty metal skills up her sleeve
 
+## Agent Record
+
+> "Together, let's create the most bea\~utiful stage in the world!"\
+> Aria
+>
+> "When delusion spreads, everything around you turns into a hazy kaleidoscope of colors..."\
+> "So leave your worries at the door! Follow me, and let's dive into the world of music\~"\
+> "Lights, music! 3, 2, 1... Angels of Delusion!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -120,6 +141,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6904 | 713 | 552 |
 | Lv. 60 | 5 | 7749 | 788 | 619 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -132,6 +163,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Mastery +24, Base ATK +50 |
 | 5 | Anomaly Mastery +12 | Anomaly Mastery +36, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Mastery +36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Sweet Melody / Basic Attack: Perfect Pitch |
+| Dodge | Dodge: On-Beat Precision / Dash Attack: Silky-Smooth Combo / Dodge Counter: Slide-Shift Variation |
+| Assist | Quick Assist: Shatter Fantasy / Defensive Assist: Clutch Save / Assist Follow-Up: Encore Song |
+| Special Attack | Special Attack: Full-Sugar Electronica / Special Attack: Full-Sugar Electronica - No Ice / EX Special Attack: Fall Into Delusion / EX Special Attack: Instantly Hooked |
+| Chain Attack and Ultimate | Chain Attack: Dream Collab / Ultimate: 100% Energy |
+| Core Skill | Core Passive: Innate Stage Presence / Additional Ability: Collaborative Stage |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Energetic Sound Waves |
+| 2 | Fantastical Beat |
+| 3 | Delulu |
+| 4 | Mechanical Angel |
+| 5 | Tears in the Rain |
+| 6 | Construct's Dream |
 
 ## Signal Search channels
 

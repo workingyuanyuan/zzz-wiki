@@ -41,6 +41,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127292
   - title: "Hoshimi Miyabi Character Demo - \"Everlasting Training\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/127464
+  - title: "Agent Record | Hoshimi Miyabi"
+    url: https://zenless.hoyoverse.com/en-us/news/126839
+  - title: "HoYoWiki, Miyabi (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=en-us
+  - title: "HoYoWiki, Miyabi (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=zh-tw
+  - title: "HoYoWiki, Miyabi (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=zh-cn
+  - title: "HoYoWiki, Miyabi (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=ja-jp
+  - title: "HoYoWiki, Miyabi (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -87,6 +99,15 @@ sources:
 > "Thank you so much, Commander. Behind you... Is that, uh... an eye Thiren?"\
 > — A survivor rescued from the Hollows by Miyabi
 
+## Agent Record
+
+> "Order cannot be broken."\
+> Hoshimi Miyabi
+>
+> "Simply imitating the swordsmanship of the strong will ultimately not lead to greatness."\
+> "It's like the newly bought photocopier in the office. It may be energy-efficient and eco-friendly, but its impassionate replications only add meaningless noise and distortion."\
+> "This noise will become your weakness. You must not get careless."
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -129,6 +150,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 728 | 540 |
 | Lv. 60 | 5 | 7673 | 805 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -141,6 +172,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Proficiency +60, Base ATK +50 |
 | 5 | Anomaly Proficiency +30 | Anomaly Proficiency +90, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Proficiency +90, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Kazahana / Basic Attack: Shimotsuki |
+| Dodge | Dodge: Mizutori / Dash Attack: Fuyubachi / Dodge Counter: Kan Suzume |
+| Assist | Quick Assist: Dancing Petals / Defensive Assist: Drifting Petals / Assist Follow-Up: Falling Petals |
+| Special Attack | Special Attack: Miyuki / EX Special Attack: Hisetsu |
+| Chain Attack and Ultimate | Chain Attack: Spring's Call / Ultimate: Lingering Snow |
+| Core Skill | Core Passive: Searing Cold / Additional Ability: Bask in Frost |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Frost Atop the Snow |
+| 2 | Breath Technique |
+| 3 | Martial Discipline |
+| 4 | Rupture |
+| 5 | Anniversary |
+| 6 | Prodigious Talent |
 
 ## Signal Search channels
 

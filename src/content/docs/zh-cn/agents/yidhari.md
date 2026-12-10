@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163171
   - title: "《绝区零》伊德海莉角色展示｜自导自演"
     url: https://zenless.hoyoverse.com/en-us/news/160720
+  - title: "代理人档案｜伊德海莉"
+    url: https://zenless.hoyoverse.com/en-us/news/158970
+  - title: "HoYoWiki：伊德海莉（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=en-us
+  - title: "HoYoWiki：伊德海莉（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=zh-tw
+  - title: "HoYoWiki：伊德海莉（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=zh-cn
+  - title: "HoYoWiki：伊德海莉（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=ja-jp
+  - title: "HoYoWiki：伊德海莉（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -75,6 +87,15 @@ sources:
 > 「每道龙骨都已刻上归途，沾了血的那头终究会砸向启程的岸。」\
 > ——带鱼腥味的风推不开盯着海平线的人
 
+## 代理人档案
+
+> 「真希望所有的故事都没有结局，那样我就有了不停翻页的勇气。」\
+> 伊德海莉
+>
+> 「故事是作者对事实进行的浪漫侵蚀。」\
+> 「无论是言之凿凿还是天方夜谭，和真实的距离并不影响故事的好坏。」\
+> 「违和的水位总会随情节的展开退去，请放心地进入我的叙事吧\~」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -116,6 +137,16 @@ sources:
 | Lv.50 | 5 | 7570 | 710 | 399 |
 | Lv.60 | 5 | 8497 | 784 | 448 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶命破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶命破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶命破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 裁决者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 裁决者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -128,6 +159,28 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：碎惘沉击 / 普通攻击：霜寒拥覆 / 霜凝千钧 |
+| 闪避 | 闪避：迁梦 / 冲刺攻击：霜华突撼 / 闪避反击：冰曳回震 |
+| 支援技 | 快速支援：撼霜驰援 / 招架支援：闪震格拒 / 支援突击：冰袭痛击 |
+| 特殊技 | 特殊技：断想 / 强化特殊技：缠霜 / 特殊技：溯寒追碾 / 强化特殊技：极寒重碾 |
+| 连携技与终结技 | 连携技：踱寒践约 / 以太帷幕·涌泉 / 终结技：终幕·惘事渡却 |
+| 核心技 | 核心被动：拾梦空想 / 额外能力：完形叙事 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 过往沉溺于渊下 |
+| 2 | 何人于此遐思 |
+| 3 | 无人聆听的故事 |
+| 4 | 在静默中盛放 |
+| 5 | 并非虚构的慰藉 |
+| 6 | 终逢安宁之梦 |
 
 ## 调频频段
 

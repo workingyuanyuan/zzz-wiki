@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166963
   - title: "Happy Birthday, Phoenix 丨 Prevention is Better than Revival"
     url: https://zenless.hoyoverse.com/en-us/news/167083
+  - title: "Agent Record | Phoenix"
+    url: https://zenless.hoyoverse.com/en-us/news/166053
+  - title: "HoYoWiki, Phoenix (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=en-us
+  - title: "HoYoWiki, Phoenix (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=zh-tw
+  - title: "HoYoWiki, Phoenix (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=zh-cn
+  - title: "HoYoWiki, Phoenix (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=ja-jp
+  - title: "HoYoWiki, Phoenix (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -79,6 +91,15 @@ sources:
 > "...Based on existing experimental data, we can infer that the subject is unable to die. Once their vitals begin to decline, the subject's body passively draws upon concentrated Ether energy reserves, entering a state of 'transcendence'..."\
 > — Experimental report on ◼◼◼◼◼◼◼◼◼◼◼◼◼◼
 
+## Agent Record
+
+> "I'm Phoenix, one of Krampus's... judge, of sorts. Standing around's a little tiring — mind if I sit?"\
+> Phoenix Reffaella
+>
+> "Today's weather is perfect for passing out on the street... Don't worry, I'm just kidding..."\
+> "Three tubes of glucose gel packed, emergency number speed dial added to shortcuts, location sharing turned on for Zhao—"\
+> "Alright, I'm ready to hit the supermarket."
+
 ## Base stats
 
 Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
@@ -114,6 +135,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 721 | 545 |
 | Lv. 60 | 5 | 7673 | 797 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -126,6 +157,26 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Mastery +24, Base ATK +50 |
 | 5 | Anomaly Mastery +12 | Anomaly Mastery +36, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Mastery +36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Sever Life / Basic Attack: Purifying Flame / Basic Attack: Meltdown |
+| Dodge | Dodge: Drifting Sway / Dash Attack: Lunge / Dodge Counter: Twin Passage of Karmic Fire |
+| Assist | Quick Assist: Emergency Aid / Defensive Assist: Patient Turned Doctor / Assist Follow-Up: Regeneration Therapy |
+| Special Attack | Special Attack: Fire Sweep / EX Special Attack: Blazing Slash / EX Special Attack: Dazzling Flare / EX Special Attack: Falling Sun |
+| Chain Attack and Ultimate | Chain Attack: Last-Minute Salvation / Ultimate: Perpetual Resurrection / Soul-Searching Blaze |
+| Core Skill | Core Passive: Nirvana / Additional Ability: Krampus Ace |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 3 | Scarecrow Complex |
+| 4 | Life's End and the Heartless Wonderland |
+| 5 | Carnival of Madness |
+| 6 | Notes From Confinement |
 
 ## Signal Search channels
 

@@ -41,6 +41,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127292
   - title: "《絕區零》星見雅角色展示｜無盡修行"
     url: https://zenless.hoyoverse.com/en-us/news/127464
+  - title: "代理人檔案｜星見雅"
+    url: https://zenless.hoyoverse.com/en-us/news/126839
+  - title: "HoYoWiki：雅（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=en-us
+  - title: "HoYoWiki：雅（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=zh-tw
+  - title: "HoYoWiki：雅（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=zh-cn
+  - title: "HoYoWiki：雅（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=ja-jp
+  - title: "HoYoWiki：雅（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/537?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -86,6 +98,15 @@ sources:
 > 「真的太謝謝您了長官，您身後這位是呃……眼睛希人？」\
 > ——在空洞中從雅的手下獲救的倖存平民
 
+## 代理人檔案
+
+> 「秩序，不可破。」\
+> 星見雅
+>
+> 「一味地模仿強者的劍術終究難成大器。」\
+> 「就像辦公室新買的影印機，雖然是低功耗環保型，但缺少潛心鑽研的粗糙復刻只會徒增無意義的雜點和雜色。」\
+> 「這些雜點將會成為你的弱點，斷不可大意。」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -128,6 +149,16 @@ sources:
 | Lv.50 | 5 | 6836 | 728 | 540 |
 | Lv.60 | 5 | 7673 | 805 | 606 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階異常認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階異常認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階異常認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -140,6 +171,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 異常精通 +60、基礎攻擊力 +50 |
 | 5 | 異常精通 +30 | 異常精通 +90、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 異常精通 +90、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：風花 / 普通攻擊：霜月 |
+| 閃避 | 閃避：水鳥 / 衝刺攻擊：冬蜂 / 閃避反擊：寒雀 |
+| 支援技 | 快速支援：花信風 / 招架支援：花筏 / 支援突擊：花辭 |
+| 特殊技 | 特殊技：深雪 / 強化特殊技：飛雪 |
+| 連攜技與終結技 | 連攜技：春臨 / 終結技：名殘雪 |
+| 核心技 | 核心被動：寒炎 / 額外能力：同沐霜雪 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 雪上加霜 |
+| 2 | 吐納法 |
+| 3 | 武者修養 |
+| 4 | 皸裂 |
+| 5 | 紀念日 |
+| 6 | 天資卓越 |
 
 ## 調頻頻道
 

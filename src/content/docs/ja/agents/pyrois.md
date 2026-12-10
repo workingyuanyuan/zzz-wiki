@@ -24,6 +24,18 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.0「ある夢に遊ぶ者の告白」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/164775
+  - title: "【キャラクター紹介】 エージェントファイル｜ピュロイス"
+    url: https://zenless.hoyoverse.com/en-us/news/163752
+  - title: "HoYoWiki：ピュロイス（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=en-us
+  - title: "HoYoWiki：ピュロイス（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=zh-tw
+  - title: "HoYoWiki：ピュロイス（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=zh-cn
+  - title: "HoYoWiki：ピュロイス（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=ja-jp
+  - title: "HoYoWiki：ピュロイス（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -52,6 +64,12 @@ sources:
 >
 > 刻まれた火傷の痕は今も消えない——
 >
+> 約束された黄金の馬車に、また足をかけるそのときまで。
+
+## エージェントファイル
+
+> 陽射しに焼かれた手綱を握りしめ、\
+> 刻まれた火傷の痕は今も消えない——\
 > 約束された黄金の馬車に、また足をかけるそのときまで。
 
 ## 基礎ステータス
@@ -101,6 +119,28 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 会心率 +9.6%、基礎攻撃力 +50 |
 | 5 | 会心率 +4.8% | 会心率 +14.4%、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 会心率 +14.4%、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：落暉 / 通常攻撃：天光 |
+| 回避 | 回避：薄暮 / ダッシュ攻撃：暁光 / 回避反撃：黎明 |
+| 支援スキル | クイック支援：黄昏の近衛 / パリィ支援：猛獣の鉄盾 / 支援突撃：太陽の再臨 |
+| 特殊スキル | 特殊スキル：残照 / 強化特殊スキル：光華 / 特殊スキル：強襲指令 |
+| 連携スキル・終結スキル | 連携スキル：行軍の儀仗 / 終結スキル：千軍燼滅 / 終結スキル：凱旋 / 終結スキル：光刃無縫 / 終結スキル：永劫幽囚 |
+| コアスキル | コアパッシブ：赫々たる戦車 / 追加能力：煌々たる軍勢 |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | 黄昏の旧章 |
+| 2 | 赫炎の鉄騎 |
+| 3 | 宿命の枷鎖 |
+| 4 | 焦天の災火 |
+| 5 | 稚児の守り手 |
+| 6 | 夜明けの暁光 |
 
 ## 各言語の名前
 

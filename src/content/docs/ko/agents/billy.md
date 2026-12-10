@@ -50,6 +50,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167430
   - title: "기사 등장! | 〈젠레스 존 제로〉 빌리 캐릭터 플레이"
     url: https://zenless.hoyoverse.com/en-us/news/113729
+  - title: "HoYoWiki: 빌리 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=en-us
+  - title: "HoYoWiki: 빌리 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=zh-tw
+  - title: "HoYoWiki: 빌리 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=zh-cn
+  - title: "HoYoWiki: 빌리 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=ja-jp
+  - title: "HoYoWiki: 빌리 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -129,6 +139,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 6153 | 644 | 540 |
 | Lv.60 | 5 | 6907 | 712 | 606 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 강공 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 강공 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 강공 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 선구자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 선구자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -141,6 +161,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 확률 +9.6%, 기본 공격력 +50 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 확률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 화력 전개 |
+| 회피 | 회피: 아슬아슬했어 / 대시 공격: 별-빛-제-재 / 회피 반격: 공평한 결투 |
+| 지원 스킬 | 빠른 지원: 스타라이트-파트너의 힘 / 회피 지원: 플래시 스텝 / 지원 돌격: 급소 사격 |
+| 특수 스킬 | 특수 스킬: 얌전히 있어 / 강화 특수 스킬: 스위퍼 타임 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 스타라이트, 영광의 환영 / 궁극기: 스타라이트, 여기서 반짝인다! |
+| 핵심 스킬 | 핵심 패시브: 안정 사격 / 추가 능력: 기사 클랜 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 깜짝 등장 |
+| 2 | 무빙 사격술 |
+| 3 | 별빛 기사의 가르침 |
+| 4 | 스타라이트-징벌의 탄약 |
+| 5 | 사라진 기술 구조체 |
+| 6 | 스타라이트-영웅의 순간 |
 
 ## 변조 채널
 

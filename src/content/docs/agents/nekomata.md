@@ -35,6 +35,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165427
   - title: "An Offer You Can't Refuse | Zenless Zone Zero Nekomata Character Demo"
     url: https://zenless.hoyoverse.com/en-us/news/122977
+  - title: "HoYoWiki, Nekomata (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=en-us
+  - title: "HoYoWiki, Nekomata (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=zh-tw
+  - title: "HoYoWiki, Nekomata (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=zh-cn
+  - title: "HoYoWiki, Nekomata (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=ja-jp
+  - title: "HoYoWiki, Nekomata (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/21?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -114,6 +124,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6735 | 755 | 523 |
 | Lv. 60 | 5 | 7560 | 835 | 587 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -126,6 +146,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Kitty Slash / Basic Attack: Crimson Blade |
+| Dodge | Dodge: Can't Touch Me-ow\~ / Dash Attack: Over Here! / Dodge Counter: Phantom Claws |
+| Assist | Quick Assist: Cat's Paw / Defensive Assist: Desperate Defense / Assist Follow-Up: Shadow Strike |
+| Special Attack | Special Attack: Surprise Attack / EX Special Attack: Super Surprise Attack! |
+| Chain Attack and Ultimate | Chain Attack: Claw Swipe / Ultimate: Claw Smash |
+| Core Skill | Core Passive: Stealthy Paws / Additional Ability: Catwalk |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Bird Hunter |
+| 2 | Cat & Mouse |
+| 3 | Curious Left Tail |
+| 4 | Sharpen Claws |
+| 5 | Lucky Right Tail |
+| 6 | Predator Lineage |
 
 ## Signal Search channels
 

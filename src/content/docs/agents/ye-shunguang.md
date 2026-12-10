@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162002
   - title: "Ye Shunguang Character Demo - \"Light-Year Phenomenon\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/161736
+  - title: "Agent Record | Ye Shunguang"
+    url: https://zenless.hoyoverse.com/en-us/news/160956
+  - title: "HoYoWiki, Ye Shunguang (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/961?lang=en-us
+  - title: "HoYoWiki, Ye Shunguang (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/961?lang=zh-tw
+  - title: "HoYoWiki, Ye Shunguang (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/961?lang=zh-cn
+  - title: "HoYoWiki, Ye Shunguang (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/961?lang=ja-jp
+  - title: "HoYoWiki, Ye Shunguang (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/961?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -78,6 +90,16 @@ sources:
 > "Her diary mentions you quite a fair bit... Wanna take a peek? I'll keep it between us..."\
 > — Dangerous whispers filled with traps
 
+## Agent Record
+
+> "I shall wield my blade and shatter every thread of fate."\
+> Ye Shunguang
+>
+> "So, you're Shifu's new apprentice."\
+> "Since senior Fufu is your most senior sister, that makes me your second senior sister."\
+> "Among all our fellow disciples, you're the only one who calls me senior sister!"\
+> "If you need any help, I'll be more than happy to lend a hand!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -119,6 +141,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 780 | 540 |
 | Lv. 60 | 5 | 7673 | 863 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -131,6 +163,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Swiftedge / Basic Attack: Cloudstream Sword Will / Basic Attack: Enlightened Mind - Splitting Currents / Basic Attack: Enlightened Mind - Skyward Ascent / Basic Attack: Enlightened Mind - Sunderlight Maximum / Basic Attack: Enlightened Mind - Sunderlight / Basic Attack: Enlightened Mind - Sunderlight Annihilation / Culmination |
+| Dodge | Dodge: Leave No Trace / Dodge: Wandering Cloud / Dash Attack: Phantasm Dash / Dodge Counter: Swallow Strike |
+| Assist | Entry Skill: Illuminating Darkness / Quick Assist: Support Guard / Assist Follow-Up: Cease Hostility / Defensive Assist: When I Return / Quick Assist: Enlightened Mind - Tactical Support / Assist Follow-Up: Enlightened Mind - Unification |
+| Special Attack | Special Attack: Guiding Tides / EX Special Attack: Gale Suppression / Special Attack: Enlightened Mind - Clean Exit / EX Special Attack: Enlightened Mind - Soaring Light / EX Special Attack: Enlightened Mind - Return to Dust |
+| Chain Attack and Ultimate | Chain Attack: Smite the Wicked / Ultimate: Chasing Storms / Chain Attack: Enlightened Mind - Lure Thunder / Ultimate: Cleaving Heavens |
+| Core Skill | Core Passive: Burning Clarity / Additional Ability: Shadowtrace Flight |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Dreambound Self |
+| 2 | Light & Shadow |
+| 3 | Swordswoman |
+| 4 | Together into the Dust |
+| 5 | Guiding Glimmer |
+| 6 | Lantern Wish |
 
 ## Signal Search channels
 

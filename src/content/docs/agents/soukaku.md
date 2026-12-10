@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/129605
   - title: "Happy Birthday Soukaku | A Sweet & Salty Perpetual Cycle"
     url: https://zenless.hoyoverse.com/en-us/news/162249
+  - title: "HoYoWiki, Soukaku (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=en-us
+  - title: "HoYoWiki, Soukaku (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=zh-tw
+  - title: "HoYoWiki, Soukaku (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=zh-cn
+  - title: "HoYoWiki, Soukaku (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=ja-jp
+  - title: "HoYoWiki, Soukaku (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -117,6 +127,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7150 | 535 | 532 |
 | Lv. 60 | 5 | 8025 | 590 | 597 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Support Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -129,6 +149,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Making Rice Cakes / Basic Attack: Making Rice Cakes (Frosted Banner) |
+| Dodge | Dodge: Grab a Bite / Dash Attack: 50/50 / Dash Attack: 50/50 (Frosted Banner) / Dodge Counter: Away From My Snacks |
+| Assist | Quick Assist: A Set for Two / Defensive Assist: Guarding Tactics / Assist Follow-Up: Sweeping Strike |
+| Special Attack | Special Attack: Cooling Bento / EX Special Attack: Fanning Mosquitoes / Special Attack: Rally! |
+| Chain Attack and Ultimate | Chain Attack: Pudding Slash / Ultimate: Jumbo Pudding Slash |
+| Core Skill | Core Passive: Blade Banner / Additional Ability: Group Set Meal |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Uplifting Current |
+| 2 | Experimental Charging Module |
+| 3 | Attendance Meal Allowance |
+| 4 | Hypothermia |
+| 5 | Late-Night Snacks |
+| 6 | Northern Wind |
 
 ## Signal Search channels
 

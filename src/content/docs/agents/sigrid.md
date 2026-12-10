@@ -31,6 +31,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "Version 3.1 \"The Long Goodbye\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "Agent Record | Sigrid"
+    url: https://zenless.hoyoverse.com/en-us/news/164909
+  - title: "HoYoWiki, Sigrid (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=en-us
+  - title: "HoYoWiki, Sigrid (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=zh-tw
+  - title: "HoYoWiki, Sigrid (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=zh-cn
+  - title: "HoYoWiki, Sigrid (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=ja-jp
+  - title: "HoYoWiki, Sigrid (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -75,6 +87,15 @@ sources:
 > "Sure, Void Hunters are practically invincible, but they're still a notch below Lady Sigrid! When she goes all out, her strength is ranked Tier 0 on all of New Eridu! Too bad no one's actually witnessed it firsthand, except for Lady Lindverne..."\
 > — Soldiers of the Airspace Patrol Department, shooting the breeze during their free time
 
+## Agent Record
+
+> "Glory guides us onward!"\
+> Sigrid de L'Azur
+>
+> "This thing's called an air fryer...? You can bake without an open flame?"\
+> "A container that can generate high temperatures..."\
+> "It reminds me of Researcher Norma's hat... Hmm, maybe I'll stuff some dough in there next time and see what happens."
+
 ## Base stats
 
 Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
@@ -110,6 +131,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6938 | 780 | 540 |
 | Lv. 60 | 5 | 7788 | 863 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -122,6 +153,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Frost-Tipped Spear / Basic Attack: Converging Spear |
+| Dodge | Dodge: Cloudstep / Dash Attack: Windchase / Dodge Counter: Counterthrust |
+| Assist | Quick Assist: Iron Sentinel / Defensive Assist: Dauntless Cold / Assist Follow-Up: Devouring Frost |
+| Special Attack | Special Attack: Frostflower / EX Special Attack: Scattered Jade / EX Special Attack: Shattered Jade |
+| Chain Attack and Ultimate | Chain Attack: Encroaching Ice / Ultimate: Frozen Heavens |
+| Core Skill | Core Passive: Sky Knight / Additional Ability: Legion of the Skies |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Long, Long Ago |
+| 2 | Legend's First Act |
+| 3 | Protector of Miracles |
+| 4 | Hero in Training |
+| 5 | Skybound Oath |
+| 6 | Knight of the Skies |
 
 ## Signal Search channels
 

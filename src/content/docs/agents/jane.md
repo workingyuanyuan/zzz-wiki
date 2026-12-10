@@ -44,6 +44,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125556
   - title: "Jane Character Demo - \"Deadly Interrogation\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/125671
+  - title: "Agent Record ｜ Jane Doe"
+    url: https://zenless.hoyoverse.com/en-us/news/124682
+  - title: "HoYoWiki, Jane (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/368?lang=en-us
+  - title: "HoYoWiki, Jane (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/368?lang=zh-tw
+  - title: "HoYoWiki, Jane (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/368?lang=zh-cn
+  - title: "HoYoWiki, Jane (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/368?lang=ja-jp
+  - title: "HoYoWiki, Jane (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/368?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -89,6 +101,15 @@ sources:
 > "Hey Officer, heard you're looking for me?"\
 > — The person... standing in front of the Rookie Patrol Officer who calls herself "Emma"?
 
+## Agent Record
+
+> "Well, last time was last time! This time, I'm telling the truth. Trust me\~"\
+> Jane Doe
+>
+> What am I? A cat Thiren. You bet I'm the real deal.\
+> "\*sigh\*... Having such a rare lineage used to give me quite a headache."\
+> "Why would I lie to you? Meow\~"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -131,6 +152,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6938 | 728 | 540 |
 | Lv. 60 | 5 | 7788 | 805 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -143,6 +174,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Mastery +24, Base ATK +50 |
 | 5 | Anomaly Mastery +12 | Anomaly Mastery +36, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Mastery +36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Dancing Blades / Passion / Basic Attack: Salchow Jump |
+| Dodge | Dodge: Phantom / Dash Attack: Edge Jump / Dash Attack: Phantom Thrust / Dodge Counter: Swift Shadow / Dodge Counter: Swift Shadow Dance |
+| Assist | Quick Assist: Dark Thorn / Quick Assist: Lutz Jump / Defensive Assist: Last Defense / Assist Follow-Up: Gale Sweep |
+| Special Attack | Special Attack: Aerial Sweep / EX Special Attack: Aerial Sweep - Clearout |
+| Chain Attack and Ultimate | Chain Attack: Flowers of Sin / Ultimate: Final Curtain |
+| Core Skill | Core Passive: Insight / Additional Ability: Sore Spot |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Crime Counsel |
+| 2 | Adapt to the Environment |
+| 3 | Anonymity |
+| 4 | Adapt and Thrive |
+| 5 | Compulsive Hoarder |
+| 6 | Shady Technique |
 
 ## Signal Search channels
 

@@ -47,6 +47,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157103
   - title: "생일 축하해, 펄크라 | 고양이 촬영 강좌"
     url: https://zenless.hoyoverse.com/en-us/news/164895
+  - title: "에이전트 파일 | 펄크라"
+    url: https://zenless.hoyoverse.com/en-us/news/129608
+  - title: "HoYoWiki: 펄크라 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=en-us
+  - title: "HoYoWiki: 펄크라 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=zh-tw
+  - title: "HoYoWiki: 펄크라 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=zh-cn
+  - title: "HoYoWiki: 펄크라 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=ja-jp
+  - title: "HoYoWiki: 펄크라 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -90,6 +102,16 @@ sources:
 >
 > 「경도 화상. 전문가 의견: 꼬리가 크니 치료할 필요 없음.」\
 > ——외환선에 있는 허름한 진료소에서 찾은 구겨진 진단서
+
+## 에이전트 파일
+
+> 「난 승자에게만 충성해, 그리고 승자는 항상 나야」\
+> 펄크라 페리니
+>
+> 「이 펄크라가 너희 칼리돈의 자손에 합류해 줄게」\
+> 「배신? 그런 험한 말은 하지 마」\
+> 「난 그저 합리적인 선택을 했을 뿐이야」\
+> 「기뻐하긴 일러, 아직 수습 기간이니까. 너희들이 언제 정직원이 될지는 내 기분에 달려있어」
 
 ## 기본 스탯
 
@@ -138,6 +160,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 충격력 +12, 기본 공격력 +50 |
 | 5 | 기본 충격력 +6 | 기본 충격력 +18, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 충격력 +18, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 민첩한 타격 / 일반 공격: 도약 타격 |
+| 회피 | 회피: 직립 반사 / 대시 공격: 선제공격의 이점 / 회피 반격: 철저한 보복 |
+| 지원 스킬 | 빠른 지원: 고용계약·경호 / 회피 지원: 고용계약·외주 / 지원 돌격: 별도 요금 |
+| 특수 스킬 | 특수 스킬: 포식의 발톱 / 특수 스킬: 포식의 발톱·악몽의 엄습 / 강화 특수 스킬: 포식의 발톱·발놀림 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 안녕, 이건 몰랐지? / 궁극기: 자, 놀아 볼까 |
+| 핵심 스킬 | 핵심 패시브: 사냥꾼의 본능 / 추가 능력: 비즈니스 파트너 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 이기주의 |
+| 2 | 세력 활용력 |
+| 3 | 영역 의식 |
+| 4 | 사냥의 즐거움 |
+| 5 | 꼬리 게임 |
+| 6 | 마스크 아래 |
 
 ## 변조 채널
 

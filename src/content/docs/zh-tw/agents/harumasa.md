@@ -39,6 +39,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127297
   - title: "《絕區零》淺羽悠真角色展示｜烏鴉停落之日"
     url: https://zenless.hoyoverse.com/en-us/news/127319
+  - title: "代理人檔案｜淺羽悠真"
+    url: https://zenless.hoyoverse.com/en-us/news/126683
+  - title: "HoYoWiki：悠真（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=en-us
+  - title: "HoYoWiki：悠真（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=zh-tw
+  - title: "HoYoWiki：悠真（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=zh-cn
+  - title: "HoYoWiki：悠真（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=ja-jp
+  - title: "HoYoWiki：悠真（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -83,6 +95,15 @@ sources:
 > 「小時候的他對一切事情都有十足的幹勁！哎，要不是師父他……」\
 > ——悠真的師兄？
 
+## 代理人檔案
+
+> 「很高興認識你，除非你是來叫我加班的。」\
+> 淺羽悠真
+>
+> 「咳咳，感覺我的病情加劇了……」\
+> 「兩眼發黑，渾身痠痛，失魂得像是即將變異成高危險以骸。」\
+> 「副課長，真的不同意我的病假申請嗎？」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -125,6 +146,16 @@ sources:
 | Lv.50 | 5 | 6597 | 760 | 535 |
 | Lv.60 | 5 | 7405 | 840 | 600 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -137,6 +168,26 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊率 +9.6%、基礎攻擊力 +50 |
 | 5 | 暴擊率 +4.8% | 暴擊率 +14.4%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊率 +14.4%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：穿雲 / 普通攻擊：穿雲•移行 / 普通攻擊：落羽 / 普通攻擊：甲乙矢 |
+| 閃避 | 閃避：瞬閃 / 衝刺攻擊：飛弦 / 閃避反擊：藏鋒 / 衝刺攻擊：飛弦•斬 |
+| 支援技 | 快速支援：穿弦 / 招架支援：構身 / 支援突擊：構身•斬 |
+| 連攜技與終結技 | 連攜技：會•離 / 終結技：殘心 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 「意氣風發」 |
+| 2 | 揮霍 |
+| 3 | 白色謊言 |
+| 4 | 偶有充盈 |
+| 5 | 無人知曉 |
+| 6 | 會心 |
 
 ## 調頻頻道
 

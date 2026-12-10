@@ -48,6 +48,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156653
   - title: "生日快乐可琳｜居家服务系偶像"
     url: https://zenless.hoyoverse.com/en-us/news/164403
+  - title: "HoYoWiki：可琳（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=en-us
+  - title: "HoYoWiki：可琳（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=zh-tw
+  - title: "HoYoWiki：可琳（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=zh-cn
+  - title: "HoYoWiki：可琳（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=ja-jp
+  - title: "HoYoWiki：可琳（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -127,6 +137,16 @@ sources:
 | Lv.50 | 5 | 6215 | 662 | 538 |
 | Lv.60 | 5 | 6976 | 732 | 604 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶强攻认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶强攻认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶强攻认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -139,6 +159,28 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击伤害 +19.2%、基础攻击力 +50 |
 | 5 | 暴击伤害 +9.6% | 暴击伤害 +28.8%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击伤害 +28.8%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：扫除开始 |
+| 闪避 | 闪避：\[离\] / 冲刺攻击：\[断\] / 闪避反击：\[舍\] |
+| 支援技 | 快速支援：应急措施 / 招架支援：请、请让我来！ / 支援突击：快速清扫 |
+| 特殊技 | 特殊技：强力清扫 / 强化特殊技：小心裙角 |
+| 连携技与终结技 | 连携技：抱歉… / 终结技：非、非常抱歉！ |
+| 核心技 | 核心被动：专注 / 额外能力：扫除帮手 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 开放性创伤 |
+| 2 | 裂解效应 |
+| 3 | 初级女仆 |
+| 4 | 战场随侍 |
+| 5 | 特勤女仆 |
+| 6 | 厚积薄发 |
 
 ## 调频频段
 

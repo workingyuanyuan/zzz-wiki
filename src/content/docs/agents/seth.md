@@ -48,6 +48,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155381
   - title: "Happy Birthday Seth | Just Passing By"
     url: https://zenless.hoyoverse.com/en-us/news/163437
+  - title: "Agent Record | Seth Lowell"
+    url: https://zenless.hoyoverse.com/en-us/news/124698
+  - title: "HoYoWiki, Seth (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=en-us
+  - title: "HoYoWiki, Seth (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=zh-tw
+  - title: "HoYoWiki, Seth (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=zh-cn
+  - title: "HoYoWiki, Seth (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=ja-jp
+  - title: "HoYoWiki, Seth (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -92,6 +104,15 @@ sources:
 > "Huh... You didn't know? He's known around here for being pretty well connected if you get my drift..."\
 > —Some indistinct yet striking figures
 
+## Agent Record
+
+> "Captain, I'll apprehend the perp!"\
+> Seth Lowell
+>
+> "First, gotta pretend to be completely harmless..."\
+> "Ah... saw right through me, huh?"\
+> "Well, whatever, guess it's time we talk with our fists instead!"
+
 ## Base stats
 
 Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
@@ -127,6 +148,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7751 | 515 | 664 |
 | Lv. 60 | 5 | 8701 | 568 | 746 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Defender Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -139,6 +170,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Lightning Strike / Basic Attack: Lightning Strike - Electrified |
+| Dodge | Dodge: Evasion Maneuver / Dash Attack: Thunder Assault / Dodge Counter: Retreat to Advance |
+| Assist | Quick Assist: Armed Support / Defensive Assist: Thundershield / Assist Follow-Up: Public Security Ruling |
+| Special Attack | Special Attack: Thunder Shield Rush / EX Special Attack: Thunder Shield Rush - High Voltage |
+| Chain Attack and Ultimate | Chain Attack: Final Judgement / Ultimate: Justice Prevails |
+| Core Skill | Core Passive: Protector / Additional Ability: High Spirit |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Heroism |
+| 2 | Recklessness of Youth |
+| 3 | Slow Reflexes |
+| 4 | Core Aspiration |
+| 5 | Distant Admiration |
+| 6 | Idealist |
 
 ## Signal Search channels
 

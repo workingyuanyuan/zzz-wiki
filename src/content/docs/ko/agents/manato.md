@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161086
   - title: "생일 축하해, 코마노 마나토 | 짓궂은 서프라이즈"
     url: https://zenless.hoyoverse.com/en-us/news/161816
+  - title: "에이전트 파일 | 코마노 마나토"
+    url: https://zenless.hoyoverse.com/en-us/news/158969
+  - title: "HoYoWiki: 마나토 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=en-us
+  - title: "HoYoWiki: 마나토 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=zh-tw
+  - title: "HoYoWiki: 마나토 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=zh-cn
+  - title: "HoYoWiki: 마나토 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=ja-jp
+  - title: "HoYoWiki: 마나토 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/908?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -78,6 +90,15 @@ sources:
 >
 > 「우리의 차이를 아직도 모르겠어? 나는 순수하게 『코마노 마나토』를 위해 검을 휘두를 수 있지만, 넌 아니지」\
 > ——짙은 안개 속 굴절된 「꿈」
+
+## 에이전트 파일
+
+> 「혹시라도 무슨 일이 생기면 내 뒤로 숨어」\
+> 코마노 마나토
+>
+> 「괴담방은 이름도 무섭게 들리고, 멤버들도 항상 엉뚱하고 이상한 이야기만 하지만…」\
+> 「그래도 사실 다들 따뜻한 동료야」\
+> 「아 맞다, 멤버들이 추천해 준 아르바이트도 가성비 좋더라!」
 
 ## 기본 스탯
 
@@ -126,6 +147,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | HP 백분율 +12%, 기본 공격력 +50 |
 | 5 | HP 백분율 +6% | HP 백분율 +18%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | HP 백분율 +18%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 열풍참 / 일반 공격: 열풍·어둠 베기 |
+| 회피 | 회피: 빛나는 칼날 / 대시 공격: 빛나는 칼날·잔심 / 회피 반격: 빛나는 칼날·교란 |
+| 지원 스킬 | 빠른 지원: 고영·진영 복귀 / 패링 지원: 고영·우뚝 솟은 산 / 지원 돌격: 고영·송곳니 끊기 |
+| 특수 스킬 | 특수 스킬: 잔재 / 특수 스킬: 잔재·희생 / 강화 특수 스킬: 잔재·추락 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 맹렬한 폭발 / 궁극기: 무상의 거친 혼 |
+| 핵심 스킬 | 핵심 패시브: 달궈진 칼날의 기세 / 추가 능력: 다시 타오르는 마음 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 방랑자의 생존 법칙 |
+| 2 | 낮과 밤, 주방과 사랑 |
+| 3 | 괴담의 세계로 |
+| 4 | 소년의 맹세 |
+| 5 | 혼자가 아닌 나 |
+| 6 | 지난날의 꿈을 넘어서 |
 
 ## 변조 채널
 

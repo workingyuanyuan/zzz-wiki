@@ -53,6 +53,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167305
   - title: "當生意來敲門｜《絕區零》妮可角色展示"
     url: https://zenless.hoyoverse.com/en-us/news/113831
+  - title: "HoYoWiki：妮可（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=en-us
+  - title: "HoYoWiki：妮可（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=zh-tw
+  - title: "HoYoWiki：妮可（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=zh-cn
+  - title: "HoYoWiki：妮可（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=ja-jp
+  - title: "HoYoWiki：妮可（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -133,6 +143,16 @@ sources:
 | Lv.50 | 5 | 7257 | 520 | 554 |
 | Lv.60 | 5 | 8145 | 574 | 622 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階支援認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階支援認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階支援認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 統御者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 統御者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -145,6 +165,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.24、基礎攻擊力 +50 |
 | 5 | 基礎能量自動回復 +0.12 | 基礎能量自動回復 +0.36、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.36、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：狡兔連打 / 普通攻擊：為所欲為 |
+| 閃避 | 閃避：脫兔 / 衝刺攻擊：驚喜開箱 / 閃避反擊：牽制炮擊 |
+| 支援技 | 快速支援：救急炮擊 / 招架支援：狡兔出手！ / 支援突擊：趁虛而入 |
+| 特殊技 | 特殊技：糖衣炮彈 / 強化特殊技：夾心糖衣炮彈 |
+| 連攜技與終結技 | 連攜技：高價以太爆彈 / 終結技：特製以太榴彈 |
+| 核心技 | 核心被動：機關箱 / 額外能力：狡兔三窟 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 增壓強化彈 |
+| 2 | 聚能裝置 |
+| 3 | 狡兔智慧 |
+| 4 | 領域擴增 |
+| 5 | 業界紅人 |
+| 6 | 侵蝕能量場 |
 
 ## 調頻頻道
 

@@ -39,6 +39,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127297
   - title: "《绝区零》浅羽悠真角色展示｜乌鸦停落之日"
     url: https://zenless.hoyoverse.com/en-us/news/127319
+  - title: "代理人档案｜浅羽悠真"
+    url: https://zenless.hoyoverse.com/en-us/news/126683
+  - title: "HoYoWiki：悠真（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=en-us
+  - title: "HoYoWiki：悠真（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=zh-tw
+  - title: "HoYoWiki：悠真（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=zh-cn
+  - title: "HoYoWiki：悠真（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=ja-jp
+  - title: "HoYoWiki：悠真（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -83,6 +95,15 @@ sources:
 > 「小时候的他对一切事情都有十足的干劲！哎，要不是师父他…」\
 > ——悠真的师兄？
 
+## 代理人档案
+
+> 「很高兴认识你，除非你是来叫我加班的。」\
+> 浅羽悠真
+>
+> 「咳咳，感觉我的病情加剧了…」\
+> 「两眼发黑，浑身酸痛，失魂得像是即将变异成高危以骸。」\
+> 「副课长，真的不给我张病假条吗？」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -125,6 +146,16 @@ sources:
 | Lv.50 | 5 | 6597 | 760 | 535 |
 | Lv.60 | 5 | 7405 | 840 | 600 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶强攻认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶强攻认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶强攻认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -137,6 +168,26 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：穿云 / 普通攻击：穿云·移形 / 普通攻击：落羽 / 普通攻击：甲乙矢 |
+| 闪避 | 闪避：瞬闪 / 冲刺攻击：飞弦 / 闪避反击：藏锋 / 冲刺攻击：飞弦·斩 |
+| 支援技 | 快速支援：穿弦 / 招架支援：构身 / 支援突击：构身·斩 |
+| 连携技与终结技 | 连携技：会·离 / 终结技：残心 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 「意气风发」 |
+| 2 | 挥霍 |
+| 3 | 白色谎言 |
+| 4 | 偶有充盈 |
+| 5 | 无人知晓 |
+| 6 | 会心 |
 
 ## 调频频段
 

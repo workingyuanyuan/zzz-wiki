@@ -36,6 +36,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163441
   - title: "Vivian Character Demo - \"Love Like a Bouquet\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/155580
+  - title: "Agent Record | Vivian"
+    url: https://zenless.hoyoverse.com/en-us/news/154599
+  - title: "HoYoWiki, Vivian (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=en-us
+  - title: "HoYoWiki, Vivian (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=zh-tw
+  - title: "HoYoWiki, Vivian (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=zh-cn
+  - title: "HoYoWiki, Vivian (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=ja-jp
+  - title: "HoYoWiki, Vivian (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/626?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -79,6 +91,15 @@ sources:
 > Ehn-ne! En-nah-nhe-ehn! (No matter what she picks up, she'll turn it in at the precinct! Even something as small as a stray balloon!)\
 > — Lumina Square's Securityboo
 
+## Agent Record
+
+> "Do not close the window, for the birds will bring love and carry away death."\
+> Vivian
+>
+> "Robbers? Thieves? Call us whatever you want, for we do not bother with the opinions of worthless trash."\
+> "My parasol shall only be shared with Lord Phaethon."\
+> "I truly wish Lord Phaethon's gaze would linger only on me."
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -120,6 +141,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 728 | 540 |
 | Lv. 60 | 5 | 7673 | 805 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -132,6 +163,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Mastery +24, Base ATK +50 |
 | 5 | Anomaly Mastery +12 | Anomaly Mastery +36, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Mastery +36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Feathered Strike / Basic Attack: Noblewoman - Waltz / Basic Attack: Fluttering Frock - Suspension / Basic Attack: Featherbloom |
+| Dodge | Dodge: Lightstream / Dash Attack: Silver Thorned Melody / Dodge Counter: Wingblade Reverb / Dodge: Dainty Steps |
+| Assist | Quick Assist: Frostwing Guard / Defensive Assist: Silver Umbrella Formation / Assist Follow-Up: Featherblade Execution |
+| Special Attack | Special Attack: Song of Silver Wings / EX Special Attack: Violet Requiem |
+| Chain Attack and Ultimate | Chain Attack: Chorus of Celestial Wings / Ultimate: Soaring Bird's Song |
+| Core Skill | Core Passive: Dirge of Destiny / Additional Ability: Prophetic Tears |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Walking Into the Orchard in Spring |
+| 2 | Stormy Night, Stormy Night |
+| 3 | Another and the Same |
+| 4 | The Wind Between the Reeds |
+| 5 | Sonnet |
+| 6 | Vivian |
 
 ## Signal Search channels
 

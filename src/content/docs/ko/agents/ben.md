@@ -42,6 +42,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127527
   - title: "생일 축하해, 벤 | 효과 좋은 홍보법"
     url: https://zenless.hoyoverse.com/en-us/news/161613
+  - title: "HoYoWiki: 벤 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=en-us
+  - title: "HoYoWiki: 벤 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=zh-tw
+  - title: "HoYoWiki: 벤 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=zh-cn
+  - title: "HoYoWiki: 벤 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=ja-jp
+  - title: "HoYoWiki: 벤 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -122,6 +132,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7641 | 524 | 645 |
 | Lv.60 | 5 | 8577 | 578 | 724 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Defender Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -134,6 +154,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.24, 기본 공격력 +50 |
 | 5 | 기본 에너지 자동 회복 +0.12 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 정산 |
+| 회피 | 회피: 영수증 오류 / 대시 공격: 비용 청구 / 회피 반격: 청산 |
+| 지원 스킬 | 빠른 지원: 공동 채권추심 / 패링 지원: 위험 분산 / 지원 돌격: 계약 위반 징벌 |
+| 특수 스킬 | 특수 스킬: 채「권」 통계 / 강화 특수 스킬: 만기를 알리는 주먹 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 날인, 결산 / 궁극기: 채「권」, 전면 청산 |
+| 핵심 스킬 | 핵심 패시브: 수비 / 추가 능력: 합의 계약 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 반작용력 |
+| 2 | 수비가 곧 공격 |
+| 3 | 면밀한 계산 |
+| 4 | 임기응변 |
+| 5 | 빠짐없는 디테일 |
+| 6 | 야성의 투지 |
 
 ## 변조 채널
 

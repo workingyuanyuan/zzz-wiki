@@ -32,6 +32,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165922
   - title: "《絕區零》朱鳶角色展示｜全天候·朱鳶長官！"
     url: https://zenless.hoyoverse.com/en-us/news/124942
+  - title: "HoYoWiki：朱鳶（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=en-us
+  - title: "HoYoWiki：朱鳶（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=zh-tw
+  - title: "HoYoWiki：朱鳶（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=zh-cn
+  - title: "HoYoWiki：朱鳶（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=ja-jp
+  - title: "HoYoWiki：朱鳶（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/31?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -113,6 +123,16 @@ sources:
 | Lv.50 | 5 | 6666 | 763 | 535 |
 | Lv.60 | 5 | 7482 | 844 | 600 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -125,6 +145,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊傷害 +19.2%、基礎攻擊力 +50 |
 | 5 | 暴擊傷害 +9.6% | 暴擊傷害 +28.8%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊傷害 +28.8%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：不許動！ / 普通攻擊：請勿抵抗 |
+| 閃避 | 閃避：迂迴 / 衝刺攻擊：火力奇襲 / 衝刺攻擊：火力壓制 / 閃避反擊：火力震爆 |
+| 支援技 | 快速支援：掩護射擊 / 回避支援：警戒援護 / 支援突擊：自衛還擊 |
+| 特殊技 | 特殊技：鹿彈射擊 / 強化特殊技：全彈連射 |
+| 連攜技與終結技 | 連攜技：殲滅模式 / 終結技：殲滅模式MAX |
+| 核心技 | 核心被動：特種彈藥 / 額外能力：武裝協同 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 快速裝填 |
+| 2 | 以太餘燼 |
+| 3 | 治安官特訓 |
+| 4 | 以太侵徹 |
+| 5 | 特勤經驗 |
+| 6 | 擴容能源包-叄型 |
 
 ## 調頻頻道
 

@@ -35,6 +35,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164610
   - title: "《绝区零》爱芮角色展示｜序曲：机芯绮愿"
     url: https://zenless.hoyoverse.com/en-us/news/162972
+  - title: "代理人档案｜爱芮"
+    url: https://zenless.hoyoverse.com/en-us/news/161813
+  - title: "HoYoWiki：爱芮（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=en-us
+  - title: "HoYoWiki：爱芮（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=zh-tw
+  - title: "HoYoWiki：爱芮（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=zh-cn
+  - title: "HoYoWiki：爱芮（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=ja-jp
+  - title: "HoYoWiki：爱芮（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/998?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -79,6 +91,15 @@ sources:
 > 「妈妈！刚刚在空洞里，是一个特别漂亮的姐姐…唱着歌跳着舞地救了我！」\
 > ——以骸不爱听歌，好在爱芮也略懂一些「硬」功夫
 
+## 代理人档案
+
+> 「让我们一起，创造世界上最——美好的舞台！」\
+> 爱芮
+>
+> 「『妄想』蔓延的时候，周围会变成迷离的彩色哦…」\
+> 「所以，请把烦恼都丢在门外！跟着我，坠入音乐的世界吧\~」\
+> 「灯光、伴奏！3、2、1…妄想天使！」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -120,6 +141,16 @@ sources:
 | Lv.50 | 5 | 6904 | 713 | 552 |
 | Lv.60 | 5 | 7749 | 788 | 619 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶异常认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶异常认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶异常认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -132,6 +163,28 @@ sources:
 | 4 | 基础攻击力 +25 | 异常掌控 +24、基础攻击力 +50 |
 | 5 | 异常掌控 +12 | 异常掌控 +36、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 异常掌控 +36、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：甜心律动 / 普通攻击：绝对音准 |
+| 闪避 | 闪避：精准卡点 / 冲刺攻击：丝滑小连招 / 闪避反击：滑动变奏 |
+| 支援技 | 快速支援：破碎幻梦 / 招架支援：极限救场 / 支援突击：安可曲目 |
+| 特殊技 | 特殊技：全糖电音 / 特殊技：全糖电音·不加冰 / 强化特殊技：坠入妄想 / 强化特殊技：光速入坑 |
+| 连携技与终结技 | 连携技：梦幻联动 / 终结技：元气百分百 |
+| 核心技 | 核心被动：控场核心 / 额外能力：合作舞台 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 元气声浪 |
+| 2 | 梦幻节拍 |
+| 3 | 梦想家 |
+| 4 | 机械天使 |
+| 5 | 雨中之泪 |
+| 6 | 构造体之梦 |
 
 ## 调频频段
 

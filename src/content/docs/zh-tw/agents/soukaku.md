@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/129605
   - title: "生日快樂蒼角｜甜鹹永動"
     url: https://zenless.hoyoverse.com/en-us/news/162249
+  - title: "HoYoWiki：蒼角（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=en-us
+  - title: "HoYoWiki：蒼角（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=zh-tw
+  - title: "HoYoWiki：蒼角（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=zh-cn
+  - title: "HoYoWiki：蒼角（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=ja-jp
+  - title: "HoYoWiki：蒼角（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/89?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -117,6 +127,16 @@ sources:
 | Lv.50 | 5 | 7150 | 535 | 532 |
 | Lv.60 | 5 | 8025 | 590 | 597 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階支援認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階支援認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階支援認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 統御者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 統御者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -129,6 +149,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.24、基礎攻擊力 +50 |
 | 5 | 基礎能量自動回復 +0.12 | 基礎能量自動回復 +0.36、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.36、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：搗年糕 / 普通攻擊：搗年糕（霜染刃旗） |
+| 閃避 | 閃避：搶食物 / 衝刺攻擊：分一半 / 衝刺攻擊：分一半（霜染刃旗） / 閃避反擊：別搶零食 |
+| 支援技 | 快速支援：雙人套餐 / 招架支援：防守戰術 / 支援突擊：席捲打擊 |
+| 特殊技 | 特殊技：吹涼便當 / 強化特殊技：趕走蚊蟲 / 特殊技：集合啦！ |
+| 連攜技與終結技 | 連攜技：鵝雞斬 / 終結技：大份鵝雞斬 |
+| 核心技 | 核心被動：刃旗助威 / 額外能力：團膳套餐 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 振奮匯流 |
+| 2 | 實驗型充能模組 |
+| 3 | 出勤餐補 |
+| 4 | 失溫症 |
+| 5 | 宵夜福利 |
+| 6 | 朔風侵襲 |
 
 ## 調頻頻道
 

@@ -48,6 +48,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155381
   - title: "生日快樂賽斯｜只是恰好路過"
     url: https://zenless.hoyoverse.com/en-us/news/163437
+  - title: "代理人檔案｜賽斯·洛威爾"
+    url: https://zenless.hoyoverse.com/en-us/news/124698
+  - title: "HoYoWiki：賽斯（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=en-us
+  - title: "HoYoWiki：賽斯（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=zh-tw
+  - title: "HoYoWiki：賽斯（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=zh-cn
+  - title: "HoYoWiki：賽斯（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=ja-jp
+  - title: "HoYoWiki：賽斯（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/369?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -92,6 +104,16 @@ sources:
 > 「啊……你不知道嗎？他可是出了名的關係戶……」\
 > ——一個模糊而又刺眼的身影
 
+## 代理人檔案
+
+> 「隊長，逮捕犯人就交給我吧！」\
+> 賽斯·洛威爾
+>
+> 「首先，假裝自己是一隻人畜無害的……」\
+> 「啊……還是被看穿了嗎？！」\
+> 「算了算了，那就只好用拳頭來說話啦！」\
+> 中文CV——修缘
+
 ## 基礎屬性
 
 60 級數值為突破 5 次、核心技強化 6 次後的數值，不含音擎與驅動光碟。
@@ -127,6 +149,16 @@ sources:
 | Lv.50 | 5 | 7751 | 515 | 664 |
 | Lv.60 | 5 | 8701 | 568 | 746 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階防護認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階防護認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階防護認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 捍衛者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 捍衛者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -139,6 +171,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.24、基礎攻擊力 +50 |
 | 5 | 基礎能量自動回復 +0.12 | 基礎能量自動回復 +0.36、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.36、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：雷霆擊 / 普通攻擊：雷霆擊-感電 |
+| 閃避 | 閃避：避障 / 衝刺攻擊：電光突襲 / 閃避反擊：以退為進 |
+| 支援技 | 快速支援：武力支援 / 招架支援：迅雷盾 / 支援突擊：治安裁決 |
+| 特殊技 | 特殊技：電光盾衝 / 強化特殊技：電光盾衝-高伏特 |
+| 連攜技與終結技 | 連攜技：最終制裁 / 終結技：正義必勝 |
+| 核心技 | 核心被動：守望者 / 額外能力：意氣風發 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 英雄主義 |
+| 2 | 年少輕狂 |
+| 3 | 鈍感力 |
+| 4 | 初心 |
+| 5 | 憧憬的距離 |
+| 6 | 理想主義 |
 
 ## 調頻頻道
 

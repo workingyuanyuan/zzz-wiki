@@ -48,6 +48,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/155704
   - title: "生日快乐安东｜盛情难却"
     url: https://zenless.hoyoverse.com/en-us/news/163817
+  - title: "HoYoWiki：安东（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/24?lang=en-us
+  - title: "HoYoWiki：安东（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/24?lang=zh-tw
+  - title: "HoYoWiki：安东（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/24?lang=zh-cn
+  - title: "HoYoWiki：安东（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/24?lang=ja-jp
+  - title: "HoYoWiki：安东（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/24?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -127,6 +137,16 @@ sources:
 | Lv.50 | 5 | 6431 | 648 | 554 |
 | Lv.60 | 5 | 7219 | 716 | 622 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶强攻认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶强攻认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶强攻认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -139,6 +159,28 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：热血上工操 / 普通攻击：热血上工操（爆发状态） |
+| 闪避 | 闪避：动起来 / 冲刺攻击：硬碰硬 / 闪避反击：回敬拳击 / 闪避反击：过载钻击（爆发状态） |
+| 支援技 | 快速支援：并肩作战 / 快速支援：援护钻击（爆发状态） / 招架支援：钢腕 / 支援突击：极限突进 |
+| 特殊技 | 特殊技：兄弟，转起来！ / 强化特殊技：兄弟，突破天际！ / 特殊技：爆发钻击（爆发状态） |
+| 连携技与终结技 | 连携技：转转转！ / 终结技：转转转转转！ |
+| 核心技 | 核心被动：兄弟齐心！ / 额外能力：通力合作 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 热身运动 |
+| 2 | 气势如虹 |
+| 3 | 轮岗培训 |
+| 4 | 一起燃烧！ |
+| 5 | 全栈专家 |
+| 6 | 突破极限 |
 
 ## 调频频段
 

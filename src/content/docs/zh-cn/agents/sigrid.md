@@ -31,6 +31,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "3.1版本「漫长的告别」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "代理人档案｜希格莉德"
+    url: https://zenless.hoyoverse.com/en-us/news/164909
+  - title: "HoYoWiki：希格莉德（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=en-us
+  - title: "HoYoWiki：希格莉德（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=zh-tw
+  - title: "HoYoWiki：希格莉德（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=zh-cn
+  - title: "HoYoWiki：希格莉德（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=ja-jp
+  - title: "HoYoWiki：希格莉德（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -75,6 +87,15 @@ sources:
 > 「虚狩固然强无敌，但在希格莉德大人面前还差点意思！你见过全力希格莉德吗？在新艾利都战力榜上可是T0级，可惜除了林德薇恩大人，没人亲眼见过…」\
 > ——空巡局的士兵们，闲暇时的高谈阔论
 
+## 代理人档案
+
+> 「荣光，引领我们前行！」\
+> 希格莉德·德拉叙尔
+>
+> 「这个叫空气…炸锅？无需明火便可烘焙吗？」\
+> 「一个能释放高温的容器…」\
+> 「和诺姆研究员的帽子倒是类似…嗯，下次放点面坯进去试试。」
+
 ## 基础属性
 
 60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
@@ -110,6 +131,16 @@ sources:
 | Lv.50 | 5 | 6938 | 780 | 540 |
 | Lv.60 | 5 | 7788 | 863 | 606 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶强攻认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶强攻认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶强攻认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -122,6 +153,28 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：凛冽枪尖 / 普通攻击：敛枪式 |
+| 闪避 | 闪避：蹑云 / 冲刺攻击：逐风 / 闪避反击：回马枪 |
+| 支援技 | 快速支援：巡戍铁卫 / 招架支援：凛然不侵 / 支援突击：冰饕 |
+| 特殊技 | 特殊技：冰花 / 强化特殊技：乱琼 / 强化特殊技：碎玉 |
+| 连携技与终结技 | 连携技：冰凌卷地 / 终结技：霜天 |
+| 核心技 | 核心被动：天空骑士 / 额外能力：天际联军 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 很久很久以前 |
+| 2 | 传说的第一幕 |
+| 3 | 奇迹守护者 |
+| 4 | 英雄养成中 |
+| 5 | 苍穹誓约 |
+| 6 | 天空的骑士 |
 
 ## 调频频段
 

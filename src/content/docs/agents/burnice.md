@@ -36,6 +36,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126294
   - title: "Burnice Character Demo - \"A Burnice Special for the Brokenhearted\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/126407
+  - title: "Agent Record | Burnice White"
+    url: https://zenless.hoyoverse.com/en-us/news/125203
+  - title: "HoYoWiki, Burnice (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=en-us
+  - title: "HoYoWiki, Burnice (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=zh-tw
+  - title: "HoYoWiki, Burnice (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=zh-cn
+  - title: "HoYoWiki, Burnice (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=ja-jp
+  - title: "HoYoWiki, Burnice (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/382?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -79,6 +91,15 @@ sources:
 > "Hahaha! Excellent! Burnice's drinks never disappoint!"\
 > — Caesar King
 
+## Agent Record
+
+> "You don't seem too fired up. Need a little spark\~?"\
+> Burnice White
+>
+> "Not bad, right? I made this Nitro-Fuel with a brand new flavor using a special ingredient that I got from the city."\
+> "What? You're going back to the truck for a nap? You don't want to be too hyped up after finishing your drink, right?"\
+> "Speaking of which... You've got a vehicle! I've concocted some of my own super-efficient fuel. You should give it a try!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -121,6 +142,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6564 | 713 | 535 |
 | Lv. 60 | 5 | 7368 | 788 | 600 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -133,6 +164,26 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Direct Flame Blend / Basic Attack: Mixed Flame Blend |
+| Dodge | Dodge: Fiery Phantom Dash / Dash Attack: Dangerous Fermentation / Dodge Counter: Fluttering Steps |
+| Assist | Quick Assist: Energizing Specialty Drink / Defensive Assist: Smoky Cauldron / Assist Follow-Up: Scorching Dew |
+| Chain Attack and Ultimate | Chain Attack: Fuel-Fed Flame / Ultimate: Glorious Inferno |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Kindred Flames |
+| 2 | Extra at No Additional Charge |
+| 3 | Optimistic by Nature |
+| 4 | Ultimate Fuel Supply |
+| 5 | Dance of Fire and Ice |
+| 6 | Burning Invitation |
 
 ## Signal Search channels
 

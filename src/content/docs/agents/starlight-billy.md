@@ -29,6 +29,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163836
   - title: "Starlight - Billy Character Demo - \"It's Showtime! (Deluxe Edition)\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/164316
+  - title: "Agent Record | Starlight - Billy"
+    url: https://zenless.hoyoverse.com/en-us/news/163281
+  - title: "HoYoWiki, Starlight - Billy (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=en-us
+  - title: "HoYoWiki, Starlight - Billy (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=zh-tw
+  - title: "HoYoWiki, Starlight - Billy (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=zh-cn
+  - title: "HoYoWiki, Starlight - Billy (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=ja-jp
+  - title: "HoYoWiki, Starlight - Billy (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1073?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -71,6 +83,16 @@ sources:
 > "You think Starlight Knights are only born from the chosen few? Wrong. As long as you hold courage in the face of darkness, the starlight shall answer your call!"\
 > — "Starlight Knight" Season 2, Episode 7
 
+## Agent Record
+
+> "Just a Starlight Knight passing through!"\
+> Starlight - Billy
+>
+> "I bet you're dying to know who's riding this absolutely sick, insanely cool, straight-up illegal-levels-of-awesome motorcycle?"\
+> "That's right — it's me! Billy Kid!"\
+> Ugh, Wait a sec, this intro's kinda cringe... I was tryna go for something way cooler and more hype with like explosions and AHHHHH is my time almost up?!\
+> O—Okay, I gotta strike my coolest pose!
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -112,6 +134,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7570 | 710 | 397 |
 | Lv. 60 | 5 | 8497 | 784 | 445 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Rupture Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Rupture Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Rupture Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Arbiter Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Arbiter Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -124,6 +156,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Knight's Technique / Basic Attack: Full-Throttle Starlight |
+| Dodge | Dodge: Close Call! / Dodge: Through the Galaxy / Dash Attack: Starlight Retribution / Dodge Counter: Duel King / Dodge Counter: Afterfire Spin |
+| Assist | Quick Assist: Starlight - Power of Bonds / Defensive Assist: Hero's Entrance / Assist Follow-Up: Villain's Exit |
+| Special Attack | Special Attack: Drive Suppression / Special Attack: Run Wild / EX Special Attack: Cool Wheelie / EX Special Attack: High-Traction Wheels / EX Special Attack: Rocking Footwork |
+| Chain Attack and Ultimate | Chain Attack: Knight's Swagger / Ultimate: Starlight Knight Flying Kick |
+| Core Skill | Core Passive: Knight's Resolve / Additional Ability: Blazing Starlight |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Heroic Entrance |
+| 2 | Wasteland Automaton |
+| 3 | Knight's Chivalry |
+| 4 | Flames of Justice |
+| 5 | Radiant Armaments |
+| 6 | Starlight Knight |
 
 ## Signal Search channels
 

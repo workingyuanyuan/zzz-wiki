@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164361
   - title: "《絕區零》琉音角色展示｜已讀亂回"
     url: https://zenless.hoyoverse.com/en-us/news/161079
+  - title: "代理人檔案｜琉音"
+    url: https://zenless.hoyoverse.com/en-us/news/160113
+  - title: "HoYoWiki：琉音（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=en-us
+  - title: "HoYoWiki：琉音（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=zh-tw
+  - title: "HoYoWiki：琉音（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=zh-cn
+  - title: "HoYoWiki：琉音（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=ja-jp
+  - title: "HoYoWiki：琉音（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -75,6 +87,16 @@ sources:
 > 「還差一點……一定要活著……活著回去……」\
 > ——時間那頭傳來的亡語未曾消融
 
+## 代理人檔案
+
+> 「投訴？別生氣呀～」\
+> 「考慮到您氣色不好，剛才那是特地為您準備的『暴怒』服務呢～」\
+> 琉音
+>
+> 「哈！轉接人工客服的入口這麼隱蔽，還是被您發現啦～」\
+> 「聽說在衛非地有這樣一句諺語，叫『老鼠生來會打洞』。」\
+> 「依我看，再厲害的耗子也比不上您會掘地三尺呢～(･ω\<)☆」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -116,6 +138,16 @@ sources:
 | Lv.50 | 5 | 7350 | 618 | 545 |
 | Lv.60 | 5 | 8250 | 683 | 612 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階擊破認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階擊破認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階擊破認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 破陣者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 破陣者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -128,6 +160,27 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊率 +9.6%、基礎攻擊力 +50 |
 | 5 | 暴擊率 +4.8% | 暴擊率 +14.4%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊率 +14.4%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：很高興為您服務 / 普通攻擊：猜拳把戲 |
+| 閃避 | 閃避：忙線中 / 衝刺攻擊：突然來電 / 閃避反擊：無法接聽 |
+| 支援技 | 快速支援：來電轉接 / 招架支援：拒絕通話 / 支援突擊：連環撥打 |
+| 連攜技與終結技 | 連攜技：迎賓踏墊 / 終結技：撥打用戶即時停機 |
+| 核心技 | 核心被動：五星客服熱線 / 額外能力：場外連線 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 服務熱情保持飽滿 |
+| 2 | 7x24小時熱線暢通 |
+| 3 | 空洞來電 |
+| 4 | 往事從不如煙 |
+| 5 | 謊話 |
+| 6 | 真言 |
 
 ## 調頻頻道
 

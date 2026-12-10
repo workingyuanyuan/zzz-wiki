@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166536
   - title: "리카온 캐릭터 플레이 -「늑대의 품격」| 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/123832
+  - title: "HoYoWiki: 리카온 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=en-us
+  - title: "HoYoWiki: 리카온 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=zh-tw
+  - title: "HoYoWiki: 리카온 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=zh-cn
+  - title: "HoYoWiki: 리카온 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=ja-jp
+  - title: "HoYoWiki: 리카온 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -116,6 +126,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7498 | 592 | 540 |
 | Lv.60 | 5 | 8416 | 653 | 606 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 격파 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 격파 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 격파 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 파괴자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 파괴자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -128,6 +148,26 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 충격력 +12, 기본 공격력 +50 |
 | 5 | 기본 충격력 +6 | 기본 충격력 +18, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 충격력 +18, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 달밤의 사냥 |
+| 회피 | 회피: 적절한 포지셔닝 / 대시 공격: 청결 유지 / 회피 반격: 예절 교육 |
+| 특수 스킬 | 특수 스킬: 사냥 시간 / 강화 특수 스킬: 광폭한 사냥 시간 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 명을 따르겠습니다 / 궁극기: 사명 완수 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 보름달 대비 |
+| 2 | 에너지 피드백 |
+| 3 | 집사의 교양 |
+| 4 | 품격 유지 |
+| 5 | 우두머리 늑대의 본색 |
+| 6 | 냉혹한 사냥꾼 |
 
 ## 변조 채널
 

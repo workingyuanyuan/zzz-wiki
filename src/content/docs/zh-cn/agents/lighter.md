@@ -37,6 +37,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127003
   - title: "《绝区零》莱特角色展示｜TKO"
     url: https://zenless.hoyoverse.com/en-us/news/127085
+  - title: "代理人档案｜莱特"
+    url: https://zenless.hoyoverse.com/en-us/news/126030
+  - title: "HoYoWiki：莱特（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=en-us
+  - title: "HoYoWiki：莱特（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=zh-tw
+  - title: "HoYoWiki：莱特（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=zh-cn
+  - title: "HoYoWiki：莱特（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=ja-jp
+  - title: "HoYoWiki：莱特（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -80,6 +92,15 @@ sources:
 > 「即使没有欢呼和掌声，他也是一位真正的冠军。」\
 > ——一位退役的雇佣兵
 
+## 代理人档案
+
+> 「有人想要挑战一下常胜冠军吗？」\
+> 莱特
+>
+> 「虽然没有打赢我的本事，但可以麻烦你控制一下出血量吗？」\
+> 「我知道，晕血对于『常胜冠军』来说确实不太帅气。」\
+> 「还是说，这是你玉石俱焚的方式？」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -122,6 +143,16 @@ sources:
 | Lv.50 | 5 | 7335 | 659 | 545 |
 | Lv.60 | 5 | 8253 | 722 | 612 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶击破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶击破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶击破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 破阵者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 破阵者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -134,6 +165,28 @@ sources:
 | 4 | 基础攻击力 +25 | 基础冲击力 +12、基础攻击力 +50 |
 | 5 | 基础冲击力 +6 | 基础冲击力 +18、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础冲击力 +18、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：L式轰鸣拳 |
+| 闪避 | 闪避：匿影滑步 / 冲刺攻击：骸突 / 闪避反击：烈闪 |
+| 支援技 | 快速支援：烈闪-守 / 招架支援：瞬破 / 支援突击：骸突-刺 |
+| 特殊技 | 特殊技：V式日轮升拳 / 强化特殊技：V式日轮升拳-全冲程 |
+| 连携技与终结技 | 连携技：V式灼日炎 / 终结技：W式桂冠终火 |
+| 核心技 | 核心被动：助燃剂 / 额外能力：斗志昂扬 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 常胜冠军 |
+| 2 | 红围巾 |
+| 3 | 佣兵团长 |
+| 4 | 墨镜 |
+| 5 | 决策者 |
+| 6 | 幸存者 |
 
 ## 调频频段
 

@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167598
   - title: "Yixuan Character Demo - \"Martial Summit Showdown\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/156643
+  - title: "Agent Record | Yixuan"
+    url: https://zenless.hoyoverse.com/en-us/news/155646
+  - title: "HoYoWiki, Yixuan (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=en-us
+  - title: "HoYoWiki, Yixuan (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=zh-tw
+  - title: "HoYoWiki, Yixuan (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=zh-cn
+  - title: "HoYoWiki, Yixuan (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=ja-jp
+  - title: "HoYoWiki, Yixuan (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -77,6 +89,16 @@ sources:
 > "That night, the sky was ablaze with crimson flames, and the Shifus of Yunkui Summit walked silently into that endless darkness..."\
 > — A story about "those times" you can always hear at Yum Cha Sin
 
+## Agent Record
+
+> "Once you enter these gates, leave your worldly concerns and formalities at the foot of the mountain."\
+> Yixuan
+>
+> "You want to learn how to read celestial omens and predict the weather?"\
+> "Got it. Just take these hastily-sketched talismans and use them as you need."\
+> "Take a picture of it and set it as your wallpaper. Then just tap the weather app — it'll tell you if tomorrow's gonna be sunny, cloudy, or rainy."\
+> "Also, keep your network connection stable."
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -118,6 +140,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7111 | 784 | 392 |
 | Lv. 60 | 5 | 7953 | 872 | 441 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Rupture Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Rupture Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Rupture Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Arbiter Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Arbiter Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -130,6 +162,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base HP +140 | CRIT Rate +9.6%, Base HP +280 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base HP +280 |
 | 6 | Base HP +140 | CRIT Rate +14.4%, Base HP +420 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Cirrus Strike / Basic Attack: Ink - Veil Cloud Coalescence / Basic Attack: Auric Array / Basic Attack: Qingming Eruption |
+| Dodge | Dodge: Hidden Cloud Technique / Dash Attack: Skybreaker / Dodge: Nimbus Step / Dodge Counter: Banishing Blow |
+| Assist | Quick Assist: Cloudstream Shadow / Defensive Assist: Clear Sky Surge / Assist Follow-Up: Celestial Cloud Blitz |
+| Special Attack | Special Attack: Shadow-Ignition / EX Special Attack: Ink Manifestation / EX Special Attack: Cloud-Shaper / EX Special Attack: Ashen Ink Becomes Shadows |
+| Chain Attack and Ultimate | Chain Attack: Auric Ink Rush / Ultimate: Qingming Skyshade / Ultimate: Endless Talisman Suppression |
+| Core Skill | Core Passive: Grandmaster of Mysticism / Additional Ability: Auric Ink Undercurrent |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Spiritual Path |
+| 2 | Ward Off Misfortune |
+| 3 | Cycle of Yin and Yang |
+| 4 | The One Path of Mysticism |
+| 5 | Calm Sky Vigil |
+| 6 | Swift Yet Still |
 
 ## Signal Search channels
 

@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166963
   - title: "生日快乐菲欧妮｜否极泰来"
     url: https://zenless.hoyoverse.com/en-us/news/167083
+  - title: "代理人档案｜菲欧妮"
+    url: https://zenless.hoyoverse.com/en-us/news/166053
+  - title: "HoYoWiki：菲欧妮（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=en-us
+  - title: "HoYoWiki：菲欧妮（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=zh-tw
+  - title: "HoYoWiki：菲欧妮（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=zh-cn
+  - title: "HoYoWiki：菲欧妮（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=ja-jp
+  - title: "HoYoWiki：菲欧妮（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -83,6 +95,15 @@ sources:
 > 枝影所及，判席落座。\
 > 典范财团联合会
 
+## 代理人档案
+
+> 「我叫菲欧妮，黑枝的…算是裁决官吧。站着说话有点累，我能坐下吗？」\
+> 菲欧妮·蕾法爱菈
+>
+> 「今天的天气…很适合在路上晕倒呢…别担心，我开玩笑的…」\
+> 「葡萄糖带了三支、急救电话设了快捷键、打开共享给小照的定位信息——」\
+> 「好，现在可以去逛超市了。」
+
 ## 基础属性
 
 60 级数值为突破 5 次、核心技强化 6 次后的数值，不含音擎与驱动盘。
@@ -118,6 +139,16 @@ sources:
 | Lv.50 | 5 | 6836 | 721 | 545 |
 | Lv.60 | 5 | 7673 | 797 | 612 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶异常认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶异常认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶异常认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -130,6 +161,26 @@ sources:
 | 4 | 基础攻击力 +25 | 异常掌控 +24、基础攻击力 +50 |
 | 5 | 异常掌控 +12 | 异常掌控 +36、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 异常掌控 +36、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：裁生 / 普通攻击：焚罪 / 普通攻击：熔毁 |
+| 闪避 | 闪避：飘摇 / 冲刺攻击：倾身 / 闪避反击：业火两渡 |
+| 支援技 | 快速支援：急救 / 招架支援：久病成医 / 支援突击：再生疗法 |
+| 特殊技 | 特殊技：掠火 / 强化特殊技：燎斩 / 强化特殊技：眩焰 / 强化特殊技：坠阳 |
+| 连携技与终结技 | 连携技：绝处逢生 / 终结技：万死重明 / 烬火追魂 |
+| 核心技 | 核心被动：涅槃 / 额外能力：黑枝王牌 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 3 | 稻草人症候群 |
+| 4 | Life's End and the Heartless Wonderland |
+| 5 | 狂欢马戏团 |
+| 6 | 禁闭室手记 |
 
 ## 调频频段
 

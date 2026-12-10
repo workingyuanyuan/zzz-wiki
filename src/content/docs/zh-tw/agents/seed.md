@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167412
   - title: "《絕區零》「席德」角色展示｜白色惡魔"
     url: https://zenless.hoyoverse.com/en-us/news/159126
+  - title: "代理人檔案｜「席德」"
+    url: https://zenless.hoyoverse.com/en-us/news/157826
+  - title: "HoYoWiki：「席德」（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=en-us
+  - title: "HoYoWiki：「席德」（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=zh-tw
+  - title: "HoYoWiki：「席德」（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=zh-cn
+  - title: "HoYoWiki：「席德」（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=ja-jp
+  - title: "HoYoWiki：「席德」（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -77,6 +89,15 @@ sources:
 > 「來歷不明、充滿危險氣息的冷血怪物……『老席德』，她真的值得你付出性命來守護嗎？」\
 > ——女人凝視著手中早已泛黃的體檢報告單
 
+## 代理人檔案
+
+> 「繩匠……是『同類』呢。就像四葉草和油菜花。」\
+> 「席德」
+>
+> 「『老席德』睡著的這段時間裡，我幫他做了很多改造哦\~」\
+> 「最近完成的改造，嗯……應該是幫他增加了隱身功能吧\~」\
+> 「你問我怎麼做到的？不是憑感覺改一改就可以了嗎\~」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -118,6 +139,16 @@ sources:
 | Lv.50 | 5 | 6836 | 773 | 545 |
 | Lv.60 | 5 | 7673 | 854 | 612 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -130,6 +161,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊傷害 +19.2%、基礎攻擊力 +50 |
 | 5 | 暴擊傷害 +9.6% | 暴擊傷害 +28.8%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊傷害 +28.8%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：霜蕊輪舞 / 普通攻擊：落華·重戮 / 普通攻擊：落華·崩墜 |
+| 閃避 | 閃避：踏瓣花遊 / 衝刺攻擊：磁隕輪舞 / 閃避反擊：裂萼紛華 |
+| 支援技 | 快速支援：花雨齊射 / 招架支援：雛華屏障 / 支援突擊：緋芯爆裂 |
+| 特殊技 | 特殊技：蒼霜零落 / 強化特殊技：鐵萼雨幕 / 強化特殊技：鐵萼雨幕·離 |
+| 連攜技與終結技 | 連攜技：落霰風暴 / 終結技：機芯花園·綻放！ |
+| 核心技 | 核心被動：花鏈協議 / 額外能力：奇兵轟臨 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 「凍眠期」 |
+| 2 | 「汲光法」 |
+| 3 | 「抽芽說」 |
+| 4 | 「芳香調」 |
+| 5 | 「綻蕊時」 |
+| 6 | 「有心論」 |
 
 ## 調頻頻道
 

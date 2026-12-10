@@ -40,6 +40,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167087
   - title: "우키나미 유즈하 캐릭터 플레이 「너구리가 곡할 노릇」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/157591
+  - title: "에이전트 파일 | 우키나미 유즈하"
+    url: https://zenless.hoyoverse.com/en-us/news/156791
+  - title: "HoYoWiki: 유즈하 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/837?lang=en-us
+  - title: "HoYoWiki: 유즈하 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/837?lang=zh-tw
+  - title: "HoYoWiki: 유즈하 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/837?lang=zh-cn
+  - title: "HoYoWiki: 유즈하 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/837?lang=ja-jp
+  - title: "HoYoWiki: 유즈하 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/837?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -85,6 +97,16 @@ sources:
 > 「절대 그들에게 들켜선 안 돼… 반드시… 이곳에서 멀리 떨어져야 해…」\
 > ——「망각」 속에서 점점 선명해지는 과거
 
+## 에이전트 파일
+
+> 「불운이 따라다니는 것 같나요? 그렇다면… 너구리의 조언을 한번 들어보는 건 어때요?」\
+> 우키나미 유즈하
+>
+> 「그래도 당신은 포르셀룸 시장을 드나드신 지 벌써 십여 년이 넘은 단골이시잖아요…」\
+> 「포르셀룸의 품질도 중요하지만, 『이야기』 또한 이 수집품들의 가치를 높여주는 훌륭한 요소라는 건 알고 계시리라 믿어요」\
+> 「내기하지 않으실래요?」\
+> 「당신이 망설이는 동안, 이미 누군가가 이 흥미로운 이야기에 좋은 가격을 제시하고 있답니다\~」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -126,6 +148,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7866 | 618 | 545 |
 | Lv.60 | 5 | 8829 | 683 | 612 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 지원 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -138,6 +170,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 이상 장악력 +24, 기본 공격력 +50 |
 | 5 | 이상 장악력 +12 | 이상 장악력 +36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 이상 장악력 +36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 너구리의 발톱 / 일반 공격: 너구리의 장막 / 일반 공격: 하드 캔디 샷 / 일반 공격: 스프링클 버스트 / 일반 공격: 스프링클 버스트·맥스 / 일반 공격: 너구리의 도움 |
+| 회피 | 회피: 깜짝 놀랐지? / 대시 공격: 너 이제 큰일 났다! / 회피 반격: 복수 시작\~ |
+| 지원 스킬 | 빠른 지원: 디저트 타임 / 패링 지원: 재미 더하기 / 지원 돌격: 쿠키 한 조각 어때 / 지원 돌격: 필링 하드 캔디 샷 |
+| 특수 스킬 | 특수 스킬: 젤리 폭격 / 강화 특수 스킬: 충치 조심해 / 강화 특수 스킬: 충치 조심해, 바로 지금 말이야! / 달콤한 공포 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 짓궂은 공격 / 궁극기: 항복하면 안 잡아먹지 |
+| 핵심 스킬 | 핵심 패시브: 다채로운 기교 / 추가 능력: 사람이 많을수록 재밌지 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 행운 체질 |
+| 2 | 재밌는 친구들 |
+| 3 | 유령 도시 동화 |
+| 4 | 마법처럼 떨어진 |
+| 5 | 늦겨울의 꿈자락 |
+| 6 | 뿌리를 내리다 |
 
 ## 변조 채널
 

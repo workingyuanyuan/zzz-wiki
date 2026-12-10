@@ -39,6 +39,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127981
   - title: "Astra Yao Character Demo - \"Ridu Holidays\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/129561
+  - title: "Agent Record | Astra Yao"
+    url: https://zenless.hoyoverse.com/en-us/news/127382
+  - title: "HoYoWiki, Astra Yao (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/588?lang=en-us
+  - title: "HoYoWiki, Astra Yao (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/588?lang=zh-tw
+  - title: "HoYoWiki, Astra Yao (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/588?lang=zh-cn
+  - title: "HoYoWiki, Astra Yao (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/588?lang=ja-jp
+  - title: "HoYoWiki, Astra Yao (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/588?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -84,6 +96,16 @@ sources:
 > "Don't you get it? In New Eridu, where money talks, they can even strike a match and claim that it is the one and only sun!"\
 > —A controversial Inter-Knot post with over a thousand comments
 
+## Agent Record
+
+> "This next song is dedicated to the world!"\
+> **Astra Yao**
+>
+> "It's too late! You're now officially invited to join me on my one-day escape plan. I'm gonna ditch work, run away, and make my way to Reverb Arena!"\
+> "You know, I actually think that being recognized is kinda cool\~"\
+> "Every era needs an iconic artist, someone who bears the people's aspirations of that era and brings them hope."\
+> "Good evening, New Eridu! Are you ready? I'm about to hit you with some incredible magic!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -126,6 +148,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7669 | 580 | 535 |
 | Lv. 60 | 5 | 8609 | 640 | 600 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Support Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -138,6 +170,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: "Capriccio" / Basic Attack: Interlude / Basic Attack: Chorus / Basic Attack: Finale |
+| Dodge | Dodge: "Mini Waltz" / Dash Attack: "Lunar Eclipse Melody" / Dodge Counter: "Umbrella Waltz" |
+| Assist | Quick Assist: "One Luminous Sky" / Evasive Assist: "Two Hearts" / Assist Follow-Up: "Three Lifetimes of Fate" |
+| Special Attack | Special Attack: "Windchimes & Oaths" / Idyllic Cadenza / Chord |
+| Chain Attack and Ultimate | Chain Attack: "Tipsy Concerto" / Ultimate: "Fantasian Sonata" |
+| Core Skill | Core Passive: "Graceful Andante" / Additional Ability: "Moonlit Frenzy" |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | 12-Tone Equal Temperament |
+| 2 | Art of Greed |
+| 3 | Interwoven Staff Notation |
+| 4 | Hair Upon Your Nape |
+| 5 | Proxy and Silk String |
+| 6 | We Are the World |
 
 ## Signal Search channels
 

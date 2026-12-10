@@ -38,6 +38,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166193
   - title: "《絕區零》維琳娜角色展示｜茶會一如既往"
     url: https://zenless.hoyoverse.com/en-us/news/164714
+  - title: "代理人檔案｜維琳娜"
+    url: https://zenless.hoyoverse.com/en-us/news/163753
+  - title: "HoYoWiki：維琳娜（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=en-us
+  - title: "HoYoWiki：維琳娜（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=zh-tw
+  - title: "HoYoWiki：維琳娜（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=zh-cn
+  - title: "HoYoWiki：維琳娜（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=ja-jp
+  - title: "HoYoWiki：維琳娜（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -83,6 +95,15 @@ sources:
 > 「嗡呢……嗡呢……（下一個就輪到我了……銀髮魔女……不要過來……天使大人……救救我……）」\
 > ——休眠中的邦布市民，邏輯核心中似乎產生了資料亂流
 
+## 代理人檔案
+
+> 「歡迎來到羅斯凱利法，我是外務籌策局總務官，也是諸位此行的嚮導——維琳娜·艾嘉德。」\
+> 維琳娜·艾嘉德
+>
+> 「是嗎，這批邦布還是拒絕接受例行年檢……」\
+> 「別擔心，我會妥善處理。」\
+> 「畢竟，也是時候舉辦下一席茶會了。」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -124,6 +145,16 @@ sources:
 | Lv.50 | 5 | 6938 | 721 | 545 |
 | Lv.60 | 5 | 7788 | 797 | 612 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階異常認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階異常認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階異常認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -136,6 +167,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 異常精通 +36、基礎攻擊力 +50 |
 | 5 | 異常精通 +18 | 異常精通 +54、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 異常精通 +54、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：扇舞 |
+| 閃避 | 閃避：拂嵐 / 衝刺攻擊：踏風 / 閃避反擊：折雲 |
+| 支援技 | 快速支援：緊急預案 / 招架支援：裁量干預 / 支援突擊：談判技巧 |
+| 特殊技 | 特殊技：風切變·激濁 / 強化特殊技：風切變·揚清 / 強化特殊技：風切變·三重絕息 / 強化特殊技：風切變·風暴眼 |
+| 連攜技與終結技 | 連攜技：旋舞華章 / 終結技：聆聽呼嘯 |
+| 核心技 | 核心被動：風華盈袖 / 額外能力：茶會禮儀 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 秩序化優雅 |
+| 2 | 飽和式計畫 |
+| 3 | 禮儀性征服 |
+| 4 | 茶話即審判 |
+| 5 | 告死魔女 |
+| 6 | 首席天使 |
 
 ## 調頻頻道
 

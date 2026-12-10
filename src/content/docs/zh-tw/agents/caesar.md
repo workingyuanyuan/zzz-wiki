@@ -42,6 +42,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125984
   - title: "《絕區零》凱撒角色展示｜卡呂冬的騎行"
     url: https://zenless.hoyoverse.com/en-us/news/126012
+  - title: "代理人檔案｜凱撒·金"
+    url: https://zenless.hoyoverse.com/en-us/news/125202
+  - title: "HoYoWiki：凱撒（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=en-us
+  - title: "HoYoWiki：凱撒（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=zh-tw
+  - title: "HoYoWiki：凱撒（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=zh-cn
+  - title: "HoYoWiki：凱撒（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=ja-jp
+  - title: "HoYoWiki：凱撒（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -86,6 +98,15 @@ sources:
 > 「啊？」\
 > ——不小心被凱撒的小拇指撞碎的桌腳如果能開口說話
 
+## 代理人檔案
+
+> 「我就是凱撒，卡呂冬之子的老大。」\
+> 凱撒·金
+>
+> 「隨便坐吧，當自己家一樣。」\
+> 「既然來了外環，你就是卡呂冬之子的客人！」\
+> 「呃……大老爹，她說的投桃報李是什麼意思啊？」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -128,6 +149,16 @@ sources:
 | Lv.50 | 5 | 8486 | 577 | 671 |
 | Lv.60 | 5 | 9526 | 636 | 753 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階防護認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階防護認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階防護認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 捍衛者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 捍衛者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -140,6 +171,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 基礎衝擊力 +12、基礎攻擊力 +50 |
 | 5 | 基礎衝擊力 +6 | 基礎衝擊力 +18、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 基礎衝擊力 +18、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：橫行斬打 / 普通攻擊：此路不通！ |
+| 閃避 | 閃避：甩尾 / 衝刺攻擊：豬突猛進 / 閃避反擊：以牙還牙 |
+| 支援技 | 支援技：換道支援 / 招架支援：守禦之盾 / 支援突擊：支援之鋒 |
+| 特殊技 | 特殊技：震盪盾擊 / 特殊技：喧囂直刺 / 強化特殊技：招架反擊 / 強化特殊技：超強力盾擊 / 攻防轉換 |
+| 連攜技與終結技 | 連攜技：路怒震打 / 終結技：暴君猛擊 |
+| 核心技 | 核心被動：堅韌之壁 / 額外能力：戰意激昂 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 楔式進軍 |
+| 2 | 異域傳承 |
+| 3 | 絕對信任 |
+| 4 | 阿瑞斯攻城錘 |
+| 5 | 浪漫征伐 |
+| 6 | 霸主之志 |
 
 ## 調頻頻道
 

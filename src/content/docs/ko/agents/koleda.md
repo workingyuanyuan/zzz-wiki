@@ -33,6 +33,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/158539
   - title: "생일 축하해, 콜레다 | 공사장에서의 애프터눈 티"
     url: https://zenless.hoyoverse.com/en-us/news/165612
+  - title: "HoYoWiki: 콜레다 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=en-us
+  - title: "HoYoWiki: 콜레다 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=zh-tw
+  - title: "HoYoWiki: 콜레다 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=zh-cn
+  - title: "HoYoWiki: 콜레다 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=ja-jp
+  - title: "HoYoWiki: 콜레다 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/26?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -112,6 +122,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7240 | 598 | 529 |
 | Lv.60 | 5 | 8127 | 660 | 594 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 격파 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 격파 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 격파 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 파괴자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 파괴자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -124,6 +144,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 충격력 +12, 기본 공격력 +50 |
 | 5 | 기본 충격력 +6 | 기본 충격력 +18, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 충격력 +18, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 압착, 분쇄 |
+| 회피 | 회피: 두고 보자 / 대시 공격: 떨게 해주지 / 회피 반격: 무시하지 마 |
+| 지원 스킬 | 빠른 지원: 내가 할게 / 패링 지원: 호신용 망치 / 지원 돌격: 해머 벨 |
+| 특수 스킬 | 특수 스킬: 폭파! 해머 타임 / 강화 특수 스킬: 끓는 용광로 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 하늘이 무너지고 땅이 갈라진다 / 궁극기: 바닥에 처박아주마! |
+| 핵심 스킬 | 핵심 패시브: 폭파 망치 / 추가 능력: 벨로보그 경영학 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 리드미컬한 망치질 |
+| 2 | 운동 에너지 회수 |
+| 3 | 「날 화나게 하지 마!」 |
+| 4 | 용광로의 잔열 |
+| 5 | 「감히 날 얕봐?」 |
+| 6 | 포화 폭파 |
 
 ## 변조 채널
 

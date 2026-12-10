@@ -33,6 +33,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165274
   - title: "수나 캐릭터 플레이 「꿈을 그리는 샘플」 | 〈젠레스 존 제로〉"
     url: https://zenless.hoyoverse.com/en-us/news/162478
+  - title: "에이전트 파일 | 수나"
+    url: https://zenless.hoyoverse.com/en-us/news/161811
+  - title: "HoYoWiki: 수나 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=en-us
+  - title: "HoYoWiki: 수나 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=zh-tw
+  - title: "HoYoWiki: 수나 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=zh-cn
+  - title: "HoYoWiki: 수나 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=ja-jp
+  - title: "HoYoWiki: 수나 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -78,6 +90,15 @@ sources:
 > 「수나가 피아노를 치면서 노래할 때면 자연스레 미소가 지어져… 고양이 귀를 억지로 달고 춤 연습을 할 때도 그렇고」\
 > ——천사들이 연습에 몰두하는 동안, 천사들의 「선생님」은 쇼핑 앱을 켰다
 
+## 에이전트 파일
+
+> 「으아아아! 너, 너무 긴장해서 쥐구멍에라도——관객들을 모조리 때려 넣고 싶어!」\
+> 수나
+>
+> 「왼쪽으로 스텝, 오른쪽으로 한 바퀴, 손을 올리고… 어라? 대체 어디서부터 반 박자 밀린 거야——」\
+> 「으앙! 웃지 마! 팔다리가 제멋대로 움직이는 걸 어떡해…」\
+> 「한 번 더 연습, 아니, 열 번 더 연습할 거야! 무조건 해낼 수 있어!」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -119,6 +140,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7552 | 612 | 535 |
 | Lv.60 | 5 | 8477 | 675 | 600 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 지원 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -131,6 +162,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 공격력 백분율 +14%, 기본 공격력 +50 |
 | 5 | 공격력 백분율 +7% | 공격력 백분율 +21%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 공격력 백분율 +21%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 장난스런 별망치 / 일반 공격: 짓궂은 고양이, 등장! |
+| 회피 | 회피: 안 맞지롱 / 대시 공격: 치솟는 망치 / 회피 반격: 망상의 삼진 |
+| 지원 스킬 | 빠른 지원: 광음의 연타 / 패링 지원: 무대 공포증 / 지원 돌격: 점프 연습 |
+| 특수 스킬 | 특수 스킬: 스타 슈터 / 강화 특수 스킬: 방울껌 폭격 / 강화 특수 스킬: 특별한 촬영 기법 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 고양이를 화나게 하지 마 / 궁극기: 전부 부숴버리겠어! |
+| 핵심 스킬 | 핵심 패시브: 귀여움이 곧 정의 / 추가 능력: 백일몽 대립법 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 〈외로움에 침식돼〉 |
+| 2 | 〈고양이의 뜻대로〉 |
+| 3 | 〈사과가 되어 가〉 |
+| 4 | 〈망상 조사대〉 |
+| 5 | 〈은하 전차〉 |
+| 6 | 〈공동 대폭발〉 |
 
 ## 변조 채널
 

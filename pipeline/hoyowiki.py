@@ -1,0 +1,497 @@
+"""Facts read from HoYoWiki (wiki.hoyolab.com), the publisher's wiki, into records/hoyowiki.json.
+
+HoYoWiki is read in a browser at a human pace (pipeline/hoyowiki_read.mjs), never through its API, and
+only facts are kept (AGENTS.md, SOURCES.md): skill names, Mindscape Cinema names and promotion materials
+of each agent, and the names, weaknesses and resistances of the enemies. Its five editions (en-us, zh-tw,
+zh-cn, ja-jp, ko-kr) are filled in by hand and disagree in places, so a value is taken only where the
+editions or the agents agree, and is left out ("unknown") where they do not:
+
+- Skills: six groups (Basic Attack, Dodge, Assist, Special Attack, Chain Attack and Ultimate, Core Skill).
+  A group is kept only when the editions that give it (three at least) give the same number of names,
+  as which edition is complete cannot be told otherwise; an edition's names without a skill type
+  ("Pyre") are dropped first when the other editions have none. A name in the wrong script for its
+  edition (a Spanish name in the Korean edition, Traditional characters in the Simplified one) leaves
+  that edition's group out.
+- Mindscape Cinema: six names per edition; a name given twice in one edition is left out in both places.
+- Promotion materials depend on rank and specialty alone. Each agent's own reading is the count most of
+  its editions give; a rank and specialty takes the counts most of its agents give (at least three of
+  them, and three in four), and an item's name in each edition is the name most agents of that specialty
+  give in that edition. An agent's own reading that differs is reported and its page shows none.
+- Enemies: an enemy whose entry several editions list; its weaknesses and resistances are the list that
+  at least three editions give (an empty list is unknown, not "none"). Only enemies whose entry id is not
+  above the newest entry that a released version's notice names are kept, as HoYoWiki adds an enemy
+  when its version is out; a name that holds an unreleased agent's name is left out.
+
+  uv run -q --with opencc-python-reimplemented python3 -I pipeline/hoyowiki.py <reading.json>
+  uv run -q --with opencc-python-reimplemented python3 -I pipeline/hoyowiki.py --birthdays <reading.json>
+"""
+
+import collections
+import json
+import re
+import sys
+from pathlib import Path
+
+import opencc
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import news  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+REC = ROOT / "records"
+CACHE = ROOT / "cache"
+OUT = REC / "hoyowiki.json"
+EDITIONS = {"en": "en-us", "zh-tw": "zh-tw", "zh-cn": "zh-cn", "ja": "ja-jp", "ko": "ko-kr"}
+GROUPS = ["basic", "dodge", "assist", "special", "chain", "core"]
+ICONS = {"physical": "Physics", "fire": "Fire", "ice": "Ice", "electric": "Elec", "ether": "Ether", "wind": "Wind"}
+DENNY = {"en": "Denny", "zh-tw": "丁尼", "zh-cn": "丁尼", "ja": "ディニー", "ko": "데니"}
+T2S = opencc.OpenCC("tw2s")
+S2T = opencc.OpenCC("s2tw")
+# HoYoWiki list names that are neither an agent's short nor full name on the official site, with the
+# official post that gives the longer name.
+NAMES = {"luciana de montefio": ("lucy", 124273)}  # Agent Record: "Luciana Auxesis Theodoro de Montefio"
+
+HAN = re.compile(r"[㐀-鿿]")
+KANA = re.compile(r"[぀-ヿ]")
+HANGUL = re.compile(r"[가-힯]")
+LATIN = re.compile(r"[A-Za-z]")
+
+
+def script_ok(text, key, en=None):
+    """Whether a name is written in its edition's script. A name in Latin letters alone (Roxy's "R.I.P.")
+    passes in any edition when it is the English edition's name, punctuation aside."""
+    def bare(x):
+        return re.sub(r"[\W_]+", "", x or "").lower()
+    if key != "en" and en and not (HAN.search(text) or KANA.search(text) or HANGUL.search(text)) and bare(text) == bare(en):
+        return True
+    if key == "en":
+        return bool(LATIN.search(text)) and not (HAN.search(text) or KANA.search(text) or HANGUL.search(text))
+    if key == "ko":
+        return bool(HANGUL.search(text)) and not (HAN.search(text) or KANA.search(text))
+    if key == "ja":
+        return bool(KANA.search(text) or HAN.search(text)) and not HANGUL.search(text)
+    ok = bool(HAN.search(text)) and not (KANA.search(text) or HANGUL.search(text))
+    if key == "zh-cn":
+        # Not Traditional: a zh-cn name that conversion to Simplified changes and conversion to
+        # Traditional leaves alone was written in Traditional characters.
+        ok = ok and not (T2S.convert(text) != text and S2T.convert(text) == text)
+    return ok
+
+
+def has_type(name):
+    return ":" in name or "：" in name
+
+
+def majority(values, least=3):
+    """The value that at least `least` of `values` share, else None."""
+    c = collections.Counter(json.dumps(v, ensure_ascii=False) for v in values)
+    if not c:
+        return None
+    v, n = c.most_common(1)[0]
+    return json.loads(v) if n >= least else None
+
+
+def skills_of(reading, report, slug):
+    """Each group's names in each edition, or None. A group is kept only when every edition that gives
+    it gives the same number of names (after an edition's names without a skill type are dropped,
+    when the others have none): which edition is complete cannot be told otherwise."""
+    out = {}
+    per = {k: reading.get(e, {}).get("skills") or [] for k, e in EDITIONS.items()}
+    for g, group in enumerate(GROUPS):
+        lists = {k: (v[g] if len(v) == 6 and v[g] else None) for k, v in per.items()}
+        typed = [x for x in lists.values() if x and all(has_type(n) for n in x)]
+        if typed:
+            lists = {k: ([n for n in v if has_type(n)] if v and not all(has_type(n) for n in v) and
+                         len([n for n in v if has_type(n)]) == len(typed[0]) else v) for k, v in lists.items()}
+        sizes = {len(v) for v in lists.values() if v}
+        if len(sizes) != 1 or sum(1 for v in lists.values() if v) < 3:
+            out[group] = {k: None for k in EDITIONS}
+            report.append(f"{slug}: skills, {group} left out (numbers of names by edition: "
+                          f"{ {k: len(v) if v else 0 for k, v in lists.items()} })")
+            continue
+        names = {}
+        for k, v in lists.items():
+            en = lists.get("en") or []
+            if v and len(set(v)) == len(v) and all(script_ok(n, k, en[i] if i < len(en) else None) for i, n in enumerate(v)):
+                names[k] = v
+            else:
+                names[k] = None
+                if v:
+                    report.append(f"{slug}: skills, {group}, {k} left out ({v})")
+        out[group] = names
+    return out
+
+
+def mindscapes_of(reading, report, slug):
+    out = {}
+    for k, e in EDITIONS.items():
+        v = reading.get(e, {}).get("mindscapes") or []
+        if len(v) != 6:
+            out[k] = None
+            report.append(f"{slug}: Mindscape Cinema, {k} left out ({len(v)} names)")
+            continue
+        twice = {n for n in v if v.count(n) > 1}
+        en = reading.get("en-us", {}).get("mindscapes") or []
+        names = [None if n in twice or not script_ok(n, k, en[i] if len(en) == 6 else None) else n for i, n in enumerate(v)]
+        for i, n in enumerate(v):
+            if names[i] is None:
+                report.append(f"{slug}: Mindscape Cinema {i + 1}, {k} left out ({n!r})")
+        out[k] = names
+    return out
+
+
+PAIR = re.compile(r"(\S.*?)\s+([\d,]+)(?=\s|$)")
+
+
+def promotion_of(reading):
+    """{edition key: [(level, [(name, count)])]} from the text of each promotion step."""
+    out = {}
+    for k, e in EDITIONS.items():
+        steps = []
+        for p in reading.get(e, {}).get("promotion") or []:
+            if p["text"] in ("", "-"):
+                continue
+            pairs = [(n.strip(), int(c.replace(",", ""))) for n, c in PAIR.findall(p["text"])]
+            steps.append((int(p["level"]), pairs))
+        out[k] = steps
+    return out
+
+
+def counts(steps, key):
+    """[(level, denny, item count)] when each step has Denny and one other item."""
+    rows = []
+    for level, pairs in steps:
+        denny = [c for n, c in pairs if n == DENNY[key]]
+        other = [(n, c) for n, c in pairs if n != DENNY[key]]
+        if len(denny) != 1 or len(other) != 1:
+            return None
+        rows.append((level, denny[0], other[0][1]))
+    return rows
+
+
+def released_notice_text():
+    """The English text of every notice in records/notices.json (version and banner notices)."""
+    import html
+    text = []
+    for n in json.loads((REC / "notices.json").read_text(encoding="utf-8")):
+        f = CACHE / "notices" / f"{n['id']}-en-us.json"
+        if f.exists():
+            d = json.loads(f.read_text(encoding="utf-8"))
+            d = d[0] if isinstance(d, list) else d
+            text.append(re.sub(r"<[^>]+>", " ", d.get("sTitle", "") + " " + d.get("sContent", "")))
+    return re.sub(r"\s+", " ", html.unescape(" ".join(text)))
+
+
+def birthdays(reading):
+    """Compare HoYoWiki's Birthday field (English entries) with the birthdays of records/agents.json.
+    Prints only; HoYoWiki is a second witness here, not a source of a page."""
+    agents = json.loads((REC / "agents.json").read_text(encoding="utf-8"))
+    months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+    by_name = {x["id"]: x["name"] for x in reading["agentIds"] if x["id"]}
+    agree, differ, extra = [], [], []
+    for eid, text in (reading.get("birthdays") or {}).items():
+        a = news.match(by_name[eid], agents) or next((b for b in agents if b["slug"] == NAMES.get(by_name[eid].lower(), ("",))[0]), None)
+        if a is None:
+            hits = [b for b in agents if (b["full_name"].get("en") or "").lower().split(" ")[0] == by_name[eid].lower().split(" ")[0]]
+            a = hits[0] if len(hits) == 1 else None
+        if a is None:
+            continue
+        m = re.match(r"([A-Za-z]{3})\w*\.?\s+(\d{1,2})$", text or "")
+        hw = (months.index(m.group(1).lower()) + 1, int(m.group(2))) if m else None
+        b = a.get("birthday")
+        if not b:
+            extra.append((a["slug"], text))
+        elif hw == (b["month"], b["day"]):
+            agree.append(a["slug"])
+        else:
+            differ.append((a["slug"], f"{b['month']}-{b['day']}", text))
+    print(f"birthdays: {len(agree)} agree, {len(differ)} differ: {differ}")
+    print(f"HoYoWiki gives a birthday that no official post dates (not used): {extra}")
+
+
+def tidy(x):
+    """A name as one line: a line break between letters of a script without spaces is dropped, others become a space."""
+    if isinstance(x, str):
+        x = re.sub(r"(?<=[\u3000-\u9fff\uff00-\uffef])\s*\n\s*|\s*\n\s*(?=[\u3000-\u9fff\uff00-\uffef])", "", x)
+        return re.sub(r"\s+", " ", x).strip()
+    if isinstance(x, list):
+        return [tidy(v) for v in x]
+    if isinstance(x, dict):
+        return {k: tidy(v) for k, v in x.items()}
+    return x
+
+
+def main():
+    if sys.argv[1] == "--birthdays":
+        return birthdays(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")))
+    reading = tidy(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")))
+    agents = json.loads((REC / "agents.json").read_text(encoding="utf-8"))
+    chars = json.loads((CACHE / "official" / "characters-en-us.json").read_text(encoding="utf-8"))
+    official_names = {(json.loads(x["sExt"]).get(f) or "").strip().lower() for x in chars for f in ("chara-name-en", "chara-name")}
+    official_names.discard("")
+    report = []
+
+    def agent_of(name):
+        """Our agent for a HoYoWiki or official English name, or None."""
+        n = name.strip().lower()
+        a = news.match(name, agents)
+        if a is None and n in NAMES:
+            a = next(b for b in agents if b["slug"] == NAMES[n][0])
+        if a is None:
+            # A full name with more or fewer words than the official list gives ("Alexandrina
+            # Sebastiane" for "Alexandrina"): one agent whose full name starts with the same word.
+            hits = [b for b in agents if (b["full_name"].get("en") or "").lower().split(" ")[0] == n.split(" ")[0]]
+            a = hits[0] if len(hits) == 1 else None
+        return a
+
+    # Official characters that are not released agents (no agent's official entry): their names keep
+    # an enemy or a list entry out.
+    ours = {(a.get("art") or {}).get("official_id") for a in agents}
+    unreleased = {(json.loads(x["sExt"]).get(f) or "").strip().lower() for x in chars if x["iInfoId"] not in ours
+                  for f in ("chara-name-en", "chara-name")} - {""}
+
+    # Agents: HoYoWiki's English list name -> our agent.
+    entry_of = {}
+    for x in reading["agentIds"]:
+        if not x["id"]:
+            continue
+        a = agent_of(x["name"])
+        if a is None:
+            if x["name"].strip().lower() in unreleased or any(x["name"].strip().lower().split(" ")[0] == u.split(" ")[0] for u in unreleased):
+                continue  # an agent that is not released
+            sys.exit(f"HoYoWiki agent {x['name']!r} ({x['id']}): no agent of records/agents.json")
+        if a["id"] in entry_of:
+            sys.exit(f"{a['slug']}: two HoYoWiki entries ({entry_of[a['id']]}, {x['id']})")
+        entry_of[a["id"]] = x["id"]
+    missing = [a["slug"] for a in agents if a["id"] not in entry_of]
+    if missing:
+        report.append(f"no HoYoWiki entry: {missing}")
+
+    rec_agents = {}
+    own = {}
+    for a in agents:
+        eid = entry_of.get(a["id"])
+        r = reading["agents"].get(eid) if eid else None
+        if not r:
+            continue
+        rec_agents[a["id"]] = {"slug": a["slug"], "entry": eid,
+                               "skills": skills_of(r, report, a["slug"]),
+                               "mindscapes": mindscapes_of(r, report, a["slug"]),
+                               "promotion": None}
+        steps = promotion_of(r)
+        per = {k: counts(v, k) for k, v in steps.items()}
+        own[a["id"]] = (majority([v for v in per.values() if v], 2), steps)
+
+    # Promotion: rank and specialty.
+    groups = collections.defaultdict(list)
+    for a in agents:
+        if a["id"] in own and own[a["id"]][0]:
+            groups[(a["rarity"], a["specialty"])].append(a["id"])
+    promotion = {}
+    for (rank, spec), ids in sorted(groups.items()):
+        vals = [own[i][0] for i in ids]
+        v = majority(vals, 3)
+        agree = sum(1 for x in vals if x == v)
+        if not v or agree * 4 < len(vals) * 3:
+            report.append(f"promotion {rank} {spec}: no count most agents give ({agree} of {len(vals)})")
+            continue
+        promotion[f"{rank} {spec}"] = {"steps": [{"level": l, "denny": d, "count": c} for l, d, c in v], "agents": len(vals), "agree": agree}
+        for i in ids:
+            if own[i][0] != v:
+                report.append(f"{rec_agents[i]['slug']}: promotion counts differ from most {rank}-Rank {spec} agents; left out")
+    # Item names per specialty, step and edition: the name most agents of that specialty give.
+    names = {}
+    for a in agents:
+        if a["id"] not in own:
+            continue
+        for k, steps in own[a["id"]][1].items():
+            for level, pairs in steps:
+                for n, c in pairs:
+                    if n != DENNY[k] and script_ok(n, k):
+                        names.setdefault((a["specialty"], level, k), []).append(n)
+    for key, p in promotion.items():
+        rank, spec = key.split(" ", 1)
+        for s in p["steps"]:
+            s["item"] = {}
+            for k in EDITIONS:
+                got = collections.Counter(names.get((spec, s["level"], k), []))
+                if got and got.most_common(1)[0][1] >= 3:
+                    s["item"][k] = got.most_common(1)[0][0]
+                else:
+                    s["item"][k] = None
+                    report.append(f"promotion {key} Lv. {s['level']}: no item name most agents give in {k}")
+    for a in agents:
+        g = promotion.get(f"{a['rarity']} {a['specialty']}")
+        if a["id"] in rec_agents and g and own[a["id"]][0] == [[s["level"], s["denny"], s["count"]] for s in g["steps"]]:
+            rec_agents[a["id"]]["promotion"] = f"{a['rarity']} {a['specialty']}"
+
+    # Enemies.
+    lists = {k: {x["id"]: x for x in reading["enemies"].get(e, {}).get("list", []) if x["id"]} for k, e in EDITIONS.items()}
+    ids = sorted({i for v in lists.values() for i in v}, key=int)
+    text = released_notice_text()
+    named = [i for i in ids if lists["en"].get(i) and lists["en"][i]["name"] in text]
+    newest = max(int(i) for i in named)
+    enemies = []
+    for i in ids:
+        if int(i) > newest:
+            report.append(f"enemy entry {i}: above the newest entry a released notice names ({newest}); left out")
+            continue
+        xs = {k: v.get(i) for k, v in lists.items()}
+        if sum(1 for x in xs.values() if x) < 3:
+            report.append(f"enemy entry {i}: in {sum(1 for x in xs.values() if x)} editions; left out")
+            continue
+        if any(u in (xs["en"] or {}).get("name", "").lower() for u in unreleased):
+            report.append(f"enemy entry {i}: names an unreleased agent; left out")
+            continue
+        name = {k: (x["name"] if x and script_ok(x["name"], k) else None) for k, x in xs.items()}
+        if not name["en"]:
+            report.append(f"enemy entry {i}: no English name; left out")
+            continue
+
+        def attrs(field):
+            v = majority([sorted(x[field] or []) for x in xs.values() if x], 3)
+            if not v:
+                return None
+            bad = [x for x in v if x not in ICONS]
+            if bad:
+                sys.exit(f"enemy entry {i}: unknown attribute icon {bad}")
+            return [ICONS[x] for x in v]
+
+        weak, res = attrs("weak"), attrs("res")
+        if not weak and not res:
+            report.append(f"enemy entry {i} ({name['en']}): no weakness or resistance the editions agree on; left out")
+            continue
+        enemies.append({"entry": i, "name": name, "weak": weak, "res": res})
+
+    out = {
+        "_about": "Facts read from HoYoWiki (wiki.hoyolab.com) in a browser, written by pipeline/hoyowiki.py. "
+                  "Keys of skills and Mindscape names: record keys of the five editions; null is unknown.",
+        "read": reading["read"][:10],
+        "agents": rec_agents,
+        "promotion": promotion,
+        "enemies": enemies,
+        "newest_named_enemy_entry": newest,
+    }
+    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"agents {len(rec_agents)}, promotion groups {len(promotion)}, enemies {len(enemies)}")
+    for line in report:
+        print("  " + line)
+
+
+# --- Page sections (build_pages.py for en, zh-tw, ja, ko; scripts/to-zh-cn.py for zh-cn) -------------
+# `key` is the record key of the edition the names come from; `lab` is the label language
+# (zh-cn pages take the zh-tw labels, which scripts/to-zh-cn.py converts).
+
+LABELS = {
+    "skills": {"en": "Skills", "zh-tw": "技能", "ja": "スキル", "ko": "스킬"},
+    "type": {"en": "Type", "zh-tw": "類型", "ja": "種類", "ko": "유형"},
+    "names": {"en": "Names", "zh-tw": "名稱", "ja": "名称", "ko": "이름"},
+    "mindscape": {"en": "Mindscape Cinema", "zh-tw": "意象影畫", "ja": "心象映画", "ko": "형상 시네마"},
+    "cinema": {"en": "Cinema", "zh-tw": "影畫", "ja": "映画", "ko": "시네마"},
+    "name": {"en": "Name", "zh-tw": "名稱", "ja": "名称", "ko": "이름"},
+    "materials": {"en": "Promotion materials", "zh-tw": "突破材料", "ja": "突破素材", "ko": "돌파 재료"},
+    "promotion": {"en": "Promotion", "zh-tw": "突破", "ja": "突破", "ko": "돌파"},
+    "level": {"en": "Level", "zh-tw": "等級", "ja": "レベル", "ko": "레벨"},
+    "material": {"en": "Material", "zh-tw": "材料", "ja": "素材", "ko": "재료"},
+    "enemy": {"en": "Enemy", "zh-tw": "敵人", "ja": "エネミー", "ko": "적"},
+    "weak": {"en": "Weaknesses", "zh-tw": "弱點", "ja": "弱点", "ko": "약점"},
+    "res": {"en": "Resistances", "zh-tw": "抗性", "ja": "耐性", "ko": "저항"},
+}
+GROUP_LABELS = {
+    "basic": {"en": "Basic Attack", "zh-tw": "普通攻擊", "ja": "通常攻撃", "ko": "일반 공격"},
+    "dodge": {"en": "Dodge", "zh-tw": "閃避", "ja": "回避", "ko": "회피"},
+    "assist": {"en": "Assist", "zh-tw": "支援技", "ja": "支援スキル", "ko": "지원 스킬"},
+    "special": {"en": "Special Attack", "zh-tw": "特殊技", "ja": "特殊スキル", "ko": "특수 스킬"},
+    "chain": {"en": "Chain Attack and Ultimate", "zh-tw": "連攜技與終結技", "ja": "連携スキル・終結スキル", "ko": "콤보 스킬·궁극기"},
+    "core": {"en": "Core Skill", "zh-tw": "核心技", "ja": "コアスキル", "ko": "핵심 스킬"},
+}
+_ESC = re.compile(r"([\\`*_\[\]<>|~])")
+
+
+def lab_of(table, lab):
+    """A label in language `lab`; zh-cn converts the zh-tw label."""
+    return T2S.convert(table["zh-tw"]) if lab == "zh-cn" else table[lab]
+
+
+def esc(text):
+    return _ESC.sub(r"\\\1", text)
+
+
+def _table(head, rows):
+    out = ["| " + " | ".join(head) + " |", "| " + " | ".join("---" for _ in head) + " |"]
+    return out + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
+
+
+def skills_section(rec, key, lab):
+    """Skill names by group: the groups the English edition gives (every language shows the same facts),
+    in this edition's names, or the English ones where it has none (a name with no source in a
+    language stays as the primary page writes it)."""
+    rows = []
+    for g in GROUPS:
+        en = rec["skills"][g].get("en")
+        v = rec["skills"][g].get(key) or en
+        if en:
+            rows.append((lab_of(GROUP_LABELS[g], lab), " / ".join(esc(n) for n in v)))
+    if not rows:
+        return []
+    return [f"## {lab_of(LABELS['skills'], lab)}", ""] + _table([lab_of(LABELS["type"], lab), lab_of(LABELS["names"], lab)], rows) + [""]
+
+
+def mindscape_section(rec, key, lab):
+    """The Mindscape Cinema names the English edition gives, in this edition's names or the English ones."""
+    v = rec["mindscapes"].get(key) or [None] * 6
+    en = rec["mindscapes"].get("en") or [None] * 6
+    rows = [(i + 1, esc(v[i] or en[i])) for i in range(6) if en[i]]
+    if not rows:
+        return []
+    return [f"## {lab_of(LABELS['mindscape'], lab)}", ""] + _table([lab_of(LABELS["cinema"], lab), lab_of(LABELS["name"], lab)], rows) + [""]
+
+
+def materials_section(rec, promotion, key, lab, level_text):
+    """`level_text(level)`: the page's way of writing a level (Lv. 10, Lv.10). An item name the edition
+    lacks is the English one."""
+    g = promotion.get(rec.get("promotion") or "")
+    if not g:
+        return []
+    rows = []
+    for i, s in enumerate(g["steps"]):
+        item = s["item"].get(key) or s["item"]["en"]
+        rows.append((i + 1, level_text(s["level"]), f"{s['denny']:,}", f"{esc(item)} ×{s['count']}"))
+    return [f"## {lab_of(LABELS['materials'], lab)}", ""] + _table(
+        [lab_of(LABELS["promotion"], lab), lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab), lab_of(LABELS["material"], lab)], rows) + [""]
+
+
+DENNY_LABEL = {"en": "Denny", "zh-tw": "丁尼", "ja": "ディニー", "ko": "데니"}
+
+
+ATTR_ORDER = ["Physics", "Fire", "Ice", "Elec", "Ether", "Wind"]
+WEAK_HEAD = {"en": ("Weak to {}", " and "), "zh-tw": ("弱點：{}", "、"), "ja": ("弱点：{}", "・"), "ko": ("약점: {}", ", ")}
+RES_HEAD = {"en": "Resistant to {}", "zh-tw": "抗性：{}", "ja": "耐性：{}", "ko": "저항: {}"}
+
+
+def enemies_body(enemies, key, lab, attr_name):
+    """The enemy list: one section per set of weakness attributes (single attributes first, in the game's
+    order), then one per resistance attribute, each a list of enemy names sorted by the edition's name.
+    An enemy whose weaknesses or resistances the editions do not agree on is not under that part.
+    `attr_name(attribute key)`: the page's term for an attribute."""
+    def head(text):
+        return T2S.convert(text) if lab == "zh-cn" else text
+    def names(es):
+        return sorted((esc(e["name"][key] or e["name"]["en"]) for e in es), key=str.lower)
+    l = "zh-tw" if lab == "zh-cn" else lab
+    weak = collections.defaultdict(list)
+    for e in enemies:
+        if e["weak"]:
+            weak[tuple(sorted(e["weak"], key=ATTR_ORDER.index))].append(e)
+    out = []
+    fmt, sep = WEAK_HEAD[l]
+    for w in sorted(weak, key=lambda w: (len(w) > 1, [ATTR_ORDER.index(x) for x in w])):
+        out += [f"## {head(fmt.format(sep.join(attr_name(x) for x in w)))}", ""] + [f"- {n}" for n in names(weak[w])] + [""]
+    for a in ATTR_ORDER:
+        es = [e for e in enemies if a in (e["res"] or [])]
+        if es:
+            out += [f"## {head(RES_HEAD[l].format(attr_name(a)))}", ""] + [f"- {n}" for n in names(es)] + [""]
+    return out
+
+if __name__ == "__main__":
+    main()

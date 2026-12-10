@@ -38,6 +38,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/126652
   - title: "《絕區零》月城柳角色展示｜待辦事項 99+"
     url: https://zenless.hoyoverse.com/en-us/news/126696
+  - title: "代理人檔案｜月城柳"
+    url: https://zenless.hoyoverse.com/en-us/news/126025
+  - title: "HoYoWiki：柳（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/529?lang=en-us
+  - title: "HoYoWiki：柳（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/529?lang=zh-tw
+  - title: "HoYoWiki：柳（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/529?lang=zh-cn
+  - title: "HoYoWiki：柳（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/529?lang=ja-jp
+  - title: "HoYoWiki：柳（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/529?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -82,6 +94,16 @@ sources:
 > 「今天是月城副課長的生日嗎？」\
 > ——母親節當天看到柳桌上擺滿鮮花的新晉對空部人員
 
+## 代理人檔案
+
+> 「對空六課副課長月城柳，向您問好。」\
+> 月城柳
+>
+> 「有一天加班快餓暈了，幸好淺羽丟給我一個『救生圈』，我才挺了過來。」\
+> 「因為這個『救生圈』其實是甜甜圈。」\
+> 「這是個玩笑，不好笑嗎……」\
+> 「不對，淺羽他應該沒有加班的時候。」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -124,6 +146,16 @@ sources:
 | Lv.50 | 5 | 6938 | 721 | 545 |
 | Lv.60 | 5 | 7788 | 797 | 612 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階異常認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階異常認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階異常認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -136,6 +168,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 異常掌控 +24、基礎攻擊力 +50 |
 | 5 | 異常掌控 +12 | 異常掌控 +36、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 異常掌控 +36、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：夜見尊神樂 |
+| 閃避 | 閃避：流嵐 / 衝刺攻擊：飛掠 / 閃避反擊：疾反 |
+| 支援技 | 快速支援：風華斬 / 招架支援：流光反 / 支援突擊：飛絮刺 |
+| 特殊技 | 特殊技：流轉 / 強化特殊技：月華流轉 |
+| 連攜技與終結技 | 連攜技：星月相隨 / 終結技：雷影天華 |
+| 核心技 | 核心被動：月蝕 / 額外能力：月相 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 知己知彼 |
+| 2 | 卓越適應性 |
+| 3 | 月城氏管理學 |
+| 4 | 掌棋者 |
+| 5 | 鬼「媽媽」 |
+| 6 | 非人之血 |
 
 ## 調頻頻道
 

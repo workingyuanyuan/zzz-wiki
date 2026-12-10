@@ -48,6 +48,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156653
   - title: "Happy Birthday Corin | Housekeeping Idol"
     url: https://zenless.hoyoverse.com/en-us/news/164403
+  - title: "HoYoWiki, Corin (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=en-us
+  - title: "HoYoWiki, Corin (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=zh-tw
+  - title: "HoYoWiki, Corin (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=zh-cn
+  - title: "HoYoWiki, Corin (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=ja-jp
+  - title: "HoYoWiki, Corin (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -127,6 +137,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6215 | 662 | 538 |
 | Lv. 60 | 5 | 6976 | 732 | 604 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -139,6 +159,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT DMG +19.2%, Base ATK +50 |
 | 5 | CRIT DMG +9.6% | CRIT DMG +28.8%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT DMG +28.8%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Wipeout |
+| Dodge | Dodge: Shoo! / Dash Attack: Oopsy-Daisy! / Dodge Counter: Nope! |
+| Assist | Quick Assist: Emergency Measures / Defensive Assist: P—Please Allow Me! / Assist Follow-Up: Quick Sweep |
+| Special Attack | Special Attack: Clean Sweep / EX Special Attack: Skirt Alert |
+| Chain Attack and Ultimate | Chain Attack: Sorry... / Ultimate: Very, Very Sorry! |
+| Core Skill | Core Passive: Hyperfocus / Additional Ability: Cleanup Assistance |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Open Trauma |
+| 2 | Atomic Smash |
+| 3 | Amateur Maid |
+| 4 | Battlefield Retainer |
+| 5 | Special Ops Maid |
+| 6 | Accumulated Release |
 
 ## Signal Search channels
 

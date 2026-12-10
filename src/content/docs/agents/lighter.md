@@ -37,6 +37,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127003
   - title: "Lighter Character Demo - \"TKO\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/127085
+  - title: "Agent Record | Lighter"
+    url: https://zenless.hoyoverse.com/en-us/news/126030
+  - title: "HoYoWiki, Lighter (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=en-us
+  - title: "HoYoWiki, Lighter (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=zh-tw
+  - title: "HoYoWiki, Lighter (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=zh-cn
+  - title: "HoYoWiki, Lighter (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=ja-jp
+  - title: "HoYoWiki, Lighter (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -81,6 +93,15 @@ sources:
 > "Even without cheers and applause, he's still a true champion."\
 > — A retired mercenary
 
+## Agent Record
+
+> "Is anyone up for challenging the undefeated Champion?"\
+> Lighter
+>
+> "You may not have the skill to defeat me, but could you not bleed so much?"\
+> "I know, fainting at the sight of blood isn't very impressive for 'The Champion.'"\
+> "Or is this your way of bringing us both down?"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -123,6 +144,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7335 | 659 | 545 |
 | Lv. 60 | 5 | 8253 | 722 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Stun Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Stun Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Stun Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Buster Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Buster Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -135,6 +166,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
 | 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
 | 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: L-Form Thundering Fist |
+| Dodge | Dodge: Shadowed Slide / Dash Attack: Charging Slam / Dodge Counter: Blazing Flash |
+| Assist | Quick Assist: Blazing Flash - Guard / Defensive Assist: Swift Break / Assist Follow-Up: Charging Slam - Stab |
+| Special Attack | Special Attack: V-Form Sunrise Uppercut / EX Special Attack: V-Form Sunrise Uppercut - Full Distance |
+| Chain Attack and Ultimate | Chain Attack: V-Form Scorching Sun / Ultimate: W-Form Crowned Inferno |
+| Core Skill | Core Passive: Accelerant / Additional Ability: Fighting Spirit |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | The Champion |
+| 2 | Red Scarf |
+| 3 | Mercenary Leader |
+| 4 | Sunglasses |
+| 5 | Decision Maker |
+| 6 | Survivor |
 
 ## Signal Search channels
 

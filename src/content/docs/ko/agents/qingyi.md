@@ -35,6 +35,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125137
   - title: "청의 캐릭터 플레이 「푸릇한 자태와 성숙한 영혼」 | 〈젠레스 존 제로〉"
     url: https://zenless.hoyoverse.com/en-us/news/125185
+  - title: "에이전트 파일 | 청의"
+    url: https://zenless.hoyoverse.com/en-us/news/124671
+  - title: "HoYoWiki: 청의 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=en-us
+  - title: "HoYoWiki: 청의 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=zh-tw
+  - title: "HoYoWiki: 청의 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=zh-cn
+  - title: "HoYoWiki: 청의 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=ja-jp
+  - title: "HoYoWiki: 청의 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/350?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -78,6 +90,15 @@ sources:
 > 「그대는 도리를 알고 정세를 읽을 줄 아는 자인 것 같군」\
 > ——고전 무협 영화
 
+## 에이전트 파일
+
+> 「이렇게 만났다는 건 인연이란 뜻이겠지」\
+> 청의
+>
+> 「월급루팡? 잘 모르겠네… 젊은이들의 언어를 이해하기엔 아직 갈 길이 먼가 봐」\
+> 「자동 모드를 가동 중이지만 그래도 일에 진전은 있어」\
+> 「다른 용무는 없는 것 같네. 그럼 난 이만 가볼게」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -120,6 +141,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7350 | 618 | 545 |
 | Lv.60 | 5 | 8250 | 683 | 612 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 격파 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 격파 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 격파 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 파괴자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 파괴자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -132,6 +163,26 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 충격력 +12, 기본 공격력 +50 |
 | 5 | 기본 충격력 +6 | 기본 충격력 +18, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 충격력 +18, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 회피 | 회피: 기러기가 남긴 소리 / 대시 공격: 입파 / 회피 반격: 다하지 못한 뜻 |
+| 지원 스킬 | 빠른 지원: 바람에 스친 소나무 / 패링 지원: 비단 위의 꽃 / 지원 돌격: 맑은 강의 노래 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 태평령 / 궁극기: 팔성감주 |
+| 핵심 스킬 | 핵심 패시브: 천추의 세월 / 추가 능력: 양관삼첩 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 유전체 파괴 |
+| 2 | 사량발천근 |
+| 3 | 따뜻한 물 많이 마셔요 |
+| 4 | 항상성 아크 장벽 |
+| 5 | 사라지지 않는 동심 |
+| 6 | 기경팔맥 |
 
 ## 변조 채널
 

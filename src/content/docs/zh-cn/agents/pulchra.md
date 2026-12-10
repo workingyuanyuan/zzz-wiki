@@ -47,6 +47,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157103
   - title: "生日快乐波可娜｜猫摄教学"
     url: https://zenless.hoyoverse.com/en-us/news/164895
+  - title: "代理人档案｜波可娜"
+    url: https://zenless.hoyoverse.com/en-us/news/129608
+  - title: "HoYoWiki：波可娜（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=en-us
+  - title: "HoYoWiki：波可娜（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=zh-tw
+  - title: "HoYoWiki：波可娜（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=zh-cn
+  - title: "HoYoWiki：波可娜（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=ja-jp
+  - title: "HoYoWiki：波可娜（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -90,6 +102,16 @@ sources:
 >
 > 「轻度灼伤。专家建议：尾大，无需多炎。」\
 > ——一张外环破旧诊所内被揉烂的诊单
+
+## 代理人档案
+
+> 「我只对赢家忠诚，而赢家，永远是我。」\
+> 波可娜·费雷尼
+>
+> 「我波可娜，可以加入你们卡吕冬之子。」\
+> 「背叛？别用这么难听的词。」\
+> 「我只是做了一次合理的选择。」\
+> 「别高兴得太早，你们还在试用期，什么时候转正，就看我心情吧。」
 
 ## 基础属性
 
@@ -138,6 +160,28 @@ sources:
 | 4 | 基础攻击力 +25 | 基础冲击力 +12、基础攻击力 +50 |
 | 5 | 基础冲击力 +6 | 基础冲击力 +18、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础冲击力 +18、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：捷击 / 普通攻击：跃击 |
+| 闪避 | 闪避：翻正反射 / 冲刺攻击：先下手为强 / 闪避反击：睚眦必报 |
+| 支援技 | 快速支援：雇佣合同·保镖业务 / 回避支援：雇佣合同·作战外包 / 支援突击：单独计价 |
+| 特殊技 | 特殊技：噬爪 / 特殊技：噬爪·噩梦袭影 / 强化特殊技：噬爪·瞬步 |
+| 连携技与终结技 | 连携技：嗨，想不到吧 / 终结技：噢，游戏时间 |
+| 核心技 | 核心被动：猎手本能 / 额外能力：业务搭档 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 利己主义 |
+| 2 | 借势而为 |
+| 3 | 领地意识 |
+| 4 | 狩猎乐趣 |
+| 5 | 尾巴游戏 |
+| 6 | 面具之下 |
 
 ## 调频频段
 

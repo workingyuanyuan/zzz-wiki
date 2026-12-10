@@ -31,6 +31,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162207
   - title: "Soldier 0 - Anby Character Demo - \"Candidate Zero\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/154611
+  - title: "HoYoWiki, Soldier 0 - Anby (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=en-us
+  - title: "HoYoWiki, Soldier 0 - Anby (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=zh-tw
+  - title: "HoYoWiki, Soldier 0 - Anby (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=zh-cn
+  - title: "HoYoWiki, Soldier 0 - Anby (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=ja-jp
+  - title: "HoYoWiki, Soldier 0 - Anby (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -114,6 +124,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 773 | 545 |
 | Lv. 60 | 5 | 7673 | 854 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -126,6 +146,26 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Penetrating Shock |
+| Dodge | Dodge: Strobe / Dash Attack: Torrent / Dodge Counter: Ground Flash Counter |
+| Assist | Quick Assist: Cloud Flash / Defensive Assist: Counter Surge / Assist Follow-Up: Conducting Blow |
+| Chain Attack and Ultimate | Chain Attack: Leaping Thunderstrike / Ultimate: Voidstrike |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Static Charge |
+| 2 | Fail-Safe Protocol |
+| 3 | Past Glory |
+| 4 | Silver Reverb |
+| 5 | Director's Cut |
+| 6 | Prequel Protagonist |
 
 ## Signal Search channels
 

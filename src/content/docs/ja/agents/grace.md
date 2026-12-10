@@ -36,6 +36,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163528
   - title: "グレース実戦紹介「胸の『メカ』鳴り」 | 『ゼンレスゾーンゼロ』"
     url: https://zenless.hoyoverse.com/en-us/news/124144
+  - title: "HoYoWiki：グレース（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=en-us
+  - title: "HoYoWiki：グレース（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=zh-tw
+  - title: "HoYoWiki：グレース（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=zh-cn
+  - title: "HoYoWiki：グレース（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=ja-jp
+  - title: "HoYoWiki：グレース（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -122,6 +132,16 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | Lv.50 | 5 | 6666 | 679 | 535 |
 | Lv.60 | 5 | 7482 | 750 | 600 |
 
+## 突破素材
+
+| 突破 | レベル | ディニー | 素材 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初級異常認証バッジ ×4 |
+| 2 | Lv.20 | 56,000 | 高級異常認証バッジ ×12 |
+| 3 | Lv.30 | 120,000 | 高級異常認証バッジ ×20 |
+| 4 | Lv.40 | 200,000 | ルーラー認証バッジ ×10 |
+| 5 | Lv.50 | 400,000 | ルーラー認証バッジ ×20 |
+
 ## コアスキル強化
 
 6回の強化はそれぞれ1つのステータスを上げる。累計はその強化までの上昇量の合計。
@@ -134,6 +154,26 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 異常掌握 +24、基礎攻撃力 +50 |
 | 5 | 異常掌握 +12 | 異常掌握 +36、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 異常掌握 +36、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：高圧ネイルガン |
+| 回避 | 回避：安全規程 / ダッシュ攻撃：抜き打ち検査 / 回避反撃：違反罰則 |
+| 支援スキル | クイック支援：ヒヤリハット対策 / 回避支援：快速リスク対応 / 支援突撃：反撃の電気針 |
+| 連携スキル・終結スキル | 連携スキル：協同施工 / 終結スキル：発破作業中立入禁止 |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | リチャージチャンバー |
+| 2 | 絶縁破壊 |
+| 3 | 首席メカニック |
+| 4 | 電爆（でんばく）キャパシタ |
+| 5 | 「冷たい鉄の魔女」 |
+| 6 | 起爆トリガー |
 
 ## 変調チャンネル
 

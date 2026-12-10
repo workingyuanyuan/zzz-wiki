@@ -53,6 +53,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167305
   - title: "넝쿨째 굴러온 일감 | 〈젠레스 존 제로〉 니콜 캐릭터 플레이"
     url: https://zenless.hoyoverse.com/en-us/news/113831
+  - title: "HoYoWiki: 니콜 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=en-us
+  - title: "HoYoWiki: 니콜 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=zh-tw
+  - title: "HoYoWiki: 니콜 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=zh-cn
+  - title: "HoYoWiki: 니콜 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=ja-jp
+  - title: "HoYoWiki: 니콜 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/20?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -133,6 +143,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7257 | 520 | 554 |
 | Lv.60 | 5 | 8145 | 574 | 622 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 지원 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -145,6 +165,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.24, 기본 공격력 +50 |
 | 5 | 기본 에너지 자동 회복 +0.12 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 기본 에너지 자동 회복 +0.36, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 교활한 토끼 연타 / 일반 공격: 내 맘대로 |
+| 회피 | 회피: 달아나는 토끼 / 대시 공격: 깜짝 언박싱 / 회피 반격: 포격 견제 |
+| 지원 스킬 | 빠른 지원: 응급 포격 / 패링 지원: 교활한 토끼 출동! / 지원 돌격: 기회다 |
+| 특수 스킬 | 특수 스킬: 사탕발림 포탄 / 강화 특수 스킬: 빵빵한 사탕발림 포탄 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 고가 에테르 폭탄 / 궁극기: 특제 에테르 유탄 |
+| 핵심 스킬 | 핵심 패시브: 트릭 상자 / 추가 능력: 교토삼굴 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 증압 강화탄 |
+| 2 | 에너지 응집 장치 |
+| 3 | 교활한 토끼의 지혜 |
+| 4 | 영역 확장 |
+| 5 | 업계 유명 인사 |
+| 6 | 침식 에너지장 |
 
 ## 변조 채널
 

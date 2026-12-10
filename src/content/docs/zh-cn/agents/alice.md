@@ -40,6 +40,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165920
   - title: "《绝区零》爱丽丝角色展示｜剑与华尔兹"
     url: https://zenless.hoyoverse.com/en-us/news/158279
+  - title: "代理人档案｜爱丽丝·泰姆菲尔德"
+    url: https://zenless.hoyoverse.com/en-us/news/156792
+  - title: "HoYoWiki：爱丽丝（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=en-us
+  - title: "HoYoWiki：爱丽丝（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=zh-tw
+  - title: "HoYoWiki：爱丽丝（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=zh-cn
+  - title: "HoYoWiki：爱丽丝（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=ja-jp
+  - title: "HoYoWiki：爱丽丝（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -85,6 +97,16 @@ sources:
 > 「不管多么不起眼的矿石，只要沾上『辉瓷』二字，就是另一副身价了。所谓的名门，本质上不也是如此吗？」\
 > ——达米安·布莱克伍德
 
+## 代理人档案
+
+> 「这…这种程度的挑战，泰姆菲尔德家族的后人才不会退缩！」\
+> 爱丽丝·泰姆菲尔德
+>
+> 「啊！！那…那是什么东西？！」\
+> 「抱歉，出身学者世家的我不该有此等失态…」\
+> 「恐惧源于认知的局限，所以——」\
+> 「在我挥剑之时，记录异常参数、辨明敌人真身的任务就拜托你了！」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -126,6 +148,16 @@ sources:
 | Lv.50 | 5 | 6836 | 728 | 540 |
 | Lv.60 | 5 | 7673 | 805 | 606 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶异常认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶异常认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶异常认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -138,6 +170,28 @@ sources:
 | 4 | 基础攻击力 +25 | 异常掌控 +24、基础攻击力 +50 |
 | 5 | 异常掌控 +12 | 异常掌控 +36、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 异常掌控 +36、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：星仪序曲 / 普通攻击：星芒圆舞曲 |
+| 闪避 | 闪避：动若脱兔 / 冲刺攻击：剑舞之风 / 闪避反击：剑闪之仪 |
+| 支援技 | 快速支援：交替穿刺 / 招架支援：对抗防守 / 支援突击：交叉还击 |
+| 特殊技 | 特殊技：破晓突刺 / 强化特殊技：极光突刺·北十字 / 强化特殊技：极光突刺·南十字 |
+| 连携技与终结技 | 连携技：星落间章 / 终结技：星芒终章 |
+| 核心技 | 核心被动：剑心双虹 / 额外能力：寻奇猎幽 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 掌心的芫荽 |
+| 2 | 剑尖的鼠尾草 |
+| 3 | 对称主义 |
+| 4 | 唇间的迷迭香 |
+| 5 | 灵异渴求 |
+| 6 | 心中的百里香 |
 
 ## 调频频段
 

@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166536
   - title: "《絕區零》萊卡恩角色展示丨狼質彬彬"
     url: https://zenless.hoyoverse.com/en-us/news/123832
+  - title: "HoYoWiki：萊卡恩（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=en-us
+  - title: "HoYoWiki：萊卡恩（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=zh-tw
+  - title: "HoYoWiki：萊卡恩（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=zh-cn
+  - title: "HoYoWiki：萊卡恩（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=ja-jp
+  - title: "HoYoWiki：萊卡恩（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -116,6 +126,16 @@ sources:
 | Lv.50 | 5 | 7498 | 592 | 540 |
 | Lv.60 | 5 | 8416 | 653 | 606 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階擊破認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階擊破認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階擊破認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 破陣者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 破陣者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -128,6 +148,26 @@ sources:
 | 4 | 基礎攻擊力 +25 | 基礎衝擊力 +12、基礎攻擊力 +50 |
 | 5 | 基礎衝擊力 +6 | 基礎衝擊力 +18、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 基礎衝擊力 +18、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：狩月舞步 |
+| 閃避 | 閃避：進退得體 / 衝刺攻擊：保持清潔 / 閃避反擊：禮儀教導 |
+| 特殊技 | 特殊技：追獵時刻 / 強化特殊技：狂獵時刻 |
+| 連攜技與終結技 | 連攜技：遵命 / 終結技：不辱使命 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 滿月蓄勢 |
+| 2 | 能量回饋 |
+| 3 | 執事教養 |
+| 4 | 保持風度 |
+| 5 | 頭狼本色 |
+| 6 | 冷酷獵手 |
 
 ## 調頻頻道
 

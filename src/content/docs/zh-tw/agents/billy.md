@@ -50,6 +50,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167430
   - title: "騎士登場！｜《絕區零》比利角色展示"
     url: https://zenless.hoyoverse.com/en-us/news/113729
+  - title: "HoYoWiki：比利（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=en-us
+  - title: "HoYoWiki：比利（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=zh-tw
+  - title: "HoYoWiki：比利（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=zh-cn
+  - title: "HoYoWiki：比利（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=ja-jp
+  - title: "HoYoWiki：比利（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/19?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -129,6 +139,16 @@ sources:
 | Lv.50 | 5 | 6153 | 644 | 540 |
 | Lv.60 | 5 | 6907 | 712 | 606 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -141,6 +161,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊率 +9.6%、基礎攻擊力 +50 |
 | 5 | 暴擊率 +4.8% | 暴擊率 +14.4%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊率 +14.4%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：火力全開 |
+| 閃避 | 閃避：好險好險 / 衝刺攻擊：星-徽-制-裁 / 閃避反擊：公平決鬥 |
+| 支援技 | 快速支援：星徽-同伴之力 / 回避支援：閃轉步伐 / 支援突擊：要害射擊 |
+| 特殊技 | 特殊技：乖乖站好 / 強化特殊技：清場時間 |
+| 連攜技與終結技 | 連攜技：星徽榮耀幻影 / 終結技：星徽在此閃耀 |
+| 核心技 | 核心被動：穩定持槍 / 額外能力：騎士戰隊 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 閃亮登場 |
+| 2 | 遊鬥射術 |
+| 3 | 星徽騎士的教導 |
+| 4 | 星徽-懲戒彈藥 |
+| 5 | 失落技術構造體 |
+| 6 | 星徽-英雄時刻 |
 
 ## 調頻頻道
 

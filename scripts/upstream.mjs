@@ -29,8 +29,9 @@
 //   7. The character list (content API channel 287) in the five editions the agent pages quote:
 //      an introduction or line that differs from records/agents.json.
 //   8. The news channel (content API channel 295, English edition), the newest 100 posts: a
-//      "Happy Birthday", Character Demo or Agent Combat Intel post of a released agent that
-//      records/agents.json does not cite (pipeline/news.py reads them).
+//      "Happy Birthday", Character Demo, Agent Combat Intel or Agent Record post of a released agent
+//      that records/agents.json does not cite, and an Agent Record whose English text differs from
+//      the record (pipeline/news.py reads them).
 
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
@@ -50,7 +51,10 @@ const NEWS = 295;
 // As pipeline/news.py reads the English titles.
 const BIRTHDAY_TITLE = /^Happy Birthday,?\s+(.+?)\s*[|丨｜]/;
 const VIDEO_TITLES = [/\| Zenless Zone Zero (.+?) Character Demo$/, /^([^|]+?) Character Demo\b/, /^Agent Combat Intel: (.+?) \|/];
+const RECORD_TITLE = /Agent Record\s*[|｜]\s*(.+?)$/;
 const NEWS_ALIASES = { "xiao'guang": 'ye-shunguang' };
+// pipeline/news.py UNTIED: no official post ties the name to an agent.
+const NEWS_UNTIED = new Set(['silver soldier - anby']);
 // Record key -> edition of the character list (pipeline/build_entities.py INTRO_EDITIONS).
 const INTRO_EDITIONS = { en: 'en-us', 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja-jp', ko: 'ko-kr' };
 const LIST_PAGES = 3;
@@ -162,8 +166,8 @@ async function main() {
 	}
 
 	// What the pages cite.
-	// Posts of the news channel (birthdays, videos) are watched by 8, not as notices.
-	const newsPosts = new Set(readJson('records/agents.json').flatMap((a) => [...(a.birthday?.posts ?? []), ...(a.birthday?.alias_post ? [a.birthday.alias_post] : []), ...a.videos]).map((p) => String(p.id)));
+	// Posts of the news channel (birthdays, videos, Agent Records) are watched by 8, not as notices.
+	const newsPosts = new Set(readJson('records/agents.json').flatMap((a) => [...(a.birthday?.posts ?? []), ...(a.birthday?.alias_post ? [a.birthday.alias_post] : []), ...a.videos, ...(a.record ? [a.record] : [])]).map((p) => String(p.id)));
 	const citedBy = new Map();
 	for (const { id, data } of pages) {
 		for (const { url } of data.sources ?? []) {
@@ -311,25 +315,33 @@ async function main() {
 		failures.push(error.message);
 	}
 
-	// 8. New birthday and video posts of released agents. A line names the post id and our page only.
+	// 8. New birthday, video and Agent Record posts of released agents, and changed Agent Records.
+	//    A line names the post id and our page only.
 	try {
 		const agents = readJson('records/agents.json');
-		const cited = new Set(agents.flatMap((a) => [...(a.birthday?.posts ?? []), ...a.videos].map((p) => p.id)));
+		const cited = new Set(agents.flatMap((a) => [...(a.birthday?.posts ?? []), ...a.videos, ...(a.record ? [a.record] : [])].map((p) => p.id)));
+		const records = new Map(agents.filter((a) => a.record).map((a) => [a.record.id, a]));
 		const agentOf = (name) => {
-			const n = name.trim().toLowerCase();
+			const n = name.trim().replace(/^"|"$/g, '').toLowerCase();
+			if (NEWS_UNTIED.has(n)) return null;
 			const exact = agents.find((a) => n === a.name.en.toLowerCase() || n === (a.full_name.en ?? '').toLowerCase());
 			if (exact) return exact;
 			if (NEWS_ALIASES[n]) return agents.find((a) => a.slug === NEWS_ALIASES[n]);
-			const first = agents.filter((a) => a.name.en.toLowerCase().split(' ')[0] === n);
+			const first = agents.filter((a) => a.name.en.toLowerCase().split(' ')[0] === n.split(' ')[0]);
 			return first.length === 1 ? first[0] : null;
 		};
 		const data = await content(`getContentList?iPageSize=100&iPage=1&sLangKey=en-us&iChanId=${NEWS}`);
 		for (const x of data.list) {
 			const t = String(x.sTitle).replace(/\s+/g, ' ').trim();
 			const birthday = t.match(BIRTHDAY_TITLE);
-			const video = birthday ? null : VIDEO_TITLES.map((rx) => t.match(rx)).find(Boolean);
-			const a = (birthday || video) && agentOf((birthday || video)[1]);
-			if (a && !cited.has(x.iInfoId)) differences.push(`new agent post: ${x.iInfoId}: ${birthday ? 'birthday' : 'video'} post of agents/${a.slug} not in records/agents.json (agents/${a.slug})`);
+			const record = birthday ? null : t.match(RECORD_TITLE);
+			const video = birthday || record ? null : VIDEO_TITLES.map((rx) => t.match(rx)).find(Boolean);
+			const hit = birthday || record || video;
+			const a = hit && agentOf(hit[1]);
+			const kind = birthday ? 'birthday' : record ? 'Agent Record' : 'video';
+			if (a && !cited.has(x.iInfoId)) differences.push(`new agent post: ${x.iInfoId}: ${kind} post of agents/${a.slug} not in records/agents.json (agents/${a.slug})`);
+			const r = records.get(x.iInfoId);
+			if (r && x.sContent !== r.record.html.en) differences.push(`Agent Record changed: ${x.iInfoId}: English edition (agents/${r.slug})`);
 		}
 	} catch (error) {
 		failures.push(error.message);

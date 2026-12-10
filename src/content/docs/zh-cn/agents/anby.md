@@ -45,6 +45,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162670
   - title: "雷霆光影｜《绝区零》安比角色展示"
     url: https://zenless.hoyoverse.com/en-us/news/114224
+  - title: "HoYoWiki：安比（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=en-us
+  - title: "HoYoWiki：安比（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=zh-tw
+  - title: "HoYoWiki：安比（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=zh-cn
+  - title: "HoYoWiki：安比（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=ja-jp
+  - title: "HoYoWiki：安比（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -135,6 +145,28 @@ sources:
 | 4 | 基础攻击力 +25 | 基础冲击力 +12、基础攻击力 +50 |
 | 5 | 基础冲击力 +6 | 基础冲击力 +18、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础冲击力 +18、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：伏特速攻 / 普通攻击：落雷 |
+| 闪避 | 闪避：滑步 / 冲刺攻击：电弧斩 / 闪避反击：迅雷 |
+| 支援技 | 快速支援：降雷 / 招架支援：电光一闪 / 支援突击：回旋闪电 |
+| 特殊技 | 特殊技：电光挥击 / 强化特殊技：苍雷斩 |
+| 连携技与终结技 | 连携技：电磁引擎 / 终结技：过载引擎 |
+| 核心技 | 核心被动：波动电压 / 额外能力：并联电路 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 快充模式 |
+| 2 | 精准放电 |
+| 3 | 训练有素 |
+| 4 | 电荷传导 |
+| 5 | 街头经验 |
+| 6 | 充能电场 |
 
 ## 调频频段
 

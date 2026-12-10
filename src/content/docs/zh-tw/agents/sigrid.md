@@ -31,6 +31,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165737
   - title: "3.1版本「漫長的告別」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "代理人檔案｜希格莉德"
+    url: https://zenless.hoyoverse.com/en-us/news/164909
+  - title: "HoYoWiki：希格莉德（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=en-us
+  - title: "HoYoWiki：希格莉德（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=zh-tw
+  - title: "HoYoWiki：希格莉德（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=zh-cn
+  - title: "HoYoWiki：希格莉德（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=ja-jp
+  - title: "HoYoWiki：希格莉德（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1113?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -75,6 +87,15 @@ sources:
 > 「虛狩固然強無敵，但在希格莉德大人面前還差點意思！你見過全力希格莉德嗎？在新艾利都戰力榜上可是最高等級，可惜除了林德薇恩大人，沒人親眼見過……」\
 > ——空巡局的士兵們，閒暇時的高談闊論
 
+## 代理人檔案
+
+> 「榮光，引領我們前行！」\
+> 希格莉德·德拉敘爾
+>
+> 「這個叫空氣……炸鍋？無需明火便可烘焙嗎？」\
+> 「一個能釋放高溫的容器……」\
+> 「和諾姆研究員的帽子倒是類似……嗯，下次放點麵糰進去試試。」
+
 ## 基礎屬性
 
 60 級數值為突破 5 次、核心技強化 6 次後的數值，不含音擎與驅動光碟。
@@ -110,6 +131,16 @@ sources:
 | Lv.50 | 5 | 6938 | 780 | 540 |
 | Lv.60 | 5 | 7788 | 863 | 606 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -122,6 +153,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊率 +9.6%、基礎攻擊力 +50 |
 | 5 | 暴擊率 +4.8% | 暴擊率 +14.4%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊率 +14.4%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：凜冽槍尖 / 普通攻擊：斂槍式 |
+| 閃避 | 閃避：躡雲 / 衝刺攻擊：逐風 / 閃避反擊：回馬槍 |
+| 支援技 | 快速支援：巡戍鐵衛 / 招架支援：凜然不侵 / 支援突擊：冰饕 |
+| 特殊技 | 特殊技：冰花 / 強化特殊技：亂瓊 / 強化特殊技：碎玉 |
+| 連攜技與終結技 | 連攜技：冰凌捲地 / 終結技：霜天 |
+| 核心技 | 核心被動：天空騎士 / 額外能力：天際聯軍 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 很久很久以前 |
+| 2 | 傳說的第一幕 |
+| 3 | 奇蹟守護者 |
+| 4 | 英雄養成中 |
+| 5 | 蒼穹誓約 |
+| 6 | 天空的騎士 |
 
 ## 調頻頻道
 

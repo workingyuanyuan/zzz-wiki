@@ -40,6 +40,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/129753
   - title: "Evelyn Character Demo - \"In My Name\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/129782
+  - title: "Agent Record | Evelyn"
+    url: https://zenless.hoyoverse.com/en-us/news/127383
+  - title: "HoYoWiki, Evelyn (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=en-us
+  - title: "HoYoWiki, Evelyn (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=zh-tw
+  - title: "HoYoWiki, Evelyn (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=zh-cn
+  - title: "HoYoWiki, Evelyn (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=ja-jp
+  - title: "HoYoWiki, Evelyn (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/589?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -84,6 +96,15 @@ sources:
 > "Hmph, how about using this secret to put a rest to that nightingale's swan song?"\
 > —A cryptic voice message from an unknown sender
 
+## Agent Record
+
+> "Ms. Yao is currently enjoying her private time and will not be taking any interviews."\
+> Evelyn Chevalier
+>
+> "10 o'clock, guy in black. He's suspicious. I'll take care of him."\
+> "You watch the perimeter. Don't let any suspicious individuals near Ms. Yao."\
+> "No one gets closer to Ms. Yao than my position."
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -126,6 +147,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6938 | 773 | 545 |
 | Lv. 60 | 5 | 7788 | 854 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -138,6 +169,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Razor Wire / Passive: Bind / Basic Attack: Garrote - First Form / Basic Attack: Garrote - Second Form |
+| Dodge | Dodge: Arc Step / Dash Attack: Piercing Ambush / Dodge Counter: Strangling Reversal |
+| Assist | Quick Assist: Fierce Blade / Defensive Assist: Silent Protection / Assist Follow-Up: Course Disruption |
+| Special Attack | Special Attack: Locked Position / Special Attack: Binding Sunder - First Form / EX Special Attack: Binding Sunder - Final Form |
+| Chain Attack and Ultimate | Chain Attack: Lunalux - Snare / Ultimate: Lunalux Garrote - Timbre / Ultimate: Lunalux Garrote - Shadow |
+| Core Skill | Core Passive: Entangle / Additional Ability: Ambush Point |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Dreamweave |
+| 2 | Dance of Fire |
+| 3 | Metamorphosis |
+| 4 | Fate's Melody |
+| 5 | Crimson Threads Like the Dawn |
+| 6 | Bond of Light and Shadow |
 
 ## Signal Search channels
 

@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163171
   - title: "Yidhari Character Demo - \"Self-Directed, Starring Myself\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/160720
+  - title: "Agent Record | Yidhari"
+    url: https://zenless.hoyoverse.com/en-us/news/158970
+  - title: "HoYoWiki, Yidhari (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=en-us
+  - title: "HoYoWiki, Yidhari (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=zh-tw
+  - title: "HoYoWiki, Yidhari (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=zh-cn
+  - title: "HoYoWiki, Yidhari (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=ja-jp
+  - title: "HoYoWiki, Yidhari (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/909?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -75,6 +87,15 @@ sources:
 > “Every ship's keel is engraved with the path home, and the blood-stained end will ultimately crash upon the shore of departure.”\
 > — A person staring at the horizon, unbothered by the fishy scent carried in by the sea breeze
 
+## Agent Record
+
+> "I wish stories never end — then I'd have the courage to keep turning pages forever."\
+> Yidhari
+>
+> "A story is the author's romantic corruption of reality."\
+> "Whether it's cold, hard facts or a wildly imaginative fairy tale, the distance from truth doesn't determine if a story's good or bad."\
+> "Don't worry about that out-of-place feeling, it'll fade away as the story unfolds. Just dive into my narrative without any worries."
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -116,6 +137,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7570 | 710 | 399 |
 | Lv. 60 | 5 | 8497 | 784 | 448 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Rupture Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Rupture Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Rupture Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Arbiter Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Arbiter Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -128,6 +159,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Crushing Strike / Basic Attack: Frostbite Embrace / Frost's Crushing Weight |
+| Dodge | Dodge: Dreamshift / Dash Attack: Frostbloom Impact / Dodge Counter: Icehaul Reverb |
+| Assist | Quick Assist: Frostshock Reinforcement / Defensive Assist: Flashquake Rejection / Assist Follow-Up: Glacial Onslaught |
+| Special Attack | Special Attack: Cease Thoughts / EX Special Attack: Frost Coil / Special Attack: Surging Cold, Crushing Pursuit / EX Special Attack: Glacial Crush |
+| Chain Attack and Ultimate | Chain Attack: Frostbound Oath / Ether Veil: Wellspring / Ultimate: Final Act - Crossing the River of Regret |
+| Core Skill | Core Passive: Dreamscape Collection / Additional Ability: Narrative Completion |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | The Past Lost Beneath the Abyss |
+| 2 | Who Lingers Here, Lost in Thought? |
+| 3 | A Story Without an Audience |
+| 4 | Blooming in Silence |
+| 5 | This Solace Is Real |
+| 6 | At Last, a Peaceful Dream |
 
 ## Signal Search channels
 

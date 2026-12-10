@@ -49,6 +49,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/160421
   - title: "生日快樂派派｜落日飛車"
     url: https://zenless.hoyoverse.com/en-us/news/166966
+  - title: "代理人檔案｜派派"
+    url: https://zenless.hoyoverse.com/en-us/news/124274
+  - title: "HoYoWiki：派派（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=en-us
+  - title: "HoYoWiki：派派（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=zh-tw
+  - title: "HoYoWiki：派派（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=zh-cn
+  - title: "HoYoWiki：派派（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=ja-jp
+  - title: "HoYoWiki：派派（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/126?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -92,6 +104,16 @@ sources:
 >
 > 「滿……突然的。」\
 > ——驚魂未定的「大鋼牙」乘客
+
+## 代理人檔案
+
+> 「要載你一程嗎？記得繫好安全帶喔。」\
+> 派派·韋爾
+>
+> 「如果覺得暈，看看窗外的景色會對你有幫助。」\
+> 「接下來，這個人要打卡上班了。」\
+> 「坐\~穩\~囉——」\
+> 中文CV——吴哲茹
 
 ## 基礎屬性
 
@@ -140,6 +162,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.24、基礎攻擊力 +50 |
 | 5 | 基礎能量自動回復 +0.12 | 基礎能量自動回復 +0.36、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.36、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：準備發車 |
+| 閃避 | 閃避：手剎甩尾 / 衝刺攻擊：一腳油門 / 閃避反擊：動力甩尾 |
+| 支援技 | 快速支援：點剎 / 招架支援：極限剎車 / 支援突擊：彎道超車 |
+| 特殊技 | 特殊技：輪胎轉 / 特殊技：有億點重 / 強化特殊技：引擎轉 / 強化特殊技：非常重 |
+| 連攜技與終結技 | 連攜技：繫好安全帶 / 終結技：坐\~穩\~啦\~ |
+| 核心技 | 核心被動：動力蓄能 / 額外能力：同步疾馳 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 悠閒一刻 |
+| 2 | 上進心 |
+| 3 | 卡車專家 |
+| 4 | 技巧嫻熟 |
+| 5 | 私人愛好 |
+| 6 | 輕度興奮 |
 
 ## 調頻頻道
 

@@ -36,6 +36,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "Happy Birthday Norma 丨 Boo Not Disturb!"
     url: https://zenless.hoyoverse.com/en-us/news/165358
+  - title: "Agent Record | Norma"
+    url: https://zenless.hoyoverse.com/en-us/news/163754
+  - title: "HoYoWiki, Norma (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=en-us
+  - title: "HoYoWiki, Norma (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=zh-tw
+  - title: "HoYoWiki, Norma (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=zh-cn
+  - title: "HoYoWiki, Norma (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=ja-jp
+  - title: "HoYoWiki, Norma (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -80,6 +92,15 @@ sources:
 > "Battle Sequence B: Ehn-nah Barrage! Battle Sequence A: Rumble Drill! Battle Sequence Z... You won't wanna know\~"\
 > — Norma, showing off her prized weapon stash
 
+## Agent Record
+
+> "If a Hollow Raider and a Bangboo with the same mass both fell from Roscaelifer at the same time, which one would hit the ground first?"\
+> Norma Hollowell
+>
+> "I'll just need to swap out one more part, and we're done\~ I'll hook you up with the latest Ether Battery as a reward!"\
+> "That time when you spun around like a top for three days straight was just a rare occurrence!"\
+> "And that one time you walked around all day with your ears! Isn't that cool?!"
+
 ## Base stats
 
 Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
@@ -115,6 +136,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6948 | 622 | 519 |
 | Lv. 60 | 5 | 7799 | 687 | 582 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Stun Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Stun Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Stun Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Buster Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Buster Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -127,6 +158,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Engineering Insurance / Basic Attack: Hat Trick |
+| Dodge | Dodge: Development Protocols / Dash Attack: Deadline Rush / Dodge Counter: Compliance Testing |
+| Assist | Quick Assist: Roaring Backup / Defensive Assist: Technological Bastion / Assist Follow-Up: Technological Suppression |
+| Special Attack | Special Attack: Thermal Shutdown / EX Special Attack: En-Nah Barrage / Special Attack: Target Practice / EX Special Attack: Explosive Experiment |
+| Chain Attack and Ultimate | Chain Attack: Impact Drill / Ultimate: Doctrine of Superior Firepower |
+| Core Skill | Core Passive: Precise Guidance / Additional Ability: Advantage in Numbers |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Visionary Extremism |
+| 2 | Axiom of Universal Unity |
+| 3 | Natural-Born Villain Paradox |
+| 4 | Bangboo Superiority Theory |
+| 5 | En-Nah Big Bang |
+| 6 | The Primary Cause of Genius |
 
 ## Signal Search channels
 

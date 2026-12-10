@@ -33,6 +33,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163205
   - title: "「11号」実戦紹介「実績達成率...100%」丨ゼンレスゾーンゼロ"
     url: https://zenless.hoyoverse.com/en-us/news/124271
+  - title: "HoYoWiki：「11号」（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=en-us
+  - title: "HoYoWiki：「11号」（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=zh-tw
+  - title: "HoYoWiki：「11号」（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=zh-cn
+  - title: "HoYoWiki：「11号」（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=ja-jp
+  - title: "HoYoWiki：「11号」（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/22?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -110,6 +120,16 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | Lv.50 | 5 | 6836 | 736 | 545 |
 | Lv.60 | 5 | 7673 | 813 | 612 |
 
+## 突破素材
+
+| 突破 | レベル | ディニー | 素材 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初級強攻認証バッジ ×4 |
+| 2 | Lv.20 | 56,000 | 高級強攻認証バッジ ×12 |
+| 3 | Lv.30 | 120,000 | 高級強攻認証バッジ ×20 |
+| 4 | Lv.40 | 200,000 | バンガード認証バッジ ×10 |
+| 5 | Lv.50 | 400,000 | バンガード認証バッジ ×20 |
+
 ## コアスキル強化
 
 6回の強化はそれぞれ1つのステータスを上げる。累計はその強化までの上昇量の合計。
@@ -122,6 +142,26 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 会心率 +9.6%、基礎攻撃力 +50 |
 | 5 | 会心率 +4.8% | 会心率 +14.4%、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 会心率 +14.4%、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 回避 | 回避：焼鈍し / ダッシュ攻撃：熾火（おきび） / ダッシュ攻撃：火力鎮圧 / 回避反撃：逆火（さかび） |
+| 支援スキル | クイック支援：火力支援 / パリィ支援：防衛ライン強化 / 支援突撃：再燃 |
+| 特殊スキル | 特殊スキル：烈火 / 強化特殊スキル：燃え盛る烈火 |
+| 連携スキル・終結スキル | 連携スキル：滾る烈火 / 終結スキル：轟く烈火 |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | 急速加熱 |
+| 2 | 高温凝縮 |
+| 3 | 精鋭兵士 |
+| 4 | 強まる火勢 |
+| 5 | 完璧無欠な兵士 |
+| 6 | 灼熱のゾーン |
 
 ## 変調チャンネル
 

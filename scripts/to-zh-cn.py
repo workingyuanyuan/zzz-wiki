@@ -7,9 +7,10 @@
 # Traditional one (from records/), replace Taiwan wording with mainland wording (VOC) and the game's
 # Traditional terms with its Simplified ones (GAME_TERMS), convert the characters (OpenCC tw2s),
 # swap the title with its Simplified alias, and point links at /zh-cn/.
-# Source URLs are kept as they are. An agent page's introduction and its official videos are not
+# Source URLs are kept as they are. An agent page's introduction, Agent Record and official videos are not
 # converted: they are replaced by what the official site's zh-cn edition gives (records/agents.json,
-# pipeline/intro.py, pipeline/news.py).
+# pipeline/intro.py, pipeline/news.py). Its skills, Mindscape Cinema and promotion materials, and the
+# enemy list, are replaced by what HoYoWiki's zh-cn edition gives (records/hoyowiki.json, pipeline/hoyowiki.py).
 # OpenCC's phrase mode (tw2sp) is not used: it rewrites game terms.
 
 import glob
@@ -26,10 +27,13 @@ RECORDS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'record
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pipeline'))
 import intro  # noqa: E402
 import news  # noqa: E402
+import hoyowiki as hw  # noqa: E402
 
 INTRO_HEADING = '## 代理人介紹'
 AGENTS = json.load(open(os.path.join(RECORDS, 'agents.json'), encoding='utf-8'))
 INTROS = {a['slug']: a['intro']['zh-cn'] for a in AGENTS if a.get('intro')}
+RECORD_HEADING = '## 代理人檔案'
+RECORDS_CN = {a['slug']: a['record']['html']['zh-cn'] for a in AGENTS if a.get('record')}
 VIDEO_HEADING = '## 官方影片'
 VIDEOS = {a['slug']: a['videos'] for a in AGENTS if a.get('videos')}
 
@@ -50,6 +54,49 @@ def intro_cn(rel, body):
         lines += intro.quote(src['line']) + ['']
     lines += intro.quote(src['html']) + ['']
     return body[:sec.start()] + '\0INTRO\0\n' + body[sec.end():], '\n'.join(lines) + '\n'
+
+def record_cn(rel, body):
+    """Split out an agent page's Agent Record; return (body with a placeholder, the zh-cn edition's text)."""
+    m = re.fullmatch(r'agents/([a-z0-9-]+)\.md', rel)
+    if not m or m.group(1) not in RECORDS_CN:
+        if RECORD_HEADING in body:
+            sys.exit(f'{rel}: an Agent Record with no zh-cn edition in records/agents.json')
+        return body, None
+    sec = re.search(r'^' + RECORD_HEADING + r'\n.*?(?=^## )', body, re.S | re.M)
+    if not sec:
+        sys.exit(f'{rel}: no "{RECORD_HEADING}" section')
+    lines = [cc.convert(RECORD_HEADING), ''] + intro.quote(RECORDS_CN[m.group(1)]) + ['']
+    return body[:sec.start()] + '\0RECORD\0\n' + body[sec.end():], '\n'.join(lines) + '\n'
+
+
+HW_PATH = os.path.join(RECORDS, 'hoyowiki.json')
+HW = json.load(open(HW_PATH, encoding='utf-8')) if os.path.exists(HW_PATH) else None
+HW_BY_SLUG = {v['slug']: v for v in HW['agents'].values()} if HW else {}
+ATTR_ZH = json.load(open(os.path.join(RECORDS, 'terms.json'), encoding='utf-8'))['attribute']
+
+
+def hoyowiki_cn(rel, body):
+    """Replace the sections written from HoYoWiki with its zh-cn edition's names (labels converted)."""
+    if not HW:
+        return body
+    if rel == 'enemies.md':
+        # The whole body is the list.
+        return '\n' + '\n'.join(hw.enemies_body(HW['enemies'], 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw'])))
+    m = re.fullmatch(r'agents/([a-z0-9-]+)\.md', rel)
+    rec = HW_BY_SLUG.get(m.group(1)) if m else None
+    if not rec:
+        return body
+    for heading, lines in (('## 突破材料', hw.materials_section(rec, HW['promotion'], 'zh-cn', 'zh-cn', lambda x: f'Lv.{x}')),
+                           ('## 技能', hw.skills_section(rec, 'zh-cn', 'zh-cn')),
+                           ('## 意象影畫', hw.mindscape_section(rec, 'zh-cn', 'zh-cn'))):
+        sec = re.search(r'^' + cc.convert(heading) + r'\n.*?(?=^## |\Z)', body, re.S | re.M)
+        if not sec:
+            if lines:
+                sys.exit(f'{rel}: no "{heading}" section')
+            continue
+        body = body[:sec.start()] + '\n'.join(lines) + '\n' + body[sec.end():]
+    return body
+
 
 def videos_cn(rel, body):
     """Split out an agent page's official videos; return (body with a placeholder, the zh-cn edition's table)."""
@@ -144,6 +191,7 @@ def page(src, rel):
     front = '\n'.join(out)
 
     body, intro_section = intro_cn(rel, body)
+    body, record_section = record_cn(rel, body)
     body, videos_section = videos_cn(rel, body)
     if '```' in body:
         sys.exit(f'{rel}: code blocks are not handled; keep them unconverted before using them')
@@ -166,6 +214,9 @@ def page(src, rel):
     body = body.replace('/zh-tw/', '/zh-cn/')
     if intro_section:
         body = body.replace('\0INTRO\0\n', intro_section)
+    if record_section:
+        body = body.replace('\0RECORD\0\n', record_section)
+    body = hoyowiki_cn(rel, body)
     if videos_section:
         body = body.replace('\0VIDEOS\0\n', videos_section)
 

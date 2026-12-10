@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166536
   - title: "《绝区零》莱卡恩角色展示丨狼质彬彬"
     url: https://zenless.hoyoverse.com/en-us/news/123832
+  - title: "HoYoWiki：莱卡恩（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=en-us
+  - title: "HoYoWiki：莱卡恩（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=zh-tw
+  - title: "HoYoWiki：莱卡恩（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=zh-cn
+  - title: "HoYoWiki：莱卡恩（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=ja-jp
+  - title: "HoYoWiki：莱卡恩（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/28?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -116,6 +126,16 @@ sources:
 | Lv.50 | 5 | 7498 | 592 | 540 |
 | Lv.60 | 5 | 8416 | 653 | 606 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶击破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶击破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶击破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 破阵者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 破阵者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -128,6 +148,26 @@ sources:
 | 4 | 基础攻击力 +25 | 基础冲击力 +12、基础攻击力 +50 |
 | 5 | 基础冲击力 +6 | 基础冲击力 +18、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础冲击力 +18、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：狩月舞步 |
+| 闪避 | 闪避：进退得体 / 冲刺攻击：保持清洁 / 闪避反击：礼仪教导 |
+| 特殊技 | 特殊技：追猎时刻 / 强化特殊技：狂猎时刻 |
+| 连携技与终结技 | 连携技：遵命 / 终结技：不辱使命 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 满月蓄势 |
+| 2 | 能量回馈 |
+| 3 | 执事教养 |
+| 4 | 保持风度 |
+| 5 | 头狼本色 |
+| 6 | 冷酷猎手 |
 
 ## 调频频段
 

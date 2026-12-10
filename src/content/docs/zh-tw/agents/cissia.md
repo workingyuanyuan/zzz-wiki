@@ -28,6 +28,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163253
   - title: "《絕區零》希希芙角色展示｜嫌疑人X的失責"
     url: https://zenless.hoyoverse.com/en-us/news/163365
+  - title: "代理人檔案｜希希芙"
+    url: https://zenless.hoyoverse.com/en-us/news/162632
+  - title: "HoYoWiki：希希芙（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=en-us
+  - title: "HoYoWiki：希希芙（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=zh-tw
+  - title: "HoYoWiki：希希芙（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=zh-cn
+  - title: "HoYoWiki：希希芙（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=ja-jp
+  - title: "HoYoWiki：希希芙（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -70,6 +82,16 @@ sources:
 > 「她總是一見到我就腿軟……難道是我向她打招呼的聲音太大了嗎？」\
 > ——朱鳶
 
+## 代理人檔案
+
+> 「你們說的『愛』和『責任』可真複雜。我只知道——喜歡的，就咬住不放～」\
+> 希希芙
+>
+> 「讓我聞聞，你身上有吃的嗎？沒有的話，讓我咬一口填填肚子也行～」\
+> 「……這些都給我嗎？像你這麼慷慨大方的嫌疑人，本專員宣布你無罪釋放了！」\
+> 「不過，進了空洞可別指望我搭救你。」\
+> 「要是感覺到什麼不對，該跑路的時候我還是會第一個跑的！」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -111,6 +133,16 @@ sources:
 | Lv.50 | 5 | 6836 | 780 | 540 |
 | Lv.60 | 5 | 7673 | 863 | 606 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -123,6 +155,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.24、基礎攻擊力 +50 |
 | 5 | 基礎能量自動回復 +0.12 | 基礎能量自動回復 +0.36、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 基礎能量自動回復 +0.36、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：吐信 / 普通攻擊：蛇吻 / 蝕骨 |
+| 閃避 | 閃避：蛇行 / 衝刺攻擊：齒痕 / 閃避反擊：反咬一口 |
+| 支援技 | 快速支援：報警裝置 / 招架支援：牢飯加餐 / 支援突擊：共犯情誼 |
+| 特殊技 | 特殊技：獠齒 / 強化特殊技：毒牙 |
+| 連攜技與終結技 | 連攜技：集團做案 / 終結技：爬行恐懼 |
+| 核心技 | 核心被動：致命私釀 / 額外能力：毒素發酵 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 旅人與獵物 |
+| 2 | 飢腸與箴言 |
+| 3 | 鎖鏈與暖巢 |
+| 4 | 壞蛋的覺悟 |
+| 5 | 偽證與獠牙 |
+| 6 | 家與六分街道 |
 
 ## 調頻頻道
 

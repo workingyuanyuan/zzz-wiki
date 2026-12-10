@@ -29,6 +29,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163836
   - title: "《绝区零》普罗米娅角色展示｜致命拍品"
     url: https://zenless.hoyoverse.com/en-us/news/163837
+  - title: "代理人档案｜普罗米娅"
+    url: https://zenless.hoyoverse.com/en-us/news/163280
+  - title: "HoYoWiki：普罗米娅（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=en-us
+  - title: "HoYoWiki：普罗米娅（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=zh-tw
+  - title: "HoYoWiki：普罗米娅（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=zh-cn
+  - title: "HoYoWiki：普罗米娅（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=ja-jp
+  - title: "HoYoWiki：普罗米娅（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1072?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -71,6 +83,15 @@ sources:
 > 「解开它吧！向所有人露出你的獠牙，你的本性…我的，『老朋友』。」\
 > ——空洞里，铁面下的利齿发出狂妄的冷笑
 
+## 代理人档案
+
+> 「我早已做好折断的准备了。」\
+> 普罗米娅
+>
+> 「飞蛾注定消逝在无光的黑夜里…我并不觉得可悲。」\
+> 「我等待着，一场审判。」\
+> 「死亡并不是我的敌人，它是…我的救赎。」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -112,6 +133,16 @@ sources:
 | Lv.50 | 5 | 6938 | 721 | 545 |
 | Lv.60 | 5 | 7788 | 797 | 612 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶异常认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶异常认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶异常认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -124,6 +155,28 @@ sources:
 | 4 | 基础攻击力 +25 | 异常掌控 +24、基础攻击力 +50 |
 | 5 | 异常掌控 +12 | 异常掌控 +36、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 异常掌控 +36、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：偏锋 / 普通攻击：旋刃 / 镣锁赦罪 |
+| 闪避 | 闪避：霏步 / 冲刺攻击：掠命 / 闪避反击：蝠跃 |
+| 支援技 | 快速支援：折袭 / 招架支援：禁令 / 支援突击：截兵 |
+| 特殊技 | 特殊技：处刑式·寒芒乍现 / 强化特殊技：处刑式·封喉霜径 / 强化特殊技：处刑式·匿影 / 特殊技：处刑式·坠霜 / 特殊技：处刑式·重霜 / 强化特殊技：处刑式·绝裁 |
+| 连携技与终结技 | 连携技：倒悬清算 / 终结技：彻骨磔罚 |
+| 核心技 | 核心被动：盗火 / 额外能力：饮冰 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 理想稚嫩 |
+| 2 | 信念飘摇 |
+| 3 | 月光残忍 |
+| 4 | 冷酷罪名 |
+| 5 | 飞蛾将死 |
+| 6 | 故事未完待续 |
 
 ## 调频频段
 

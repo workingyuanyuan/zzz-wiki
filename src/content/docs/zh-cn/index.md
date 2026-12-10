@@ -52,6 +52,7 @@ sources:
 | [版本列表](/zh-cn/versions/) | 22 个，1.0 至 3.4 |
 | [属性与特性](/zh-cn/systems/attributes/) | 7 种属性、7 种特性 |
 | [阵营](/zh-cn/systems/factions/) | 22 个 |
+| [敌人列表](/zh-cn/enemies/) | 181 种 |
 | [用语对照](/zh-cn/glossary/) | 51 个用语，五种语言 |
 | [调频](/zh-cn/systems/signal-search/) |  |
 | [服务器与时间](/zh-cn/systems/servers-and-time/) |  |

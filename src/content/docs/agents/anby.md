@@ -45,6 +45,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162670
   - title: "Thunderbolt Silhouette | Zenless Zone Zero Anby Character Demo"
     url: https://zenless.hoyoverse.com/en-us/news/114224
+  - title: "HoYoWiki, Anby (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=en-us
+  - title: "HoYoWiki, Anby (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=zh-tw
+  - title: "HoYoWiki, Anby (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=zh-cn
+  - title: "HoYoWiki, Anby (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=ja-jp
+  - title: "HoYoWiki, Anby (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/2?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -135,6 +145,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Impact +12, Base ATK +50 |
 | 5 | Base Impact +6 | Base Impact +18, Base ATK +50 |
 | 6 | Base ATK +25 | Base Impact +18, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Turbo Volt / Basic Attack: Thunderbolt |
+| Dodge | Dodge: Slide / Dash Attack: Taser Blast / Dodge Counter: Thunderclap |
+| Assist | Quick Assist: Thunderfall / Defensive Assist: Flash / Assist Follow-Up: Lightning Whirl |
+| Special Attack | Special Attack: Fork Lightning / EX Special Attack: Lightning Bolt |
+| Chain Attack and Ultimate | Chain Attack: Electro Engine / Ultimate: Overdrive Engine |
+| Core Skill | Core Passive: Fluctuating Voltage / Additional Ability: Parallel Connection |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Rapid Charge Mode |
+| 2 | Precision Discharge |
+| 3 | Well-Disciplined |
+| 4 | Conducting Charge |
+| 5 | Street Experience |
+| 6 | Charging Field |
 
 ## Signal Search channels
 

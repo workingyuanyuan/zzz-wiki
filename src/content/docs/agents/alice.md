@@ -40,6 +40,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165920
   - title: "Alice Character Demo - \"Sword and Waltz\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/158279
+  - title: "Agent Record | Alice Thymefield"
+    url: https://zenless.hoyoverse.com/en-us/news/156792
+  - title: "HoYoWiki, Alice (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=en-us
+  - title: "HoYoWiki, Alice (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=zh-tw
+  - title: "HoYoWiki, Alice (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=zh-cn
+  - title: "HoYoWiki, Alice (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=ja-jp
+  - title: "HoYoWiki, Alice (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/838?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -85,6 +97,16 @@ sources:
 > "No matter how unremarkable an ore might be, slap a 'Porcelume' label on it and suddenly it's worth a fortune. Isn't that exactly how these so-called noble families operate too?"\
 > — Damian Blackwood
 
+## Agent Record
+
+> "T—This... A Thymefield descendant would never back down from a challenge of this level!"\
+> Alice Thymefield
+>
+> "Ah!! W—What is that thing?!"\
+> "My apologies. Coming from a scholarly family, I shouldn't have lost my composure like this..."\
+> "Fear stems from the limits of our understanding, so..."\
+> "While I swing my sword, I'm counting on you to track those anomalous parameters and identify the enemy's true form!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -126,6 +148,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 728 | 540 |
 | Lv. 60 | 5 | 7673 | 805 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -138,6 +170,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Mastery +24, Base ATK +50 |
 | 5 | Anomaly Mastery +12 | Anomaly Mastery +36, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Mastery +36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Celestial Overture / Basic Attack: Starshine Waltz |
+| Dodge | Dodge: Jumpy Bunny / Dash Attack: Blade-Dancer's Gale / Dodge Counter: Ceremony of Swordlight |
+| Assist | Quick Assist: Intertwined Stab / Defensive Assist: Parry Guard / Assist Follow-Up: Cross Riposte |
+| Special Attack | Special Attack: Piercing Dawn / EX Special Attack: Aurora Thrust - Northern Cross / EX Special Attack: Aurora Thrust - Southern Cross |
+| Chain Attack and Ultimate | Chain Attack: Starfall Intermission / Ultimate: Starfall Finale |
+| Core Skill | Core Passive: Twin Rainbows of the Swordheart / Additional Ability: Mystery Hunt |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Palmful of Cilantro |
+| 2 | Sage at the Sword's Tip |
+| 3 | Symmetrism |
+| 4 | Rosemary on Her Lips |
+| 5 | Passion for the Supernatural |
+| 6 | A Heart of Thyme |
 
 ## Signal Search channels
 

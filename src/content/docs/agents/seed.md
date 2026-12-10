@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167412
   - title: "Seed Character Demo - \"White Scooter Demon\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/159126
+  - title: "Agent Record | Seed"
+    url: https://zenless.hoyoverse.com/en-us/news/157826
+  - title: "HoYoWiki, Seed (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=en-us
+  - title: "HoYoWiki, Seed (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=zh-tw
+  - title: "HoYoWiki, Seed (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=zh-cn
+  - title: "HoYoWiki, Seed (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=ja-jp
+  - title: "HoYoWiki, Seed (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/901?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -77,6 +89,15 @@ sources:
 > "A mysterious, dangerous, cold-blooded monster... Is she really worth risking your life to protect, Seed Sr.?"\
 > — The woman gazing at the yellowed medical report in her hand
 
+## Agent Record
+
+> "Proxies are like... our 'kindred spirits.' Just like four-leaf clovers and canola flowers."\
+> Seed
+>
+> "While Seed Sr. was asleep, I made quite a few modifications to him\~"\
+> "I think... I gave him stealth capabilities in the latest update\~"\
+> "How did I do it, you ask? I just made some adjustments and tweaks by feel\~"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -118,6 +139,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 773 | 545 |
 | Lv. 60 | 5 | 7673 | 854 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -130,6 +161,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT DMG +19.2%, Base ATK +50 |
 | 5 | CRIT DMG +9.6% | CRIT DMG +28.8%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT DMG +28.8%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Chrysanthemum Wheel Dance / Basic Attack: Falling Petals - Slaughter / Basic Attack: Falling Petals - Downfall |
+| Dodge | Dodge: Running on Petals / Dash Attack: Magnetic Wheel Dance / Dodge Counter: Blossom Burst |
+| Assist | Quick Assist: Barrage of Raining Flowers / Defensive Assist: Sprouting Barrier / Assist Follow-Up: Crimson Core Burst |
+| Special Attack | Special Attack: Withered in Frost / EX Special Attack: Raining Iron Petals / EX Special Attack: Raining Iron Petals - Away |
+| Chain Attack and Ultimate | Chain Attack: Tempest of Frosty Petals / Ultimate: Clockwork Garden - Bloom! |
+| Core Skill | Core Passive: Flower Chain Protocol / Additional Ability: Surprise Strike |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | "Hibernation Period" |
+| 2 | "Light Absorption Technique" |
+| 3 | "A Story of Sprouting" |
+| 4 | "Fragrant Tune" |
+| 5 | "Time to Bloom" |
+| 6 | Theory of the Heart |
 
 ## Signal Search channels
 

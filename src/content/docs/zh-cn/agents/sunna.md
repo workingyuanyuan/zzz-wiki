@@ -33,6 +33,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165274
   - title: "《绝区零》千夏角色展示｜筑梦取样"
     url: https://zenless.hoyoverse.com/en-us/news/162478
+  - title: "代理人档案｜千夏"
+    url: https://zenless.hoyoverse.com/en-us/news/161811
+  - title: "HoYoWiki：千夏（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=en-us
+  - title: "HoYoWiki：千夏（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=zh-tw
+  - title: "HoYoWiki：千夏（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=zh-cn
+  - title: "HoYoWiki：千夏（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=ja-jp
+  - title: "HoYoWiki：千夏（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/995?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -77,6 +89,15 @@ sources:
 > 「千夏弹着琴唱歌的时候，会让人情不自禁地露出微笑…练舞和被迫戴猫耳头饰的时候也是。」\
 > ——趁着天使们沉浸在排练中，她们的「老师」打开了购物软件
 
+## 代理人档案
+
+> 「啊啊啊！好、好紧张…好想找条地缝——把所有观众都捶进去！」\
+> 千夏
+>
+> 「左跨步、右转圈、抬手…诶？从哪里开始又慢了半拍——」\
+> 「呜，不许笑！我的胳膊和小腿只是有自己的想法…」\
+> 「我再练一遍，不…再练十遍！我一定行！」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -118,6 +139,16 @@ sources:
 | Lv.50 | 5 | 7552 | 612 | 535 |
 | Lv.60 | 5 | 8477 | 675 | 600 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶支援认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶支援认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶支援认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 统御者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 统御者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -130,6 +161,28 @@ sources:
 | 4 | 基础攻击力 +25 | 攻击力百分比 +14%、基础攻击力 +50 |
 | 5 | 攻击力百分比 +7% | 攻击力百分比 +21%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 攻击力百分比 +21%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：鬼马流星锤 / 普通攻击：坏猫出没 |
+| 闪避 | 闪避：打不着我 / 冲刺攻击：冲天锤 / 闪避反击：妄想三振 |
+| 支援技 | 快速支援：狂音连打 / 招架支援：上台恐惧症 / 支援突击：弹跳练习 |
+| 特殊技 | 特殊技：星星发射 / 强化特殊技：泡泡糖轰炸 / 强化特殊技：特别拍照技巧 |
+| 连携技与终结技 | 连携技：别惹猫咪 / 终结技：通通砸碎！ |
+| 核心技 | 核心被动：可爱即正义 / 额外能力：白日梦对位法 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 《孤独侵蚀症》 |
+| 2 | 《猫的随波逐流》 |
+| 3 | 《变身苹果》 |
+| 4 | 《妄想调查队》 |
+| 5 | 《银河电车》 |
+| 6 | 《空洞大爆炸》 |
 
 ## 调频频段
 

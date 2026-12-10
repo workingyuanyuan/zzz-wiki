@@ -52,6 +52,7 @@ sources:
 | [版本列表](/zh-tw/versions/) | 22 個，1.0 至 3.4 |
 | [屬性與特性](/zh-tw/systems/attributes/) | 7 種屬性、7 種特性 |
 | [陣營](/zh-tw/systems/factions/) | 22 個 |
+| [敵人列表](/zh-tw/enemies/) | 181 種 |
 | [用語對照](/zh-tw/glossary/) | 51 個用語，五種語言 |
 | [調頻](/zh-tw/systems/signal-search/) |  |
 | [伺服器與時間](/zh-tw/systems/servers-and-time/) |  |

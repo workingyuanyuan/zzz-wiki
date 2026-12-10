@@ -37,6 +37,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127003
   - title: "《絕區零》萊特角色展示｜TKO"
     url: https://zenless.hoyoverse.com/en-us/news/127085
+  - title: "代理人檔案｜萊特"
+    url: https://zenless.hoyoverse.com/en-us/news/126030
+  - title: "HoYoWiki：萊特（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=en-us
+  - title: "HoYoWiki：萊特（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=zh-tw
+  - title: "HoYoWiki：萊特（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=zh-cn
+  - title: "HoYoWiki：萊特（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=ja-jp
+  - title: "HoYoWiki：萊特（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/530?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -80,6 +92,15 @@ sources:
 > 「即使沒有歡呼和掌聲，他也是一位真正的冠軍。」\
 > ——一位退役的僱傭兵
 
+## 代理人檔案
+
+> 「有人想要挑戰一下常勝冠軍嗎？」\
+> 萊特
+>
+> 「雖然沒有打贏我的本事，但可以麻煩你控制一下出血量嗎？」\
+> 「我知道，暈血對於『常勝冠軍』來說確實不太帥氣。」\
+> 「還是說，這是你玉石俱焚的方式？」
+
 ## 官方影片
 
 | 影片 | 發布日期（UTC+8） |
@@ -122,6 +143,16 @@ sources:
 | Lv.50 | 5 | 7335 | 659 | 545 |
 | Lv.60 | 5 | 8253 | 722 | 612 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階擊破認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階擊破認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階擊破認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 破陣者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 破陣者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -134,6 +165,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 基礎衝擊力 +12、基礎攻擊力 +50 |
 | 5 | 基礎衝擊力 +6 | 基礎衝擊力 +18、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 基礎衝擊力 +18、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：L式轟鳴拳 |
+| 閃避 | 閃避：匿影滑步 / 衝刺攻擊：骸突 / 閃避反擊：烈閃 |
+| 支援技 | 快速支援：烈閃-守 / 招架支援：瞬破 / 支援突擊：骸突-刺 |
+| 特殊技 | 特殊技：V式日輪升拳 / 強化特殊技：V式日輪升拳-全衝程 |
+| 連攜技與終結技 | 連攜技：V式灼日炎 / 終結技：W式桂冠終火 |
+| 核心技 | 核心被動：助燃劑 / 額外能力：鬥志昂揚 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 常勝冠軍 |
+| 2 | 紅圍巾 |
+| 3 | 傭兵團長 |
+| 4 | 墨鏡 |
+| 5 | 決策者 |
+| 6 | 倖存者 |
 
 ## 調頻頻道
 

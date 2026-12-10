@@ -36,6 +36,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163528
   - title: "《绝区零》格莉丝角色展示｜怦然「芯」动"
     url: https://zenless.hoyoverse.com/en-us/news/124144
+  - title: "HoYoWiki：格莉丝（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=en-us
+  - title: "HoYoWiki：格莉丝（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=zh-tw
+  - title: "HoYoWiki：格莉丝（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=zh-cn
+  - title: "HoYoWiki：格莉丝（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=ja-jp
+  - title: "HoYoWiki：格莉丝（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -122,6 +132,16 @@ sources:
 | Lv.50 | 5 | 6666 | 679 | 535 |
 | Lv.60 | 5 | 7482 | 750 | 600 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶异常认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶异常认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶异常认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -134,6 +154,26 @@ sources:
 | 4 | 基础攻击力 +25 | 异常掌控 +24、基础攻击力 +50 |
 | 5 | 异常掌控 +12 | 异常掌控 +36、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 异常掌控 +36、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：高压射钉 |
+| 闪避 | 闪避：安全条款 / 冲刺攻击：突击检查 / 闪避反击：违章处罚 |
+| 支援技 | 快速支援：事故解决方案 / 回避支援：快速风险响应 / 支援突击：反击电针 |
+| 连携技与终结技 | 连携技：协作施工 / 终结技：工程爆破请勿接近 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 再充能弹膛 |
+| 2 | 电致击穿 |
+| 3 | 首席机械师 |
+| 4 | 爆破电容 |
+| 5 | 「冰冷铁魔女」 |
+| 6 | 起爆扳机 |
 
 ## 调频频段
 

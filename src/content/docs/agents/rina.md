@@ -38,6 +38,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166194
   - title: "Rina Character Demo - \"Rules for Wanderers Lost\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/124213
+  - title: "HoYoWiki, Rina (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=en-us
+  - title: "HoYoWiki, Rina (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=zh-tw
+  - title: "HoYoWiki, Rina (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=zh-cn
+  - title: "HoYoWiki, Rina (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=ja-jp
+  - title: "HoYoWiki, Rina (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/30?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -125,6 +135,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7669 | 581 | 535 |
 | Lv. 60 | 5 | 8609 | 642 | 600 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Support Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -137,6 +157,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | PEN Ratio +9.6%, Base ATK +50 |
 | 5 | PEN Ratio +4.8% | PEN Ratio +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | PEN Ratio +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Whack the Dimwit / Basic Attack: Shoo the Fool |
+| Dodge | Dodge: Dress Adjustment / Dash Attack: Sudden Surprise / Dodge Counter: Bangboo Callback |
+| Assist | Quick Assist: Duple Meter Allemande / Evasive Assist: Triple Meter Courante / Assist Follow-Up: Quadruple Meter Gavotte |
+| Special Attack | Special Attack: Beat the Blockhead / EX Special Attack: Dimwit Disappearing Trick |
+| Chain Attack and Ultimate | Chain Attack: Code of Conduct / Ultimate: The Queen's Attendants |
+| Core Skill | Core Passive: Mini Destruction Partner / Additional Ability: Banquet of Perfection |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Dance Duet |
+| 2 | Master's Paragon |
+| 3 | Head Maid's Specialty |
+| 4 | Needle and Hammer |
+| 5 | Head Maid Perfectionist |
+| 6 | Stormy Night's Fright |
 
 ## Signal Search channels
 

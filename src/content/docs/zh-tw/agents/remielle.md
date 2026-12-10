@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "3.1版本「漫長的告別」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "代理人檔案｜蕾米埃爾"
+    url: https://zenless.hoyoverse.com/en-us/news/164908
+  - title: "HoYoWiki：蕾米埃爾（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=en-us
+  - title: "HoYoWiki：蕾米埃爾（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=zh-tw
+  - title: "HoYoWiki：蕾米埃爾（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=zh-cn
+  - title: "HoYoWiki：蕾米埃爾（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=ja-jp
+  - title: "HoYoWiki：蕾米埃爾（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -75,6 +87,14 @@ sources:
 >
 > 「初代虛狩，◼◼◼◼與◼◼◼◼於百年前的高危險空洞任務中遭遇不測，雙雙殉職。此任務相關檔案記載現已遺失，故無更多相關細節可考。」\
 > ——《奇蹟之都——艾利都建城史》
+
+## 代理人檔案
+
+> 「這麼說來，我們是……『共犯』？這聽起來要比『舞伴』更讓人心跳加速呢～」\
+> 蕾米埃爾·丹
+>
+> 「很可惜，今天的問答遊戲就到此為止了～」\
+> 「保持神秘感，是為了預留餘地給下一場重逢——你難道不為此感到高興嗎？」
 
 ## 基礎屬性
 
@@ -123,6 +143,28 @@ sources:
 | 4 | 基礎攻擊力 +25 | 異常精通 +36、基礎攻擊力 +50 |
 | 5 | 異常精通 +18 | 異常精通 +54、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 異常精通 +54、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：蹁躚 / 普通攻擊：獨舞 / 普通攻擊：垂虹 / 普通攻擊：驚鴻 |
+| 閃避 | 閃避：斂光 / 衝刺攻擊：銳芒 / 閃避反擊：對影 |
+| 支援技 | 快速支援：片羽新生 / 招架支援：浮光掠影 / 支援突擊：眠醒殘明 / 支援技：花羽輪舞 |
+| 特殊技 | 特殊技：薄明 / 強化特殊技：曙色頌 / 特殊技：曙色頌·轉輝 |
+| 連攜技與終結技 | 連攜技：交疊舞步 / 終結技：繚亂終幕 |
+| 核心技 | 核心被動：時序=萬色滯行 / 額外能力：芳菲之邀 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 青澀誓言 |
+| 2 | 傾落喧囂 |
+| 3 | 時間分岔的花園 |
+| 4 | 漫長的告別 |
+| 5 | 歸客痛飲遺忘 |
+| 6 | 千度振翅的孑羽 |
 
 ## 調頻頻道
 

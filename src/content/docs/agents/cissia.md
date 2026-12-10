@@ -28,6 +28,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163253
   - title: "Cissia Character Demo - \"The Dereliction of Suspect X\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/163365
+  - title: "Agent Record | Cissia"
+    url: https://zenless.hoyoverse.com/en-us/news/162632
+  - title: "HoYoWiki, Cissia (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=en-us
+  - title: "HoYoWiki, Cissia (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=zh-tw
+  - title: "HoYoWiki, Cissia (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=zh-cn
+  - title: "HoYoWiki, Cissia (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=ja-jp
+  - title: "HoYoWiki, Cissia (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1039?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -70,6 +82,16 @@ sources:
 > "Her legs always give out the moment she sees me... Could it be that I'm greeting her too loudly?"\
 > — Zhu Yuan
 
+## Agent Record
+
+> "You guys and your whole 'love' and 'responsibility' and whatnot... How complicated. I just know one thing — if I like it, I sink my teeth in and don't let go\~"\
+> Cissia
+>
+> "Lemme take a quick whiff to see if you got any snacks on you. If not, I can just take a little bite to tide me over\~"\
+> "...All of this is for me? What a generous suspect! I hereby declare you're off the hook!"\
+> "But once we're in the Hollow, don't count on me to bail you out."\
+> "If things go south, you can bet I'll be the first one outta here!"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -111,6 +133,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6836 | 780 | 540 |
 | Lv. 60 | 5 | 7673 | 863 | 606 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -123,6 +155,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Tongue Flick / Basic Attack: Serpent's Kiss / Corrode Bone |
+| Dodge | Dodge: Slither / Dash Attack: Bite Mark / Dodge Counter: Bite Back |
+| Assist | Quick Assist: Alarm System / Defensive Assist: Extra Prison Rations / Assist Follow-Up: Partners in Crime |
+| Special Attack | Special Attack: Bared Fangs / EX Special Attack: Venomous Bite |
+| Chain Attack and Ultimate | Chain Attack: Gang Operation / Ultimate: Ophidiophobia |
+| Core Skill | Core Passive: Fatal Concoction / Additional Ability: Festering Venom |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Traveler and Prey |
+| 2 | Hunger and Hard Truths |
+| 3 | Chains and a Warm Nest |
+| 4 | A Rogue's Resolve |
+| 5 | False Evidence and Fangs |
+| 6 | Home and Sixth Street |
 
 ## Signal Search channels
 

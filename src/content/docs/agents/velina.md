@@ -38,6 +38,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166193
   - title: "Velina Character Demo - \"A Routine Tea Party\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/164714
+  - title: "Agent Record | Velina"
+    url: https://zenless.hoyoverse.com/en-us/news/163753
+  - title: "HoYoWiki, Velina (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=en-us
+  - title: "HoYoWiki, Velina (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=zh-tw
+  - title: "HoYoWiki, Velina (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=zh-cn
+  - title: "HoYoWiki, Velina (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=ja-jp
+  - title: "HoYoWiki, Velina (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1084?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -83,6 +95,15 @@ sources:
 > "Ehn-nzz... ZZZehn-nhe... (I'm next... Silver-haired witch... stay away... Save me... Miss angel...)"\
 > — A hibernating Bangboo citizen, whose logic core's data seems to have been scrambled
 
+## Agent Record
+
+> "Welcome to Roscaelifer. I'm Velina, head of the External Strategy Department. I'll be your guide."\
+> Velina Airgid
+>
+> "So these Bangboo are refusing their routine annual inspection again..."\
+> "Don't worry, I'll handle it accordingly."\
+> "After all, it's about time we threw another tea party."
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -124,6 +145,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6938 | 721 | 545 |
 | Lv. 60 | 5 | 7788 | 797 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -136,6 +167,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Proficiency +36, Base ATK +50 |
 | 5 | Anomaly Proficiency +18 | Anomaly Proficiency +54, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Proficiency +54, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Dancing Fans |
+| Dodge | Dodge: Windward Sweep / Dash Attack: Gale Step / Dodge Counter: Cloudrend |
+| Assist | Quick Assist: Emergency Protocol / Defensive Assist: Judicious Intervention / Assist Follow-Up: Negotiation Techniques |
+| Special Attack | Special Attack: Wind Shear - Purging Surge / EX Special Attack: Wind Shear - Purifying Rise / EX Special Attack: Wind Shear - Triple Deathblow / EX Special Attack: Wind Shear - Eye of the Storm |
+| Chain Attack and Ultimate | Chain Attack: Thousandfold Spiral / Ultimate: Heed the Tempest |
+| Core Skill | Core Passive: Breeze in Bloom / Additional Ability: Tea Party Etiquette |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Orderly Elegance |
+| 2 | Saturation Project |
+| 3 | Conquest by Etiquette |
+| 4 | Tea Party Tribunal |
+| 5 | Death Witch |
+| 6 | Chief Angel |
 
 ## Signal Search channels
 

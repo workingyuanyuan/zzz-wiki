@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164361
   - title: "《绝区零》琉音角色展示｜已读乱回"
     url: https://zenless.hoyoverse.com/en-us/news/161079
+  - title: "代理人档案｜琉音"
+    url: https://zenless.hoyoverse.com/en-us/news/160113
+  - title: "HoYoWiki：琉音（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=en-us
+  - title: "HoYoWiki：琉音（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=zh-tw
+  - title: "HoYoWiki：琉音（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=zh-cn
+  - title: "HoYoWiki：琉音（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=ja-jp
+  - title: "HoYoWiki：琉音（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/932?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -75,6 +87,16 @@ sources:
 > 「还差一点…一定要活着…活着回去…」\
 > ——时间那头传来的亡语未曾消融
 
+## 代理人档案
+
+> 「投诉？别生气呀～」\
+> 「考虑到您气色不好，刚才那是特地为您准备的『红温』服务呢\~」\
+> 琉音
+>
+> 「哈！转接人工客服的入口这么隐蔽，还是被您发现啦\~」\
+> 「听说在卫非地有这样一句谚语叫『老鼠生来会打洞』。」\
+> 「依我看，再厉害的耗子也比不上您会掘地三尺呢\~\~(･ω\<)☆」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -116,6 +138,16 @@ sources:
 | Lv.50 | 5 | 7350 | 618 | 545 |
 | Lv.60 | 5 | 8250 | 683 | 612 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶击破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶击破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶击破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 破阵者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 破阵者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -128,6 +160,27 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：很高兴为您服务 / 普通攻击：猜拳把戏 |
+| 闪避 | 闪避：号码占线 / 冲刺攻击：突然来电 / 闪避反击：无法接听 |
+| 支援技 | 快速支援：呼叫转移 / 招架支援：拒绝通话 / 支援突击：连环呼叫 |
+| 连携技与终结技 | 连携技：迎宾踏垫 / 终结技：拨打用户即刻停机 |
+| 核心技 | 核心被动：五星客服热线 / 额外能力：场外连线 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 服务热情保持饱满 |
+| 2 | 7×24热线畅通 |
+| 3 | 空洞来电 |
+| 4 | 往事从不如烟 |
+| 5 | 谎话 |
+| 6 | 真言 |
 
 ## 调频频段
 

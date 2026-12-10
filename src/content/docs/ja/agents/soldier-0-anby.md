@@ -31,6 +31,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/162207
   - title: "0号・アンビー エキシビション「第ゼロ適格者」 | ゼンレスゾーンゼロ"
     url: https://zenless.hoyoverse.com/en-us/news/154611
+  - title: "HoYoWiki：0号・アンビー（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=en-us
+  - title: "HoYoWiki：0号・アンビー（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=zh-tw
+  - title: "HoYoWiki：0号・アンビー（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=zh-cn
+  - title: "HoYoWiki：0号・アンビー（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=ja-jp
+  - title: "HoYoWiki：0号・アンビー（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/618?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -119,6 +129,16 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | Lv.50 | 5 | 6836 | 773 | 545 |
 | Lv.60 | 5 | 7673 | 854 | 612 |
 
+## 突破素材
+
+| 突破 | レベル | ディニー | 素材 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初級強攻認証バッジ ×4 |
+| 2 | Lv.20 | 56,000 | 高級強攻認証バッジ ×12 |
+| 3 | Lv.30 | 120,000 | 高級強攻認証バッジ ×20 |
+| 4 | Lv.40 | 200,000 | バンガード認証バッジ ×10 |
+| 5 | Lv.50 | 400,000 | バンガード認証バッジ ×20 |
+
 ## コアスキル強化
 
 6回の強化はそれぞれ1つのステータスを上げる。累計はその強化までの上昇量の合計。
@@ -131,6 +151,26 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 会心率 +9.6%、基礎攻撃力 +50 |
 | 5 | 会心率 +4.8% | 会心率 +14.4%、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 会心率 +14.4%、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：絶縁破壊 |
+| 回避 | 回避：閃輝 / ダッシュ攻撃：奔流 / 回避反撃：対地放電 |
+| 支援スキル | クイック支援：雲間（くもま）の一閃 / パリィ支援：逆襲する電荷 / 支援突撃：先行導電 |
+| 連携スキル・終結スキル | 連携スキル：弾む落雷 / 終結スキル：空を断つ電光 |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | 静電荷 |
+| 2 | フェイルセーフ・プロトコル |
+| 3 | 往日の栄光 |
+| 4 | 銀白の残響 |
+| 5 | ディレクターズ・カット |
+| 6 | 前日譚の主人公 |
 
 ## 変調チャンネル
 

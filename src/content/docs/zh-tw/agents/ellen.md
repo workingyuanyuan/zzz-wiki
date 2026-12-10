@@ -42,6 +42,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/161815
   - title: "《絕區零》艾蓮角色展示｜制服、剪刀、鯊魚尾"
     url: https://zenless.hoyoverse.com/en-us/news/124567
+  - title: "HoYoWiki：艾蓮（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=en-us
+  - title: "HoYoWiki：艾蓮（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=zh-tw
+  - title: "HoYoWiki：艾蓮（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=zh-cn
+  - title: "HoYoWiki：艾蓮（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=ja-jp
+  - title: "HoYoWiki：艾蓮（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/29?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -128,6 +138,16 @@ sources:
 | Lv.50 | 5 | 6836 | 780 | 540 |
 | Lv.60 | 5 | 7673 | 863 | 606 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階強攻認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階強攻認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階強攻認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 先行者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 先行者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -140,6 +160,26 @@ sources:
 | 4 | 基礎攻擊力 +25 | 暴擊率 +9.6%、基礎攻擊力 +50 |
 | 5 | 暴擊率 +4.8% | 暴擊率 +14.4%、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 暴擊率 +14.4%、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 閃避 | 閃避：渦漩 / 衝刺：狩獵巡遊 / 衝刺攻擊：冰淵潛襲 / 急凍 / 衝刺攻擊：駭浪 / 衝刺攻擊：寒潮 / 閃避反擊：暗礁 |
+| 支援技 | 受擊支援：護衛鮫 / 招架支援：迎頭浪 / 支援突擊：巡洋鯊 |
+| 特殊技 | 特殊技：擺尾 / 強化特殊技：橫掃 / 強化特殊技：鯊捲風 |
+| 連攜技與終結技 | 連攜技：雪崩 / 終結技：永冬狂宴 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 凜冬前兆 |
+| 2 | 冰洋掠食者 |
+| 3 | 永不加班 |
+| 4 | 無休寒潮 |
+| 5 | 睡眠充足 |
+| 6 | 盛宴時分 |
 
 ## 調頻頻道
 

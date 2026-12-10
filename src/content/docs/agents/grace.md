@@ -36,6 +36,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/163528
   - title: "Grace Character Demo - \"Mech Mania\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/124144
+  - title: "HoYoWiki, Grace (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=en-us
+  - title: "HoYoWiki, Grace (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=zh-tw
+  - title: "HoYoWiki, Grace (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=zh-cn
+  - title: "HoYoWiki, Grace (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=ja-jp
+  - title: "HoYoWiki, Grace (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/27?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -123,6 +133,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6666 | 679 | 535 |
 | Lv. 60 | 5 | 7482 | 750 | 600 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Anomaly Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Anomaly Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Anomaly Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Controller Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Controller Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -135,6 +155,26 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Mastery +24, Base ATK +50 |
 | 5 | Anomaly Mastery +12 | Anomaly Mastery +36, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Mastery +36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: High-Pressure Spike |
+| Dodge | Dodge: Safety Regulation / Dash Attack: Quick Inspection / Dodge Counter: Violation Penalty |
+| Assist | Quick Assist: Incident Management / Evasive Assist: Rapid Risk Response / Assist Follow-Up: Counter Volt Needle |
+| Chain Attack and Ultimate | Chain Attack: Collaborative Construction / Ultimate: Demolition Blast - Beware |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Recharge Chamber |
+| 2 | Lightning Piercer |
+| 3 | Chief Mechanic |
+| 4 | Burst Capacitor |
+| 5 | "Frosty Cold Iron Witch" |
+| 6 | Detonation Trigger |
 
 ## Signal Search channels
 

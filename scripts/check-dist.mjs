@@ -37,6 +37,11 @@
 // 16. Birthdays and official videos as posted: an agent page's birthday is the month and day of its
 //     "Happy Birthday" posts, and its video links and titles are those its language's edition of the
 //     official site's posts embeds and gives (records/agents.json, and cache/official when present).
+// 17. Agent Records as given: an agent page quotes the official site's Agent Record post in its
+//     language's edition word for word (records/agents.json, and cache/official when present).
+// 18. HoYoWiki facts as recorded: an agent page's skill, Mindscape Cinema and promotion material tables,
+//     and the enemy list, hold the names of records/hoyowiki.json in their language's edition, and
+//     nothing else under those headings.
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -493,6 +498,19 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 	}
 }
 
+// The text of the blockquotes in the sections whose h2 is one of `headings`, white space removed.
+const INTRO_HEADINGS = new Set(['Introduction', '代理人介紹', '代理人介绍', 'エージェント紹介', '에이전트 소개']);
+const RECORD_HEADINGS = new Set(['Agent Record', '代理人檔案', '代理人档案', 'エージェントファイル', '에이전트 파일']);
+function quotesUnder(doc, headings) {
+	let inside = false;
+	let text = '';
+	for (const el of doc.querySelectorAll('main h2, main blockquote')) {
+		if (el.tagName === 'H2') inside = headings.has(el.textContent.trim());
+		else if (inside) text += el.textContent;
+	}
+	return text.replace(/\s+/g, '');
+}
+
 // 15. Introductions as given: the quotations on each agent page hold exactly the words of the
 //     introduction and line in records/agents.json for that language's edition of the official site
 //     (white space aside), and, when cache/official holds the character list (a local run), the
@@ -522,7 +540,7 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 				continue;
 			}
 			const doc = jsdom(read((htmlPath(id) + 'index.html').slice(1))).window.document;
-			const quoted = [...doc.querySelectorAll('main blockquote')].map((b) => b.textContent).join('').replace(/\s+/g, '');
+			const quoted = quotesUnder(doc, INTRO_HEADINGS);
 			if (quoted !== textOf(src.line) + textOf(src.html)) fail(id, 'the quoted introduction differs from the edition\'s text in records/agents.json');
 			const entry = cached[k]?.get(a.art?.official_id);
 			if (cached[k] && (!entry || entry.sContent !== src.html || (JSON.parse(entry.sExt)['chara-line'] ?? '').trim() !== src.line)) {
@@ -583,6 +601,127 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 				if (embedded.length !== 1 || embedded[0] !== v.youtube[k]) fail('records/agents.json', `${a.slug}: post ${v.id}, the ${k} edition embeds ${embedded.join(', ') || 'no video'}, not ${v.youtube[k]}`);
 			}
 		}
+	}
+}
+
+// 17. Agent Records: the quotation under the Agent Record heading against records/agents.json, and
+//     the record against the news channel in cache/official when it is there (a local run). No
+//     blockquote stands outside the introduction and the Agent Record.
+{
+	const agents = JSON.parse(readFileSync(new URL('../records/agents.json', import.meta.url), 'utf8'));
+	const key = { '': 'en', 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja', ko: 'ko' };
+	const edition = { en: 'en-us', 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja-jp', ko: 'ko-kr' };
+	const textOf = (html) => jsdom(`<div>${html}</div>`).window.document.body.textContent.replace(/\s+/g, '');
+	const cached = {};
+	for (const [k, e] of Object.entries(edition)) {
+		const file = new URL(`../cache/official/news-${e}.json`, import.meta.url);
+		if (existsSync(file)) cached[k] = new Map(JSON.parse(readFileSync(file, 'utf8')).map((x) => [x.iInfoId, x]));
+	}
+	for (const a of agents) {
+		for (const locale of LOCALES) {
+			const k = key[locale.dir];
+			const id = (locale.dir ? `${locale.dir}/` : '') + `agents/${a.slug}`;
+			const doc = jsdom(read((htmlPath(id) + 'index.html').slice(1))).window.document;
+			const quoted = quotesUnder(doc, RECORD_HEADINGS);
+			const want = a.record ? textOf(a.record.html[k]) : '';
+			if (quoted !== want) fail(id, a.record ? 'the quoted Agent Record differs from the edition\'s text in records/agents.json' : 'an Agent Record with none in records/agents.json');
+			const all = [...doc.querySelectorAll('main blockquote')].map((b) => b.textContent).join('').replace(/\s+/g, '');
+			if (all !== quotesUnder(doc, INTRO_HEADINGS) + quoted && all !== quoted + quotesUnder(doc, INTRO_HEADINGS)) fail(id, 'a blockquote outside the introduction and the Agent Record');
+			if (a.record && Object.keys(cached).length === 5) {
+				const x = cached[k].get(a.record.id);
+				if (!x || x.sContent !== a.record.html[k] || x.sTitle.replace(/\s+/g, ' ').trim() !== a.record.title[k]) fail('records/agents.json', `${a.slug}: Agent Record ${a.record.id}, the ${k} edition differs from cache/official (run pipeline/build_entities.py)`);
+			}
+		}
+		await closeWindows();
+	}
+}
+
+// 18. HoYoWiki facts: the tables against records/hoyowiki.json.
+{
+	const file = new URL('../records/hoyowiki.json', import.meta.url);
+	const hw = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
+	const key = { '': 'en', 'zh-tw': 'zh-tw', 'zh-cn': 'zh-cn', ja: 'ja', ko: 'ko' };
+	const HEADS = {
+		skills: new Set(['Skills', '技能', 'スキル', '스킬']),
+		mindscape: new Set(['Mindscape Cinema', '意象影畫', '意象影画', '心象映画', '형상 시네마']),
+		materials: new Set(['Promotion materials', '突破材料', '突破素材', '돌파 재료']),
+	};
+	// The table after the h2 whose text is in `heads`: its rows as arrays of cell texts.
+	const tableUnder = (doc, heads) => {
+		let inside = false;
+		for (const el of doc.querySelectorAll('main h2, main table')) {
+			if (el.tagName === 'H2') inside = heads.has(el.textContent.trim());
+			else if (inside) return [...el.querySelectorAll('tbody tr')].map((tr) => [...tr.cells].map((c) => c.textContent.trim()));
+		}
+		return null;
+	};
+	const agents = JSON.parse(readFileSync(new URL('../records/agents.json', import.meta.url), 'utf8'));
+	for (const a of agents) {
+		const r = hw?.agents[String(a.id)];
+		for (const locale of LOCALES) {
+			const k = key[locale.dir];
+			const id = (locale.dir ? `${locale.dir}/` : '') + `agents/${a.slug}`;
+			const doc = jsdom(read((htmlPath(id) + 'index.html').slice(1))).window.document;
+			const skills = tableUnder(doc, HEADS.skills);
+			const minds = tableUnder(doc, HEADS.mindscape);
+			const mats = tableUnder(doc, HEADS.materials);
+			if (!r) {
+				if (skills || minds || mats) fail(id, 'a skill, Mindscape Cinema or promotion material table with no record in records/hoyowiki.json');
+				continue;
+			}
+			// What the English edition gives, in the edition's names or else the English ones.
+			const want = Object.values(r.skills).filter((g) => g.en).map((g) => (g[k] ?? g.en).join(' / '));
+			const got = (skills ?? []).map((row) => row[1]);
+			if (JSON.stringify(got) !== JSON.stringify(want)) fail(id, 'the skill names differ from records/hoyowiki.json');
+			const ms = r.mindscapes[k] ?? [];
+			const en = r.mindscapes.en ?? [];
+			const wantM = [0, 1, 2, 3, 4, 5].filter((i) => en[i]).map((i) => [String(i + 1), ms[i] || en[i]]);
+			const gotM = (minds ?? []).map((row) => [row[0], row[1]]);
+			if (JSON.stringify(gotM) !== JSON.stringify(wantM)) fail(id, 'the Mindscape Cinema names differ from records/hoyowiki.json');
+			const g = r.promotion ? hw.promotion[r.promotion] : null;
+			if (!g !== !mats) fail(id, g ? 'no promotion material table, though records/hoyowiki.json has one' : 'a promotion material table with none in records/hoyowiki.json');
+			else if (g) {
+				const wantP = g.steps.map((s) => [s.denny.toLocaleString('en-US'), `${s.item[k] ?? s.item.en} ×${s.count}`]);
+				const gotP = mats.map((row) => [row[2], row[3]]);
+				if (JSON.stringify(gotP) !== JSON.stringify(wantP)) fail(id, 'the promotion materials differ from records/hoyowiki.json');
+			}
+		}
+		await closeWindows();
+	}
+	for (const locale of LOCALES) {
+		const id = (locale.dir ? `${locale.dir}/` : '') + 'enemies';
+		const exists = existsSync(join(DIST, (htmlPath(id) + 'index.html').slice(1)));
+		if (!hw) {
+			if (exists) fail(id, 'an enemy list with no records/hoyowiki.json');
+			continue;
+		}
+		if (!exists) {
+			fail(id, 'no enemy list, though records/hoyowiki.json has enemies');
+			continue;
+		}
+		const k = key[locale.dir];
+		const doc = jsdom(read((htmlPath(id) + 'index.html').slice(1))).window.document;
+		// Each section's list, against the enemies of the record with those weaknesses or that resistance.
+		const ORDER = ['Physics', 'Fire', 'Ice', 'Elec', 'Ether', 'Wind'];
+		const listed = new Map();
+		for (const h of doc.querySelectorAll('main h2')) {
+			const list = (h.closest('.sl-heading-wrapper') ?? h).nextElementSibling;
+			if (list?.tagName === 'UL') listed.set(h.textContent.trim(), [...list.children].map((li) => li.textContent.trim()));
+		}
+		const name = (e) => e.name[k] ?? e.name.en;
+		const want = new Map();
+		for (const e of hw.enemies) {
+			if (e.weak) {
+				const w = [...e.weak].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b)).join('+');
+				want.set('weak ' + w, [...(want.get('weak ' + w) ?? []), name(e)]);
+			}
+			for (const a of e.res ?? []) want.set('res ' + a, [...(want.get('res ' + a) ?? []), name(e)]);
+		}
+		const sorted = (xs) => [...xs].sort();
+		const gotSets = [...listed.values()].map((v) => JSON.stringify(sorted(v))).sort();
+		const wantSets = [...want.values()].map((v) => JSON.stringify(sorted(v))).sort();
+		if (JSON.stringify(gotSets) !== JSON.stringify(wantSets)) fail(id, 'the enemy lists differ from records/hoyowiki.json');
+		await closeWindows();
 	}
 }
 

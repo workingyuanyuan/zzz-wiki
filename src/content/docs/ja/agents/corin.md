@@ -48,6 +48,16 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/156653
   - title: "ハッピーバースデー、カリン｜メイド系アイドル"
     url: https://zenless.hoyoverse.com/en-us/news/164403
+  - title: "HoYoWiki：カリン（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=en-us
+  - title: "HoYoWiki：カリン（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=zh-tw
+  - title: "HoYoWiki：カリン（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=zh-cn
+  - title: "HoYoWiki：カリン（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=ja-jp
+  - title: "HoYoWiki：カリン（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/23?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -127,6 +137,16 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | Lv.50 | 5 | 6215 | 662 | 538 |
 | Lv.60 | 5 | 6976 | 732 | 604 |
 
+## 突破素材
+
+| 突破 | レベル | ディニー | 素材 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初級強攻認証バッジ ×4 |
+| 2 | Lv.20 | 56,000 | 高級強攻認証バッジ ×12 |
+| 3 | Lv.30 | 120,000 | 高級強攻認証バッジ ×20 |
+| 4 | Lv.40 | 200,000 | バンガード認証バッジ ×10 |
+| 5 | Lv.50 | 400,000 | バンガード認証バッジ ×20 |
+
 ## コアスキル強化
 
 6回の強化はそれぞれ1つのステータスを上げる。累計はその強化までの上昇量の合計。
@@ -139,6 +159,28 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 会心ダメージ +19.2%、基礎攻撃力 +50 |
 | 5 | 会心ダメージ +9.6% | 会心ダメージ +28.8%、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 会心ダメージ +28.8%、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：お掃除開始 |
+| 回避 | 回避：『離』 / ダッシュ攻撃：『断』 / 回避反撃：『捨』 |
+| 支援スキル | クイック支援：応急処置 / パリィ支援：わ、私がやります！ / 支援突撃：テキパキお掃除 |
+| 特殊スキル | 特殊スキル：強力清掃 / 強化特殊スキル：スカートの裾に注意 |
+| 連携スキル・終結スキル | 連携スキル：ごめんなさい… / 終結スキル：も、申し訳ございません！ |
+| コアスキル | コアパッシブ：集中 / 追加能力：お掃除ヘルパー |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | 開放性損傷 |
+| 2 | 裂傷反応 |
+| 3 | 見習いメイド |
+| 4 | 戦場ではお傍に |
+| 5 | 特殊勤務メイド |
+| 6 | 塵も積もれば |
 
 ## 変調チャンネル
 

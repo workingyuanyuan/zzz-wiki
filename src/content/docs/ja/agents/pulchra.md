@@ -47,6 +47,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157103
   - title: "ハッピーバースデー、プルクラ丨ネコちゃん激写テクニック"
     url: https://zenless.hoyoverse.com/en-us/news/164895
+  - title: "【キャラクター紹介】 エージェント | プルクラ"
+    url: https://zenless.hoyoverse.com/en-us/news/129608
+  - title: "HoYoWiki：プルクラ（英語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=en-us
+  - title: "HoYoWiki：プルクラ（繁体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=zh-tw
+  - title: "HoYoWiki：プルクラ（簡体字中国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=zh-cn
+  - title: "HoYoWiki：プルクラ（日本語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=ja-jp
+  - title: "HoYoWiki：プルクラ（韓国語版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/619?lang=ko-kr
   - title: "EnkaNetwork/API-docs ゲームデータ（ゲームバージョン 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（計算式）"
@@ -95,6 +107,16 @@ sources:
 > 医師からの所見：尻尾がモフけりゃ、医者はいらない」\
 > ——郊外のボロい診療所にある、しわくちゃの診断書
 
+## エージェントファイル
+
+> 「私は勝者にしっぽを振る――そして、勝者はいつだって私さ」\
+> プルクラ・フェリーニ
+>
+> 「このプルクラが、カリュドーンの子に入ってあげてもいいよ」\
+> 「裏切り？まったく人聞きが悪い…」\
+> 「賢明な選択、と言ってほしいね」\
+> 「喜ぶのはまだ早い。今はまだお試し期間さ、あんたたちが合格できるかどうかは…私の気分次第ってとこ」
+
 ## 基礎ステータス
 
 Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動機とドライバディスクを含まない。
@@ -142,6 +164,28 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | 4 | 基礎攻撃力 +25 | 基礎衝撃力 +12、基礎攻撃力 +50 |
 | 5 | 基礎衝撃力 +6 | 基礎衝撃力 +18、基礎攻撃力 +50 |
 | 6 | 基礎攻撃力 +25 | 基礎衝撃力 +18、基礎攻撃力 +75 |
+
+## スキル
+
+| 種類 | 名称 |
+| --- | --- |
+| 通常攻撃 | 通常攻撃：ファストスラッシュ / 通常攻撃：ジャンプスラッシュ |
+| 回避 | 回避：正向反射 / ダッシュ攻撃：早いもん勝ち / 回避反撃：目には目を |
+| 支援スキル | クイック支援：契約・ボディガード / 回避支援：契約・派遣戦闘員 / 支援突撃：別料金だよ |
+| 特殊スキル | 特殊スキル：バイトクロー / 特殊スキル：バイトクロー・ナイトメア / 強化特殊スキル：バイトクロー・フラッシュ |
+| 連携スキル・終結スキル | 連携スキル：びっくりさせた？ / 終結スキル：遊びの時間さ |
+| コアスキル | コアパッシブ：捕食者の本能 / 追加能力：ビジネスパートナー |
+
+## 心象映画
+
+| 映画 | 名称 |
+| --- | --- |
+| 1 | エゴイスト |
+| 2 | 機を見るに敏 |
+| 3 | 縄張り意識 |
+| 4 | 狩る楽しみ |
+| 5 | 尻尾遊戯 |
+| 6 | マスクの下には |
 
 ## 変調チャンネル
 

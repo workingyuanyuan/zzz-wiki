@@ -32,6 +32,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165363
   - title: "Version 3.1 \"The Long Goodbye\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/165414
+  - title: "Agent Record | Remielle"
+    url: https://zenless.hoyoverse.com/en-us/news/164908
+  - title: "HoYoWiki, Remielle (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=en-us
+  - title: "HoYoWiki, Remielle (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=zh-tw
+  - title: "HoYoWiki, Remielle (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=zh-cn
+  - title: "HoYoWiki, Remielle (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=ja-jp
+  - title: "HoYoWiki, Remielle (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1112?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -78,6 +90,14 @@ sources:
 >
 > "The first-generation Void Hunters, ◼◼◼◼ and ◼◼◼◼, met their end during a high-risk Hollow mission a century ago, both perishing in the line of duty. All records pertaining to this mission have since been lost, leaving no further details to be found."\
 > —— "City of Miracles: A History of Eridu's Founding"
+
+## Agent Record
+
+> "So that makes us... 'accomplices'? Somehow that gets my heart racing way more than 'dance partners' ever could\~"\
+> Remielle Dan
+>
+> "What a shame, here's where today's little Q&A game ends\~"\
+> "Being mysterious just leaves something to look forward to for the next reunion. Doesn't that make you happy?"
 
 ## Base stats
 
@@ -126,6 +146,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Anomaly Proficiency +36, Base ATK +50 |
 | 5 | Anomaly Proficiency +18 | Anomaly Proficiency +54, Base ATK +50 |
 | 6 | Base ATK +25 | Anomaly Proficiency +54, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Leap / Basic Attack: Solo Dance / Basic Attack: Rainbow's End / Basic Attack: Fleeting Grace |
+| Dodge | Dodge: Retreating Light / Dash Attack: Keen Light / Dodge Counter: Mirrored Shadow |
+| Assist | Quick Assist: Featherglow Rebirth / Defensive Assist: Fleeting Light / Assist Follow-Up: Awakening Glimmer / Assist: Flower & Feather Dance |
+| Special Attack | Special Attack: Sliver of Light / EX Special Attack: Ode to Dawn / Special Attack: Ode to Dawn - Radiant Turn |
+| Chain Attack and Ultimate | Chain Attack: Interwoven Dance Steps / Ultimate: Dazzling Curtain Call |
+| Core Skill | Core Passive: Temporal Patterns = Stilled Colors / Additional Ability: Invitation to Bloom |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Naive Oath |
+| 2 | Fall Into the Noise |
+| 3 | The Garden of Diverging Time |
+| 4 | The Long Goodbye |
+| 5 | To Drink Forgetfulness |
+| 6 | Lone Feather's Endless Flight |
 
 ## Signal Search channels
 

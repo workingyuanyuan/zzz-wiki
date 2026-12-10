@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166963
   - title: "生日快樂菲歐妮｜否極泰來"
     url: https://zenless.hoyoverse.com/en-us/news/167083
+  - title: "代理人檔案｜菲歐妮"
+    url: https://zenless.hoyoverse.com/en-us/news/166053
+  - title: "HoYoWiki：菲歐妮（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=en-us
+  - title: "HoYoWiki：菲歐妮（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=zh-tw
+  - title: "HoYoWiki：菲歐妮（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=zh-cn
+  - title: "HoYoWiki：菲歐妮（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=ja-jp
+  - title: "HoYoWiki：菲歐妮（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1201?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -79,6 +91,15 @@ sources:
 > 「……根據現存實驗數據推斷，受試者無法『死亡』。生命跡象指標一旦下滑，受試者的軀體便會被動調用高濃度的以太能量，使其進入某種『超越』的狀態……」\
 > ——關於◼◼◼◼◼◼◼的實驗報告
 
+## 代理人檔案
+
+> 「我叫菲歐妮，黑枝的……算是裁決官吧。站著說話有點累，我能坐下嗎？」\
+> 菲歐妮·蕾法愛菈
+>
+> 「今天的天氣……很適合在路上暈倒呢……別擔心，我開玩笑的……」\
+> 「葡萄糖帶了三支；急救電話設了快捷鍵；打開共享給小照的定位資訊——」\
+> 「好，現在可以去逛超市了。」
+
 ## 基礎屬性
 
 60 級數值為突破 5 次、核心技強化 6 次後的數值，不含音擎與驅動光碟。
@@ -114,6 +135,16 @@ sources:
 | Lv.50 | 5 | 6836 | 721 | 545 |
 | Lv.60 | 5 | 7673 | 797 | 612 |
 
+## 突破材料
+
+| 突破 | 等級 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初階異常認證章 ×4 |
+| 2 | Lv.20 | 56,000 | 高階異常認證章 ×12 |
+| 3 | Lv.30 | 120,000 | 高階異常認證章 ×20 |
+| 4 | Lv.40 | 200,000 | 掌控者認證章 ×10 |
+| 5 | Lv.50 | 400,000 | 掌控者認證章 ×20 |
+
 ## 核心技強化
 
 六次強化各提升一項屬性；累計為該次強化後的加成總和。
@@ -126,6 +157,26 @@ sources:
 | 4 | 基礎攻擊力 +25 | 異常掌控 +24、基礎攻擊力 +50 |
 | 5 | 異常掌控 +12 | 異常掌控 +36、基礎攻擊力 +50 |
 | 6 | 基礎攻擊力 +25 | 異常掌控 +36、基礎攻擊力 +75 |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊：裁生 / 普通攻擊：焚罪 / 普通攻擊：熔毀 |
+| 閃避 | 閃避：飄搖 / 衝刺攻擊：傾身 / 閃避反擊：業火兩渡 |
+| 支援技 | 快速支援：急救 / 招架支援：久病成醫 / 支援突擊：再生療法 |
+| 特殊技 | 特殊技：掠火 / 強化特殊技：燎斬 / 強化特殊技：眩焰 / 強化特殊技：墜陽 |
+| 連攜技與終結技 | 連攜技：絕處逢生 / 終結技：萬死重明 / 燼火追魂 |
+| 核心技 | 核心被動：涅槃 / 額外能力：黑枝王牌 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 3 | 稻草人症候群 |
+| 4 | Life's End and the Heartless Wonderland |
+| 5 | 狂歡馬戲團 |
+| 6 | 禁閉室手記 |
 
 ## 調頻頻道
 

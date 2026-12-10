@@ -42,6 +42,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/125984
   - title: "《绝区零》凯撒角色展示｜卡吕冬的骑行"
     url: https://zenless.hoyoverse.com/en-us/news/126012
+  - title: "代理人档案｜凯撒·金"
+    url: https://zenless.hoyoverse.com/en-us/news/125202
+  - title: "HoYoWiki：凯撒（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=en-us
+  - title: "HoYoWiki：凯撒（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=zh-tw
+  - title: "HoYoWiki：凯撒（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=zh-cn
+  - title: "HoYoWiki：凯撒（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=ja-jp
+  - title: "HoYoWiki：凯撒（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/381?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -86,6 +98,15 @@ sources:
 > 「啊？」\
 > ——不小心被凯撒的小拇指撞碎的桌腿如果能开口说话
 
+## 代理人档案
+
+> 「我就是凯撒，卡吕冬之子的老大。」\
+> 凯撒·金
+>
+> 「随便坐吧，像自己家一样。」\
+> 「既然来了外环，你就是卡吕冬之子的客人！」\
+> 「呃…大老爹，她说投桃报李是什么意思啊？」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -128,6 +149,16 @@ sources:
 | Lv.50 | 5 | 8486 | 577 | 671 |
 | Lv.60 | 5 | 9526 | 636 | 753 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶防护认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶防护认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶防护认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 捍卫者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 捍卫者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -140,6 +171,28 @@ sources:
 | 4 | 基础攻击力 +25 | 基础冲击力 +12、基础攻击力 +50 |
 | 5 | 基础冲击力 +6 | 基础冲击力 +18、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础冲击力 +18、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：横行斩打 / 普通攻击：此路不通！ |
+| 闪避 | 闪避：漂移 / 冲刺攻击：猪突猛进 / 闪避反击：以牙还牙 |
+| 支援技 | 快速支援：变道支援 / 招架支援：守御之盾 / 支援突击：支援之锋 |
+| 特殊技 | 特殊技：震荡盾击 / 特殊技：喧嚣直刺 / 强化特殊技：招架反击 / 强化特殊技：超强力盾击 / 攻防转换 |
+| 连携技与终结技 | 连携技：路怒震打 / 终结技：暴君猛击 |
+| 核心技 | 核心被动：坚韧之壁 / 额外能力：战意激昂 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 楔式进军 |
+| 2 | 异域传承 |
+| 3 | 绝对信任 |
+| 4 | 阿瑞斯攻城锤 |
+| 5 | 浪漫征伐 |
+| 6 | 霸主之志 |
 
 ## 调频频段
 

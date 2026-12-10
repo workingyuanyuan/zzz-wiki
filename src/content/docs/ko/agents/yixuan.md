@@ -34,6 +34,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167598
   - title: "의현 캐릭터 플레이 「결전, 무도의 정상」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/156643
+  - title: "에이전트 파일 | 의현"
+    url: https://zenless.hoyoverse.com/en-us/news/155646
+  - title: "HoYoWiki: 의현 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=en-us
+  - title: "HoYoWiki: 의현 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=zh-tw
+  - title: "HoYoWiki: 의현 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=zh-cn
+  - title: "HoYoWiki: 의현 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=ja-jp
+  - title: "HoYoWiki: 의현 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/752?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -77,6 +89,16 @@ sources:
 > 「그날 밤, 하늘의 불길이 구름 반쪽을 붉게 물들였고, 운규산의 수행자님들은 말없이 끝없는 어둠 속으로 걸어 들어갔지…」\
 > ——음차선에서는 항상 「그때」에 대한 이야기를 들을 수 있다
 
+## 에이전트 파일
+
+> 「산문에 들어섰으니, 세속의 번거로운 예의는 산 아래에 두고 오도록」\
+> 의현
+>
+> 「천상을 읽고 예측하는 술법을 배워보지 않을래?」\
+> 「알겠어. 대충 부적을 그려봤는데, 네가 가져가서 써」\
+> 「사진으로 찍어서 휴대폰 배경 화면으로 설정한 다음, 날씨 예보를 누르면 바로 날씨를 알 수 있게 되지」\
+> 「…그리고 네트워크를 원활하게 유지하는 걸 잊지 말도록」
+
 ## 공식 영상
 
 | 영상 | 게시일 (UTC+8) |
@@ -118,6 +140,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 7111 | 784 | 392 |
 | Lv.60 | 5 | 7953 | 872 | 441 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Rupture Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Rupture Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Rupture Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Arbiter Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Arbiter Certification Seal ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -130,6 +162,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 HP +140 | 치명타 확률 +9.6%, 기본 HP +280 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 HP +280 |
 | 6 | 기본 HP +140 | 치명타 확률 +14.4%, 기본 HP +420 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 운소의 형태 / 일반 공격: 드리우는 먹빛 구름 / 일반 공격: 현묵진법 / 일반 공격: 청명의 뇌동 |
+| 회피 | 회피: 운무 은신법 / 대시 공격: 하늘을 찌르는 기세 / 회피: 맑은 하늘과의 동행 / 회피 반격: 사수 척결 |
+| 지원 스킬 | 빠른 지원: 유운의 그림자 / 패링 지원: 청천의 경지 / 지원 돌격: 천상의 공세 |
+| 특수 스킬 | 특수 스킬: 잿빛 그림자의 비전 / 강화 특수 스킬: 먹빛 흔적의 형체 / 강화 특수 스킬: 짙은 구름의 술 / 강화 특수 스킬: 먹과 함께 사라져라 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 현묵 속공 / 궁극기: 청명과 운영 / 궁극기: 천 겹의 부적 |
+| 핵심 스킬 | 핵심 패시브: 술법의 대가 / 추가 능력: 일렁이는 현묵 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 청정한 도심 |
+| 2 | 재앙을 막고, 액운을 넘어 |
+| 3 | 음양의 조화 |
+| 4 | 술도귀일 |
+| 5 | 구름을 바라보며 |
+| 6 | 동요와 고요 |
 
 ## 변조 채널
 

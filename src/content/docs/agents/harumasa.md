@@ -39,6 +39,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127297
   - title: "Asaba Harumasa Character Demo - \"When the Crows Perch\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/127319
+  - title: "Agent Record | Asaba Harumasa"
+    url: https://zenless.hoyoverse.com/en-us/news/126683
+  - title: "HoYoWiki, Harumasa (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=en-us
+  - title: "HoYoWiki, Harumasa (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=zh-tw
+  - title: "HoYoWiki, Harumasa (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=zh-cn
+  - title: "HoYoWiki, Harumasa (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=ja-jp
+  - title: "HoYoWiki, Harumasa (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/538?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -83,6 +95,15 @@ sources:
 > "When he was a child, he was full of enthusiasm for everything! If it weren't for his master..."\
 > — Harumasa's superior?
 
+## Agent Record
+
+> "Nice to meet you, unless you're here to make me work overtime."\
+> Asaba Harumasa
+>
+> "Ahem... I feel like my condition has worsened..."\
+> "I've got bags under my eyes, my body aches all over, and I feel so out of it that I’m about to mutate into an Ethereal."\
+> "Deputy, are you not going to give me a sick leave note?"
+
 ## Official videos
 
 | Video | Posted (UTC+8) |
@@ -125,6 +146,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 6597 | 760 | 535 |
 | Lv. 60 | 5 | 7405 | 840 | 600 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Offense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Offense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Offense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Pioneer's Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Pioneer's Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -137,6 +168,26 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Cloud Piercer / Basic Attack: Cloud Piercer - Drift / Basic Attack: Falling Feather / Basic Attack: Ha-Oto no Ya |
+| Dodge | Dodge: Quick Flash / Dash Attack: Hiten no Tsuru / Dodge Counter: Hidden Edge / Dash Attack: Hiten no Tsuru - Slash |
+| Assist | Quick Assist: Braced Bow / Defensive Assist: Yugamae / Assist Follow-Up: Yugamae - Slash |
+| Chain Attack and Ultimate | Chain Attack: Kai - Hanare / Ultimate: Zanshin |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | "High Spirit" |
+| 2 | Languish |
+| 3 | White Lies |
+| 4 | Occasionally Motivated |
+| 5 | No One Knows |
+| 6 | Tacit Understanding |
 
 ## Signal Search channels
 

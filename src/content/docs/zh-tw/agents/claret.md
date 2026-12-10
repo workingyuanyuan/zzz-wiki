@@ -30,6 +30,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165979
   - title: "3.2版本「她與她的隱秘往事」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "代理人檔案｜克拉蕾"
+    url: https://zenless.hoyoverse.com/en-us/news/165573
+  - title: "HoYoWiki：克拉蕾（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=en-us
+  - title: "HoYoWiki：克拉蕾（繁體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=zh-tw
+  - title: "HoYoWiki：克拉蕾（簡體中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=zh-cn
+  - title: "HoYoWiki：克拉蕾（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=ja-jp
+  - title: "HoYoWiki：克拉蕾（韓文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1185?lang=ko-kr
   - title: "EnkaNetwork/API-docs 遊戲資料（遊戲版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -72,6 +84,15 @@ sources:
 >
 > 「克拉蕾！緊急——再借我一點點點點輝金就好！負責運輸的50隻邦布已經在路上了，你直接把貨交給他們就好，不用費心招待啦～」\
 > ——挽晝大人的加急郵件，洛克茜打算等茶會結束了再轉交。
+
+## 代理人檔案
+
+> 「就讓你們長長見識——輝金前面的『弗林特』三個字，可不是白叫的。」\
+> 克拉蕾·弗林特
+>
+> 「區區限定甜點就想換輝金……你該不會以為同一招我會中兩次吧？」\
+> 「什、什麼？兩份？」\
+> 「哼，我還沒那麼好打發……」
 
 ## 基礎屬性
 
@@ -120,6 +141,28 @@ sources:
 | 4 | 暴擊率 +4.8% | 暴擊率 +19.2% |
 | 5 | 暴擊率 +4.8% | 暴擊率 +24% |
 | 6 | 暴擊率 +4.8% | 暴擊率 +28.8% |
+
+## 技能
+
+| 類型 | 名稱 |
+| --- | --- |
+| 普通攻擊 | 普通攻擊:血鍛四式 / 普通攻擊:血華誓·鍛星 / 普通攻擊:血華誓·伏鉞 |
+| 閃避 | 閃避:夜視 / 衝刺攻擊:淬火 / 閃避反擊:回鋒 / 閃避反擊:血華誓·回鋒 |
+| 支援技 | 快速支援:厄月再臨 / 快速支援:血華誓·厄月再臨 / 招架支援:不屈爐心 / 支援突擊:血華誓·無垢熔鋒 / 反制支援:寸鐵不讓 / 支援突擊:血華誓·琢形 |
+| 特殊技 | 特殊技:初輝啟鳴 / 強化特殊技:血華誓·秘血鑄鋒 / 特殊技:血華誓·斬金斷鐵 / 特殊技:血華誓·葬血強襲 |
+| 連攜技與終結技 | 連攜技:血華誓·血契共鳴 / 終結技:血華誓·千錘百煉 |
+| 核心技 | 核心被動:蒼白血宴 / 額外能力:血裔傳承 |
+
+## 意象影畫
+
+| 影畫 | 名稱 |
+| --- | --- |
+| 1 | 淋漓古志 |
+| 2 | 薪火榮冠 |
+| 3 | 糖霜宣言 |
+| 4 | 赤月徬徨 |
+| 5 | 暮血熔爐 |
+| 6 | 熱夜之夢 |
 
 ## 調頻頻道
 

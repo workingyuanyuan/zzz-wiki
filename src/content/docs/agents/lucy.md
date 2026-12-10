@@ -42,6 +42,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/158603
   - title: "Happy Birthday Lucy | A Hog-Wild Report!"
     url: https://zenless.hoyoverse.com/en-us/news/165652
+  - title: "Agent Record | Lucy"
+    url: https://zenless.hoyoverse.com/en-us/news/124273
+  - title: "HoYoWiki, Lucy (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=en-us
+  - title: "HoYoWiki, Lucy (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=zh-tw
+  - title: "HoYoWiki, Lucy (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=zh-cn
+  - title: "HoYoWiki, Lucy (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=ja-jp
+  - title: "HoYoWiki, Lucy (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/125?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -86,6 +98,15 @@ sources:
 > "If anyone knows where this person is, please contact us! We are offering a very, very generous reward!"\
 > —Missing person report broadcasted at prime time
 
+## Agent Record
+
+> "An honored guest just arrived. Allow me, Lady Lucy, to entertain you!"\
+> Luciana Auxesis Theodoro de Montefio
+>
+> "Good day. What can one do for you?"\
+> "Scandalous! They shall feel my wrath!"\
+> "Grassy, Woody, Bricky! Get it together!"
+
 ## Base stats
 
 Lv. 60 values are after all five promotions and the six core skill enhancements, before W-Engine and Drive Discs.
@@ -121,6 +142,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7150 | 529 | 545 |
 | Lv. 60 | 5 | 8025 | 583 | 612 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Support Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Support Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Support Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Ruler Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Ruler Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -133,6 +164,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Base Energy Regen +0.24, Base ATK +50 |
 | 5 | Base Energy Regen +0.12 | Base Energy Regen +0.36, Base ATK +50 |
 | 6 | Base ATK +25 | Base Energy Regen +0.36, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Lady's Bat / Guard Boars: To Arms! / Guard Boars: Spinning Swing! |
+| Dodge | Dodge: Foul Ball! / Dash Attack: Fearless Boar! / Dodge Counter: Returning Tusk! |
+| Assist | Quick Assist: Hit By Pitch! / Defensive Assist: Safe on Base! / Assist Follow-Up: Scored a Run! |
+| Special Attack | Special Attack: Solid Hit! / EX Special Attack: Home Run! / Cheer On! |
+| Chain Attack and Ultimate | Chain Attack: Grand Slam! / Ultimate: Walk-Off Home Run! |
+| Core Skill | Core Passive: Crimson Mane Guard / Additional Ability: Batter Up! |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Drill Formations |
+| 2 | Little Boar Captain |
+| 3 | Ironfist Overseer |
+| 4 | Chaos Ball Game |
+| 5 | Wildland Princess |
+| 6 | Fierce Fangs of Fire |
 
 ## Signal Search channels
 

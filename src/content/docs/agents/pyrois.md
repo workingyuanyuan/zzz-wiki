@@ -24,6 +24,18 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Version 3.0 \"A Sleepwalker's Confession\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/164775
+  - title: "Agent Record | Pyrois"
+    url: https://zenless.hoyoverse.com/en-us/news/163752
+  - title: "HoYoWiki, Pyrois (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=en-us
+  - title: "HoYoWiki, Pyrois (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=zh-tw
+  - title: "HoYoWiki, Pyrois (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=zh-cn
+  - title: "HoYoWiki, Pyrois (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=ja-jp
+  - title: "HoYoWiki, Pyrois (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -52,6 +64,12 @@ sources:
 >
 > What's scorched never fades beneath the skin —
 >
+> Until they step onto the promised golden chariot once more.
+
+## Agent Record
+
+> Grip tight the reins tempered by the light of dawn.\
+> What's scorched never fades beneath the skin —\
 > Until they step onto the promised golden chariot once more.
 
 ## Base stats
@@ -101,6 +119,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | CRIT Rate +9.6%, Base ATK +50 |
 | 5 | CRIT Rate +4.8% | CRIT Rate +14.4%, Base ATK +50 |
 | 6 | Base ATK +25 | CRIT Rate +14.4%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Emberglow / Basic Attack: Celestial Light |
+| Dodge | Dodge: Twilight / Dash Attack: Sunrise / Dodge Counter: First Light |
+| Assist | Quick Assist: Duskguard / Assist Follow-Up: Return to Daylight / Defensive Assist: Ironhide Behemoth |
+| Special Attack | Special Attack: Fading Rays / EX Special Attack: Sun's Halo / Special Attack: Assault Directive |
+| Chain Attack and Ultimate | Chain Attack: Ceremonial March / Ultimate: Total Annihilation / Ultimate: Triumphant Return / Ultimate: Unbound Swordstorm / Ultimate: Eternal Imprisonment |
+| Core Skill | Core Passive: Radiant Chariot / Additional Ability: Glorious Legion |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Shadows of Twilight Past |
+| 2 | Blazing Cavalry |
+| 3 | Chains of Fate |
+| 4 | Balefire Horizon |
+| 5 | Youthful Guardian |
+| 6 | Morning Star at Dawn |
 
 ## Names
 

@@ -30,6 +30,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/165347
   - title: "《绝区零》般岳角色展示｜武道审查"
     url: https://zenless.hoyoverse.com/en-us/news/161522
+  - title: "代理人档案｜般岳"
+    url: https://zenless.hoyoverse.com/en-us/news/160114
+  - title: "HoYoWiki：般岳（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=en-us
+  - title: "HoYoWiki：般岳（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=zh-tw
+  - title: "HoYoWiki：般岳（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=zh-cn
+  - title: "HoYoWiki：般岳（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=ja-jp
+  - title: "HoYoWiki：般岳（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/934?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -73,6 +85,15 @@ sources:
 > 「…未来你的选择，可以是你存在于世，拥有一颗『心』的最好宣言。」\
 > ——「新生」之时隐隐绰绰的低语
 
+## 代理人档案
+
+> 「我所护佑之地，岂容尔等邪祟踏足！」\
+> 般岳
+>
+> 「什么？有百姓在澄辉坪新开的甜品店大…踩雷？！」\
+> 「可有人员伤亡？请带我速速前往！！」\
+> 「光天化日之下，怎可容恶徒如此猖狂！」
+
 ## 官方影片
 
 | 影片 | 发布日期（UTC+8） |
@@ -114,6 +135,16 @@ sources:
 | Lv.50 | 5 | 7570 | 710 | 397 |
 | Lv.60 | 5 | 8497 | 784 | 445 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶命破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶命破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶命破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 裁决者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 裁决者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -126,6 +157,28 @@ sources:
 | 4 | 基础攻击力 +25 | 暴击率 +9.6%、基础攻击力 +50 |
 | 5 | 暴击率 +4.8% | 暴击率 +14.4%、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 暴击率 +14.4%、基础攻击力 +75 |
+
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：峥嵘 / 普通攻击：崔巍 / 普通攻击：焚身 / 普通攻击：引火 / 普通攻击：倾山 / 普通攻击：摧岳 |
+| 闪避 | 闪避：不动如山 / 闪避：越岭 / 闪避：叫阵 / 冲刺攻击：飞砂 / 闪避反击：扬砾 |
+| 支援技 | 快速支援：磐岩 / 招架支援：铁壁 / 支援突击：昂霄 / 支援突击：冲霄 |
+| 特殊技 | 强化特殊技：地动 / 强化特殊技：山摇 / 强化特殊技：论道 / 强化特殊技：狮子吼 / 强化特殊技：山摇·怒 / 强化特殊技：狮子吼·怒 / 取消 |
+| 连携技与终结技 | 连携技：怒焰 / 终结技：撼天动地 |
+| 核心技 | 核心被动：群山如我 / 额外能力：绝巅 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 贪欲如火 |
+| 2 | 嗔恨如刀 |
+| 3 | 痴愚如锁 |
+| 4 | 肃灭单元·零型 |
+| 5 | 学徒 |
+| 6 | 降世明王 |
 
 ## 调频频段
 

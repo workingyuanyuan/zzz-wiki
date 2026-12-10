@@ -24,6 +24,18 @@ sources:
     url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0 버전 「꿈속을 헤매는 이의 고백」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/164775
+  - title: "에이전트 파일 | 피로이스"
+    url: https://zenless.hoyoverse.com/en-us/news/163752
+  - title: "HoYoWiki: 피로이스 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=en-us
+  - title: "HoYoWiki: 피로이스 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=zh-tw
+  - title: "HoYoWiki: 피로이스 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=zh-cn
+  - title: "HoYoWiki: 피로이스 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=ja-jp
+  - title: "HoYoWiki: 피로이스 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1082?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -52,6 +64,12 @@ sources:
 >
 > 한 번 새겨진 화상은 결코 사라지지 않는다——
 >
+> 약속된 황금 마차에 다시 발을 내디딜 때까지
+
+## 에이전트 파일
+
+> 하늘빛에 단련된 고삐를 꽉 움켜쥐고,\
+> 한 번 새겨진 화상은 결코 사라지지 않는다——\
 > 약속된 황금 마차에 다시 발을 내디딜 때까지
 
 ## 기본 스탯
@@ -101,6 +119,28 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 확률 +9.6%, 기본 공격력 +50 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 확률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 여광 / 일반 공격: 천광 |
+| 회피 | 회피: 땅거미 질 무렵 / 대시 공격: 솟는 해 / 회피 반격: 아침놀 |
+| 지원 스킬 | 빠른 지원: 황혼 금위군 / 패링 지원: 강철 괴수 / 지원 돌격: 다시 찾은 빛 |
+| 특수 스킬 | 특수 스킬: 석양 / 강화 특수 스킬: 햇무리 / 특수 스킬: 강습 지침 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 행군 의장 / 궁극기: 만군주멸 / 궁극기: 승리의 길 / 궁극기: 자유로운 검 / 궁극기: 영원한 유폐 |
+| 핵심 스킬 | 핵심 패시브: 화려한 전차 / 추가 능력: 찬란한 군세 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 황혼의 옛 기록 |
+| 2 | 화염의 기사 |
+| 3 | 운명의 족쇄 |
+| 4 | 낮을 태우는 불 |
+| 5 | 어린 근위병 |
+| 6 | 여명의 샛별 |
 
 ## 언어별 이름
 
