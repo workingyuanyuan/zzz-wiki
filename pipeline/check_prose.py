@@ -82,6 +82,8 @@ def source_names(rel, key):
     keys = [key, 'en']
     if rel == 'enemies.md':
         names = [e['name'].get(k) for e in HW['enemies'] for k in keys]
+    elif rel == 'materials.md':
+        names = [st['item'].get(k) for g in HW['promotion'].values() for st in g['steps'] for k in keys]
     else:
         m = re.fullmatch(r'agents/([a-z0-9-]+)\.md', rel)
         r = next((a for a in HW['agents'].values() if m and a['slug'] == m.group(1)), None)

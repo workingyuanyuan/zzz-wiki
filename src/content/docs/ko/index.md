@@ -53,6 +53,7 @@ sources:
 | [속성과 특성](/ko/systems/attributes/) | 7개 속성, 7개 특성 |
 | [진영](/ko/systems/factions/) | 22개 |
 | [적 목록](/ko/enemies/) | 181종 |
+| [돌파 재료](/ko/materials/) | 7개 특성 |
 | [용어집](/ko/glossary/) | 51개, 5개 언어 |
 | [변조](/ko/systems/signal-search/) |  |
 | [서버와 시간](/ko/systems/servers-and-time/) |  |

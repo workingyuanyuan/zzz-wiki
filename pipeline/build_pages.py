@@ -1492,6 +1492,48 @@ def enemies_page(lang):
     write(lang, 'enemies', frontmatter(fm) + '\n' + '\n'.join(body))
 
 
+
+MATERIALS_TITLE = {EN: 'Promotion materials', ZH: '突破材料', JA: '突破素材', KO: '돌파 재료'}
+
+
+def materials_page(lang):
+    """Promotion materials by specialty (records/hoyowiki.json): the seals of each specialty, and the Denny
+    and seals each promotion takes, which every specialty shares."""
+    P = HW['promotion']
+    amounts = {json.dumps([(s['level'], s['denny'], s['count']) for s in g['steps']]) for g in P.values()}
+    cols = hw.seal_columns(P)
+    if len(amounts) != 1 or not cols:
+        sys.exit('materials: the specialties differ in levels, Denny or seal counts; the page assumes they share them')
+    steps = next(iter(P.values()))['steps']
+    n = len(P)
+    d = {EN: f'Zenless Zone Zero agent promotion materials: Certification Seals of {n} specialties and Denny per promotion.',
+         ZH: f'《絕區零》代理人突破材料：{n} 種特性的認證章與每次突破的丁尼。',
+         JA: f'『ゼンレスゾーンゼロ』のエージェント突破素材：{n}特性の認証バッジと突破ごとのディニー。',
+         KO: f'《젠레스 존 제로》 에이전트 돌파 재료: {n}개 특성의 휘장과 돌파별 데니.'}[lang]
+    check_desc('materials', lang, d)
+    caveat = {EN: 'The seals depend on the agent\'s specialty alone; rank and attribute change nothing, and every specialty takes the same Denny and seal counts.',
+              ZH: '認證章只取決於代理人的特性，與 S 級或 A 級、屬性無關；每種特性所需的丁尼與認證章數量都相同。',
+              JA: '認証バッジはエージェントの特性だけで決まり、ランクや属性は関係しない。ディニーと認証バッジの数はどの特性も同じ。',
+              KO: '휘장은 에이전트의 특성으로만 정해지며 등급과 속성은 관계없다. 필요한 데니와 휘장 수는 모든 특성이 같다.'}[lang]
+    title, aliases = names_of(MATERIALS_TITLE, lang, ['Ascension materials', 'Certification Seals', '代理人突破材料', '認證章', '认证章', '認証バッジ', '휘장'])
+    what = {EN: 'Agents (each agent\'s entry)', ZH: '代理人（各代理人的條目）', JA: 'エージェント（各エージェントの項目）', KO: '에이전트 (각 에이전트 항목)'}[lang]
+    fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': HW['read'],
+          'aliases': aliases, 'sources': src_hoyowiki('aggregate/8', what, lang)}
+    spec_order = list(TERMS['specialty'])
+    seal = {EN: '{} seal', ZH: '{} 認證章', JA: '{}の認証バッジ', KO: '{} 휘장'}[lang]
+    heads = [seal.format(hw.seal_head(c, lang, lambda x: lv(x, lang))) for c in cols]
+    rows = []
+    for i, s in enumerate(steps):
+        rows.append([str(i + 1), lv(s['level'], lang), f"{s['denny']:,}"] + [f"{s['count']}" if s['level'] in c else '' for c in cols])
+    total = {EN: 'Total', ZH: '合計', JA: '合計', KO: '합계'}[lang]
+    rows.append([total, '', f"{sum(s['denny'] for s in steps):,}"] + [str(sum(s['count'] for s in steps if s['level'] in c)) for c in cols])
+    body = [f"## {({EN: 'Seals by specialty', ZH: '各特性的認證章', JA: '特性ごとの認証バッジ', KO: '특성별 휘장'})[lang]}", '']
+    body += hw.materials_by_specialty(P, spec_order, lang, lang, lambda x: term('specialty', x, lang), lambda x: lv(x, lang))
+    body += [f"## {({EN: 'Denny and seals per promotion', ZH: '每次突破的丁尼與認證章', JA: '突破ごとのディニーと認証バッジ', KO: '돌파별 데니와 휘장'})[lang]}", '',
+             table([{EN: 'Promotion', ZH: '突破', JA: '突破', KO: '돌파'}[lang],
+                    {EN: 'Level', ZH: '等級', JA: 'レベル', KO: '레벨'}[lang], {EN: 'Denny', ZH: '丁尼', JA: 'ディニー', KO: '데니'}[lang]] + heads, rows), '']
+    write(lang, 'materials', frontmatter(fm) + '\n' + '\n'.join(body))
+
 GLOSSARY_GROUPS = [
     ('search', {EN: 'Signal Search and currencies', ZH: '調頻與貨幣', JA: '変調と通貨', KO: '변조와 재화'}),
     ('game', {EN: 'Agents, gear and the world', ZH: '代理人、裝備與世界', JA: 'エージェント・装備・世界', KO: '에이전트, 장비, 세계'}),
@@ -1599,6 +1641,8 @@ def home(lang):
           JA: f'{len({a["faction"]["en"] for a in AGENTS if a["faction"]})}陣営', KO: f'{len({a["faction"]["en"] for a in AGENTS if a["faction"]})}개'}[lang]),
         *([(link(lang, {EN: 'Enemy list', ZH: '敵人列表', JA: 'エネミー一覧', KO: '적 목록'}[lang], 'enemies'),
              {EN: f"{len(HW['enemies'])} enemies", ZH: f"{len(HW['enemies'])} 種", JA: f"{len(HW['enemies'])}種", KO: f"{len(HW['enemies'])}종"}[lang])] if HW else []),
+        *([(link(lang, MATERIALS_TITLE[lang], 'materials'),
+             {EN: f"{len(HW['promotion'])} specialties", ZH: f"{len(HW['promotion'])} 種特性", JA: f"{len(HW['promotion'])}特性", KO: f"{len(HW['promotion'])}개 특성"}[lang])] if HW else []),
         (link(lang, {EN: 'Glossary', ZH: '用語對照', JA: '用語集', KO: '용어집'}[lang], 'glossary'),
          {EN: f'{len(GLOSSARY)} terms in five languages', ZH: f'{len(GLOSSARY)} 個用語，五種語言', JA: f'{len(GLOSSARY)}語、5言語', KO: f'{len(GLOSSARY)}개, 5개 언어'}[lang]),
     ]
@@ -1664,6 +1708,7 @@ def main():
         glossary_page(lang)
         if HW:
             enemies_page(lang)
+            materials_page(lang)
         home(lang)
     order = [a['slug'] for a in AGENTS]  # release order
     with open(os.path.join(ROOT, 'src', 'agent-order.json'), 'w', encoding='utf8') as f:

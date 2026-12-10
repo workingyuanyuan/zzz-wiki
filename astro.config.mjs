@@ -66,7 +66,7 @@ export default defineConfig({
 				{
 					label: 'Systems',
 					translations: { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
-					items: [{ slug: 'systems/signal-search' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/combat' }, { slug: 'systems/drive-disc-stats' }, { slug: 'enemies' }, { slug: 'systems/attributes' }, { slug: 'systems/factions' }, { slug: 'glossary' }],
+					items: [{ slug: 'systems/signal-search' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/combat' }, { slug: 'systems/drive-disc-stats' }, { slug: 'enemies' }, { slug: 'materials' }, { slug: 'systems/attributes' }, { slug: 'systems/factions' }, { slug: 'glossary' }],
 				},
 				// The community section joins the sidebar once its index page is written.
 				...(existsSync(new URL('./src/content/docs/community/index.md', import.meta.url))

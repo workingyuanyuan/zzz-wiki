@@ -723,6 +723,36 @@ function quotesUnder(doc, headings) {
 		if (JSON.stringify(gotSets) !== JSON.stringify(wantSets)) fail(id, 'the enemy lists differ from records/hoyowiki.json');
 		await closeWindows();
 	}
+	// The promotion material page: one seal per specialty and run of levels, and the amounts of each promotion.
+	const SPEC = JSON.parse(readFileSync(new URL('../records/terms.json', import.meta.url), 'utf8')).specialty;
+	for (const locale of LOCALES) {
+		const id = (locale.dir ? `${locale.dir}/` : '') + 'materials';
+		const exists = existsSync(join(DIST, (htmlPath(id) + 'index.html').slice(1)));
+		if (!hw) {
+			if (exists) fail(id, 'a promotion material page with no records/hoyowiki.json');
+			continue;
+		}
+		if (!exists) {
+			fail(id, 'no promotion material page, though records/hoyowiki.json has promotion materials');
+			continue;
+		}
+		const k = key[locale.dir];
+		const doc = jsdom(read((htmlPath(id) + 'index.html').slice(1))).window.document;
+		const tables = [...doc.querySelectorAll('main table')].map((t) => [...t.querySelectorAll('tbody tr')].map((tr) => [...tr.cells].map((c) => c.textContent.trim())));
+		const specs = Object.keys(SPEC).filter((s) => hw.promotion[s]);
+		const wantSeals = specs.map((s) => [...new Set(hw.promotion[s].steps.map((st) => st.item[k] ?? st.item.en))]);
+		const gotSeals = (tables[0] ?? []).map((row) => row.slice(1));
+		if (JSON.stringify(gotSeals) !== JSON.stringify(wantSeals)) fail(id, 'the seal names differ from records/hoyowiki.json');
+		const steps = hw.promotion[specs[0]].steps;
+		const wantAmounts = steps.map((st) => [st.denny.toLocaleString('en-US'), String(st.count)]);
+		const gotAmounts = (tables[1] ?? []).slice(0, steps.length).map((row) => [row[2], row.slice(3).find((c) => c) ?? '']);
+		if (JSON.stringify(gotAmounts) !== JSON.stringify(wantAmounts)) fail(id, 'the Denny or seal counts differ from records/hoyowiki.json');
+		for (const s of specs) {
+			if (JSON.stringify(hw.promotion[s].steps.map((st) => [st.level, st.denny, st.count])) !== JSON.stringify(steps.map((st) => [st.level, st.denny, st.count])))
+				fail(id, `${s}: its Denny or seal counts differ from the other specialties', which the page gives once`);
+		}
+		await closeWindows();
+	}
 }
 
 // 14. Prose ledger: text the site writes itself, read once by a reader.

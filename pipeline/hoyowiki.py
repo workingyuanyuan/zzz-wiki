@@ -465,6 +465,40 @@ def materials_section(rec, promotion, key, lab, level_text):
 
 
 DENNY_LABEL = {"en": "Denny", "zh-tw": "丁尼", "ja": "ディニー", "ko": "데니"}
+LEVEL_SEP = {"en": ", ", "zh-tw": "、", "ja": "、", "ko": ", "}
+
+
+def seal_columns(promotion):
+    """The levels of each seal: runs of steps that take one item, the same in every specialty (or None)."""
+    def runs(steps):
+        out = []
+        for s in steps:
+            if out and out[-1][0] == s["item"]["en"]:
+                out[-1][1].append(s["level"])
+            else:
+                out.append((s["item"]["en"], [s["level"]]))
+        return [levels for _, levels in out]
+    found = {json.dumps(runs(g["steps"])) for g in promotion.values()}
+    return runs(next(iter(promotion.values()))["steps"]) if len(found) == 1 else None
+
+
+def seal_head(levels, lab, level_text):
+    return LEVEL_SEP["zh-tw" if lab == "zh-cn" else lab].join(level_text(x) for x in levels)
+
+
+def materials_by_specialty(promotion, order, key, lab, spec_name, level_text):
+    """One row per specialty: the seal it takes at each run of levels, in this edition's names, or the English
+    ones where it has none. `order`: the specialties in the game's order; `spec_name(key)`: the page's term."""
+    cols = seal_columns(promotion)
+    rows = []
+    for spec in order:
+        g = promotion.get(spec)
+        if not g:
+            continue
+        by_level = {s["level"]: s["item"] for s in g["steps"]}
+        rows.append([spec_name(spec)] + [esc(by_level[c[0]].get(key) or by_level[c[0]]["en"]) for c in cols])
+    head = [lab_of({"en": "Specialty", "zh-tw": "特性", "ja": "特性", "ko": "특성"}, lab)] + [seal_head(c, lab, level_text) for c in cols]
+    return _table(head, rows) + [""]
 
 
 ATTR_ORDER = ["Physics", "Fire", "Ice", "Elec", "Ether", "Wind"]

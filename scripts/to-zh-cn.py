@@ -9,8 +9,8 @@
 # swap the title with its Simplified alias, and point links at /zh-cn/.
 # Source URLs are kept as they are. An agent page's introduction, Agent Record and official videos are not
 # converted: they are replaced by what the official site's zh-cn edition gives (records/agents.json,
-# pipeline/intro.py, pipeline/news.py). Its skills, Mindscape Cinema and promotion materials, and the
-# enemy list, are replaced by what HoYoWiki's zh-cn edition gives (records/hoyowiki.json, pipeline/hoyowiki.py).
+# pipeline/intro.py, pipeline/news.py). Its skills, Mindscape Cinema and promotion materials, the enemy list
+# and the seal names of the promotion material page are replaced by what HoYoWiki's zh-cn edition gives (records/hoyowiki.json, pipeline/hoyowiki.py).
 # OpenCC's phrase mode (tw2sp) is not used: it rewrites game terms.
 
 import glob
@@ -73,6 +73,7 @@ HW_PATH = os.path.join(RECORDS, 'hoyowiki.json')
 HW = json.load(open(HW_PATH, encoding='utf-8')) if os.path.exists(HW_PATH) else None
 HW_BY_SLUG = {v['slug']: v for v in HW['agents'].values()} if HW else {}
 ATTR_ZH = json.load(open(os.path.join(RECORDS, 'terms.json'), encoding='utf-8'))['attribute']
+SPEC_ZH = json.load(open(os.path.join(RECORDS, 'terms.json'), encoding='utf-8'))['specialty']
 
 
 def hoyowiki_cn(rel, body):
@@ -82,6 +83,14 @@ def hoyowiki_cn(rel, body):
     if rel == 'enemies.md':
         # The whole body is the list.
         return '\n' + '\n'.join(hw.enemies_body(HW['enemies'], 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw'])))
+    if rel == 'materials.md':
+        # The seal table: names from the zh-cn edition, or English where it has none.
+        heading = cc.convert('## 各特性的認證章')
+        sec = re.search(r'^' + heading + r'\n.*?(?=^## |\Z)', body, re.S | re.M)
+        if not sec:
+            sys.exit(f'{rel}: no "{heading}" section')
+        lines = [heading, ''] + hw.materials_by_specialty(HW['promotion'], list(SPEC_ZH), 'zh-cn', 'zh-cn', lambda x: cc.convert(SPEC_ZH[x]['zh-tw']), lambda x: f'Lv.{x}')
+        return body[:sec.start()] + '\n'.join(lines) + '\n' + body[sec.end():]
     m = re.fullmatch(r'agents/([a-z0-9-]+)\.md', rel)
     rec = HW_BY_SLUG.get(m.group(1)) if m else None
     if not rec:
