@@ -502,33 +502,36 @@ def materials_by_specialty(promotion, order, key, lab, spec_name, level_text):
 
 
 ATTR_ORDER = ["Physics", "Fire", "Ice", "Elec", "Ether", "Wind"]
+ATTR_SEP = {"en": ", ", "zh-tw": "、", "ja": "・", "ko": ", "}
 WEAK_HEAD = {"en": ("Weak to {}", " and "), "zh-tw": ("弱點：{}", "、"), "ja": ("弱点：{}", "・"), "ko": ("약점: {}", ", ")}
-RES_HEAD = {"en": "Resistant to {}", "zh-tw": "抗性：{}", "ja": "耐性：{}", "ko": "저항: {}"}
+OTHER_HEAD = {"en": "Other enemies", "zh-tw": "其他敵人", "ja": "その他のエネミー", "ko": "기타 적"}
 
 
 def enemies_body(enemies, key, lab, attr_name):
     """The enemy list: one section per set of weakness attributes (single attributes first, in the game's
-    order), then one per resistance attribute, each a list of enemy names sorted by the edition's name.
-    An enemy whose weaknesses or resistances the editions do not agree on is not under that part.
-    `attr_name(attribute key)`: the page's term for an attribute."""
-    def head(text):
-        return T2S.convert(text) if lab == "zh-cn" else text
-    def names(es):
-        return sorted((esc(e["name"][key] or e["name"]["en"]) for e in es), key=str.lower)
+    order), each a table of its enemies, sorted by the edition's name, with their resistances; then the
+    enemies whose weaknesses the editions do not agree on. A resistance list they do not agree on is blank.
+    One table per section, not one for the page: a readability-style extractor keeps a long table and drops
+    the answer. `attr_name(attribute key)`: the page's term for an attribute."""
     l = "zh-tw" if lab == "zh-cn" else lab
+    def name(e):
+        return e["name"][key] or e["name"]["en"]
+    def section(head, es):
+        rows = [(esc(name(e)), ATTR_SEP[l].join(attr_name(x) for x in sorted(e["res"] or [], key=ATTR_ORDER.index)))
+                for e in sorted(es, key=lambda e: name(e).lower())]
+        return [f"## {head}", ""] + _table([lab_of(LABELS["enemy"], lab), lab_of(LABELS["res"], lab)], rows) + [""]
     weak = collections.defaultdict(list)
     for e in enemies:
-        if e["weak"]:
-            weak[tuple(sorted(e["weak"], key=ATTR_ORDER.index))].append(e)
-    out = []
+        weak[tuple(sorted(e["weak"] or [], key=ATTR_ORDER.index))].append(e)
     fmt, sep = WEAK_HEAD[l]
-    for w in sorted(weak, key=lambda w: (len(w) > 1, [ATTR_ORDER.index(x) for x in w])):
-        out += [f"## {head(fmt.format(sep.join(attr_name(x) for x in w)))}", ""] + [f"- {n}" for n in names(weak[w])] + [""]
-    for a in ATTR_ORDER:
-        es = [e for e in enemies if a in (e["res"] or [])]
-        if es:
-            out += [f"## {head(RES_HEAD[l].format(attr_name(a)))}", ""] + [f"- {n}" for n in names(es)] + [""]
+    out = []
+    for w in sorted((w for w in weak if w), key=lambda w: (len(w) > 1, [ATTR_ORDER.index(x) for x in w])):
+        head = fmt.format(sep.join(attr_name(x) for x in w))
+        out += section(T2S.convert(head) if lab == "zh-cn" else head, weak[w])
+    if weak.get(()):
+        out += section(lab_of(OTHER_HEAD, lab), weak[()])
     return out
+
 
 if __name__ == "__main__":
     main()

@@ -28,340 +28,281 @@ sources:
 
 ## Weak to Physical
 
-- Ionized - Doppelganger - Jane
+| Enemy | Resistances |
+| --- | --- |
+| Ionized - Doppelganger - Jane | Ice |
 
 ## Weak to Fire
 
-- Ahriman - Energized
-- Alpeca - Energized
-- Arlaune - Energized
-- Armored Hati - Energized
-- Blastcrawler - Energized
-- Corrupted Bandit - Frenzied Maniac
-- Corrupted Bandit - Greedy Ranger
-- Corrupted Bandit - Ruthless Fiend
-- Corrupted Bandit - Vicious Striker
-- Corrupted Bandit - Wicked Wraith
-- Corrupted Overlord - Pompey
-- Dullahan - Energized
-- Farbauti - Energized
-- Faun - Energized
-- Fossor - Energized
-- Friday - Energized
-- Goblin - Energized
-- Greta - Energized
-- Hans - Energized
-- Hati - Energized
-- Hati Pack Leader — Energized
-- Hoplitai - Energized
-- Mandrake - Energized
-- Metro Goblin - Energized
-- Notorious - Pompey
-- Sordidus - Energized
-- Specter - Energized
-- Thanatos - Energized
-- Tyrfing - Energized
+| Enemy | Resistances |
+| --- | --- |
+| Ahriman - Energized |  |
+| Alpeca - Energized |  |
+| Arlaune - Energized | Electric |
+| Armored Hati - Energized | Electric |
+| Blastcrawler - Energized |  |
+| Corrupted Bandit - Frenzied Maniac | Electric |
+| Corrupted Bandit - Greedy Ranger |  |
+| Corrupted Bandit - Ruthless Fiend | Electric |
+| Corrupted Bandit - Vicious Striker |  |
+| Corrupted Bandit - Wicked Wraith | Electric |
+| Corrupted Overlord - Pompey | Electric |
+| Dullahan - Energized | Electric |
+| Farbauti - Energized | Electric |
+| Faun - Energized |  |
+| Fossor - Energized |  |
+| Friday - Energized | Physical |
+| Goblin - Energized | Electric |
+| Greta - Energized | Physical |
+| Hans - Energized | Physical |
+| Hati - Energized | Electric |
+| Hati Pack Leader — Energized | Electric |
+| Hoplitai - Energized |  |
+| Mandrake - Energized |  |
+| Metro Goblin - Energized | Electric |
+| Notorious - Pompey | Electric |
+| Sordidus - Energized |  |
+| Specter - Energized |  |
+| Thanatos - Energized | Electric |
+| Tyrfing - Energized |  |
 
 ## Weak to Ice
 
-- Drowned Ideal - Komano Manato
-- Ionized Doppelganger Komano Manato
-- Miasmic Doppelganger Komano Manato
-- Sacrifice - Bringer
+| Enemy | Resistances |
+| --- | --- |
+| Drowned Ideal - Komano Manato | Physical |
+| Ionized Doppelganger Komano Manato | Physical |
+| Miasmic Doppelganger Komano Manato | Physical |
+| Sacrifice - Bringer | Physical |
 
 ## Weak to Electric
 
-- Assault Gunner
-- Autonomous Assault Unit - Guardian MK III
-- Autonomous Support Unit - Guardian MK II
-- Autonomous Support Unit - Heavy Striker MK II
-- Autonomous Support Unit - Lightfoot Rover MK II
-- Autonomous Tactical Unit - Shielded Defender Omega
-- Autonomous Tactical Unit - Typhon Slugger
-- Demolition Jaeger
-- Friday
-- Golden Bangboo
-- Greta
-- Hans
-- Harrier Jaeger
-- Illegal Support Unit - Enraged Sweeper
-- Lumberjack
-- Mecha Golden Bangboo
-- Patrol Jaeger
-- Platinum Bangboo
-- Private Jaeger
-- Scout Jaeger
-- Special Offensive - Grenadier Jaeger
-- Special Offensive - Guard Jaeger
-- Special Offensive - Light Jaeger
-- Special Offensive - Strike Jaeger
-- Specialized Assault Bomber
-- Tactical Security Unit - Light Patroller
-- Tactical Security Unit - Medium Patroller
-- Terror Raptor
+| Enemy | Resistances |
+| --- | --- |
+| Assault Gunner | Fire |
+| Autonomous Assault Unit - Guardian MK III | Fire |
+| Autonomous Support Unit - Guardian MK II | Fire |
+| Autonomous Support Unit - Heavy Striker MK II | Fire |
+| Autonomous Support Unit - Lightfoot Rover MK II | Fire |
+| Autonomous Tactical Unit - Shielded Defender Omega | Fire |
+| Autonomous Tactical Unit - Typhon Slugger | Fire |
+| Demolition Jaeger |  |
+| Friday | Physical |
+| Golden Bangboo | Physical |
+| Greta | Physical |
+| Hans | Physical |
+| Harrier Jaeger |  |
+| Illegal Support Unit - Enraged Sweeper | Physical |
+| Lumberjack | Ice |
+| Mecha Golden Bangboo | Ether |
+| Patrol Jaeger |  |
+| Platinum Bangboo | Physical |
+| Private Jaeger |  |
+| Scout Jaeger |  |
+| Special Offensive - Grenadier Jaeger |  |
+| Special Offensive - Guard Jaeger |  |
+| Special Offensive - Light Jaeger |  |
+| Special Offensive - Strike Jaeger |  |
+| Specialized Assault Bomber | Fire |
+| Tactical Security Unit - Light Patroller |  |
+| Tactical Security Unit - Medium Patroller | Ether |
+| Terror Raptor | Ice |
 
 ## Weak to Ether
 
-- Friday - Overclocked
-- Greta - Overclocked
-- Hans - Overclocked
-- Hitchspiker
-- Ionized - Cyrtoidea
-- Ionized - Dullahan
-- Ionized - Farbauti
-- Ionized - Nassellaria
-- Ionized - Thanatos
-- Miasma Priest
-- Miasmic - Frenzied Maniac
-- Miasmic - Trinox
-- Mutant Formicarrier
+| Enemy | Resistances |
+| --- | --- |
+| Friday - Overclocked | Physical |
+| Greta - Overclocked | Physical |
+| Hans - Overclocked | Physical |
+| Hitchspiker |  |
+| Ionized - Cyrtoidea |  |
+| Ionized - Dullahan | Ice |
+| Ionized - Farbauti | Ice |
+| Ionized - Nassellaria |  |
+| Ionized - Thanatos | Ice |
+| Miasma Priest | Ice |
+| Miasmic - Frenzied Maniac | Physical |
+| Miasmic - Trinox | Physical |
+| Mutant Formicarrier |  |
 
 ## Weak to Physical and Fire
 
-- Autonomous Support Unit - Guardian
-- Autonomous Support Unit - Heavy Striker
-- Autonomous Support Unit - Lightfoot Rover
-- Autonomous Tactical Unit - Typhon Challenger
-- Autonomous Tactical Unit — Shielded Defender
-- Bellum
-- Doppelganger - The Defector
-- Exalting Hymnist
-- Flame Cantor
-- Grenadier Jaegers
-- Guard Jaeger
-- Heavy Gunner
-- Hollow Thug - Ambusher
-- Hollow Thug - Arsonist
-- Hollow Thug - Looter
-- Hollow Thug - Rampant Brute
-- Hollow Thug - Rustler
-- Hollow Thug - Wanted Enforcer
-- Hollow Thug - Wanted Intimidator
-- Ionized - Doppelganger - Abyssal Enforcer
-- Ionized - Doppelganger - Bellum
-- Ionized - Doppelganger - Mors
-- Ionized - Doppelganger - Pulchra
-- Light Jaeger
-- Miasmic - Doppelganger - The Defector
-- Mors
-- Pulchra
-- Rookie Jaeger
-- Security Operative
-- Strike Jaeger
-- Tactical Security Unit - Security Enforcer
-- The Defector
-- Troublemaker - Wanted Enforcer
+| Enemy | Resistances |
+| --- | --- |
+| Autonomous Support Unit - Guardian | Ether |
+| Autonomous Support Unit - Heavy Striker | Ether |
+| Autonomous Support Unit - Lightfoot Rover | Ether |
+| Autonomous Tactical Unit - Typhon Challenger | Ether |
+| Autonomous Tactical Unit — Shielded Defender | Ether |
+| Bellum | Ice |
+| Doppelganger - The Defector | Ether |
+| Exalting Hymnist |  |
+| Flame Cantor | Electric |
+| Grenadier Jaegers |  |
+| Guard Jaeger |  |
+| Heavy Gunner | Ether |
+| Hollow Thug - Ambusher |  |
+| Hollow Thug - Arsonist |  |
+| Hollow Thug - Looter |  |
+| Hollow Thug - Rampant Brute | Ice |
+| Hollow Thug - Rustler |  |
+| Hollow Thug - Wanted Enforcer | Ice |
+| Hollow Thug - Wanted Intimidator | Ice |
+| Ionized - Doppelganger - Abyssal Enforcer | Ice |
+| Ionized - Doppelganger - Bellum | Ice |
+| Ionized - Doppelganger - Mors | Ice |
+| Ionized - Doppelganger - Pulchra | Ice |
+| Light Jaeger |  |
+| Miasmic - Doppelganger - The Defector | Ether |
+| Mors | Ice |
+| Pulchra | Ice |
+| Rookie Jaeger |  |
+| Security Operative |  |
+| Strike Jaeger |  |
+| Tactical Security Unit - Security Enforcer |  |
+| The Defector | Ether |
+| Troublemaker - Wanted Enforcer | Ice |
 
 ## Weak to Physical and Ice
 
-- Hollow Thug - Assaulter
-- Hollow Thug - Bulky Enforcer
-- Hollow Thug - Bulky Intimidator
-- Hollow Thug - Poacher
-- Hollow Thug - Pyromaniac
-- Hollow Thug - Raider
-- The Decider - Terror Raptor
+| Enemy | Resistances |
+| --- | --- |
+| Hollow Thug - Assaulter |  |
+| Hollow Thug - Bulky Enforcer |  |
+| Hollow Thug - Bulky Intimidator |  |
+| Hollow Thug - Poacher |  |
+| Hollow Thug - Pyromaniac |  |
+| Hollow Thug - Raider |  |
+| The Decider - Terror Raptor | Electric |
 
 ## Weak to Physical and Electric
 
-- Sacrifice - Heretic Jester
-- The Defiler
+| Enemy | Resistances |
+| --- | --- |
+| Sacrifice - Heretic Jester | Ether |
+| The Defiler | Ice |
 
 ## Weak to Physical and Ether
 
-- Miasma Spawn
-- Miasma Walker - Arcavor
-- Miasmic Fiend - Unfathomable
+| Enemy | Resistances |
+| --- | --- |
+| Miasma Spawn |  |
+| Miasma Walker - Arcavor |  |
+| Miasmic Fiend - Unfathomable | Fire |
 
 ## Weak to Physical and Wind
 
-- Miasmic - Doppelganger - Abyssal Enforcer
-- Miasmic - Doppelganger - Jane
+| Enemy | Resistances |
+| --- | --- |
+| Miasmic - Doppelganger - Abyssal Enforcer | Ether |
+| Miasmic - Doppelganger - Jane | Ether |
 
 ## Weak to Fire and Ice
 
-- Haytor
-- Wandering Hunter
+| Enemy | Resistances |
+| --- | --- |
+| Haytor | Electric |
+| Wandering Hunter | Physical |
 
 ## Weak to Fire and Electric
 
-- Kusarikku
-- Miasmic - Autonomous Support Unit - Terror Raptor
-- Miasmic Trooper - Cannoneer
-- Miasmic Trooper - Shieldguard
-- Special Offensive - Lightfoot Rover
+| Enemy | Resistances |
+| --- | --- |
+| Kusarikku | Ice |
+| Miasmic - Autonomous Support Unit - Terror Raptor | Ether |
+| Miasmic Trooper - Cannoneer |  |
+| Miasmic Trooper - Shieldguard |  |
+| Special Offensive - Lightfoot Rover | Ice |
 
 ## Weak to Fire and Ether
 
-- Huskron
-- Miasma Ravager - Avarus
+| Enemy | Resistances |
+| --- | --- |
+| Huskron |  |
+| Miasma Ravager - Avarus | Ice |
 
 ## Weak to Fire and Wind
 
-- Airspace Patrol Shieldguard
-- Airspace Patrol Spearguard
-- Airspace Patrol Vanguard
+| Enemy | Resistances |
+| --- | --- |
+| Airspace Patrol Shieldguard |  |
+| Airspace Patrol Spearguard |  |
+| Airspace Patrol Vanguard |  |
 
 ## Weak to Ice and Ether
 
-- Ahriman
-- Alpeca
-- Alpeca (Infested)
-- Arlaune
-- Armored Hati
-- Banyrek
-- Black Veil Marionette
-- Blastcrawler
-- Dead End Butcher
-- Dullahan
-- Farbauti
-- Faun
-- Fisher Crab
-- Fossor
-- Goblin
-- Gray Veil Marionette
-- Hati
-- Hoplitai
-- Mandrake
-- Metro Goblin
-- Newborn Dead End Butcher
-- Newborn Dullahan
-- Notorious - Armored Hati
-- Notorious - Dead End Butcher
-- Notorious - Dullahan
-- Notorious - Hati
-- Notorious - Marionette
-- Notorious - Thanatos
-- Palicus
-- Shatterbug
-- Sordidus
-- Specter
-- Tepes
-- Thanatos
-- Thracian
-- Twin Marionettes
-- Tyrfing
-- Tyrfing (Infested)
+| Enemy | Resistances |
+| --- | --- |
+| Ahriman |  |
+| Alpeca |  |
+| Alpeca (Infested) |  |
+| Arlaune |  |
+| Armored Hati |  |
+| Banyrek |  |
+| Black Veil Marionette |  |
+| Blastcrawler |  |
+| Dead End Butcher |  |
+| Dullahan |  |
+| Farbauti |  |
+| Faun |  |
+| Fisher Crab |  |
+| Fossor |  |
+| Goblin |  |
+| Gray Veil Marionette |  |
+| Hati |  |
+| Hoplitai |  |
+| Mandrake |  |
+| Metro Goblin |  |
+| Newborn Dead End Butcher |  |
+| Newborn Dullahan |  |
+| Notorious - Armored Hati |  |
+| Notorious - Dead End Butcher |  |
+| Notorious - Dullahan |  |
+| Notorious - Hati |  |
+| Notorious - Marionette |  |
+| Notorious - Thanatos |  |
+| Palicus |  |
+| Shatterbug |  |
+| Sordidus |  |
+| Specter |  |
+| Tepes |  |
+| Thanatos |  |
+| Thracian |  |
+| Twin Marionettes |  |
+| Tyrfing |  |
+| Tyrfing (Infested) |  |
 
 ## Weak to Ice and Wind
 
-- Infernal Revenant
-- Phaethon of the Scorched Horizon
-- Ulidim
+| Enemy | Resistances |
+| --- | --- |
+| Infernal Revenant | Physical |
+| Phaethon of the Scorched Horizon | Physical |
+| Ulidim | Physical |
 
 ## Weak to Electric and Ether
 
-- Beholder Engine
-- Tarasque Mixer
-- Unknown Corruption Complex
+| Enemy | Resistances |
+| --- | --- |
+| Beholder Engine |  |
+| Tarasque Mixer |  |
+| Unknown Corruption Complex |  |
 
 ## Weak to Electric and Wind
 
-- Autonomous Tactical Unit - Conqueror
+| Enemy | Resistances |
+| --- | --- |
+| Autonomous Tactical Unit - Conqueror | Physical |
 
 ## Weak to Ether and Wind
 
-- Miasmic - Thracian
+| Enemy | Resistances |
+| --- | --- |
+| Miasmic - Thracian | Electric |
 
-## Resistant to Physical
+## Other enemies
 
-- Autonomous Tactical Unit - Conqueror
-- Drowned Ideal - Komano Manato
-- Friday
-- Friday - Energized
-- Friday - Overclocked
-- Golden Bangboo
-- Greta
-- Greta - Energized
-- Greta - Overclocked
-- Hans
-- Hans - Energized
-- Hans - Overclocked
-- Illegal Support Unit - Enraged Sweeper
-- Infernal Revenant
-- Ionized Doppelganger Komano Manato
-- Miasmic - Frenzied Maniac
-- Miasmic - Trinox
-- Miasmic Doppelganger Komano Manato
-- Phaethon of the Scorched Horizon
-- Platinum Bangboo
-- Sacrifice - Bringer
-- Ulidim
-- Wandering Hunter
-
-## Resistant to Fire
-
-- Assault Gunner
-- Autonomous Assault Unit - Guardian MK III
-- Autonomous Assault Unit - Typhon Destroyer
-- Autonomous Support Unit - Guardian MK II
-- Autonomous Support Unit - Heavy Striker MK II
-- Autonomous Support Unit - Lightfoot Rover MK II
-- Autonomous Tactical Unit - Shielded Defender Omega
-- Autonomous Tactical Unit - Typhon Slugger
-- Miasmic Fiend - Unfathomable
-- Specialized Assault Bomber
-
-## Resistant to Ice
-
-- Bellum
-- Hollow Thug - Rampant Brute
-- Hollow Thug - Wanted Enforcer
-- Hollow Thug - Wanted Intimidator
-- Ionized - Doppelganger - Abyssal Enforcer
-- Ionized - Doppelganger - Bellum
-- Ionized - Doppelganger - Jane
-- Ionized - Doppelganger - Mors
-- Ionized - Doppelganger - Pulchra
-- Ionized - Dullahan
-- Ionized - Farbauti
-- Ionized - Thanatos
-- Kusarikku
-- Lumberjack
-- Miasma Priest
-- Miasma Ravager - Avarus
-- Mors
-- Pulchra
-- Special Offensive - Lightfoot Rover
-- Terror Raptor
-- The Defiler
-- Troublemaker - Wanted Enforcer
-
-## Resistant to Electric
-
-- Arlaune - Energized
-- Armored Hati - Energized
-- Corrupted Bandit - Frenzied Maniac
-- Corrupted Bandit - Ruthless Fiend
-- Corrupted Bandit - Wicked Wraith
-- Corrupted Overlord - Pompey
-- Dullahan - Energized
-- Farbauti - Energized
-- Flame Cantor
-- Goblin - Energized
-- Hati - Energized
-- Hati Pack Leader — Energized
-- Haytor
-- Metro Goblin - Energized
-- Miasmic - Thracian
-- Notorious - Pompey
-- Thanatos - Energized
-- The Decider - Terror Raptor
-
-## Resistant to Ether
-
-- Autonomous Support Unit - Guardian
-- Autonomous Support Unit - Heavy Striker
-- Autonomous Support Unit - Lightfoot Rover
-- Autonomous Tactical Unit - Typhon Challenger
-- Autonomous Tactical Unit — Shielded Defender
-- Doppelganger - The Defector
-- Heavy Gunner
-- Mecha Golden Bangboo
-- Miasmic - Autonomous Support Unit - Terror Raptor
-- Miasmic - Doppelganger - Abyssal Enforcer
-- Miasmic - Doppelganger - Jane
-- Miasmic - Doppelganger - The Defector
-- Sacrifice - Heretic Jester
-- Tactical Security Unit - Medium Patroller
-- The Defector
+| Enemy | Resistances |
+| --- | --- |
+| Autonomous Assault Unit - Typhon Destroyer | Fire |

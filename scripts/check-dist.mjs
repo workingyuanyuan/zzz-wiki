@@ -701,26 +701,27 @@ function quotesUnder(doc, headings) {
 		}
 		const k = key[locale.dir];
 		const doc = jsdom(read((htmlPath(id) + 'index.html').slice(1))).window.document;
-		// Each section's list, against the enemies of the record with those weaknesses or that resistance.
+		// One section per set of weaknesses, its heading in the page's attribute terms (records/terms.json;
+		// zh-cn: the zh-tw term converted), then a table of its enemies with their resistances (blank where the
+		// record lacks them); the enemies with no weakness list under the last heading.
 		const ORDER = ['Physics', 'Fire', 'Ice', 'Elec', 'Ether', 'Wind'];
-		const listed = new Map();
-		for (const h of doc.querySelectorAll('main h2')) {
-			const list = (h.closest('.sl-heading-wrapper') ?? h).nextElementSibling;
-			if (list?.tagName === 'UL') listed.set(h.textContent.trim(), [...list.children].map((li) => li.textContent.trim()));
+		const ATTR = JSON.parse(readFileSync(new URL('../records/terms.json', import.meta.url), 'utf8')).attribute;
+		const TW2CN = { 電: '电', 風: '风' };
+		const termOf = (a) => (k === 'zh-cn' ? [...ATTR[a]['zh-tw']].map((c) => TW2CN[c] ?? c).join('') : ATTR[a][k]);
+		const [fmt, wsep] = { en: ['Weak to ', ' and '], 'zh-tw': ['弱點：', '、'], 'zh-cn': ['弱点：', '、'], ja: ['弱点：', '・'], ko: ['약점: ', ', '] }[k];
+		const SEP = { en: ', ', 'zh-tw': '、', 'zh-cn': '、', ja: '・', ko: ', ' }[k];
+		const OTHER = { en: 'Other enemies', 'zh-tw': '其他敵人', 'zh-cn': '其他敌人', ja: 'その他のエネミー', ko: '기타 적' }[k];
+		const sorted = (xs) => [...(xs ?? [])].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b));
+		const got = [];
+		let head = null;
+		for (const el of doc.querySelectorAll('main h2, main table')) {
+			if (el.tagName === 'H2') head = el.textContent.trim();
+			else for (const tr of el.querySelectorAll('tbody tr')) got.push(JSON.stringify([head, ...[...tr.cells].map((c) => c.textContent.trim())]));
 		}
-		const name = (e) => e.name[k] ?? e.name.en;
-		const want = new Map();
-		for (const e of hw.enemies) {
-			if (e.weak) {
-				const w = [...e.weak].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b)).join('+');
-				want.set('weak ' + w, [...(want.get('weak ' + w) ?? []), name(e)]);
-			}
-			for (const a of e.res ?? []) want.set('res ' + a, [...(want.get('res ' + a) ?? []), name(e)]);
-		}
-		const sorted = (xs) => [...xs].sort();
-		const gotSets = [...listed.values()].map((v) => JSON.stringify(sorted(v))).sort();
-		const wantSets = [...want.values()].map((v) => JSON.stringify(sorted(v))).sort();
-		if (JSON.stringify(gotSets) !== JSON.stringify(wantSets)) fail(id, 'the enemy lists differ from records/hoyowiki.json');
+		const want = hw.enemies.map((e) => JSON.stringify([e.weak?.length ? fmt + sorted(e.weak).map(termOf).join(wsep) : OTHER, e.name[k] ?? e.name.en, sorted(e.res).map(termOf).join(SEP)]));
+		got.sort();
+		want.sort();
+		if (JSON.stringify(got) !== JSON.stringify(want)) fail(id, 'the enemy tables differ from records/hoyowiki.json');
 		await closeWindows();
 	}
 	// The promotion material page: one seal per specialty and run of levels, and the amounts of each promotion.
