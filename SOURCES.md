@@ -23,6 +23,10 @@ Not read, and why:
 - `git.mero.moe/dimbreath/ZenlessData` and other client data dumps: COGNOSPHERE's DMCA notice of 2024-07-22 (`github/dmca`, `2024/07/2024-07-22-hoyoverse.md`) removed the GitHub copy as data taken by circumventing the game's protection; the owner's decision excludes them.
 - `hakush.in`: no address records in DNS (2026-12-08).
 - Fandom `zenless-zone-zero.fandom.com`: a Cloudflare challenge, which is the site's refusal of automated reading.
+- Second witnesses for the HoYoWiki facts (checked 2026-12-10); none is read, so those facts rest on HoYoWiki's five editions alone:
+  - Prydwen `prydwen.gg/zenless`: English skill and Mindscape Cinema names, no enemy list. `robots.txt` allows its pages (`Crawl-delay: 10`), but its terms (`/terms`, section 3) forbid "Scrape, crawl, or otherwise extract data in bulk", and where its kit data comes from is not stated.
+  - `zzz.nanoka.cc`: built from client data (unreleased entries, unpacker paths); its `robots.txt` refuses ClaudeBot. `zzz.gg`: client data. `zzz.infds.com`: no enemy section. Game8: its `robots.txt` refuses Claude.
+  - The official Agent Combat Intel videos show no skill names on screen, and the Character Demo videos only a few move names (see `reviews/work-log.md`, 2026-12-10). Enka's store files hold no skill or Mindscape Cinema names.
 - HoYoWiki's API `sg-wiki-api.hoyolab.com`: its terms forbid scraping. It was called about ten times on 2026-12-08 while the sources were surveyed, before the terms were read; nothing from those calls is kept or used.
 
 ## How each source is read
