@@ -964,7 +964,7 @@ def season_label(n, lang):
 
 
 def chapter_label(c, lang):
-    """Chapter 4, Special Episode, Epilogue (A), Interlude; the season is the table's heading."""
+    """Chapter 4, Special Episode, Epilogue (A), Interlude, without the season (season_chapter adds it)."""
     k, n, part = c['kind'], c.get('number'), c.get('part')
     if k == 'chapter':
         return {EN: f'Chapter {n}', ZH: f'第{CN_NUM[n]}章', JA: f'第{CN_NUM[n]}章', KO: f'제{n}장'}[lang]
@@ -1135,7 +1135,7 @@ def story_page(lang):
           'aliases': aliases, 'sources': [src_notice(x, lang) for x in notices]}
     body = []
     for season in sorted({c['season'] for c in CHAPTERS}):
-        rows = [(chapter_label(c, lang), c['title'][lang] if c.get('title') else '—', vlink(lang, c['version']), requirement_text(c.get('requires', []), lang))
+        rows = [(season_chapter(c, lang), c['title'][lang] if c.get('title') else '—', vlink(lang, c['version']), requirement_text(c.get('requires', []), lang))
                 for c in CHAPTERS if c['season'] == season]
         body += [f"## {season_label(season, lang)}", '', table([W['chapter'][lang], W['title'][lang], L['version'][lang], W['requires'][lang]], rows), '']
     rows = []

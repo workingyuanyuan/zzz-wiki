@@ -227,8 +227,8 @@ function recordChecks(doc, id, fail) {
 		}
 	} else if (bare === 'enemies' && hw) {
 		// 18. One section per set of weaknesses, its heading in the page's attribute terms (records/terms.json;
-		// zh-cn: the zh-tw term converted), then a table of its enemies with their resistances (blank where the
-		// record lacks them); the enemies with no weakness list under the last heading.
+		// zh-cn: the zh-tw term converted), then a table of its enemies with their weaknesses and resistances (blank
+		// where the record lacks them); the enemies with no weakness list under the last heading.
 		const ORDER = ['Physics', 'Fire', 'Ice', 'Elec', 'Ether', 'Wind'];
 		const ATTR = termsRecord().attribute;
 		const TW2CN = { 電: '电', 風: '风' };
@@ -243,7 +243,7 @@ function recordChecks(doc, id, fail) {
 			if (el.tagName === 'H2') head = el.textContent.trim();
 			else for (const tr of el.querySelectorAll('tbody tr')) got.push(JSON.stringify([head, ...[...tr.cells].map((c) => c.textContent.trim())]));
 		}
-		const want = hw.enemies.map((e) => JSON.stringify([e.weak?.length ? fmt + sorted(e.weak).map(termOf).join(wsep) : OTHER, e.name[k] ?? e.name.en, sorted(e.res).map(termOf).join(SEP)]));
+		const want = hw.enemies.map((e) => JSON.stringify([e.weak?.length ? fmt + sorted(e.weak).map(termOf).join(wsep) : OTHER, e.name[k] ?? e.name.en, sorted(e.weak).map(termOf).join(SEP), sorted(e.res).map(termOf).join(SEP)]));
 		got.sort();
 		want.sort();
 		if (JSON.stringify(got) !== JSON.stringify(want)) fail(id, 'the enemy tables differ from records/hoyowiki.json');

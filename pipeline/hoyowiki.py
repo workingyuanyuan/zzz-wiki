@@ -509,17 +509,19 @@ OTHER_HEAD = {"en": "Other enemies", "zh-tw": "其他敵人", "ja": "その他�
 
 def enemies_body(enemies, key, lab, attr_name):
     """The enemy list: one section per set of weakness attributes (single attributes first, in the game's
-    order), each a table of its enemies, sorted by the edition's name, with their resistances; then the
-    enemies whose weaknesses the editions do not agree on. A resistance list they do not agree on is blank.
+    order), each a table of its enemies, sorted by the edition's name, with their weaknesses and resistances,
+    so that a row read away from its heading still gives both; then the enemies whose weaknesses the editions
+    do not agree on. A list they do not agree on is blank.
     One table per section, not one for the page: a readability-style extractor keeps a long table and drops
     the answer. `attr_name(attribute key)`: the page's term for an attribute."""
     l = "zh-tw" if lab == "zh-cn" else lab
     def name(e):
         return e["name"][key] or e["name"]["en"]
+    def attrs(xs):
+        return ATTR_SEP[l].join(attr_name(x) for x in sorted(xs or [], key=ATTR_ORDER.index))
     def section(head, es):
-        rows = [(esc(name(e)), ATTR_SEP[l].join(attr_name(x) for x in sorted(e["res"] or [], key=ATTR_ORDER.index)))
-                for e in sorted(es, key=lambda e: name(e).lower())]
-        return [f"## {head}", ""] + _table([lab_of(LABELS["enemy"], lab), lab_of(LABELS["res"], lab)], rows) + [""]
+        rows = [(esc(name(e)), attrs(e["weak"]), attrs(e["res"])) for e in sorted(es, key=lambda e: name(e).lower())]
+        return [f"## {head}", ""] + _table([lab_of(LABELS[x], lab) for x in ("enemy", "weak", "res")], rows) + [""]
     weak = collections.defaultdict(list)
     for e in enemies:
         weak[tuple(sorted(e["weak"] or [], key=ATTR_ORDER.index))].append(e)
