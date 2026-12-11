@@ -125,7 +125,7 @@ def videos_cn(rel, body):
 # Taiwan wording -> mainland wording. Applied in order, before the character conversion.
 VOC = [
     ('驅動光碟', '驱动盘'), ('機率', '概率'), ('伺服器', '服务器'), ('透過', '通过'), ('介面', '界面'),
-    ('資訊', '信息'), ('網路', '网络'), ('預設', '默认'), ('帳號', '账号'), ('登入', '登录'),
+    ('資訊', '信息'), ('網路', '网络'), ('預設', '默认'), ('帳號', '账号'), ('登入', '登录'), ('自訂', '自定义'),
 ]
 
 
@@ -144,14 +144,20 @@ def _names():
 
 # The game's own terms where its zh-cn edition differs from the conversion of the zh-tw edition, read
 # from the two editions of the Signal Search details (cache/gacha/<day>/{1001,2001,3001,5001}-zh-cn.json:
-# 獨家頻道 / 独家频段, 邦布頻道 / 邦布频段, S級訊號 / S级信号, 訊源清單 / 信源清单). On the site's own
+# 獨家頻道 / 独家频段, 邦布頻道 / 邦布频段, S級訊號 / S级信号, 訊源清單 / 信源清单, 訂製調頻 / 定制调频). On the site's own
 # pages 頻道 and 訊號 only ever mean the game's channel and signal; on community/ pages, which can
 # name a creator's video channel, only the game's compound terms are replaced.
-GAME_TERMS = [('頻道', '频段'), ('訊號', '信号'), ('訊源', '信源')]
-GAME_TERMS_COMMUNITY = [(a, a[:-2] + '频段') for a in ('獨家頻道', '常駐頻道', '音擎頻道', '邦布頻道', '限時頻道')] + [
+GAME_TERMS = [('訂製調頻', '定制调频'), ('頻道', '频段'), ('訊號', '信号'), ('訊源', '信源')]
+GAME_TERMS_COMMUNITY = [('訂製調頻', '定制调频')] + [(a, a[:-2] + '频段') for a in ('獨家頻道', '常駐頻道', '音擎頻道', '邦布頻道', '限時頻道')] + [
     ('訊號餘波', '信号余波'), ('訊號殘響', '信号残响'), ('級訊號', '级信号')]
 
 VOC = _names() + VOC
+
+# Table columns and row labels whose cells are names in another language or script (see page()).
+KEEP_COLUMNS = {'繁體中文', '日本語', '日文', '其他語言'}
+KEEP_ROWS = {'繁體中文', '日文'}
+CELL = re.compile(r'(?<!\\)\|')
+KANA = re.compile('[\u3040-\u30ff]')
 # Text after conversion that must read otherwise: a sentence that names the Traditional term itself.
 FIXES = {
     'glossary.md': [('繁体中文版的「频段」在简体版是「频段」，如邦布频段为「邦布频段」',
@@ -205,16 +211,28 @@ def page(src, rel):
     if '```' in body:
         sys.exit(f'{rel}: code blocks are not handled; keep them unconverted before using them')
     # A table whose header names both scripts holds names in each script: its rows stay
-    # as written and only the header is converted.
-    out_lines, keep = [], False
+    # as written and only the header is converted. In other tables, a column of Traditional
+    # Chinese, Japanese or other-language names, and the value of a row labelled with one of
+    # those languages, stay as written: converting them would turn 朱鳶 into 朱鸢 in Japanese.
+    out_lines, keep, keep_cols = [], False, set()
     for l in body.split('\n'):
         if not l.startswith('|'):
-            keep = False
-        elif '繁體中文' in l and '簡體中文' in l:
-            keep = True
+            keep, keep_cols = False, set()
             out_lines.append(conv(l, rel))
             continue
-        out_lines.append(l if keep else conv(l, rel))
+        cells = CELL.split(l)[1:-1]
+        if not out_lines or not out_lines[-1].startswith('|'):
+            keep = '繁體中文' in l and ('簡體中文' in l or '简体中文' in l)
+            keep_cols = {i for i, c in enumerate(cells) if c.strip() in KEEP_COLUMNS}
+            # 日本語 names the language in its own script, as English and 한국어 do beside it.
+            out_lines.append('|' + '|'.join(c if c.strip() == '日本語' else conv(c, rel) for c in cells) + '|')
+            continue
+        if keep:
+            out_lines.append(l)
+            continue
+        row = cells[0].strip() in KEEP_ROWS
+        out_lines.append('|' + '|'.join(c if i in keep_cols or (row and i > 0) else conv(c, rel)
+                                        for i, c in enumerate(cells)) + '|')
     body = '\n'.join(out_lines)
     for a, b in FIXES.get(rel, []):
         if a not in front + body:
@@ -231,6 +249,10 @@ def page(src, rel):
 
     dst = os.path.join(root, 'zh-cn', rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
+    # Japanese is never converted: every table cell of the zh-tw page that holds kana is still there.
+    for cell in sorted({c.strip() for l in text.split('\n') if l.startswith('|') for c in CELL.split(l)[1:-1] if KANA.search(c)}):
+        if cell not in body:
+            sys.exit(f'{rel}: the Japanese cell "{cell}" was converted; add its column to KEEP_COLUMNS or its row to KEEP_ROWS')
     open(dst, 'w', encoding='utf-8').write('---\n' + front + '\n---\n' + body)
 
 

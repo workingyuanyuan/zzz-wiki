@@ -26,6 +26,14 @@ sources:
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/en-us.json
   - title: "调频说明：邦布频段「卓越搭档」（游戏内概率页的资料）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/en-us.json
+  - title: "调频说明：常驻频段「热门卡司」，简体中文版（游戏内概率页的资料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/zh-cn.json
+  - title: "调频说明：独家频段「燃夜为昼」，简体中文版（游戏内概率页的资料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/zh-cn.json
+  - title: "调频说明：音擎频段「蜃炎梦火」，简体中文版（游戏内概率页的资料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/zh-cn.json
+  - title: "调频说明：邦布频段「卓越搭档」，简体中文版（游戏内概率页的资料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/zh-cn.json
 ---
 
 ## 概率与保底
@@ -60,11 +68,11 @@ sources:
 | 代理人 | [猫又](/zh-cn/agents/nekomata/)、[「11号」](/zh-cn/agents/soldier-11/)、[珂蕾妲](/zh-cn/agents/koleda/)、[莱卡恩](/zh-cn/agents/lycaon/)、[格莉丝](/zh-cn/agents/grace/)、[丽娜](/zh-cn/agents/rina/) |
 | 音擎 | 钢铁肉垫、硫磺石、燃狱齿轮、拘缚者、嵌合编译器、啜泣摇篮（[音擎](/zh-cn/w-engines/)） |
 
-限定 S 级代理人与音擎不会进入「热门卡司」。独家频段的 S 级是该频段的限定代理人加上这六名常驻代理人；音擎频段的 S 级是该频段的限定音擎加上这六把常驻音擎。
+限定 S 级代理人与音擎不会进入「热门卡司」，定制调频把它列为独家频段或音擎频段的非概率提升 S 级时也一样。未使用定制调频时，独家频段的 S 级是该频段的限定代理人加上这六名常驻代理人；音擎频段的 S 级是该频段的限定音擎加上这六把常驻音擎。
 
-## 订制调频
+## 定制调频
 
-订制调频可自订独家频段或音擎频段中非概率提升的 S 级，以及概率提升的 A 级。2026-12-02 开放的频段可选的非概率提升 S 级如下：
+定制调频可自定义独家频段或音擎频段中非概率提升的 S 级，以及概率提升的 A 级。2026-12-02 开放的频段可选的非概率提升 S 级如下：
 
 | 频段 | 可选的非概率提升 S 级 |
 | --- | --- |
@@ -82,21 +90,21 @@ sources:
 
 ## 名称
 
-| English | 繁体中文 | 日本语 | 한국어 |
-| --- | --- | --- | --- |
-| Signal Search | 调频 | 変调 | 변조 |
-| Stable Channel | 常驻频段 | 常设チャンネル | 일반 채널 |
-| Star-Studded Cast | 热门卡司 | 话题のキャスト | 인기 출연진 |
-| Exclusive Channel | 独家频段 | 独占チャンネル | 독점 채널 |
-| W-Engine Channel | 音擎频段 | 音动机チャンネル | W-엔진 채널 |
-| Bangboo Channel | 邦布频段 | ボンプチャンネル | Bangboo 채널 |
-| Master Tape | 原装母带 | 未加工マスターテープ | 오리지널 마스터 테이프 |
-| Encrypted Master Tape | 加密母带 | 暗号化マスターテープ | 기밀 마스터 테이프 |
-| Boopon | 邦布券 | ボンプチケット | Bangboo 티켓 |
-| Custom Search | 订制调频 | カスタム変调 | 커스텀 변조 |
-| Agent Focus | 代理人特写 | クローズアップ | 에이전트 클로즈업 |
-| Residual Signal | 信号余波 | 余波シグナル | 잔류 신호 |
-| Fading Signal | 信号残响 | 残响シグナル | 잔향 신호 |
-| Special Invitation Letter | 特邀请柬 | 特别招待状 | 특별 초대장 |
-| Signal Shop | 信源清单 | 発信源ストア | 신호 상점 |
-| Collectible Exchange | 珍藏兑换 | セレクトストア | 소장품 교환 |
+| English | 繁体中文 | 简体中文 | 日本語 | 한국어 |
+| --- | --- | --- | --- | --- |
+| Signal Search | 調頻 | 调频 | 変調 | 변조 |
+| Stable Channel | 常駐頻道 | 常驻频段 | 常設チャンネル | 일반 채널 |
+| Star-Studded Cast | 熱門卡司 | 热门卡司 | 話題のキャスト | 인기 출연진 |
+| Exclusive Channel | 獨家頻道 | 独家频段 | 独占チャンネル | 독점 채널 |
+| W-Engine Channel | 音擎頻道 | 音擎频段 | 音動機チャンネル | W-엔진 채널 |
+| Bangboo Channel | 邦布頻道 | 邦布频段 | ボンプチャンネル | Bangboo 채널 |
+| Master Tape | 原裝母帶 | 原装母带 | 未加工マスターテープ | 오리지널 마스터 테이프 |
+| Encrypted Master Tape | 加密母帶 | 加密母带 | 暗号化マスターテープ | 기밀 마스터 테이프 |
+| Boopon | 邦布券 | 邦布券 | ボンプチケット | Bangboo 티켓 |
+| Custom Search | 訂製調頻 | 定制调频 | カスタム変調 | 커스텀 변조 |
+| Agent Focus | 代理人特寫 | 代理人特写 | クローズアップ | 에이전트 클로즈업 |
+| Residual Signal | 訊號餘波 | 信号余波 | 余波シグナル | 잔류 신호 |
+| Fading Signal | 訊號殘響 | 信号残响 | 残響シグナル | 잔향 신호 |
+| Special Invitation Letter | 特邀請柬 | 特邀请柬 | 特別招待状 | 특별 초대장 |
+| Signal Shop | 訊源清單 | 信源清单 | 発信源ストア | 신호 상점 |
+| Collectible Exchange | 珍藏兌換 | 珍藏兑换 | セレクトストア | 소장품 교환 |
