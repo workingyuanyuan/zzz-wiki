@@ -49,3 +49,7 @@ Checks whether an agent that starts from a question, with no URL, finds this sit
 ### 2026-12-10, after the pages added since
 
 25 questions, the 12 above and 13 on the pages added since. Two runs on this site, one Claude Sonnet reader each, local serving. Run 1: 21 pass, 3 partial, 1 fail, 28 fetches; it found that the extractor dropped most headings on every page (Starlight's heading anchor text), which `src/lib/anchor-label.mjs` now fixes and `check-dist.mjs` now checks. Run 2, on the fixed build: 20 pass, 3 partial, 1 over budget, 1 fail, 33 fetches; the fail is a reader's misreading of a section that the extract gives in order. Original sources: 0 pass, as before. Questions and scores by the author of the site. Details in `results/2026-12-10/scores.md`.
+
+### 2026-12-11, indexing check before the search test
+
+Not indexed yet, so the search test waits. Google: the site's sitemap had not been submitted, and URL inspection of the home page gave "URL is unknown to Google" (no sitemap, no referring page); the sitemap was submitted and indexing requested for the home page on 2026-12-11. Bing: sitemap known since 2026-12-09 and IndexNow answered 200 at publishing; the English and Traditional Chinese home pages and `/agents/ellen/` are "Discovered but not crawled" (discovered 2026-12-08); indexing requested for the home page. Search Console shows no impressions for the site up to 2026-12-09.
