@@ -285,7 +285,7 @@ for (const { id, data } of pages) {
 	}
 	// The same headings on the article a readability-style extractor keeps: a heading it
 	// drops leaves the rows below it under the previous heading (Starlight's anchor label as
-	// link text did this to short headings; src/lib/hast-base.mjs moves it to aria-label).
+	// link text did this to short headings; src/lib/anchor-label.mjs moves it to aria-label).
 	const keptHeadings = article ? headings(turndown.turndown(article.content))
 		.filter((h) => !h.startsWith('1 '))
 		.map((h) => normalize(h.replace(/\\/g, '').replace(/`/g, ''))) : [];
