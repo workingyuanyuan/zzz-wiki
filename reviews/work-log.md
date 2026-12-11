@@ -82,3 +82,9 @@ Who wrote what, who checked it, and how much was checked.
 
 - Written by the main session (Claude Opus), by script, from the causes of the 2026-12-10 agent test, with no new reading. q14: a reader read "Miasma Priest | Ice" 36 lines below its heading "Weak to Ether" (the test's extractor gives a table one cell per line) and answered "Fire". The enemy tables now have a weaknesses column, so a row read away from its heading gives both lists; the sections stay. q18: the Season 2 table lies past the first 5,000 characters of the extract, and the reader missed that chapter numbers start again in each season. The chapter column of `story` now names the season ("Season 2 Chapter 1"), as its requirement column already did; a special episode, the prologue and an intermission carry none.
 - Checks: check 18 now compares each enemy row's weaknesses with the record; a mutation test (Miasma Priest's weakness changed in the built page) made it fail as it should. Prose reader (Claude Sonnet via `claude -p`): 2 new units, 0 flagged. `pnpm verify` passes (855 pages).
+
+## 2026-12-11: agent test run 3, special attribute forms
+
+- Run by the main session (Claude Opus); reader Claude Sonnet, one run, local serving, the 25 questions of 2026-12-10: 23 pass, 2 partial, 27 fetches (`tests/agent-eval/results/2026-12-11/`). q14, q18 and q19 now answer in one fetch or none.
+- From q09 (the reader answered "No" to "Is Yixuan an Ether agent?" from "Auric Ink (Ether)"): the attribute row of the four agents with a special form now says the form counts as its base attribute, as the caveat of `systems/attributes` does, in each language. Written by script; no new reading.
+- Checks: prose reader (Claude Sonnet via `claude -p`): 8 new units, 0 flagged. `pnpm verify` passes (855 pages).

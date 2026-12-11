@@ -53,3 +53,7 @@ Checks whether an agent that starts from a question, with no URL, finds this sit
 ### 2026-12-11, indexing check before the search test
 
 Not indexed yet, so the search test waits. Google: the site's sitemap had not been submitted, and URL inspection of the home page gave "URL is unknown to Google" (no sitemap, no referring page); the sitemap was submitted and indexing requested for the home page on 2026-12-11. Bing: sitemap known since 2026-12-09 and IndexNow answered 200 at publishing; the English and Traditional Chinese home pages and `/agents/ellen/` are "Discovered but not crawled" (discovered 2026-12-08); indexing requested for the home page. Search Console shows no impressions for the site up to 2026-12-09.
+
+### 2026-12-11, after the fixes from the runs of 2026-12-10
+
+25 questions, one Claude Sonnet reader, one run, local serving: 23 pass, 2 partial, 27 fetches (run 2 of 2026-12-10: 20 pass, 33 fetches). q14, q18 and q19, which failed, went over budget or were partial before, now give the answer in one fetch or none. q09 was partial: the agent page wrote the special form with its base attribute in brackets, and the reader answered "No" to "Is Yixuan an Ether agent?"; the row now says the form counts as that attribute. Questions and scores by the author of the site. Details in `results/2026-12-11/scores.md`.

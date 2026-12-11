@@ -54,7 +54,7 @@ sources:
 | Item | Value |
 | --- | --- |
 | Rank | S-Rank |
-| Attribute | Genesis Flare (Fire) |
+| Attribute | Genesis Flare (counts as Fire) |
 | Specialty | Armorer |
 | Faction | Roscaelifer |
 | Signature W-Engine | [Dragonfire Mirage](/w-engines/) |

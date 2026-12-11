@@ -68,7 +68,7 @@ sources:
 | Item | Value |
 | --- | --- |
 | Rank | S-Rank |
-| Attribute | Frost (Ice) |
+| Attribute | Frost (counts as Ice) |
 | Specialty | Anomaly |
 | Faction | Section 6 |
 | Full name | Hoshimi Miyabi |

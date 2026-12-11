@@ -186,6 +186,11 @@ def term(group, key, lang):
     return TERMS[group][key][lang]
 
 
+# A special form counts as its base attribute (the caveat of systems/attributes); the agent page's
+# attribute row says so, since a reader asked "is she Ether?" answered no from "Auric Ink (Ether)".
+FORM_COUNTS = {EN: ' (counts as {})', ZH: '（計為{}）', JA: '（{}として扱われる）', KO: ' ({} 속성으로 취급)'}
+
+
 def attr(a, lang):
     """The attribute as the notices write it: a special form, else the plain attribute."""
     if a['attribute_form']:
@@ -577,9 +582,7 @@ def agent_page(a, lang):
     body = [f"![{alt}](/art/agents/{a['slug']}.webp)", '']
     rows = [
         (L['rank'][lang], rank(a['rarity'], lang)),
-        (L['attribute'][lang], attr(a, lang) + (f" ({term('attribute', a['attribute'], lang)})" if a['attribute_form'] and lang == EN else
-                                               (f"（{term('attribute', a['attribute'], lang)}）" if a['attribute_form'] and lang in (ZH, JA) else
-                                                (f" ({term('attribute', a['attribute'], lang)})" if a['attribute_form'] else '')))),
+        (L['attribute'][lang], attr(a, lang) + (FORM_COUNTS[lang].format(term('attribute', a['attribute'], lang)) if a['attribute_form'] else '')),
         (L['specialty'][lang], term('specialty', a['specialty'], lang)),
     ]
     if a['faction']:

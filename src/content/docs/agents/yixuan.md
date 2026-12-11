@@ -61,7 +61,7 @@ sources:
 | Item | Value |
 | --- | --- |
 | Rank | S-Rank |
-| Attribute | Auric Ink (Ether) |
+| Attribute | Auric Ink (counts as Ether) |
 | Specialty | Rupture |
 | Faction | Yunkui Summit |
 | Birthday | December 3 |

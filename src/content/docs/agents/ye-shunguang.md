@@ -61,7 +61,7 @@ sources:
 | Item | Value |
 | --- | --- |
 | Rank | S-Rank |
-| Attribute | Honed Edge (Physical) |
+| Attribute | Honed Edge (counts as Physical) |
 | Specialty | Attack |
 | Faction | Yunkui Summit |
 | Birthday | January 20 |
