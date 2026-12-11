@@ -45,3 +45,7 @@ Checks whether an agent that starts from a question, with no URL, finds this sit
 ### 2026-12-08, before publishing
 
 12 questions. This site: 10 pass, 2 partial, 0 fail, 11 fetches from the log. Original sources (official news, Fandom): 0 pass; the news page needs scripts and Fandom answered 403. Each partial answer gave the main fact and its first qualifier but missed a second one that the page's body or another page's caveat holds. One Claude Sonnet reader per side, one run, local serving; questions and scores by the author of the site. Details in `results/2026-12-08/scores.md`.
+
+### 2026-12-10, after the pages added since
+
+25 questions, the 12 above and 13 on the pages added since. Two runs on this site, one Claude Sonnet reader each, local serving. Run 1: 21 pass, 3 partial, 1 fail, 28 fetches; it found that the extractor dropped most headings on every page (Starlight's heading anchor text), which `src/lib/anchor-label.mjs` now fixes and `check-dist.mjs` now checks. Run 2, on the fixed build: 20 pass, 3 partial, 1 over budget, 1 fail, 33 fetches; the fail is a reader's misreading of a section that the extract gives in order. Original sources: 0 pass, as before. Questions and scores by the author of the site. Details in `results/2026-12-10/scores.md`.

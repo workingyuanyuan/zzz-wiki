@@ -41,7 +41,7 @@ sources:
 
 | Section | Count |
 | --- | --- |
-| [Agent list](/agents/) | 64 agents (51 S-Rank) |
+| [Agent list](/agents/) | 64 released agents (51 S-Rank) |
 | [W-Engine list](/w-engines/) | 106 W-Engines |
 | [Drive Disc list](/drive-discs/) | 32 sets |
 | [Bangboo list](/bangboo/) | 42 Bangboo |

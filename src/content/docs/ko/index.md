@@ -41,7 +41,7 @@ sources:
 
 | 분류 | 수 |
 | --- | --- |
-| [에이전트 목록](/ko/agents/) | 64명(S급 51명) |
+| [에이전트 목록](/ko/agents/) | 출시 64명(S급 51명) |
 | [W-엔진 목록](/ko/w-engines/) | 106개 |
 | [디스크 목록](/ko/drive-discs/) | 32세트 |
 | [Bangboo 목록](/ko/bangboo/) | 42종 |

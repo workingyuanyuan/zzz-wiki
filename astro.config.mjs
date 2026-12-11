@@ -7,6 +7,7 @@ import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
+import { anchorLabel } from './src/lib/anchor-label.mjs';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 
 /** Page slugs in a folder of the English pages, without its index, in file-name order. */
@@ -103,5 +104,7 @@ export default defineConfig({
 				}),
 			],
 		}),
+		// After Starlight: moves the heading anchor's hidden label to aria-label.
+		anchorLabel(),
 	],
 });

@@ -41,7 +41,7 @@ sources:
 
 | 分類 | 數量 |
 | --- | --- |
-| [代理人列表](/zh-tw/agents/) | 64 名（S 級 51 名） |
+| [代理人列表](/zh-tw/agents/) | 已推出 64 名（S 級 51 名） |
 | [音擎列表](/zh-tw/w-engines/) | 106 把 |
 | [驅動光碟列表](/zh-tw/drive-discs/) | 32 套 |
 | [邦布列表](/zh-tw/bangboo/) | 42 隻 |

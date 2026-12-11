@@ -1616,7 +1616,7 @@ def home(lang):
     ]
     sections = [
         (link(lang, {EN: 'Agent list', ZH: '代理人列表', JA: 'エージェント一覧', KO: '에이전트 목록'}[lang], 'agents'),
-         {EN: f'{len(AGENTS)} agents ({s} S-Rank)', ZH: f'{len(AGENTS)} 名（S 級 {s} 名）', JA: f'{len(AGENTS)}人（S級{s}人）', KO: f'{len(AGENTS)}명(S급 {s}명)'}[lang]),
+         {EN: f'{len(AGENTS)} released agents ({s} S-Rank)', ZH: f'已推出 {len(AGENTS)} 名（S 級 {s} 名）', JA: f'実装済み{len(AGENTS)}人（S級{s}人）', KO: f'출시 {len(AGENTS)}명(S급 {s}명)'}[lang]),
         (link(lang, {EN: 'W-Engine list', ZH: '音擎列表', JA: '音動機一覧', KO: 'W-엔진 목록'}[lang], 'w-engines'),
          {EN: f'{len(WENG)} W-Engines', ZH: f'{len(WENG)} 把', JA: f'{len(WENG)}個', KO: f'{len(WENG)}개'}[lang]),
         (link(lang, {EN: 'Drive Disc list', ZH: '驅動光碟列表', JA: 'ドライバディスク一覧', KO: '디스크 목록'}[lang], 'drive-discs'),
