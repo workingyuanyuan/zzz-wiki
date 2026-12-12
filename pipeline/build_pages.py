@@ -62,6 +62,8 @@ TERMS = load('terms.json')
 # Facts read from HoYoWiki (pipeline/hoyowiki.py): skill and Mindscape names, promotion materials, enemies.
 HW = load('hoyowiki.json') if os.path.exists(os.path.join(ROOT, 'records', 'hoyowiki.json')) else None
 HW_AGENTS = {int(k): v for k, v in HW['agents'].items()} if HW else {}
+# The attributes whose chips the skill material page gives (hoyowiki.skill_material_facts).
+HW_ATTRS = hw.skill_material_facts({v['slug']: v for v in HW['agents'].values()}, AGENTS)['chips'] if HW else {}
 PINS = load('pins.json')
 ENKA = PINS['enka']
 WENG_BY_ID = {w['id']: w for w in WENG}
@@ -1537,6 +1539,36 @@ def materials_page(lang):
                     {EN: 'Level', ZH: '等級', JA: 'レベル', KO: '레벨'}[lang], {EN: 'Denny', ZH: '丁尼', JA: 'ディニー', KO: '데니'}[lang]] + heads, rows), '']
     write(lang, 'materials', frontmatter(fm) + '\n' + '\n'.join(body))
 
+SKILL_MATERIALS_TITLE = {EN: 'Skill materials', ZH: '技能材料', JA: 'スキル素材', KO: '스킬 재료'}
+
+
+def skill_materials_page(lang):
+    """Skill and core skill level-up materials (records/hoyowiki.json): each attribute's chips, the Denny,
+    chips and items of each level, which every agent shares (hoyowiki.skill_material_facts stops when one
+    differs), and each agent's core skill items."""
+    by_slug = {v['slug']: v for v in HW['agents'].values()}
+    facts = hw.skill_material_facts(by_slug, AGENTS)
+    n = len(facts['chips'])
+    d = {EN: f'Zenless Zone Zero skill materials: chips of {n} attributes, Denny per level and each agent\'s core skill items.',
+         ZH: f'《絕區零》技能升級材料：{n} 種屬性的晶片、每級的丁尼與各代理人的核心技材料。',
+         JA: f'『ゼンレスゾーンゼロ』のスキル素材：{n}属性のチップ、レベルごとのディニー、各エージェントのコアスキル素材。',
+         KO: f'《젠레스 존 제로》 스킬 레벨업 재료: {n}개 속성의 칩, 레벨별 데니, 에이전트별 핵심 스킬 재료.'}[lang]
+    check_desc('skill-materials', lang, d)
+    caveat = {EN: 'The chips depend on the agent\'s attribute alone (a special attribute form takes its base attribute\'s chips); rank changes nothing, and each of the five skills takes the same Denny and chips.',
+              ZH: '晶片只取決於代理人的屬性（特殊屬性用其基礎屬性的晶片），與 S 級或 A 級無關；五項技能每級所需的丁尼與晶片都相同。',
+              JA: 'チップはエージェントの属性だけで決まり（特殊な属性は元の属性のチップを使う）、ランクは関係しない。5つのスキルはどれも同じディニーとチップを使う。',
+              KO: '칩은 에이전트의 속성으로만 정해지며(특수 속성은 기본 속성의 칩을 쓴다) 등급과는 관계없다. 다섯 스킬은 레벨마다 같은 데니와 칩을 쓴다.'}[lang]
+    title, aliases = names_of(SKILL_MATERIALS_TITLE, lang, ['Skill level-up materials', '技能升級素材', '技能升级素材', 'スキルレベルアップ素材', '스킬 레벨업 소재',
+                                                             'Core Skill level-up materials', '核心技升級素材', '核心技升级素材', 'コアスキルレベルアップ素材', '핵심 스킬 레벨업 소재',
+                                                             'Talent materials', 'Higher Dimensional Data', '高維資料', '高维数据', '高次元データ', '고차원 데이터'])
+    what = {EN: 'Agents (each agent\'s entry)', ZH: '代理人（各代理人的條目）', JA: 'エージェント（各エージェントの項目）', KO: '에이전트 (각 에이전트 항목)'}[lang]
+    fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': HW['read'],
+          'aliases': aliases, 'sources': src_hoyowiki('aggregate/8', what, lang)}
+    body = hw.skill_materials_body(facts, HW['items'], AGENTS, lang, lang, lambda x: term('attribute', x, lang),
+                                   lambda a: link(lang, a['name'][lang], f"agents/{a['slug']}"), lambda x: lv(x, lang))
+    write(lang, 'skill-materials', frontmatter(fm) + '\n' + '\n'.join(body))
+
+
 GLOSSARY_GROUPS = [
     ('search', {EN: 'Signal Search and currencies', ZH: '調頻與貨幣', JA: '変調と通貨', KO: '변조와 재화'}),
     ('game', {EN: 'Agents, gear and the world', ZH: '代理人、裝備與世界', JA: 'エージェント・装備・世界', KO: '에이전트, 장비, 세계'}),
@@ -1646,6 +1678,8 @@ def home(lang):
              {EN: f"{len(HW['enemies'])} enemies", ZH: f"{len(HW['enemies'])} 種", JA: f"{len(HW['enemies'])}種", KO: f"{len(HW['enemies'])}종"}[lang])] if HW else []),
         *([(link(lang, MATERIALS_TITLE[lang], 'materials'),
              {EN: f"{len(HW['promotion'])} specialties", ZH: f"{len(HW['promotion'])} 種特性", JA: f"{len(HW['promotion'])}特性", KO: f"{len(HW['promotion'])}개 특성"}[lang])] if HW else []),
+        *([(link(lang, SKILL_MATERIALS_TITLE[lang], 'skill-materials'),
+             {EN: f"{len(HW_ATTRS)} attributes", ZH: f"{len(HW_ATTRS)} 種屬性", JA: f"{len(HW_ATTRS)}属性", KO: f"{len(HW_ATTRS)}개 속성"}[lang])] if HW else []),
         (link(lang, {EN: 'Glossary', ZH: '用語對照', JA: '用語集', KO: '용어집'}[lang], 'glossary'),
          {EN: f'{len(GLOSSARY)} terms in five languages', ZH: f'{len(GLOSSARY)} 個用語，五種語言', JA: f'{len(GLOSSARY)}語、5言語', KO: f'{len(GLOSSARY)}개, 5개 언어'}[lang]),
     ]
@@ -1712,6 +1746,7 @@ def main():
         if HW:
             enemies_page(lang)
             materials_page(lang)
+            skill_materials_page(lang)
         home(lang)
     order = [a['slug'] for a in AGENTS]  # release order
     with open(os.path.join(ROOT, 'src', 'agent-order.json'), 'w', encoding='utf8') as f:

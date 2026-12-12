@@ -376,12 +376,18 @@ def block_names(headers, skills, report, slug):
     return {k: (headers[k] if headers.get(k) and script_ok(headers[k], k) else None) for k in EDITIONS}
 
 
+def repeats(items):
+    """True when a level's [entry, count] list names one entry more than once."""
+    return len({e for e, _ in items}) != len(items)
+
+
 def materials_of(reading, report, slug):
     """The level-up materials of the five skill groups (Lv. 2 to 12) and of the core skill (A to F):
     {"skill": [{level, items: [[entry, count]]}], "core": [...]}. Every materials row an edition gives (under
     each of the five skill icons, and under the core skill's) is a witness; a level is kept where the
     witnesses that give it, from three editions at least, all give the same items and counts, and is left
-    out where any of them differs."""
+    out where any of them differs, or where it names one entry twice (two icons that open the same entry:
+    one of them was read wrong, or the source links it wrong, and which item it stands for is unknown)."""
     def cells(row):
         """The cells after the label, without blank cells before the first one with items or after the last
         (an edition can give a blank Lv. 1 cell, another none). A count that is not a number is None."""
@@ -414,7 +420,10 @@ def materials_of(reading, report, slug):
             ok = (len({k for k, _, _ in given}) >= 3 and len(vals) == 1
                   and not any(n is None for _, n in given[0][2]) and any(e == DENNY_ENTRY for e, _ in given[0][2]))
             level = names[i] if names else i + 2
-            if ok:
+            if ok and repeats(given[0][2]):
+                dropped.append(level)
+                report.append(f"{slug}: {what} materials, level {level} left out (one entry named twice: {given[0][2]})")
+            elif ok:
                 steps.append({"level": level, "items": given[0][2]})
             else:
                 dropped.append(level)
@@ -901,6 +910,171 @@ def enemies_body(enemies, key, lab, attr_name):
         out += section(T2S.convert(head) if lab == "zh-cn" else head, weak[w])
     if weak.get(()):
         out += section(lab_of(OTHER_HEAD, lab), weak[()])
+    return out
+
+
+# --- Skill material page (build_pages.py skill_materials_page; scripts/to-zh-cn.py for zh-cn) ----------
+# Every fact comes from the agents' skill and core skill materials rows of records/hoyowiki.json; what
+# the page gives once for every agent (the amounts per level, an attribute's chips) is checked here
+# against every agent, and the page is not written when one differs.
+
+SKILLMAT_LABELS = {
+    "chips": {"en": "Chips by attribute", "zh-tw": "各屬性的晶片", "zh-cn": "各属性的芯片", "ja": "属性ごとのチップ", "ko": "속성별 칩"},
+    "skill": {"en": "Denny and chips per skill level", "zh-tw": "每級技能的丁尼與晶片", "zh-cn": "每级技能的丁尼与芯片", "ja": "スキルレベルごとのディニーとチップ", "ko": "스킬 레벨별 데니와 칩"},
+    "core": {"en": "Denny and items per core skill level", "zh-tw": "每級核心技的丁尼與材料", "ja": "コアスキルレベルごとのディニーと素材", "ko": "핵심 스킬 레벨별 데니와 재료"},
+    "agents": {"en": "Core skill items by agent", "zh-tw": "各代理人的核心技材料", "ja": "エージェントごとのコアスキル素材", "ko": "에이전트별 핵심 스킬 재료"},
+    "attribute": {"en": "Attribute", "zh-tw": "屬性", "ja": "属性", "ko": "속성"},
+    "agent": {"en": "Agent", "zh-tw": "代理人", "ja": "エージェント", "ko": "에이전트"},
+    "chip": {"en": "{} chip", "zh-tw": "{} 晶片", "zh-cn": "{} 芯片", "ja": "{}のチップ", "ko": "{} 칩"},
+    "data": {"en": "Higher Dimensional Data", "zh-tw": "高維資料", "ja": "高次元データ", "ko": "고차원 데이터"},
+    "other": {"en": "Other material", "zh-tw": "其他材料", "ja": "その他の素材", "ko": "기타 재료"},
+    "total1": {"en": "Total, one skill", "zh-tw": "合計（一項技能）", "ja": "合計（スキル1つ）", "ko": "합계 (스킬 1개)"},
+    "total5": {"en": "Total, five skills", "zh-tw": "合計（五項技能）", "ja": "合計（スキル5つ）", "ko": "합계 (스킬 5개)"},
+    "total": {"en": "Total", "zh-tw": "合計", "ja": "合計", "ko": "합계"},
+}
+# The first core material's name starts with this in each edition (the column is named by it).
+def _slab(name, lab):
+    """A label of the skill material page; the zh-cn edition names the chips 芯片, which no conversion of 晶片 gives."""
+    t = SKILLMAT_LABELS[name]
+    return t["zh-cn"] if lab == "zh-cn" and "zh-cn" in t else lab_of(t, lab)
+
+
+DATA_PREFIX = {"en": "Higher Dimensional Data:", "zh-tw": "高維資料：", "zh-cn": "高维数据：", "ja": "高次元データ：", "ko": "고차원 데이터:"}
+RANGE_SEP = {"en": "–", "zh-tw": "–", "ja": "〜", "ko": "~"}
+NONE = "—"
+
+
+def skill_material_facts(records, agents):
+    """What the skill material page gives, from the materials rows of `records` (HoYoWiki records by slug)
+    for `agents` (records/agents.json entries, in the page's order), or sys.exit when the agents differ in
+    what the page gives once:
+      skill: [(level, denny, chip count, [(entry, count)] of the items every agent takes at that level)]
+      runs: the levels of each chip, as runs of levels that take one chip in every attribute;
+      chips: {attribute: {level: entry}} (the attribute's base form: a special form counts as it);
+      core: [(level, denny, count of the first material, count of the other)];
+      core_items: {slug: [first material or None, other material or None]}."""
+    skill, chips = {}, collections.defaultdict(dict)
+    for a in agents:
+        for st in ((records.get(a["slug"]) or {}).get("materials") or {}).get("skill") or []:
+            lvl, items = st["level"], dict(st["items"])
+            denny = items.pop(DENNY_ENTRY, None)
+            # The chip is the item that differs between attributes; the rest every agent takes alike.
+            skill.setdefault(lvl, []).append((a, denny, items))
+    steps = []
+    for lvl in sorted(skill):
+        given = skill[lvl]
+        shared = set.intersection(*(set(items) for _, _, items in given))
+        amounts = set()
+        for a, denny, items in given:
+            own = [e for e in items if e not in shared]
+            if len(own) != 1:
+                sys.exit(f"skill materials: {a['slug']} Lv. {lvl} takes {len(own)} items that other agents do not take")
+            prev = chips[a["attribute"]].setdefault(lvl, own[0])
+            if prev != own[0]:
+                sys.exit(f"skill materials: {a['attribute']} agents take {prev} and {own[0]} at Lv. {lvl}")
+            amounts.add(json.dumps([denny, items[own[0]], sorted([e, items[e]] for e in shared)]))
+        if len(amounts) != 1:
+            sys.exit(f"skill materials: the agents take different amounts at Lv. {lvl}: {sorted(amounts)}")
+        denny, n, sh = json.loads(amounts.pop())
+        steps.append((lvl, denny, n, sh))
+    levels = [s[0] for s in steps]
+    if levels != list(range(2, 13)):
+        sys.exit(f"skill materials: levels {levels}, not Lv. 2 to 12")
+    # Runs of levels that take one chip, from the attributes that give every level; all must agree.
+    runs = set()
+    for attribute, by in chips.items():
+        if sorted(by) == levels:
+            out = []
+            for lvl in levels:
+                if out and by[out[-1][-1]] == by[lvl]:
+                    out[-1].append(lvl)
+                else:
+                    out.append([lvl])
+            runs.add(json.dumps(out))
+    if len(runs) != 1:
+        sys.exit(f"skill materials: the attributes change chips at different levels: {sorted(runs)}")
+    runs = json.loads(runs.pop())
+    for attribute, by in chips.items():
+        for run in runs:
+            if len({by[x] for x in run if x in by}) > 1:
+                sys.exit(f"skill materials: {attribute} takes more than one chip at {run}")
+    core, core_items = {}, {}
+    for a in agents:
+        given = ((records.get(a["slug"]) or {}).get("materials") or {}).get("core") or []
+        firsts = {e for st in given for e, _ in st["items"] if e != DENNY_ENTRY
+                  and len([x for x, _ in st["items"] if x != DENNY_ENTRY]) == 1}
+        if len(firsts) > 1:
+            sys.exit(f"core materials: {a['slug']} takes {sorted(firsts)} alone at different levels")
+        first = next(iter(firsts), None)
+        other = None
+        for st in given:
+            items = dict(st["items"])
+            denny = items.pop(DENNY_ENTRY, None)
+            if len(items) == 2 and first not in items:
+                sys.exit(f"core materials: {a['slug']} level {st['level']} takes two items and neither is its first")
+            for e in items:
+                if e != first:
+                    if other not in (None, e):
+                        sys.exit(f"core materials: {a['slug']} takes more than one other item")
+                    other = e
+            core.setdefault(st["level"], set()).add(json.dumps([denny, items.get(first, 0), sum(n for e, n in items.items() if e != first)]))
+        core_items[a["slug"]] = [first, other]
+    core_steps = []
+    for lvl in sorted(core):
+        if len(core[lvl]) != 1:
+            sys.exit(f"core materials: the agents take different amounts at level {lvl}: {sorted(core[lvl])}")
+        core_steps.append((lvl, *json.loads(next(iter(core[lvl])))))
+    if [s[0] for s in core_steps] != list("ABCDEF"):
+        sys.exit(f"core materials: levels {[s[0] for s in core_steps]}, not A to F")
+    return {"skill": steps, "runs": runs, "chips": dict(chips), "core": core_steps, "core_items": core_items}
+
+
+def skill_materials_body(facts, items, agents, key, lab, attr_name, agent_cell, level_text):
+    """The skill material page's body. `items`: the item names of records/hoyowiki.json; `agents`: the
+    agents in the page's order; `attr_name(attribute key)`: the page's term; `agent_cell(agent)`: the
+    agent's name as a link; `level_text(n)`: the page's way of writing a level."""
+    l = "zh-tw" if lab == "zh-cn" else lab
+    def name(e):
+        return esc(item_name(items, e, key)) if e else NONE
+    def span(run):
+        return level_text(run[0]) if len(run) == 1 else f"{level_text(run[0])}{RANGE_SEP[l]}{level_text(run[-1])}"
+    for slug, (first, _) in facts["core_items"].items():
+        n = item_name(items, first, key) if first else None
+        if n and not (n.startswith(DATA_PREFIX[key]) or n.startswith(DATA_PREFIX["en"])):
+            sys.exit(f"core materials: {slug}'s first material {n!r} is not named as Higher Dimensional Data")
+    runs = facts["runs"]
+    order = [x for x in ATTR_ORDER + sorted(facts["chips"]) if x in facts["chips"]]
+    out = [f"## {_slab('chips', lab)}", ""]
+    rows = []
+    for attribute in dict.fromkeys(order):
+        by = facts["chips"][attribute]
+        rows.append([attr_name(attribute)] + [name(next((by[x] for x in run if x in by), None)) for run in runs])
+    out += _table([_slab("attribute", lab)] + [span(r) for r in runs], rows) + [""]
+
+    steps = facts["skill"]
+    shared = list(dict.fromkeys(e for st in steps for e, _ in st[3]))
+    head = [lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab)] + [_slab("chip", lab).format(span(r)) for r in runs] + [name(e) for e in shared]
+    rows = []
+    for lvl, denny, n, sh in steps:
+        sh = dict(sh)
+        rows.append([level_text(lvl), f"{denny:,}"] + [str(n) if lvl in r else "" for r in runs] + [str(sh.get(e, "")) for e in shared])
+    def total(times):
+        return ([f"{times * sum(s[1] for s in steps):,}"] + [str(times * sum(s[2] for s in steps if s[0] in r)) for r in runs]
+                + [str(times * sum(dict(s[3]).get(e, 0) for s in steps)) for e in shared])
+    rows.append([_slab("total1", lab)] + total(1))
+    rows.append([_slab("total5", lab)] + total(5))
+    out += [f"## {_slab('skill', lab)}", ""] + _table(head, rows) + [""]
+
+    core = facts["core"]
+    head = [lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab), _slab("data", lab), _slab("other", lab)]
+    rows = [[lvl, f"{d:,}", str(n1) if n1 else "", str(n2) if n2 else ""] for lvl, d, n1, n2 in core]
+    rows.append([_slab("total", lab), f"{sum(s[1] for s in core):,}", str(sum(s[2] for s in core)), str(sum(s[3] for s in core))])
+    out += [f"## {_slab('core', lab)}", ""] + _table(head, rows) + [""]
+
+    rows = [[agent_cell(a), attr_name(a["attribute"])] + [name(e) for e in facts["core_items"][a["slug"]]] for a in agents]
+    out += [f"## {_slab('agents', lab)}", ""] + _table(
+        [_slab("agent", lab), _slab("attribute", lab),
+         _slab("data", lab), _slab("other", lab)], rows) + [""]
     return out
 
 

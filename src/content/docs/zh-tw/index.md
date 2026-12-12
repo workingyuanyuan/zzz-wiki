@@ -54,6 +54,7 @@ sources:
 | [陣營](/zh-tw/systems/factions/) | 22 個 |
 | [敵人列表](/zh-tw/enemies/) | 181 種 |
 | [突破材料](/zh-tw/materials/) | 7 種特性 |
+| [技能材料](/zh-tw/skill-materials/) | 7 種屬性 |
 | [用語對照](/zh-tw/glossary/) | 51 個用語，五種語言 |
 | [調頻](/zh-tw/systems/signal-search/) |  |
 | [伺服器與時間](/zh-tw/systems/servers-and-time/) |  |

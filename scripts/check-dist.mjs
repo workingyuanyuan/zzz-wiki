@@ -119,6 +119,7 @@ function recordsOf(id) {
 	const bare = bareId(id);
 	if (/^agents\/[^/]+$/.test(bare)) return ['records/agents.json', 'records/hoyowiki.json'];
 	if (bare === 'enemies' || bare === 'materials') return ['records/hoyowiki.json', 'records/terms.json'];
+	if (bare === 'skill-materials') return ['records/hoyowiki.json', 'records/terms.json', 'records/agents.json'];
 	return [];
 }
 const recordHash = (id) => recordsOf(id).map((rel) => (existsSync(join(ROOT, rel)) ? fileHash(join(ROOT, rel)) : '-'));
@@ -157,7 +158,7 @@ const textOf = (html) => jsdom(`<div>${html}</div>`).window.document.body.textCo
 
 /**
  * The page side of checks 15-18: the quotations, birthday, videos and HoYoWiki tables of an agent
- * page, and the enemy and promotion material tables, against records/agents.json,
+ * page, and the enemy, promotion material and skill material tables, against records/agents.json,
  * records/hoyowiki.json and records/terms.json. `doc` is the page as parsed, nothing removed.
  */
 function recordChecks(doc, id, fail) {
@@ -290,6 +291,61 @@ function recordChecks(doc, id, fail) {
 		for (const s of specs) {
 			if (JSON.stringify(hw.promotion[s].steps.map((st) => [st.level, st.denny, st.count])) !== JSON.stringify(steps.map((st) => [st.level, st.denny, st.count])))
 				fail(id, `${s}: its Denny or seal counts differ from the other specialties', which the page gives once`);
+		}
+	} else if (bare === 'skill-materials' && hw) {
+		// 18. The skill material page, against every agent's materials rows: each chip in its attribute's row and
+		// level column, each level's Denny and counts in the amount tables, each agent's core items in its row.
+		const ATTR = termsRecord().attribute;
+		const TW2CN = { 電: '电', 風: '风' };
+		const termOf = (a) => (k === 'zh-cn' ? [...ATTR[a]['zh-tw']].map((c) => TW2CN[c] ?? c).join('') : ATTR[a][k]);
+		const name = (e) => hw.items[e][k] ?? hw.items[e].en;
+		const DENNY = Object.keys(hw.items).find((e) => hw.items[e].en === 'Denny');
+		const tables = [...doc.querySelectorAll('main table')].map((t) => ({
+			head: [...t.querySelectorAll('thead th')].map((c) => c.textContent.trim()),
+			rows: [...t.querySelectorAll('tbody tr')].map((tr) => [...tr.cells].map((c) => c.textContent.trim())) }));
+		const [chips, skill, core, byAgent] = tables;
+		if (tables.length !== 4) fail(id, `${tables.length} tables, not 4`);
+		else {
+			const lvl = (n) => (k === 'en' ? `Lv. ${n}` : `Lv.${n}`);
+			// The level column of a chip: the heading that spans `n` ("Lv. 4–Lv. 7").
+			const col = (n) => chips.head.findIndex((h, i) => i && (() => {
+				const [a, b] = h.split(/[–〜~]/).map((x) => Number(x.replace(/^Lv\. ?/, '')));
+				return n >= a && n <= (b || a);
+			})());
+			const byLevel = new Map(skill.rows.map((r) => [r[0], r]));
+			const coreBy = new Map(core.rows.map((r) => [r[0], r]));
+			const agentRow = new Map(byAgent.rows.map((r) => [r[0], r]));
+			for (const a of agentsRecord()) {
+				const r = hw.agents[String(a.id)];
+				const mats = r?.materials ?? {};
+				const others = (st) => st.items.filter(([e]) => e !== DENNY);
+				for (const st of mats.skill ?? []) {
+					const row = chips.rows.find((x) => x[0] === termOf(a.attribute));
+					const amounts = byLevel.get(lvl(st.level));
+					const denny = st.items.find(([e]) => e === DENNY)?.[1];
+					if (!row || !amounts) { fail(id, `no row for ${a.slug}'s attribute or Lv. ${st.level}`); continue; }
+					if (amounts[1] !== denny.toLocaleString('en-US')) fail(id, `${a.slug} Lv. ${st.level}: Denny ${amounts[1]}, not ${denny} (records/hoyowiki.json)`);
+					for (const [e, n] of others(st)) {
+						const chip = row[col(st.level)] === name(e);
+						const shared = skill.head.indexOf(name(e));
+						if (chip ? amounts[col(st.level) + 1] !== String(n) : shared < 0 || amounts[shared] !== String(n))
+							fail(id, `${a.slug} Lv. ${st.level}: ${name(e)} ×${n} is not on the page as its chip or a shared item`);
+					}
+				}
+				const items = new Set((mats.core ?? []).flatMap((st) => others(st).map(([e]) => name(e))));
+				const cells = agentRow.get(a.name[k] ?? a.name.en);
+				if (!cells) fail(id, `no row for ${a.slug} (${a.name[k] ?? a.name.en})`);
+				else if (cells[1] !== termOf(a.attribute)) fail(id, `${a.slug}: attribute ${cells[1]}, not ${termOf(a.attribute)}`);
+				const shown = new Set((cells ?? []).slice(2).filter((c) => c !== '—'));
+				if (JSON.stringify([...shown].sort()) !== JSON.stringify([...items].sort())) fail(id, `${a.slug}: core items ${[...shown]} on the page, ${[...items]} in records/hoyowiki.json`);
+				for (const st of mats.core ?? []) {
+					const row = coreBy.get(st.level);
+					const want = [st.items.find(([e]) => e === DENNY)?.[1].toLocaleString('en-US'), ...others(st).map(([, n]) => String(n)).sort()];
+					const got = row ? [row[1], ...row.slice(2).filter((c) => c).sort()] : null;
+					if (JSON.stringify(got) !== JSON.stringify(want)) fail(id, `${a.slug} core ${st.level}: ${got} on the page, ${want} in records/hoyowiki.json`);
+				}
+			}
+			if (byAgent.rows.length !== agentsRecord().length) fail(id, `${byAgent.rows.length} agent rows, ${agentsRecord().length} agents`);
 		}
 	}
 }
@@ -662,13 +718,13 @@ async function main() {
 	}
 
 	// The pages whose HTML checks 15-18 read: every agent's page in every language, and, when
-	// records/hoyowiki.json is there, the enemy list and the promotion material page that exist.
+	// records/hoyowiki.json is there, the enemy list and the promotion and skill material pages that exist.
 	const agents = json('records/agents.json');
 	const hwFile = join(ROOT, 'records/hoyowiki.json');
 	const hw = existsSync(hwFile) ? json('records/hoyowiki.json') : null;
 	const recordPages = new Set(agents.flatMap((a) => LOCALES.map((locale) => agentPage(a, locale))));
 	for (const locale of LOCALES) {
-		for (const bare of ['enemies', 'materials']) {
+		for (const bare of ['enemies', 'materials', 'skill-materials']) {
 			const id = (locale.dir ? `${locale.dir}/` : '') + bare;
 			if (hw && existsSync(join(DIST, fileOf(id)))) recordPages.add(id);
 		}
@@ -965,13 +1021,14 @@ async function main() {
 		}
 	}
 
-	// 18. HoYoWiki facts: the enemy list and the promotion material page exist exactly when
+	// 18. HoYoWiki facts: the enemy list and the promotion and skill material pages exist exactly when
 	//     records/hoyowiki.json does; their tables ran with the page checks.
 	{
 		json('records/terms.json');
 		for (const [bare, what] of [
 			['enemies', ['an enemy list with no records/hoyowiki.json', 'no enemy list, though records/hoyowiki.json has enemies']],
 			['materials', ['a promotion material page with no records/hoyowiki.json', 'no promotion material page, though records/hoyowiki.json has promotion materials']],
+			['skill-materials', ['a skill material page with no records/hoyowiki.json', 'no skill material page, though records/hoyowiki.json has skill materials']],
 		]) {
 			for (const locale of LOCALES) {
 				const id = (locale.dir ? `${locale.dir}/` : '') + bare;

@@ -54,6 +54,7 @@ sources:
 | [Factions](/systems/factions/) | 22 factions |
 | [Enemy list](/enemies/) | 181 enemies |
 | [Promotion materials](/materials/) | 7 specialties |
+| [Skill materials](/skill-materials/) | 7 attributes |
 | [Glossary](/glossary/) | 51 terms in five languages |
 | [Signal Search](/systems/signal-search/) |  |
 | [Servers and time](/systems/servers-and-time/) |  |

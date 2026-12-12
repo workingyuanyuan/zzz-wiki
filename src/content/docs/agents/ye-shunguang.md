@@ -703,9 +703,6 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | A | 5,000 |  |
 | B | 12,000 | Higher Dimensional Data: Spiked Corruption Core ×2 |
 | C | 28,000 | Higher Dimensional Data: Spiked Corruption Core ×4 |
-| D | 60,000 | Higher Dimensional Data: Spiked Corruption Core ×2, Higher Dimensional Data: Spiked Corruption Core ×9 |
-| E | 100,000 | Higher Dimensional Data: Spiked Corruption Core ×3, Higher Dimensional Data: Spiked Corruption Core ×15 |
-| F | 200,000 | Higher Dimensional Data: Spiked Corruption Core ×4, Higher Dimensional Data: Spiked Corruption Core ×30 |
 
 ## Mindscape Cinema
 
