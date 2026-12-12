@@ -167,6 +167,245 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | Chain Attack and Ultimate | Chain Attack: Electro Engine / Ultimate: Overdrive Engine |
 | Core Skill | Core Passive: Fluctuating Voltage / Additional Ability: Parallel Connection |
 
+### Skill multipliers
+
+#### Basic Attack: Turbo Volt
+
+| Level | 1st-Hit DMG Multiplier | 2nd-Hit DMG Multiplier | 4th-Hit DMG Multiplier | 1st-Hit Daze Multiplier | 2nd-Hit Daze Multiplier | 3rd-Hit Daze Multiplier | 4th-Hit Daze Multiplier |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lv. 1 | 31.2% | 33.7% | 239.1% | 15.6% | 28.7% | 89.6% | 187.4% |
+| Lv. 2 | 34.1% | 36.8% | 260.9% | 16.4% | 30.1% | 93.7% | 196% |
+| Lv. 3 | 37% | 39.9% | 282.7% | 17.2% | 31.5% | 97.8% | 204.6% |
+| Lv. 4 | 39.9% | 43% | 304.5% | 18% | 32.9% | 101.9% | 213.2% |
+| Lv. 5 | 42.8% | 46.1% | 326.3% | 18.8% | 34.3% | 106% | 221.8% |
+| Lv. 6 | 45.7% | 49.2% | 348.1% | 19.6% | 35.7% | 110.1% | 230.4% |
+| Lv. 7 | 48.6% | 52.3% | 369.9% | 20.4% | 37.1% | 114.2% | 239% |
+| Lv. 8 | 51.5% | 55.4% | 391.7% | 21.2% | 38.5% | 118.3% | 247.6% |
+| Lv. 9 | 54.4% | 58.5% | 413.5% | 22% | 39.9% | 122.4% | 256.2% |
+| Lv. 10 | 57.3% | 61.6% | 435.3% | 22.8% | 41.3% | 126.5% | 264.8% |
+| Lv. 11 | 60.2% | 64.7% | 457.1% | 23.6% | 42.7% | 130.6% | 273.4% |
+| Lv. 12 | 63.1% | 67.8% | 478.9% | 24.4% | 44.1% | 134.7% | 282% |
+| Lv. 13 | 66% | 70.9% | 500.7% | 25.2% | 45.5% | 138.8% | 290.6% |
+| Lv. 14 | 68.9% | 74% | 522.5% | 26% | 46.9% | 142.9% | 299.2% |
+| Lv. 15 | 71.8% | 77.1% | 544.3% | 26.8% | 48.3% | 147% | 307.8% |
+| Lv. 16 | 74.7% | 80.2% | 566.1% | 27.6% | 49.7% | 151.1% | 316.4% |
+
+#### Basic Attack: Thunderbolt
+
+| Level | DMG Multiplier | Daze Multiplier |
+| --- | --- | --- |
+| Lv. 1 | 328.6% | 142.4% |
+| Lv. 2 | 358.5% | 148.9% |
+| Lv. 3 | 388.4% | 155.4% |
+| Lv. 4 | 418.3% | 161.9% |
+| Lv. 5 | 448.2% | 168.4% |
+| Lv. 6 | 478.1% | 174.9% |
+| Lv. 7 | 508% | 181.4% |
+| Lv. 8 | 537.9% | 187.9% |
+| Lv. 9 | 567.8% | 194.4% |
+| Lv. 10 | 597.7% | 200.9% |
+| Lv. 11 | 627.6% | 207.4% |
+| Lv. 12 | 657.5% | 213.9% |
+| Lv. 13 | 687.4% | 220.4% |
+| Lv. 14 | 717.3% | 226.9% |
+| Lv. 15 | 747.2% | 233.4% |
+| Lv. 16 | 777.1% | 239.9% |
+
+#### Dash Attack: Taser Blast
+
+| Level | DMG Multiplier |
+| --- | --- |
+| Lv. 1 | 56.7% |
+| Lv. 2 | 61.9% |
+| Lv. 3 | 67.1% |
+| Lv. 4 | 72.3% |
+| Lv. 5 | 77.5% |
+| Lv. 6 | 82.7% |
+| Lv. 7 | 87.9% |
+| Lv. 8 | 93.1% |
+| Lv. 9 | 98.3% |
+| Lv. 10 | 103.5% |
+| Lv. 11 | 108.7% |
+| Lv. 12 | 113.9% |
+| Lv. 13 | 119.1% |
+| Lv. 14 | 124.3% |
+| Lv. 15 | 129.5% |
+| Lv. 16 | 134.7% |
+
+#### Dodge Counter: Thunderclap
+
+| Level | DMG Multiplier | Daze Multiplier |
+| --- | --- | --- |
+| Lv. 1 | 180.2% | 161.7% |
+| Lv. 2 | 196.6% | 169.1% |
+| Lv. 3 | 213% | 176.5% |
+| Lv. 4 | 229.4% | 183.9% |
+| Lv. 5 | 245.8% | 191.3% |
+| Lv. 6 | 262.2% | 198.7% |
+| Lv. 7 | 278.6% | 206.1% |
+| Lv. 8 | 295% | 213.5% |
+| Lv. 9 | 311.4% | 220.9% |
+| Lv. 10 | 327.8% | 228.3% |
+| Lv. 11 | 344.2% | 235.7% |
+| Lv. 12 | 360.6% | 243.1% |
+| Lv. 13 | 377% | 250.5% |
+| Lv. 14 | 393.4% | 257.9% |
+| Lv. 15 | 409.8% | 265.3% |
+| Lv. 16 | 426.2% | 272.7% |
+
+#### Quick Assist: Thunderfall
+
+| Level | DMG Multiplier | Daze Multiplier |
+| --- | --- | --- |
+| Lv. 1 | 61.7% | 61.7% |
+| Lv. 2 | 67.4% | 64.6% |
+| Lv. 3 | 73.1% | 67.5% |
+| Lv. 4 | 78.8% | 70.4% |
+| Lv. 5 | 84.5% | 73.3% |
+| Lv. 6 | 90.2% | 76.2% |
+| Lv. 7 | 95.9% | 79.1% |
+| Lv. 8 | 101.6% | 82% |
+| Lv. 9 | 107.3% | 84.9% |
+| Lv. 10 | 113% | 87.8% |
+| Lv. 11 | 118.7% | 90.7% |
+| Lv. 12 | 124.4% | 93.6% |
+| Lv. 13 | 130.1% | 96.5% |
+| Lv. 14 | 135.8% | 99.4% |
+| Lv. 15 | 141.5% | 102.3% |
+| Lv. 16 | 147.2% | 105.2% |
+
+#### Defensive Assist: Flash
+
+| Level | Chain Daze Multiplier |
+| --- | --- |
+| Lv. 1 | 151.7% |
+| Lv. 2 | 158.6% |
+| Lv. 3 | 165.5% |
+| Lv. 4 | 172.4% |
+| Lv. 5 | 179.3% |
+| Lv. 6 | 186.2% |
+| Lv. 7 | 193.1% |
+| Lv. 8 | 200% |
+| Lv. 9 | 206.9% |
+| Lv. 10 | 213.8% |
+| Lv. 11 | 220.7% |
+| Lv. 12 | 227.6% |
+| Lv. 13 | 234.5% |
+| Lv. 14 | 241.4% |
+| Lv. 15 | 248.3% |
+| Lv. 16 | 255.2% |
+
+#### Assist Follow-Up: Lightning Whirl
+
+| Level | DMG Multiplier | Daze Multiplier |
+| --- | --- | --- |
+| Lv. 1 | 335.2% | 291.4% |
+| Lv. 2 | 365.7% | 304.7% |
+| Lv. 3 | 396.2% | 318% |
+| Lv. 4 | 426.7% | 331.3% |
+| Lv. 5 | 457.2% | 344.6% |
+| Lv. 6 | 487.7% | 357.9% |
+| Lv. 7 | 518.2% | 371.2% |
+| Lv. 8 | 548.7% | 384.5% |
+| Lv. 9 | 579.2% | 397.8% |
+| Lv. 10 | 609.7% | 411.1% |
+| Lv. 11 | 640.2% | 424.4% |
+| Lv. 12 | 670.7% | 437.7% |
+| Lv. 13 | 701.2% | 451% |
+| Lv. 14 | 731.7% | 464.3% |
+| Lv. 15 | 762.2% | 477.6% |
+| Lv. 16 | 792.7% | 490.9% |
+
+#### Special Attack: Fork Lightning
+
+| Level | DMG Multiplier | Daze Multiplier |
+| --- | --- | --- |
+| Lv. 1 | 93.4% | 93.4% |
+| Lv. 2 | 101.9% | 97.7% |
+| Lv. 3 | 110.4% | 102% |
+| Lv. 4 | 118.9% | 106.3% |
+| Lv. 5 | 127.4% | 110.6% |
+| Lv. 6 | 135.9% | 114.9% |
+| Lv. 7 | 144.4% | 119.2% |
+| Lv. 8 | 152.9% | 123.5% |
+| Lv. 9 | 161.4% | 127.8% |
+| Lv. 10 | 169.9% | 132.1% |
+| Lv. 11 | 178.4% | 136.4% |
+| Lv. 12 | 186.9% | 140.7% |
+| Lv. 13 | 195.4% | 145% |
+| Lv. 14 | 203.9% | 149.3% |
+| Lv. 15 | 212.4% | 153.6% |
+| Lv. 16 | 220.9% | 157.9% |
+
+#### EX Special Attack: Lightning Bolt
+
+| Level | DMG Multiplier | Energy Cost |
+| --- | --- | --- |
+| Lv. 1 | 583% | 60 |
+| Lv. 2 | 636% | 60 |
+| Lv. 3 | 689% | 60 |
+| Lv. 4 | 742% | 60 |
+| Lv. 5 | 795% | 60 |
+| Lv. 6 | 848% | 60 |
+| Lv. 7 | 901% | 60 |
+| Lv. 8 | 954% | 60 |
+| Lv. 9 | 1007% | 60 |
+| Lv. 10 | 1060% | 60 |
+| Lv. 11 | 1113% | 60 |
+| Lv. 12 | 1166% | 60 |
+| Lv. 13 | 1219% | 60 |
+| Lv. 14 | 1272% | 60 |
+| Lv. 15 | 1325% | 60 |
+| Lv. 16 | 1378% | 60 |
+
+#### Chain Attack: Electro Engine
+
+| Level | DMG Multiplier | Daze Multiplier |
+| --- | --- | --- |
+| Lv. 1 | 542.4% | 143.4% |
+| Lv. 2 | 591.8% | 150% |
+| Lv. 3 | 641.2% | 156.6% |
+| Lv. 4 | 690.6% | 163.2% |
+| Lv. 5 | 740% | 169.8% |
+| Lv. 6 | 789.4% | 176.4% |
+| Lv. 7 | 838.8% | 183% |
+| Lv. 8 | 888.2% | 189.6% |
+| Lv. 9 | 937.6% | 196.2% |
+| Lv. 10 | 987% | 202.8% |
+| Lv. 11 | 1036.4% | 209.4% |
+| Lv. 12 | 1085.8% | 216% |
+| Lv. 13 | 1135.2% | 222.6% |
+| Lv. 14 | 1184.6% | 229.2% |
+| Lv. 15 | 1234% | 235.8% |
+| Lv. 16 | 1283.4% | 242.4% |
+
+### Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| Lv. 2 | 2,000 | Basic Shock Chip ×2 |
+| Lv. 3 | 3,000 | Basic Shock Chip ×3 |
+| Lv. 4 | 6,000 | Advanced Shock Chip ×2 |
+| Lv. 5 | 9,000 | Advanced Shock Chip ×3 |
+| Lv. 6 | 12,000 | Advanced Shock Chip ×4 |
+| Lv. 7 | 18,000 | Advanced Shock Chip ×6 |
+| Lv. 8 | 45,000 | Specialized Shock Chip ×5 |
+| Lv. 9 | 67,500 | Specialized Shock Chip ×8 |
+| Lv. 10 | 90,000 | Specialized Shock Chip ×10 |
+| Lv. 11 | 112,500 | Specialized Shock Chip ×12 |
+| Lv. 12 | 135,000 | Specialized Shock Chip ×15, Hamster Cage Pass ×1 |
+
+### Core Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| A | 5,000 |  |
+| B | 12,000 | Higher Dimensional Data: Murderous Obituary ×2 |
+| C | 28,000 | Higher Dimensional Data: Murderous Obituary ×4 |
+| D | 60,000 | Higher Dimensional Data: Murderous Obituary ×9, Ferocious Grip ×2 |
+| E | 100,000 | Higher Dimensional Data: Murderous Obituary ×15, Ferocious Grip ×3 |
+| F | 200,000 | Higher Dimensional Data: Murderous Obituary ×30, Ferocious Grip ×4 |
+
 ## Mindscape Cinema
 
 | Cinema | Name |

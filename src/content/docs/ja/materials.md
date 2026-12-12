@@ -3,7 +3,7 @@ title: "突破素材"
 description: "『ゼンレスゾーンゼロ』のエージェント突破素材：7特性の認証バッジと突破ごとのディニー。"
 appliesTo: "『ゼンレスゾーンゼロ』グローバル版、Ver.3.4"
 caveat: "認証バッジはエージェントの特性だけで決まり、ランクや属性は関係しない。ディニーと認証バッジの数はどの特性も同じ。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 aliases:
   - "Promotion materials"
   - "突破材料"

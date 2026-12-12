@@ -3,7 +3,7 @@ title: "敵人列表"
 description: "《絕區零》敵人的弱點與抗性屬性，共 181 種敵人。"
 appliesTo: "《絕區零》國際服，3.4 版"
 caveat: "同一敵人的變體（穢蝕、離子體、惡名等）是各自的條目，弱點與抗性可能不同。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 aliases:
   - "Enemy list"
   - "敌人列表"

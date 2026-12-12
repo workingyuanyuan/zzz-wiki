@@ -96,7 +96,7 @@ def hoyowiki_cn(rel, body):
     if not rec:
         return body
     for heading, lines in (('## 突破材料', hw.materials_section(rec, HW['promotion'], 'zh-cn', 'zh-cn', lambda x: f'Lv.{x}')),
-                           ('## 技能', hw.skills_section(rec, 'zh-cn', 'zh-cn')),
+                           ('## 技能', hw.skill_sections(rec, HW['items'], 'zh-cn', 'zh-cn', lambda x: f'Lv.{x}')),
                            ('## 意象影畫', hw.mindscape_section(rec, 'zh-cn', 'zh-cn'))):
         sec = re.search(r'^' + cc.convert(heading) + r'\n.*?(?=^## |\Z)', body, re.S | re.M)
         if not sec:

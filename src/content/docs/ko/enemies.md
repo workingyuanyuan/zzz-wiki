@@ -3,7 +3,7 @@ title: "적 목록"
 description: "《젠레스 존 제로》 적의 약점 속성과 저항 속성, 적 181종."
 appliesTo: "《젠레스 존 제로》 글로벌 서버, 3.4 버전"
 caveat: "같은 적의 변종(미아즈믹, 플라스마, 노토리우스 등)은 별도 항목이며 약점과 저항이 다를 수 있다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 aliases:
   - "Enemy list"
   - "敵人列表"

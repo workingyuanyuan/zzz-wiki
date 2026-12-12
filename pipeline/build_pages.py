@@ -620,7 +620,7 @@ def agent_page(a, lang):
         body += hw.materials_section(hwr, HW['promotion'], lang, lang, lambda x: lv(x, lang))
     body += core_section(a, lang)
     if hwr:
-        body += hw.skills_section(hwr, lang, lang) + hw.mindscape_section(hwr, lang, lang)
+        body += hw.skill_sections(hwr, HW['items'], lang, lang, lambda x: lv(x, lang)) + hw.mindscape_section(hwr, lang, lang)
     crow = channel_rows(a, lang)
     if crow:
         body += [f"## {L['channels'][lang]}", '',

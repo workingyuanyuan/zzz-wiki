@@ -40,7 +40,7 @@
 //     official site's posts embeds and gives (records/agents.json, and cache/official when present).
 // 17. Agent Records as given: an agent page quotes the official site's Agent Record post in its
 //     language's edition word for word (records/agents.json, and cache/official when present).
-// 18. HoYoWiki facts as recorded: an agent page's skill, Mindscape Cinema and promotion material tables,
+// 18. HoYoWiki facts as recorded: an agent page's skill, skill multiplier, level-up material, Mindscape Cinema and promotion material tables,
 //     and the enemy list, hold the names of records/hoyowiki.json in their language's edition, and
 //     nothing else under those headings.
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
@@ -216,6 +216,34 @@ function recordChecks(doc, id, fail) {
 				const wantM = [0, 1, 2, 3, 4, 5].filter((i) => en[i]).map((i) => [String(i + 1), ms[i] || en[i]]);
 				const gotM = (minds ?? []).map((row) => [row[0], row[1]]);
 				if (JSON.stringify(gotM) !== JSON.stringify(wantM)) fail(id, 'the Mindscape Cinema names differ from records/hoyowiki.json');
+				// The multipliers, one table per skill under an h4 of its name (a row per level, a column per
+				// label), and the level-up materials, in the edition's names and labels or else the English ones.
+				{
+					const mult = multUnder(doc, HW_HEADS.mult);
+					const want = (r.multipliers ?? []).map((b) => ({ name: b.name[k] ?? b.name.en,
+						rows: [b.rows.map((row) => row.label[k] ?? row.label.en),
+							...Array.from({ length: 16 }, (_, i) => b.rows.map((row) => row.values[i]))] }));
+					if (!mult.length !== !want.length) fail(id, want.length ? 'no skill multiplier table, though records/hoyowiki.json has multipliers' : 'a skill multiplier table with none in records/hoyowiki.json');
+					else {
+						const got = mult.map(({ name, rows }) => ({ name, rows: rows.map((row, i) => {
+							if (i && Number(row[0].replace(/^Lv\. ?/, '')) !== i) fail(id, `the skill multiplier table of ${name}: row ${i} is not Lv. ${i}`);
+							return row.slice(1);
+						}) }));
+						if (JSON.stringify(got) !== JSON.stringify(want)) fail(id, 'the skill multipliers differ from records/hoyowiki.json');
+					}
+					const SEP = { en: ', ', 'zh-tw': '、', 'zh-cn': '、', ja: '、', ko: ', ' }[k];
+					const name = (e) => hw.items[e][k] ?? hw.items[e].en;
+					for (const what of ['skill', 'core']) {
+						const steps = r.materials?.[what];
+						const got = tableUnder(doc, what === 'skill' ? HW_HEADS.skillmat : HW_HEADS.coremat, 'H3');
+						if (!steps !== !got) { fail(id, steps ? `no ${what} level-up material table, though records/hoyowiki.json has one` : `a ${what} level-up material table with none in records/hoyowiki.json`); continue; }
+						if (!steps) continue;
+						const w = steps.map((st) => [typeof st.level === 'number' ? (k === 'en' ? `Lv. ${st.level}` : `Lv.${st.level}`) : st.level,
+							st.items.filter(([e]) => hw.items[e].en === 'Denny').map(([, n]) => n.toLocaleString('en-US')).join(''),
+							st.items.filter(([e]) => hw.items[e].en !== 'Denny').map(([e, n]) => `${name(e)} ×${n}`).join(SEP)]);
+						if (JSON.stringify(got) !== JSON.stringify(w)) fail(id, `the ${what} level-up materials differ from records/hoyowiki.json`);
+					}
+				}
 				const g = r.promotion ? hw.promotion[r.promotion] : null;
 				if (!g !== !mats) fail(id, g ? 'no promotion material table, though records/hoyowiki.json has one' : 'a promotion material table with none in records/hoyowiki.json');
 				else if (g) {
@@ -269,13 +297,40 @@ const HW_HEADS = {
 	skills: new Set(['Skills', '技能', 'スキル', '스킬']),
 	mindscape: new Set(['Mindscape Cinema', '意象影畫', '意象影画', '心象映画', '형상 시네마']),
 	materials: new Set(['Promotion materials', '突破材料', '突破素材', '돌파 재료']),
+	mult: new Set(['Skill multipliers', '技能倍率', 'スキル倍率', '스킬 배율']),
+	skillmat: new Set(['Skill level-up materials', '技能升級素材', '技能升级素材', 'スキルレベルアップ素材', '스킬 레벨업 소재']),
+	coremat: new Set(['Core Skill level-up materials', '核心技升級素材', '核心技升级素材', 'コアスキルレベルアップ素材', '핵심 스킬 레벨업 소재']),
 };
-// The table after the h2 whose text is in `heads`: its rows as arrays of cell texts.
-const tableUnder = (doc, heads) => {
+// The table after the heading (h2, or h3 with level 'H3') whose text is in `heads`: its rows as arrays of
+// cell texts, the head row first when `head`.
+/** The h4 headings and the tables under them (joined column-wise) in the h3 section whose heading is one of `heads`. */
+const multUnder = (doc, heads) => {
+	const out = [];
 	let inside = false;
-	for (const el of doc.querySelectorAll('main h2, main table')) {
-		if (el.tagName === 'H2') inside = heads.has(el.textContent.trim());
-		else if (inside) return [...el.querySelectorAll('tbody tr')].map((tr) => [...tr.cells].map((c) => c.textContent.trim()));
+	for (const el of doc.querySelectorAll('main h2, main h3, main h4, main table')) {
+		if (el.tagName === 'H2' || el.tagName === 'H3') inside = el.tagName === 'H3' && heads.has(el.textContent.trim());
+		else if (!inside) continue;
+		else if (el.tagName === 'H4') out.push({ name: el.textContent.trim(), rows: [] });
+		else if (out.length) {
+			// A skill's further tables continue its columns, row by row (a wide skill is split).
+			const rows = [...el.querySelectorAll('tr')].map((tr) => [...tr.cells].map((c) => c.textContent.trim()));
+			const cur = out.at(-1);
+			if (!cur.rows.length) cur.rows = rows;
+			else if (rows.length !== cur.rows.length || rows.some((r, i) => i && r[0] !== cur.rows[i][0])) cur.rows.push(['a table whose levels differ']);
+			else cur.rows = cur.rows.map((r, i) => r.concat(rows[i].slice(1)));
+		} else inside = false;
+	}
+	return out;
+};
+
+const tableUnder = (doc, heads, level = 'H2', head = false) => {
+	let inside = false;
+	for (const el of doc.querySelectorAll('main h2, main h3, main table')) {
+		if (el.tagName === 'H2' || el.tagName === 'H3') {
+			// A table under an h2 comes before its first h3: the skill names, not the multipliers under them.
+			if (el.tagName === level) inside = heads.has(el.textContent.trim());
+			else inside = false;
+		} else if (inside) return [...el.querySelectorAll(head ? 'tr' : 'tbody tr')].map((tr) => [...tr.cells].map((c) => c.textContent.trim()));
 	}
 	return null;
 };
@@ -332,7 +387,8 @@ function checkPageHtml({ id, data, mine, records }) {
 	const mainEl = doc.querySelector('main');
 	const extracted = turndown.turndown(mainEl.innerHTML);
 	const mdBody = md.slice(md.indexOf('\n---\n') + 5);
-	const wantHeadings = headings(mdBody).map((h) => normalize(h.replace(/`/g, '')));
+	// A heading's Markdown escapes (a skill name's "\~") are not part of its text.
+	const wantHeadings = headings(mdBody).map((h) => normalize(h.replace(/\\([\\`*_{}[\]()#+.!~|<>-])/g, '$1').replace(/`/g, '')));
 	const gotHeadings = headings(extracted)
 		.filter((h) => !h.startsWith('1 '))
 		.map((h) => normalize(h.replace(/\\/g, '').replace(/`/g, '')));

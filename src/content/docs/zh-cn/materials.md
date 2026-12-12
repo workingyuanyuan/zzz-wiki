@@ -3,7 +3,7 @@ title: "突破材料"
 description: "《绝区零》代理人突破材料：7 种特性的认证章与每次突破的丁尼。"
 appliesTo: "《绝区零》国际服，3.4 版"
 caveat: "认证章只取决于代理人的特性，与 S 级或 A 级、属性无关；每种特性所需的丁尼与认证章数量都相同。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 aliases:
   - "Promotion materials"
   - "突破素材"

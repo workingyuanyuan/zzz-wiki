@@ -169,6 +169,33 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | Chain Attack and Ultimate | Chain Attack: Last-Minute Salvation / Ultimate: Perpetual Resurrection / Soul-Searching Blaze |
 | Core Skill | Core Passive: Nirvana / Additional Ability: Krampus Ace |
 
+### Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| Lv. 2 | 2,000 | Basic Burn Chip ×2 |
+| Lv. 3 | 3,000 | Basic Burn Chip ×3 |
+| Lv. 4 | 6,000 | Advanced Burn Chip ×2 |
+| Lv. 5 | 9,000 | Advanced Burn Chip ×3 |
+| Lv. 6 | 12,000 | Advanced Burn Chip ×4 |
+| Lv. 7 | 18,000 | Advanced Burn Chip ×6 |
+| Lv. 8 | 45,000 | Specialized Burn Chip ×5 |
+| Lv. 9 | 67,500 | Specialized Burn Chip ×8 |
+| Lv. 10 | 90,000 | Specialized Burn Chip ×10 |
+| Lv. 11 | 112,500 | Specialized Burn Chip ×12 |
+| Lv. 12 | 135,000 | Specialized Burn Chip ×15, Hamster Cage Pass ×1 |
+
+### Core Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| A | 5,000 |  |
+| B | 12,000 | Higher Dimensional Data: Bloodstained Miasma Feather ×2 |
+| C | 28,000 | Higher Dimensional Data: Bloodstained Miasma Feather ×4 |
+| D | 60,000 | Higher Dimensional Data: Bloodstained Miasma Feather ×9, Counterfeit Nucleus ×2 |
+| E | 100,000 | Higher Dimensional Data: Bloodstained Miasma Feather ×15, Counterfeit Nucleus ×3 |
+| F | 200,000 | Higher Dimensional Data: Bloodstained Miasma Feather ×30, Counterfeit Nucleus ×4 |
+
 ## Mindscape Cinema
 
 | Cinema | Name |

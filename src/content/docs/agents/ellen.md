@@ -170,6 +170,178 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | Special Attack | Special Attack: Drift / EX Special Attack: Tail Swipe / EX Special Attack: Sharknami |
 | Chain Attack and Ultimate | Chain Attack: Avalanche / Ultimate: Endless Winter |
 
+### Skill multipliers
+
+#### Basic Attack: Saw Teeth Trimming
+
+| Level | 1st-Hit DMG Multiplier | 2nd-Hit DMG Multiplier |
+| --- | --- | --- |
+| Lv. 1 | 48.8% | 111.1% |
+| Lv. 2 | 53.3% | 121.2% |
+| Lv. 3 | 57.8% | 131.3% |
+| Lv. 4 | 62.3% | 141.4% |
+| Lv. 5 | 66.8% | 151.5% |
+| Lv. 6 | 71.3% | 161.6% |
+| Lv. 7 | 75.8% | 171.7% |
+| Lv. 8 | 80.3% | 181.8% |
+| Lv. 9 | 84.8% | 191.9% |
+| Lv. 10 | 89.3% | 202% |
+| Lv. 11 | 93.8% | 212.1% |
+| Lv. 12 | 98.3% | 222.2% |
+| Lv. 13 | 102.8% | 232.3% |
+| Lv. 14 | 107.3% | 242.4% |
+| Lv. 15 | 111.8% | 252.5% |
+| Lv. 16 | 116.3% | 262.6% |
+
+#### Basic Attack: Flash Freeze Trimming
+
+| Level | 1st-Hit DMG Multiplier | 2nd-Hit Daze Multiplier | 3rd-Hit Daze Multiplier |
+| --- | --- | --- | --- |
+| Lv. 1 | 99.6% | 90.2% | 245.5% |
+| Lv. 2 | 108.7% | 94.3% | 256.7% |
+| Lv. 3 | 117.8% | 98.4% | 267.9% |
+| Lv. 4 | 126.9% | 102.5% | 279.1% |
+| Lv. 5 | 136% | 106.6% | 290.3% |
+| Lv. 6 | 145.1% | 110.7% | 301.5% |
+| Lv. 7 | 154.2% | 114.8% | 312.7% |
+| Lv. 8 | 163.3% | 118.9% | 323.9% |
+| Lv. 9 | 172.4% | 123% | 335.1% |
+| Lv. 10 | 181.5% | 127.1% | 346.3% |
+| Lv. 11 | 190.6% | 131.2% | 357.5% |
+| Lv. 12 | 199.7% | 135.3% | 368.7% |
+| Lv. 13 | 208.8% | 139.4% | 379.9% |
+| Lv. 14 | 217.9% | 143.5% | 391.1% |
+| Lv. 15 | 227% | 147.6% | 402.3% |
+| Lv. 16 | 236.1% | 151.7% | 413.5% |
+
+#### Dash Attack: Monstrous Wave
+
+| Level | DMG Multiplier |
+| --- | --- |
+| Lv. 1 | 77% |
+| Lv. 2 | 84% |
+| Lv. 3 | 91% |
+| Lv. 4 | 98% |
+| Lv. 5 | 105% |
+| Lv. 6 | 112% |
+| Lv. 7 | 119% |
+| Lv. 8 | 126% |
+| Lv. 9 | 133% |
+| Lv. 10 | 140% |
+| Lv. 11 | 147% |
+| Lv. 12 | 154% |
+| Lv. 13 | 161% |
+| Lv. 14 | 168% |
+| Lv. 15 | 175% |
+| Lv. 16 | 182% |
+
+#### Dash Attack: Cold Snap
+
+| Level | DMG Multiplier |
+| --- | --- |
+| Lv. 1 | 145.7% |
+| Lv. 2 | 159% |
+| Lv. 3 | 172.3% |
+| Lv. 4 | 185.6% |
+| Lv. 5 | 198.9% |
+| Lv. 6 | 212.2% |
+| Lv. 7 | 225.5% |
+| Lv. 8 | 238.8% |
+| Lv. 9 | 252.1% |
+| Lv. 10 | 265.4% |
+| Lv. 11 | 278.7% |
+| Lv. 12 | 292% |
+| Lv. 13 | 305.3% |
+| Lv. 14 | 318.6% |
+| Lv. 15 | 331.9% |
+| Lv. 16 | 345.2% |
+
+#### Dodge Counter: Reef Rock
+
+| Level | Daze Multiplier |
+| --- | --- |
+| Lv. 1 | 227.4% |
+| Lv. 2 | 237.8% |
+| Lv. 3 | 248.2% |
+| Lv. 4 | 258.6% |
+| Lv. 5 | 269% |
+| Lv. 6 | 279.4% |
+| Lv. 7 | 289.8% |
+| Lv. 8 | 300.2% |
+| Lv. 9 | 310.6% |
+| Lv. 10 | 321% |
+| Lv. 11 | 331.4% |
+| Lv. 12 | 341.8% |
+| Lv. 13 | 352.2% |
+| Lv. 14 | 362.6% |
+| Lv. 15 | 373% |
+| Lv. 16 | 383.4% |
+
+#### Defensive Assist: Wavefront Impact
+
+| Level | Light Defensive Daze Multiplier | Heavy Defensive Daze Multiplier | Chain Defensive Daze Multiplier |
+| --- | --- | --- | --- |
+| Lv. 1 | 271.3% | 342.8% | 166.8% |
+| Lv. 2 | 283.7% | 358.4% | 174.4% |
+| Lv. 3 | 296.1% | 374% | 182% |
+| Lv. 4 | 308.5% | 389.6% | 189.6% |
+| Lv. 5 | 320.9% | 405.2% | 197.2% |
+| Lv. 6 | 333.3% | 420.8% | 204.8% |
+| Lv. 7 | 345.7% | 436.4% | 212.4% |
+| Lv. 8 | 358.1% | 452% | 220% |
+| Lv. 9 | 370.5% | 467.6% | 227.6% |
+| Lv. 10 | 382.9% | 483.2% | 235.2% |
+| Lv. 11 | 395.3% | 498.8% | 242.8% |
+| Lv. 12 | 407.7% | 514.4% | 250.4% |
+| Lv. 13 | 420.1% | 530% | 258% |
+| Lv. 14 | 432.5% | 545.6% | 265.6% |
+| Lv. 15 | 444.9% | 561.2% | 273.2% |
+| Lv. 16 | 457.3% | 576.8% | 280.8% |
+
+#### Assist Follow-Up: Shark Cruiser
+
+| Level | DMG Multiplier | Daze Multiplier |
+| --- | --- | --- |
+| Lv. 1 | 437.9% | 384.8% |
+| Lv. 2 | 477.8% | 402.2% |
+| Lv. 3 | 517.7% | 419.8% |
+| Lv. 4 | 557.6% | 437.3% |
+| Lv. 5 | 597.5% | 454.8% |
+| Lv. 6 | 637.4% | 472.3% |
+| Lv. 7 | 677.3% | 489.8% |
+| Lv. 8 | 717.2% | 507.3% |
+| Lv. 9 | 757.1% | 524.8% |
+| Lv. 10 | 797% | 542.3% |
+| Lv. 11 | 836.9% | 559.8% |
+| Lv. 12 | 876.8% | 577.3% |
+| Lv. 13 | 916.7% | 594.8% |
+| Lv. 14 | 956.6% | 612.3% |
+| Lv. 15 | 996.5% | 629.8% |
+| Lv. 16 | 1036.4% | 647.3% |
+
+### Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| Lv. 2 | 2,000 | Basic Freeze Chip ×2 |
+| Lv. 3 | 3,000 | Basic Freeze Chip ×3 |
+| Lv. 4 | 6,000 | Advanced Freeze Chip ×2 |
+| Lv. 5 | 9,000 | Advanced Freeze Chip ×3 |
+| Lv. 6 | 12,000 | Advanced Freeze Chip ×4 |
+| Lv. 7 | 18,000 | Advanced Freeze Chip ×6 |
+| Lv. 8 | 45,000 | Specialized Freeze Chip ×5 |
+| Lv. 9 | 67,500 | Specialized Freeze Chip ×8 |
+| Lv. 10 | 90,000 | Specialized Freeze Chip ×10 |
+| Lv. 11 | 112,500 | Specialized Freeze Chip ×12 |
+
+### Core Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| A | 5,000 |  |
+| B | 12,000 | Higher Dimensional Data: Murderous Obituary ×2 |
+| C | 28,000 | Higher Dimensional Data: Murderous Obituary ×4 |
+
 ## Mindscape Cinema
 
 | Cinema | Name |

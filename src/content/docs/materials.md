@@ -3,7 +3,7 @@ title: "Promotion materials"
 description: "Zenless Zone Zero agent promotion materials: Certification Seals of 7 specialties and Denny per promotion."
 appliesTo: "Zenless Zone Zero, global servers, version 3.4"
 caveat: "The seals depend on the agent's specialty alone; rank and attribute change nothing, and every specialty takes the same Denny and seal counts."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 aliases:
   - "突破材料"
   - "突破素材"

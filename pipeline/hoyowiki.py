@@ -1,8 +1,9 @@
 """Facts read from HoYoWiki (wiki.hoyolab.com), the publisher's wiki, into records/hoyowiki.json.
 
 HoYoWiki is read in a browser at a human pace (pipeline/hoyowiki_read.mjs), never through its API, and
-only facts are kept (AGENTS.md, SOURCES.md): skill names, Mindscape Cinema names and promotion materials
-of each agent, and the names, weaknesses and resistances of the enemies. Its five editions (en-us, zh-tw,
+only facts are kept (AGENTS.md, SOURCES.md): skill names, skill multipliers and level-up materials,
+Mindscape Cinema names and promotion materials of each agent, and the names, weaknesses and resistances of
+the enemies. Its five editions (en-us, zh-tw,
 zh-cn, ja-jp, ko-kr) are filled in by hand and disagree in places, so a value is taken only where the
 editions or the agents agree, and is left out ("unknown") where they do not:
 
@@ -12,6 +13,19 @@ editions or the agents agree, and is left out ("unknown") where they do not:
   ("Pyre") are dropped first when the other editions have none. A name in the wrong script for its
   edition (a Spanish name in the Korean edition, Traditional characters in the Simplified one) leaves
   that edition's group out.
+- Multipliers (owner, 2026-12-11): the table under each of the five skill icons (not the core skill's, whose
+  columns differ by edition), a block per skill. A group's blocks are compared only where every edition
+  that gives the group (three at least, English among them) gives as many blocks (an edition's extra block
+  whose heading names none of its skill tabs set aside first), rows paired in order (an edition with
+  fewer rows must match English rows number for number); a row is kept only where, at each of the 16
+  levels, the editions that give a value there (three at least) give the same number (sign, digits,
+  percent sign and unit kind: energy points, per second, seconds; an edition can omit the unit).
+  Labels are each edition's own, or English where it has none in its script.
+- Level-up materials (owner, 2026-12-11): each skill icon's table ends in a materials row (Lv. 2 to 12 for
+  the five skill groups, A to F for the core skill); every such row of every edition is a witness, and a
+  level is kept where the witnesses that give it (from three editions at least) give the same items and
+  counts, else that level is left out. Items are the entries their icons open; their names are the titles of
+  those entries in each edition.
 - Mindscape Cinema: six names per edition; a name given twice in one edition is left out in both places.
 - Promotion materials depend on specialty alone (every rank and specialty read gave the same counts).
   Each agent's own reading is the count most of its editions give; a specialty takes the counts most of
@@ -46,6 +60,7 @@ EDITIONS = {"en": "en-us", "zh-tw": "zh-tw", "zh-cn": "zh-cn", "ja": "ja-jp", "k
 GROUPS = ["basic", "dodge", "assist", "special", "chain", "core"]
 ICONS = {"physical": "Physics", "fire": "Fire", "ice": "Ice", "electric": "Elec", "ether": "Ether", "wind": "Wind"}
 DENNY = {"en": "Denny", "zh-tw": "丁尼", "zh-cn": "丁尼", "ja": "ディニー", "ko": "데니"}
+DENNY_ENTRY = "32"  # the entry the Denny icon of every materials row opens
 T2S = opencc.OpenCC("tw2s")
 S2T = opencc.OpenCC("s2tw")
 # HoYoWiki list names that are neither an agent's short nor full name on the official site, with the
@@ -138,6 +153,279 @@ def mindscapes_of(reading, report, slug):
             if names[i] is None:
                 report.append(f"{slug}: Mindscape Cinema {i + 1}, {k} left out ({n!r})")
         out[k] = names
+    return out
+
+
+LEVELS = 16
+NUM = re.compile(r"^([+-]?)(\d[\d,]*(?:\.\d+)?)\s*(%?)\s*(\D*)$")
+
+
+# The unit words of the multiplier cells, by kind: energy points, energy per second, seconds. A cell with
+# another word after its number (a stray "." or a second "%") is not a number.
+UNITS = {"": "", "Pt": "pt", "pt": "pt", "點": "pt", "点": "pt",
+         "/s": "/s", "Energy/s": "/s", "Energy/sec": "/s", "Pt/秒": "/s", "pt/秒": "/s", "pt/초": "/s",
+         "點/秒": "/s", "点/秒": "/s", "s": "s", "秒": "s", "초": "s"}
+
+
+def number(cell):
+    """A multiplier cell as (sign, number, percent, unit kind), the number without trailing zeros, '-' for a
+    level without a value, or None for a cell that is not a number."""
+    import decimal
+    t = (cell or "").replace(" ", "")
+    if t in ("-", "—"):
+        return "-"
+    m = NUM.match(t)
+    if not m or m.group(4) not in UNITS:
+        return None
+    return (m.group(1), format(decimal.Decimal(m.group(2).replace(",", "")).normalize(), "f"), m.group(3), UNITS[m.group(4)])
+
+
+HEAD_CELL = re.compile(r"^(Lv\.?\s*\d+)?$", re.I)
+
+
+def blocks_of(table):
+    """The blocks of one icon's table: [(skill name, [(label, [cell] * 16)])]. A block starts with a row of the
+    skill's name whose other cells are Lv.1 to Lv.16 (an edition can leave them blank or repeat one), or
+    with the first row after a blank row; the materials row is not a block's."""
+    out = []
+    cur = None
+    for row in table:
+        if any(isinstance(c, dict) for c in row):
+            cur = None
+            continue
+        cells = [c if isinstance(c, str) else None for c in row]
+        while cells and cells[-1] == "":
+            cells.pop()
+        if not cells or not any(cells):
+            cur = None
+            continue
+        if cur is None or all(HEAD_CELL.match(c or "") for c in cells[1:]):
+            cur = (cells[0], [])
+            out.append(cur)
+        else:
+            cur[1].append((cells[0], cells[1:]))
+    return out
+
+
+def _bare(x):
+    return re.sub(r"[\W_]+", "", x or "").lower()
+
+
+def _key(cells):
+    """A row's values as compared between editions: one per level, "?" for a level the edition's table
+    does not reach, None for a cell that is not a number; or None for a row longer than 16 levels or with
+    no value at any level."""
+    if len(cells) > LEVELS:
+        return None
+    v = [number(c) for c in cells] + ["?"] * (LEVELS - len(cells))
+    if all(x in ("-", "?") for x in v):
+        return None
+    return [x if x in ("-", "?", None) else list(x) for x in v]
+
+
+def _agree(vals):
+    """One level's values from several editions as one value, or None where they differ: the same sign,
+    number and percent sign, and no two unit kinds (an edition can give the number without its unit)."""
+    if not vals or None in vals:
+        return None
+    if all(v == "-" for v in vals):
+        return "-"
+    if "-" in vals or len({json.dumps(v[:3]) for v in vals}) != 1 or len({v[3] for v in vals} - {""}) > 1:
+        return None
+    return vals[0][:3] + [max(v[3] for v in vals)]
+
+
+def _same(a, b):
+    """Two rows' keys give the same number at every level both give."""
+    return a is not None and b is not None and all(_agree([x, y]) is not None for x, y in zip(a, b) if "?" not in (x, y))
+
+
+def multipliers_of(reading, skills, report, slug):
+    """Each skill's multiplier rows at Lv. 1 to 16, in the five skill groups (not the core skill, whose
+    table has other columns). The editions' blocks are paired by the skill their headings name where all
+    of them name one, else in order (a block whose headings name different skills is left out): an edition with more blocks than
+    English first loses those whose heading names none of its skill tabs, and one whose blocks still do
+    not pair is not compared for that group. In a block, an edition's rows are paired with English in
+    order; an edition with fewer rows must give each of them with the same numbers as an English row,
+    else the block is left out. A row is kept when, at each of the 16 levels, the editions that give a
+    value there (three at least; an edition's table can stop before Lv. 16) give the same number (sign,
+    value, percent sign and unit kind; trailing zeros aside, and an edition can omit the unit); an
+    edition's label that is empty or in the wrong script is left out."""
+    out = []
+    for g, group in enumerate(GROUPS[:5]):
+        per, tabs = {}, {}
+        for k, e in EDITIONS.items():
+            t = reading.get(e, {}).get("tables") or []
+            s = reading.get(e, {}).get("skills") or []
+            if len(t) == 6 and blocks_of(t[g]):
+                per[k] = blocks_of(t[g])
+                tabs[k] = {_bare(x) for x in (s[g] if len(s) == 6 else [])}
+        if "en" not in per:
+            if per:
+                report.append(f"{slug}: multipliers, {group} left out (no English table)")
+            continue
+        n = len(per["en"])
+        for k in list(per):
+            if len(per[k]) > n:
+                named = [b for b in per[k] if _bare(b[0]) in tabs[k]]
+                if len(named) == n:
+                    report.append(f"{slug}: multipliers, {group}, {k}: block not among its skills set aside "
+                                  f"({[b[0] for b in per[k] if _bare(b[0]) not in tabs[k]]})")
+                    per[k] = named
+            if len(per[k]) != n:
+                report.append(f"{slug}: multipliers, {group}, {k} not compared ({len(per[k])} blocks, English {n})")
+                del per[k]
+        if len(per) < 3:
+            report.append(f"{slug}: multipliers, {group} left out (editions that pair: {sorted(per)})")
+            continue
+        # Where every heading of every edition names a different skill tab of the same set, the blocks
+        # are paired by skill, as editions can list them in another order.
+        idx = {k: [tab_index(h, skills[group].get(k)) for h, _ in v] for k, v in per.items()}
+        if all(None not in x and len(set(x)) == n and set(x) == set(idx["en"]) for x in idx.values()):
+            if any(x != idx["en"] for x in idx.values()):
+                report.append(f"{slug}: multipliers, {group}: blocks paired by skill ({idx})")
+            per = {k: [v[idx[k].index(i)] for i in idx["en"]] for k, v in per.items()}
+        for b in range(n):
+            names = block_names({k: v[b][0] for k, v in per.items()}, skills[group], report, slug)
+            if names is None:
+                continue
+            en_rows = per["en"][b][1]
+            given = {}  # edition -> {en row index: (label, key)}
+            broken = None
+            for k, v in per.items():
+                rows = v[b][1]
+                if len(rows) == len(en_rows):
+                    given[k] = {i: (lab, _key(c), c) for i, (lab, c) in enumerate(rows)}
+                    continue
+                if len(rows) > len(en_rows):
+                    report.append(f"{slug}: multipliers, {per['en'][b][0]}, {k} not compared "
+                                  f"({len(rows)} rows, English {len(en_rows)})")
+                    continue
+                pair, i = {}, 0
+                for lab, c in rows:
+                    kk = _key(c)
+                    while i < len(en_rows) and not _same(kk, _key(en_rows[i][1])):
+                        i += 1
+                    if i == len(en_rows):
+                        break
+                    pair[i] = (lab, kk, c)
+                    i += 1
+                if len(pair) != len(rows):
+                    broken = (k, len(rows), len(en_rows))
+                    break
+                given[k] = pair
+            if broken:
+                report.append(f"{slug}: multipliers, {per['en'][b][0]} left out ({broken[0]} gives {broken[1]} rows, "
+                              f"English {broken[2]}, and its numbers do not all match English rows)")
+                continue
+            rows = []
+            for r, (en_lab, en_cells) in enumerate(en_rows):
+                by = {k: p[r] for k, p in given.items() if r in p}
+                keys = {k: x[1] for k, x in by.items()}
+                levels = [{k: x[i] for k, x in keys.items() if x is not None and x[i] != "?"} for i in range(LEVELS)]
+                bad = [i for i, lv in enumerate(levels) if len(lv) < 3 or _agree(list(lv.values())) is None]
+                if len(by) < 3 or None in keys.values() or bad:
+                    diff = [(i + 1, {k: (x[2][i] if i < len(x[2]) else "?") for k, x in by.items()}) for i in bad]
+                    report.append(f"{slug}: multipliers, {per['en'][b][0]} / {en_lab} left out "
+                                  f"(editions {sorted(by)}; differs: {diff or [k for k, x in keys.items() if x is None]})")
+                    continue
+                v = [_agree(list(lv.values())) for lv in levels]
+                label = {}
+                for k in EDITIONS:
+                    lab = by[k][0] if k in by else None
+                    label[k] = lab if lab and script_ok(lab, k, en_lab) else None
+                if not label["en"]:
+                    report.append(f"{slug}: multipliers, {per['en'][b][0]} row {r + 1}: no English label; left out")
+                    continue
+                rows.append({"label": label, "values": [x if x == "-" else f"{x[0]}{x[1]}{x[2]}{'' if x[3] == 'pt' else x[3]}" for x in v]})
+            if rows:
+                out.append({"group": group, "name": names, "rows": rows})
+    return out
+
+
+def tab_index(header, tabs):
+    """The index of the skill tab a block's heading names: the same name, spaced or punctuated
+    differently ("Thunder Bolt", "Thunderbolt"), else the one tab whose part after the type has the
+    same name (a heading can give the wrong type), else None."""
+    def bare(x):
+        return re.sub(r"[\W_]+", "", x or "").lower()
+
+    def tail(x):
+        return bare(re.split(r"[:：]", x or "", maxsplit=1)[-1])
+    tabs = tabs or []
+    same = [i for i, t in enumerate(tabs) if bare(t) == bare(header)]
+    if len(same) == 1:
+        return same[0]
+    same = [i for i, t in enumerate(tabs) if tail(t) and tail(t) == tail(header)]
+    return same[0] if len(same) == 1 else None
+
+
+def block_names(headers, skills, report, slug):
+    """A block's skill name in each edition. The editions' headings that name a skill tab must all name
+    the same one, and then each edition gives that tab's name; where they name different skills, which
+    skill the block is cannot be told and it is left out (None); where none names a tab, each edition's
+    heading in its own script."""
+    idx = {k: tab_index(h, skills.get(k)) for k, h in headers.items()}
+    found = {i for i in idx.values() if i is not None}
+    if len(found) == 1:
+        i = found.pop()
+        return {k: (skills[k][i] if skills.get(k) and i < len(skills[k]) else None) for k in EDITIONS}
+    if found:
+        report.append(f"{slug}: multipliers, block {headers.get('en')!r} left out (headings name different skills: {idx})")
+        return None
+    return {k: (headers[k] if headers.get(k) and script_ok(headers[k], k) else None) for k in EDITIONS}
+
+
+def materials_of(reading, report, slug):
+    """The level-up materials of the five skill groups (Lv. 2 to 12) and of the core skill (A to F):
+    {"skill": [{level, items: [[entry, count]]}], "core": [...]}. Every materials row an edition gives (under
+    each of the five skill icons, and under the core skill's) is a witness; a level is kept where the
+    witnesses that give it, from three editions at least, all give the same items and counts, and is left
+    out where any of them differs."""
+    def cells(row):
+        """The cells after the label, without blank cells before the first one with items or after the last
+        (an edition can give a blank Lv. 1 cell, another none). A count that is not a number is None."""
+        out = [sorted([e, int(n.replace(",", "")) if re.fullmatch(r"[\d,]+", n or "") else None] for e, n in c["items"])
+               if isinstance(c, dict) else None for c in row[1:]]
+        while out and out[0] is None:
+            out.pop(0)
+        while out and out[-1] is None:
+            out.pop()
+        return out
+    out = {}
+    for what, groups, size, names in (("skill", range(5), 11, None), ("core", [5], 6, "ABCDEF")):
+        wit = []
+        for k, e in EDITIONS.items():
+            t = reading.get(e, {}).get("tables") or []
+            if len(t) != 6:
+                continue
+            for g in groups:
+                for r in t[g]:
+                    if any(isinstance(c, dict) for c in r):
+                        c = cells(r)
+                        if len(c) == size:
+                            wit.append((k, g, c))
+                        else:
+                            report.append(f"{slug}: {what} materials, {k} group {g + 1} set aside ({len(c)} cells)")
+        steps, dropped = [], []
+        for i in range(size):
+            given = [(k, g, c[i]) for k, g, c in wit if c[i] is not None]
+            vals = {json.dumps(v) for _, _, v in given}
+            ok = (len({k for k, _, _ in given}) >= 3 and len(vals) == 1
+                  and not any(n is None for _, n in given[0][2]) and any(e == DENNY_ENTRY for e, _ in given[0][2]))
+            level = names[i] if names else i + 2
+            if ok:
+                steps.append({"level": level, "items": given[0][2]})
+            else:
+                dropped.append(level)
+                if len(vals) > 1:
+                    common = collections.Counter(json.dumps(v) for _, _, v in given).most_common(1)[0][0]
+                    odd = [f"{k}/{g + 1}: {v}" for k, g, v in given if json.dumps(v) != common]
+                    report.append(f"{slug}: {what} materials, level {level} left out (most give {common}; {'; '.join(odd)})")
+                else:
+                    report.append(f"{slug}: {what} materials, level {level} left out "
+                                  f"(editions: {sorted({k for k, _, _ in given})}; {next(iter(vals), None)})")
+        out[what] = steps or None
     return out
 
 
@@ -275,13 +563,38 @@ def main():
         r = reading["agents"].get(eid) if eid else None
         if not r:
             continue
+        skills = skills_of(r, report, a["slug"])
         rec_agents[a["id"]] = {"slug": a["slug"], "entry": eid,
-                               "skills": skills_of(r, report, a["slug"]),
+                               "skills": skills,
                                "mindscapes": mindscapes_of(r, report, a["slug"]),
-                               "promotion": None}
+                               "promotion": None,
+                               "multipliers": multipliers_of(r, skills, report, a["slug"]),
+                               "materials": materials_of(r, report, a["slug"])}
         steps = promotion_of(r)
         per = {k: counts(v, k) for k, v in steps.items()}
         own[a["id"]] = (majority([v for v in per.values() if v], 2), steps)
+
+    # Item names of the level-up materials: each edition's title of the item's entry, in its script.
+    items = {}
+    for rec in rec_agents.values():
+        for what, steps in rec["materials"].items():
+            for st in steps or []:
+                for e, _ in st["items"]:
+                    if e in items:
+                        continue
+                    got = (reading.get("items") or {}).get(e) or {}
+                    items[e] = {k: (got.get(ed) if got.get(ed) and script_ok(got.get(ed), k, got.get("en-us")) else None) for k, ed in EDITIONS.items()}
+                    for k in EDITIONS:
+                        if not items[e][k]:
+                            report.append(f"item entry {e}: no name in {k} ({got.get(EDITIONS[k])!r})")
+    for rec in rec_agents.values():
+        for what, steps in rec["materials"].items():
+            if steps and any(not items[e]["en"] for st in steps for e, _ in st["items"]):
+                report.append(f"{rec['slug']}: {what} materials left out (an item with no English name)")
+                rec["materials"][what] = None
+            elif steps and (items.get(DENNY_ENTRY) or {}).get("en") != DENNY["en"]:
+                report.append(f"{rec['slug']}: {what} materials left out (entry {DENNY_ENTRY} is not named {DENNY['en']})")
+                rec["materials"][what] = None
 
     # Promotion: specialty. Every rank and specialty read gave the same counts, and an
     # item's name follows the specialty, so A- and S-Rank agents of one specialty are one group.
@@ -368,10 +681,14 @@ def main():
 
     out = {
         "_about": "Facts read from HoYoWiki (wiki.hoyolab.com) in a browser, written by pipeline/hoyowiki.py. "
-                  "Keys of skills and Mindscape names: record keys of the five editions; null is unknown.",
+                  "Keys of skills and Mindscape names: record keys of the five editions; null is unknown. "
+                  "multipliers: per skill, rows of a label per edition and the values at Lv. 1 to 16 ('-': none at that level); "
+                  "materials: level-up materials of the five skill groups (Lv. 2 to 12) and of the core skill (A to F), "
+                  "as [item entry, count], the item names in items.",
         "read": reading["read"][:10],
         "agents": rec_agents,
         "promotion": promotion,
+        "items": {e: items[e] for e in sorted(items, key=int)},
         "enemies": enemies,
         "newest_named_enemy_entry": newest,
     }
@@ -438,6 +755,58 @@ def skills_section(rec, key, lab):
     if not rows:
         return []
     return [f"## {lab_of(LABELS['skills'], lab)}", ""] + _table([lab_of(LABELS["type"], lab), lab_of(LABELS["names"], lab)], rows) + [""]
+
+
+SKILL_LABELS = {
+    "mult": {"en": "Skill multipliers", "zh-tw": "技能倍率", "ja": "スキル倍率", "ko": "스킬 배율"},
+    "skillmat": {"en": "Skill level-up materials", "zh-tw": "技能升級素材", "ja": "スキルレベルアップ素材", "ko": "스킬 레벨업 소재"},
+    "coremat": {"en": "Core Skill level-up materials", "zh-tw": "核心技升級素材", "ja": "コアスキルレベルアップ素材", "ko": "핵심 스킬 레벨업 소재"},
+    "items": {"en": "Materials", "zh-tw": "素材", "ja": "素材", "ko": "소재"},
+}
+MULT_COLUMNS = 8
+ITEM_SEP = {"en": ", ", "zh-tw": "、", "ja": "、", "ko": ", "}
+
+
+def item_name(items, entry, key):
+    names = items.get(entry) or {}
+    return names.get(key) or names.get("en")
+
+
+def skill_sections(rec, items, key, lab, level_text):
+    """The skill names, then the multipliers and the level-up materials (h3 under the skill heading), so that
+    scripts/to-zh-cn.py replaces the whole section with the zh-cn edition's names and labels. The
+    multipliers are one table per skill (h4: the skill's name), a row per level and a column per
+    multiplier, as 16 levels side by side do not fit a page; a skill with more than MULT_COLUMNS
+    multipliers has several tables of as many columns, in the source's order. `items`: the item names of
+    records/hoyowiki.json; `level_text(n)`: the page's way of writing a level."""
+    out = skills_section(rec, key, lab)
+    sub = []
+    blocks = rec.get("multipliers") or []
+    if blocks:
+        sub += [f"### {lab_of(SKILL_LABELS['mult'], lab)}", ""]
+        for b in blocks:
+            sub += [f"#### {esc(b['name'].get(key) or b['name']['en'])}", ""]
+            n = -(-len(b["rows"]) // MULT_COLUMNS)
+            size = -(-len(b["rows"]) // n)
+            for part in (b["rows"][j:j + size] for j in range(0, len(b["rows"]), size)):
+                sub += _table([lab_of(LABELS["level"], lab)] + [esc(r["label"].get(key) or r["label"]["en"]) for r in part],
+                              [[level_text(i)] + [r["values"][i - 1] for r in part] for i in range(1, LEVELS + 1)]) + [""]
+    l = "zh-tw" if lab == "zh-cn" else lab
+    for what, head in (("skill", "skillmat"), ("core", "coremat")):
+        steps = (rec.get("materials") or {}).get(what)
+        if not steps:
+            continue
+        rows = []
+        for st in steps:
+            denny = [n for e, n in st["items"] if item_name(items, e, "en") == DENNY["en"]]
+            other = [f"{esc(item_name(items, e, key))} ×{n}" for e, n in st["items"] if item_name(items, e, "en") != DENNY["en"]]
+            rows.append((level_text(st["level"]) if isinstance(st["level"], int) else st["level"],
+                         f"{denny[0]:,}" if denny else "", ITEM_SEP[l].join(other)))
+        sub += [f"### {lab_of(SKILL_LABELS[head], lab)}", ""] + _table(
+            [lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab), lab_of(SKILL_LABELS["items"], lab)], rows) + [""]
+    if sub and not out:
+        out = [f"## {lab_of(LABELS['skills'], lab)}", ""]
+    return out + sub
 
 
 def mindscape_section(rec, key, lab):

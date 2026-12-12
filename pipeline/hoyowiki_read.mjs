@@ -1,12 +1,14 @@
 // Read HoYoWiki (wiki.hoyolab.com), the publisher's wiki, in a headless browser at a human pace, one page
 // at a time, and keep only facts (SOURCES.md; owner, 2026-12-09): each agent's skill tab names under the
-// six skill icons, its six Mindscape Cinema names and its promotion materials at each Breakthrough step;
-// the enemy list's names and weakness and resistance icons. No page, picture or description is saved,
+// six skill icons, the table under each icon (the labels and values of each skill's multipliers at
+// Lv. 1 to 16, and the level-up materials: item entries and amounts; owner, 2026-12-11), its six Mindscape
+// Cinema names and its promotion materials at each Breakthrough step; the names of those items (from the
+// title of each item's entry); the enemy list's names and weakness and resistance icons. No page, picture or description is saved,
 // and HoYoWiki's API is never called by this script (the page calls it, as in any browser).
 // pipeline/hoyowiki.py turns the reading into records/hoyowiki.json.
 //
 //   PWCORE=<path to playwright-core> CHROME=<chrome or chrome-headless-shell> \
-//     node pipeline/hoyowiki_read.mjs cache/hoyowiki/<date>.json [agents|enemies|all|birthdays]
+//     node pipeline/hoyowiki_read.mjs cache/hoyowiki/<date>.json [agents|items|enemies|all|birthdays]
 //
 // Env: PAUSE (ms between pages, default 8000, plus up to 4 s at random), SKIP (entry ids to pass over,
 // such as an unreleased agent), IDS (read only these entry ids). A reading is resumed: editions already
@@ -82,7 +84,7 @@ async function agentEntry(id, ed) {
   await sleep(2500);
   return await page.evaluate(async () => {
     const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-    const res = { title: document.title, skills: null, mindscapes: null, promotion: null };
+    const res = { title: document.title, skills: null, tables: null, mindscapes: null, promotion: null };
     const T = document.getElementById('3_agent_talent');
     if (T) {
       // A group of several skills shows them as tabs; a group of one shows its name as the heading.
@@ -94,8 +96,52 @@ async function agentEntry(id, ed) {
       };
       const row = T.querySelector('.tw-overflow-x-scroll');
       const icons = row ? [...row.children] : [];
+      // The table under each icon: a block per skill (a row of the skill's name and Lv.1 to Lv.16, then
+      // one row per multiplier: its label and a value per level) and the level-up materials row, whose
+      // cells hold item icons with amounts. An item is identified by the entry its icon opens
+      // (window.open is caught, so nothing is opened); its name is read from that entry later.
+      const opened = [];
+      window.open = (u) => { opened.push(u); return null; };
+      const entryOf = new Map();
+      const itemsOf = async (cell) => {
+        const out = [];
+        for (const it of cell.querySelectorAll('.m-d-talent-material-list .tw-cursor-pointer')) {
+          const img = it.querySelector('img');
+          const src = img ? img.getAttribute('origin-src') || img.getAttribute('src') : null;
+          if (src && !entryOf.has(src)) {
+            opened.length = 0;
+            it.click();
+            await wait(150);
+            const m = (opened[0] || '').match(/entry\/(\d+)/);
+            entryOf.set(src, m ? m[1] : null);
+          }
+          const amount = (it.querySelector('[class*="amount"]') || it).innerText.replace(/\s+/g, '').trim();
+          out.push([src ? entryOf.get(src) : null, amount]);
+        }
+        return out;
+      };
+      const sig = () => [...T.querySelectorAll('table tr')].map((r) => r.innerText).join('|');
+      const table = async () => {
+        const rows = [];
+        for (const tb of T.querySelectorAll('table')) {
+          for (const r of tb.rows) {
+            const cells = [];
+            for (const c of r.cells) {
+              if (c.querySelector('.m-d-talent-material-list')) cells.push({ items: await itemsOf(c) });
+              else {
+                const t = c.innerText.replace(/\s+/g, ' ').trim();
+                cells.push(t.length > 80 ? null : t); // labels and numbers only; never a description
+              }
+            }
+            rows.push(cells);
+          }
+        }
+        return rows;
+      };
       res.skills = [];
+      res.tables = [];
       let prev = null;
+      let prevTable = null;
       for (let k = 0; k < icons.length; k++) {
         icons[k].click();
         let now = tabs();
@@ -103,8 +149,12 @@ async function agentEntry(id, ed) {
           await wait(200);
           now = tabs();
         }
+        for (let i = 0; i < 15 && sig() === prevTable; i++) await wait(200);
+        await wait(300);
         res.skills.push(now);
+        res.tables.push(await table());
         prev = JSON.stringify(now);
+        prevTable = sig();
       }
     }
     const M = document.getElementById('4_summaryList');
@@ -156,7 +206,7 @@ try {
       for (const ed of EDITIONS) {
         if (data.agents[id][ed]) continue;
         let r = await agentEntry(id, ed);
-        const thin = (x) => !x.promotion || x.promotion.length < 2 || !x.skills || x.skills.some((s) => !s.length) || !x.mindscapes || x.mindscapes.length < 6;
+        const thin = (x) => !x.promotion || x.promotion.length < 2 || !x.skills || x.skills.some((s) => !s.length) || !x.mindscapes || x.mindscapes.length < 6 || !x.tables || x.tables.filter((t) => t.length).length < 5;
         if (thin(r)) {
           await sleep(PAUSE);
           const again = await agentEntry(id, ed);
@@ -165,7 +215,7 @@ try {
         }
         data.agents[id][ed] = r;
         save();
-        console.log(id, name, ed, r.skills ? r.skills.length : 'no skills', r.mindscapes ? r.mindscapes.length : '-', r.promotion ? r.promotion.length : '-');
+        console.log(id, name, ed, r.skills ? r.skills.length : 'no skills', r.mindscapes ? r.mindscapes.length : '-', r.promotion ? r.promotion.length : '-', r.tables ? r.tables.map((t) => t.length).join('/') : 'no tables');
         await sleep(PAUSE + Math.random() * 4000);
       }
       done++;
@@ -189,6 +239,34 @@ try {
       save();
       console.log(id, name, data.birthdays[id]);
       await sleep(PAUSE + Math.random() * 4000);
+    }
+  }
+  if (WHAT === 'items' || WHAT === 'all') {
+    // The name of each item that a skill's level-up materials take, from the title of its entry
+    // ("<name> - <game> - HoYoWiki") in each edition.
+    data.items = data.items || {};
+    const ids = new Set();
+    for (const eds of Object.values(data.agents)) {
+      for (const r of Object.values(eds)) {
+        for (const t of r.tables || []) for (const row of t) for (const c of row) for (const [e] of (c && c.items) || []) if (e) ids.add(e);
+      }
+    }
+    for (const id of [...ids].sort((a, b) => a - b)) {
+      data.items[id] = data.items[id] || {};
+      for (const ed of EDITIONS) {
+        if (data.items[id][ed] !== undefined) continue;
+        await open(`https://wiki.hoyolab.com/pc/zzz/entry/${id}?lang=${ed}`);
+        let title = '';
+        for (let i = 0; i < 40 && !/ - .+ - HoYoWiki$/.test(title); i++) {
+          await sleep(300);
+          title = await page.title();
+        }
+        const m = title.match(/^(.*) - [^-]+ - HoYoWiki$/);
+        data.items[id][ed] = m ? m[1].trim() : null;
+        save();
+        console.log('item', id, ed, data.items[id][ed]);
+        await sleep(PAUSE + Math.random() * 4000);
+      }
     }
   }
   if (WHAT === 'enemies' || WHAT === 'all') {

@@ -3,7 +3,7 @@ title: "Enemy list"
 description: "Zenless Zone Zero enemies by the attributes they are weak or resistant to: 181 enemies."
 appliesTo: "Zenless Zone Zero, global servers, version 3.4"
 caveat: "A variant of an enemy (Miasmic, Ionized, Notorious and the like) is a separate entry and can differ in weaknesses and resistances."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 aliases:
   - "敵人列表"
   - "敌人列表"

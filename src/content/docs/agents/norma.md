@@ -170,6 +170,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | Chain Attack and Ultimate | Chain Attack: Impact Drill / Ultimate: Doctrine of Superior Firepower |
 | Core Skill | Core Passive: Precise Guidance / Additional Ability: Advantage in Numbers |
 
+### Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| Lv. 2 | 2,000 | Basic Burn Chip ×2 |
+| Lv. 3 | 3,000 | Basic Burn Chip ×3 |
+| Lv. 4 | 6,000 | Advanced Burn Chip ×2 |
+| Lv. 5 | 9,000 | Advanced Burn Chip ×3 |
+| Lv. 6 | 12,000 | Advanced Burn Chip ×4 |
+| Lv. 7 | 18,000 | Advanced Burn Chip ×6 |
+| Lv. 8 | 45,000 | Specialized Burn Chip ×5 |
+| Lv. 10 | 90,000 | Specialized Burn Chip ×10 |
+| Lv. 12 | 135,000 | Specialized Burn Chip ×15, Hamster Cage Pass ×1 |
+
+### Core Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| A | 5,000 |  |
+| B | 12,000 | Higher Dimensional Data: Deep Erosion Circuit ×2 |
+| C | 28,000 | Higher Dimensional Data: Deep Erosion Circuit ×4 |
+
 ## Mindscape Cinema
 
 | Cinema | Name |

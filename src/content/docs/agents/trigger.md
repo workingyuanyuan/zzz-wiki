@@ -174,6 +174,32 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | Chain Attack and Ultimate | Chain Attack: Stygian Guide / Ultimate: Underworld Requiem |
 | Core Skill | Core Passive: Soul-Searching Gaze / Additional Ability: Silver Lantern's Gaze |
 
+### Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| Lv. 2 | 2,000 | Basic Shock Chip ×2 |
+| Lv. 3 | 3,000 | Basic Shock Chip ×3 |
+| Lv. 4 | 6,000 | Advanced Shock Chip ×2 |
+| Lv. 5 | 9,000 | Advanced Shock Chip ×3 |
+| Lv. 6 | 12,000 | Advanced Shock Chip ×4 |
+| Lv. 7 | 18,000 | Advanced Shock Chip ×6 |
+| Lv. 9 | 67,500 | Specialized Shock Chip ×8 |
+| Lv. 10 | 90,000 | Specialized Shock Chip ×10 |
+| Lv. 11 | 112,500 | Specialized Shock Chip ×12 |
+| Lv. 12 | 135,000 | Specialized Shock Chip ×15, Hamster Cage Pass ×1 |
+
+### Core Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| A | 5,000 |  |
+| B | 12,000 | Higher Dimensional Data: Mortal Cleave ×2 |
+| C | 28,000 | Higher Dimensional Data: Mortal Cleave ×4 |
+| D | 60,000 | Ferocious Grip ×2, Higher Dimensional Data: Mortal Cleave ×9 |
+| E | 100,000 | Ferocious Grip ×3, Higher Dimensional Data: Mortal Cleave ×15 |
+| F | 200,000 | Ferocious Grip ×4, Higher Dimensional Data: Mortal Cleave ×30 |
+
 ## Mindscape Cinema
 
 | Cinema | Name |

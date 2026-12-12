@@ -3,7 +3,7 @@ title: "敌人列表"
 description: "《绝区零》敌人的弱点与抗性属性，共 181 种敌人。"
 appliesTo: "《绝区零》国际服，3.4 版"
 caveat: "同一敌人的变体（秽蚀、离子体、恶名等）是各自的条目，弱点与抗性可能不同。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 aliases:
   - "Enemy list"
   - "敵人列表"

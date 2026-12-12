@@ -3,7 +3,7 @@ title: "돌파 재료"
 description: "《젠레스 존 제로》 에이전트 돌파 재료: 7개 특성의 휘장과 돌파별 데니."
 appliesTo: "《젠레스 존 제로》 글로벌 서버, 3.4 버전"
 caveat: "휘장은 에이전트의 특성으로만 정해지며 등급과 속성은 관계없다. 필요한 데니와 휘장 수는 모든 특성이 같다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 aliases:
   - "Promotion materials"
   - "突破材料"

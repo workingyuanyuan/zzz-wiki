@@ -6,7 +6,8 @@
 //   blockquotes, which prose-review.mjs leaves out already; the titles of the official video posts,
 //   which an agent page links as its edition gives them (records/agents.json, pipeline/news.py), are
 //   skipped here, and so are the names read from HoYoWiki (records/hoyowiki.json): skill, Mindscape Cinema,
-//   material and enemy names (the promotion material page's seal names included), which the pages give as each edition writes them.
+//   material and enemy names (the promotion material page's seal names included) and the multiplier row labels,
+//   which the pages give as each edition writes them.
 
 import { readFileSync, existsSync } from 'node:fs';
 
@@ -22,7 +23,9 @@ const hwNames = (slug, k) => {
 	if (!r) return [];
 	const skills = Object.values(r.skills).flatMap((g) => g[k] ?? []);
 	const items = r.promotion ? HW.promotion[r.promotion].steps.map((st) => st.item[k]).filter(Boolean) : [];
-	return [...skills, ...(r.mindscapes[k] ?? []).filter(Boolean), ...items];
+	const mult = (r.multipliers ?? []).flatMap((b) => [b.name[k] ?? b.name.en, ...b.rows.map((row) => row.label[k] ?? row.label.en)]);
+	const mats = Object.values(r.materials ?? {}).flatMap((steps) => (steps ?? []).flatMap((st) => st.items.map(([e]) => HW.items[e][k] ?? HW.items[e].en)));
+	return [...skills, ...(r.mindscapes[k] ?? []).filter(Boolean), ...items, ...mult, ...mats];
 };
 
 export default {
