@@ -315,6 +315,10 @@ function recordChecks(doc, id, fail) {
 			const byLevel = new Map(skill.rows.map((r) => [r[0], r]));
 			const coreBy = new Map(core.rows.map((r) => [r[0], r]));
 			const agentRow = new Map(byAgent.rows.map((r) => [r[0], r]));
+			// An attribute has a row when the records give its chip in every level column, an agent when they
+			// give its two core items: a cell for an unknown item would read as "none".
+			const covered = new Map();
+			let listed = 0;
 			for (const a of agentsRecord()) {
 				const r = hw.agents[String(a.id)];
 				const mats = r?.materials ?? {};
@@ -323,8 +327,11 @@ function recordChecks(doc, id, fail) {
 					const row = chips.rows.find((x) => x[0] === termOf(a.attribute));
 					const amounts = byLevel.get(lvl(st.level));
 					const denny = st.items.find(([e]) => e === DENNY)?.[1];
-					if (!row || !amounts) { fail(id, `no row for ${a.slug}'s attribute or Lv. ${st.level}`); continue; }
+					if (!amounts) { fail(id, `no row for Lv. ${st.level}`); continue; }
+					if (!covered.has(a.attribute)) covered.set(a.attribute, new Set());
+					covered.get(a.attribute).add(col(st.level));
 					if (amounts[1] !== denny.toLocaleString('en-US')) fail(id, `${a.slug} Lv. ${st.level}: Denny ${amounts[1]}, not ${denny} (records/hoyowiki.json)`);
+					if (!row) continue;
 					for (const [e, n] of others(st)) {
 						const chip = row[col(st.level)] === name(e);
 						const shared = skill.head.indexOf(name(e));
@@ -334,10 +341,13 @@ function recordChecks(doc, id, fail) {
 				}
 				const items = new Set((mats.core ?? []).flatMap((st) => others(st).map(([e]) => name(e))));
 				const cells = agentRow.get(a.name[k] ?? a.name.en);
-				if (!cells) fail(id, `no row for ${a.slug} (${a.name[k] ?? a.name.en})`);
-				else if (cells[1] !== termOf(a.attribute)) fail(id, `${a.slug}: attribute ${cells[1]}, not ${termOf(a.attribute)}`);
-				const shown = new Set((cells ?? []).slice(2).filter((c) => c !== '—'));
-				if (JSON.stringify([...shown].sort()) !== JSON.stringify([...items].sort())) fail(id, `${a.slug}: core items ${[...shown]} on the page, ${[...items]} in records/hoyowiki.json`);
+				if (items.size === 2) listed++;
+				if (!cells !== (items.size !== 2)) fail(id, cells ? `a row for ${a.slug}, whose two core items records/hoyowiki.json does not give` : `no row for ${a.slug} (${a.name[k] ?? a.name.en})`);
+				else if (cells) {
+					if (cells[1] !== termOf(a.attribute)) fail(id, `${a.slug}: attribute ${cells[1]}, not ${termOf(a.attribute)}`);
+					const shown = new Set(cells.slice(2));
+					if (JSON.stringify([...shown].sort()) !== JSON.stringify([...items].sort())) fail(id, `${a.slug}: core items ${[...shown]} on the page, ${[...items]} in records/hoyowiki.json`);
+				}
 				for (const st of mats.core ?? []) {
 					const row = coreBy.get(st.level);
 					const want = [st.items.find(([e]) => e === DENNY)?.[1].toLocaleString('en-US'), ...others(st).map(([, n]) => String(n)).sort()];
@@ -345,7 +355,12 @@ function recordChecks(doc, id, fail) {
 					if (JSON.stringify(got) !== JSON.stringify(want)) fail(id, `${a.slug} core ${st.level}: ${got} on the page, ${want} in records/hoyowiki.json`);
 				}
 			}
-			if (byAgent.rows.length !== agentsRecord().length) fail(id, `${byAgent.rows.length} agent rows, ${agentsRecord().length} agents`);
+			if (byAgent.rows.length !== listed) fail(id, `${byAgent.rows.length} agent rows, ${listed} agents whose two core items records/hoyowiki.json gives`);
+			for (const [attribute, cols] of covered) {
+				const row = chips.rows.some((x) => x[0] === termOf(attribute));
+				if (row !== (cols.size === chips.head.length - 1)) fail(id, row ? `a chip row for ${attribute}, whose chips records/hoyowiki.json does not give at every level` : `no chip row for ${attribute}`);
+			}
+			if (chips.rows.length !== [...covered.values()].filter((c) => c.size === chips.head.length - 1).length) fail(id, 'a chip row for an attribute no agent gives');
 		}
 	}
 }

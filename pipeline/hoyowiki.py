@@ -942,7 +942,18 @@ def _slab(name, lab):
 
 DATA_PREFIX = {"en": "Higher Dimensional Data:", "zh-tw": "高維資料：", "zh-cn": "高维数据：", "ja": "高次元データ：", "ko": "고차원 데이터:"}
 RANGE_SEP = {"en": "–", "zh-tw": "–", "ja": "〜", "ko": "~"}
-NONE = "—"
+
+
+def listed_attributes(facts):
+    """The attributes whose chip the records give for every run of levels: the page lists only these, as a
+    cell for a chip the editions disagree on would read as "none"."""
+    return [a for a, by in facts["chips"].items() if all(any(x in by for x in run) for run in facts["runs"])]
+
+
+def listed_agents(facts, agents):
+    """The agents whose two core skill items the records give: the page lists only these, for the same
+    reason."""
+    return [a for a in agents if all(facts["core_items"].get(a["slug"]) or [None])]
 
 
 def skill_material_facts(records, agents):
@@ -1036,7 +1047,7 @@ def skill_materials_body(facts, items, agents, key, lab, attr_name, agent_cell, 
     agent's name as a link; `level_text(n)`: the page's way of writing a level."""
     l = "zh-tw" if lab == "zh-cn" else lab
     def name(e):
-        return esc(item_name(items, e, key)) if e else NONE
+        return esc(item_name(items, e, key))
     def span(run):
         return level_text(run[0]) if len(run) == 1 else f"{level_text(run[0])}{RANGE_SEP[l]}{level_text(run[-1])}"
     for slug, (first, _) in facts["core_items"].items():
@@ -1044,12 +1055,13 @@ def skill_materials_body(facts, items, agents, key, lab, attr_name, agent_cell, 
         if n and not (n.startswith(DATA_PREFIX[key]) or n.startswith(DATA_PREFIX["en"])):
             sys.exit(f"core materials: {slug}'s first material {n!r} is not named as Higher Dimensional Data")
     runs = facts["runs"]
-    order = [x for x in ATTR_ORDER + sorted(facts["chips"]) if x in facts["chips"]]
+    listed = listed_attributes(facts)
+    order = [x for x in ATTR_ORDER + sorted(listed) if x in listed]
     out = [f"## {_slab('chips', lab)}", ""]
     rows = []
     for attribute in dict.fromkeys(order):
         by = facts["chips"][attribute]
-        rows.append([attr_name(attribute)] + [name(next((by[x] for x in run if x in by), None)) for run in runs])
+        rows.append([attr_name(attribute)] + [name(next(by[x] for x in run if x in by)) for run in runs])
     out += _table([_slab("attribute", lab)] + [span(r) for r in runs], rows) + [""]
 
     steps = facts["skill"]
@@ -1072,7 +1084,8 @@ def skill_materials_body(facts, items, agents, key, lab, attr_name, agent_cell, 
     rows.append([_slab("total", lab), f"{sum(s[1] for s in core):,}", str(sum(s[2] for s in core)), str(sum(s[3] for s in core))])
     out += [f"## {_slab('core', lab)}", ""] + _table(head, rows) + [""]
 
-    rows = [[agent_cell(a), attr_name(a["attribute"])] + [name(e) for e in facts["core_items"][a["slug"]]] for a in agents]
+    rows = [[agent_cell(a), attr_name(a["attribute"])] + [name(e) for e in facts["core_items"][a["slug"]]]
+            for a in listed_agents(facts, agents)]
     out += [f"## {_slab('agents', lab)}", ""] + _table(
         [_slab("agent", lab), _slab("attribute", lab),
          _slab("data", lab), _slab("other", lab)], rows) + [""]

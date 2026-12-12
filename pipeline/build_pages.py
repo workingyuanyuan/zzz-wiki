@@ -62,8 +62,8 @@ TERMS = load('terms.json')
 # Facts read from HoYoWiki (pipeline/hoyowiki.py): skill and Mindscape names, promotion materials, enemies.
 HW = load('hoyowiki.json') if os.path.exists(os.path.join(ROOT, 'records', 'hoyowiki.json')) else None
 HW_AGENTS = {int(k): v for k, v in HW['agents'].items()} if HW else {}
-# The attributes whose chips the skill material page gives (hoyowiki.skill_material_facts).
-HW_ATTRS = hw.skill_material_facts({v['slug']: v for v in HW['agents'].values()}, AGENTS)['chips'] if HW else {}
+# The attributes whose chips the skill material page lists (hoyowiki.listed_attributes).
+HW_ATTRS = hw.listed_attributes(hw.skill_material_facts({v['slug']: v for v in HW['agents'].values()}, AGENTS)) if HW else []
 PINS = load('pins.json')
 ENKA = PINS['enka']
 WENG_BY_ID = {w['id']: w for w in WENG}
@@ -1548,7 +1548,7 @@ def skill_materials_page(lang):
     differs), and each agent's core skill items."""
     by_slug = {v['slug']: v for v in HW['agents'].values()}
     facts = hw.skill_material_facts(by_slug, AGENTS)
-    n = len(facts['chips'])
+    n = len(hw.listed_attributes(facts))
     d = {EN: f'Zenless Zone Zero skill materials: chips of {n} attributes, Denny per level and each agent\'s core skill items.',
          ZH: f'《絕區零》技能升級材料：{n} 種屬性的晶片、每級的丁尼與各代理人的核心技材料。',
          JA: f'『ゼンレスゾーンゼロ』のスキル素材：{n}属性のチップ、レベルごとのディニー、各エージェントのコアスキル素材。',

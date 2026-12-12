@@ -54,7 +54,7 @@ sources:
 | [阵营](/zh-cn/systems/factions/) | 22 个 |
 | [敌人列表](/zh-cn/enemies/) | 181 种 |
 | [突破材料](/zh-cn/materials/) | 7 种特性 |
-| [技能材料](/zh-cn/skill-materials/) | 7 种属性 |
+| [技能材料](/zh-cn/skill-materials/) | 5 种属性 |
 | [用语对照](/zh-cn/glossary/) | 51 个用语，五种语言 |
 | [调频](/zh-cn/systems/signal-search/) |  |
 | [服务器与时间](/zh-cn/systems/servers-and-time/) |  |
