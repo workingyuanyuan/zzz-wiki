@@ -11,8 +11,8 @@
 //     node pipeline/hoyowiki_read.mjs cache/hoyowiki/<date>.json [agents|items|enemies|all|birthdays]
 //
 // Env: PAUSE (ms between pages, default 8000, plus up to 4 s at random), SKIP (entry ids to pass over,
-// such as an unreleased agent), IDS (read only these entry ids). A reading is resumed: editions already
-// in the file are not read again.
+// such as an unreleased agent), IDS (read only these entry ids), EDITIONS (read only these editions,
+// comma-separated). A reading is resumed: editions already in the file are not read again.
 import { createRequire } from 'module';
 import fs from 'fs';
 const require = createRequire(import.meta.url);
@@ -21,7 +21,7 @@ const { chromium } = require(process.env.PWCORE);
 const OUT = process.argv[2];
 const WHAT = process.argv[3] || 'all';
 const LIMIT = Number(process.argv[4] || 0);
-const EDITIONS = ['en-us', 'zh-tw', 'zh-cn', 'ja-jp', 'ko-kr'];
+const EDITIONS = (process.env.EDITIONS || 'en-us,zh-tw,zh-cn,ja-jp,ko-kr').split(',');
 const PAUSE = Number(process.env.PAUSE || 8000);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const data = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : { read: new Date().toISOString(), agents: {}, enemies: {}, agentIds: null };
@@ -102,21 +102,18 @@ async function agentEntry(id, ed) {
       // (window.open is caught, so nothing is opened); its name is read from that entry later.
       const opened = [];
       window.open = (u) => { opened.push(u); return null; };
-      const entryOf = new Map();
       const itemsOf = async (cell) => {
         const out = [];
         for (const it of cell.querySelectorAll('.m-d-talent-material-list .tw-cursor-pointer')) {
-          const img = it.querySelector('img');
-          const src = img ? img.getAttribute('origin-src') || img.getAttribute('src') : null;
-          if (src && !entryOf.has(src)) {
-            opened.length = 0;
-            it.click();
-            await wait(150);
-            const m = (opened[0] || '').match(/entry\/(\d+)/);
-            entryOf.set(src, m ? m[1] : null);
-          }
+          // Every icon is clicked, none is looked up by its picture: until a picture loads, every icon
+          // shows one placeholder, so a picture does not tell items apart. The click opens the entry at
+          // once; an icon whose click opens no entry, or more than one, is null.
+          opened.length = 0;
+          it.click();
+          for (let i = 0; i < 30 && !opened.length; i++) await wait(100);
+          const got = [...new Set(opened.map((u) => (u.match(/entry\/(\d+)/) || [])[1]).filter(Boolean))];
           const amount = (it.querySelector('[class*="amount"]') || it).innerText.replace(/\s+/g, '').trim();
-          out.push([src ? entryOf.get(src) : null, amount]);
+          out.push([got.length === 1 ? got[0] : null, amount]);
         }
         return out;
       };

@@ -101,12 +101,18 @@ sources:
 | [0号・アンビー](/ja/agents/soldier-0-anby/) | 電気 | 高次元データ：断命の除伐 | 活性ドライブ |
 | [「トリガー」](/ja/agents/trigger/) | 電気 | 高次元データ：断命の除伐 | 殺戮を掴む掌 |
 | [ビビアン](/ja/agents/vivian/) | エーテル | 高次元データ：閃く雷光 | 狂信の塊 |
+| [儀玄](/ja/agents/yixuan/) | エーテル | 高次元データ：穢れた鞘翅 | 再創の遺殻 |
+| [潘引壺](/ja/agents/pan-yinhu/) | 物理 | 高次元データ：穢れた鞘翅 | 再創の遺殻 |
 | [浮波柚葉](/ja/agents/yuzuha/) | 物理 | Higher Dimensional Data: Toxic Edge | 狂信の塊 |
 | [アリス](/ja/agents/alice/) | 物理 | Higher Dimensional Data: Toxic Edge | 狂信の塊 |
 | [オルペウス&「鬼火」](/ja/agents/orphie-and-magus/) | 炎 | 高次元データ：穢れた鞘翅 | スカーレットエンジン |
+| [狛野真斗](/ja/agents/manato/) | 炎 | 高次元データ：夢蝕む残鉄 | 真紅の晶刺 |
+| [リュシア](/ja/agents/lucia/) | エーテル | 高次元データ：夢蝕む残鉄 | 真紅の晶刺 |
 | [イドリー](/ja/agents/yidhari/) | 氷 | 高次元データ：夢蝕む残鉄 | 真紅の晶刺 |
 | [ダイアリン](/ja/agents/dialyn/) | 物理 | 高次元データ：奇襲する魅影 | 再創の遺殻 |
 | [盤岳](/ja/agents/banyue/) | 炎 | 高次元データ：穢れた鞘翅 | 真紅の晶刺 |
+| [照](/ja/agents/zhao/) | 氷 | 高次元データ：蝕まれた刺 | 結晶化沈殿物 |
+| [葉瞬光](/ja/agents/ye-shunguang/) | 物理 | 高次元データ：蝕まれた刺 | 結晶化沈殿物 |
 | [アリア](/ja/agents/aria/) | エーテル | 高次元データ：拳、墜つ | 結晶化沈殿物 |
 | [シーシィア](/ja/agents/cissia/) | 電気 | 高次元データ：穢れた血塗れ羽 | 再創の遺殻 |
 | [プロメイア](/ja/agents/promeia/) | 氷 | Higher Dimensional Data: Toxic Edge | 餓狼の棘 |

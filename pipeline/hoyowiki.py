@@ -390,9 +390,10 @@ def materials_of(reading, report, slug):
     one of them was read wrong, or the source links it wrong, and which item it stands for is unknown)."""
     def cells(row):
         """The cells after the label, without blank cells before the first one with items or after the last
-        (an edition can give a blank Lv. 1 cell, another none). A count that is not a number is None."""
+        (an edition can give a blank Lv. 1 cell, another none). A count that is not a number is None, and a
+        cell with an icon whose entry was not read is None."""
         out = [sorted([e, int(n.replace(",", "")) if re.fullmatch(r"[\d,]+", n or "") else None] for e, n in c["items"])
-               if isinstance(c, dict) else None for c in row[1:]]
+               if isinstance(c, dict) and all(e for e, _ in c["items"]) else None for c in row[1:]]
         while out and out[0] is None:
             out.pop(0)
         while out and out[-1] is None:

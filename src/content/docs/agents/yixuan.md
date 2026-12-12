@@ -573,6 +573,9 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | A | 5,000 |  |
 | B | 12,000 | Higher Dimensional Data: Miasmic Elytron ×2 |
 | C | 28,000 | Higher Dimensional Data: Miasmic Elytron ×4 |
+| D | 60,000 | Exuvia of Refinement ×2, Higher Dimensional Data: Miasmic Elytron ×9 |
+| E | 100,000 | Exuvia of Refinement ×3, Higher Dimensional Data: Miasmic Elytron ×15 |
+| F | 200,000 | Exuvia of Refinement ×4, Higher Dimensional Data: Miasmic Elytron ×30 |
 
 ## Mindscape Cinema
 

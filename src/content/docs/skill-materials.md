@@ -101,12 +101,18 @@ sources:
 | [Soldier 0 - Anby](/agents/soldier-0-anby/) | Electric | Higher Dimensional Data: Mortal Cleave | Living Drive |
 | [Trigger](/agents/trigger/) | Electric | Higher Dimensional Data: Mortal Cleave | Ferocious Grip |
 | [Vivian](/agents/vivian/) | Ether | Higher Dimensional Data: Thunderous Dragon | Sycophant's Refinement |
+| [Yixuan](/agents/yixuan/) | Ether | Higher Dimensional Data: Miasmic Elytron | Exuvia of Refinement |
+| [Pan Yinhu](/agents/pan-yinhu/) | Physical | Higher Dimensional Data: Miasmic Elytron | Exuvia of Refinement |
 | [Yuzuha](/agents/yuzuha/) | Physical | Higher Dimensional Data: Toxic Edge | Sycophant's Refinement |
 | [Alice](/agents/alice/) | Physical | Higher Dimensional Data: Toxic Edge | Sycophant's Refinement |
 | [Orphie & Magus](/agents/orphie-and-magus/) | Fire | Higher Dimensional Data: Miasmic Elytron | Scarlet Engine |
+| [Manato](/agents/manato/) | Fire | Higher Dimensional Data: Corrupted Dreamsteel | Crimson Miasma Spike |
+| [Lucia](/agents/lucia/) | Ether | Higher Dimensional Data: Corrupted Dreamsteel | Crimson Miasma Spike |
 | [Yidhari](/agents/yidhari/) | Ice | Higher Dimensional Data: Corrupted Dreamsteel | Crimson Miasma Spike |
 | [Dialyn](/agents/dialyn/) | Physical | Higher Dimensional Data: Stealth Phantom | Exuvia of Refinement |
 | [Banyue](/agents/banyue/) | Fire | Higher Dimensional Data: Miasmic Elytron | Crimson Miasma Spike |
+| [Zhao](/agents/zhao/) | Ice | Higher Dimensional Data: Spiked Corruption Core | Clouded Crystalline Substance |
+| [Ye Shunguang](/agents/ye-shunguang/) | Physical | Higher Dimensional Data: Spiked Corruption Core | Clouded Crystalline Substance |
 | [Aria](/agents/aria/) | Ether | Higher Dimensional Data: Falling Fist | Clouded Crystalline Substance |
 | [Cissia](/agents/cissia/) | Electric | Higher Dimensional Data: Bloodstained Miasma Feather | Exuvia of Refinement |
 | [Promeia](/agents/promeia/) | Ice | Higher Dimensional Data: Toxic Edge | Marrow-Draining Thorn |
