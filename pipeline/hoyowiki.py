@@ -926,7 +926,7 @@ SKILLMAT_LABELS = {
     "attribute": {"en": "Attribute", "zh-tw": "屬性", "ja": "属性", "ko": "속성"},
     "agent": {"en": "Agent", "zh-tw": "代理人", "ja": "エージェント", "ko": "에이전트"},
     "chip": {"en": "{} chip", "zh-tw": "{} 晶片", "zh-cn": "{} 芯片", "ja": "{}のチップ", "ko": "{} 칩"},
-    "data": {"en": "Higher Dimensional Data", "zh-tw": "高維資料", "ja": "高次元データ", "ko": "고차원 데이터"},
+    "data": {"en": "Higher Dimensional Data", "zh-tw": "高維資料", "zh-cn": "高维数据", "ja": "高次元データ", "ko": "고차원 데이터"},
     "other": {"en": "Other material", "zh-tw": "其他材料", "ja": "その他の素材", "ko": "기타 재료"},
     "total1": {"en": "Total, one skill", "zh-tw": "合計（一項技能）", "ja": "合計（スキル1つ）", "ko": "합계 (스킬 1개)"},
     "total5": {"en": "Total, five skills", "zh-tw": "合計（五項技能）", "ja": "合計（スキル5つ）", "ko": "합계 (스킬 5개)"},
@@ -934,7 +934,8 @@ SKILLMAT_LABELS = {
 }
 # The first core material's name starts with this in each edition (the column is named by it).
 def _slab(name, lab):
-    """A label of the skill material page; the zh-cn edition names the chips 芯片, which no conversion of 晶片 gives."""
+    """A label of the skill material page; the zh-cn edition names the chips 芯片 and the data 高维数据, which no conversion
+    of 晶片 and 高維資料 gives."""
     t = SKILLMAT_LABELS[name]
     return t["zh-cn"] if lab == "zh-cn" and "zh-cn" in t else lab_of(t, lab)
 
