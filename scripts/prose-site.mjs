@@ -6,7 +6,8 @@
 //   blockquotes, which prose-review.mjs leaves out already; the titles of the official video posts,
 //   which an agent page links as its edition gives them (records/agents.json, pipeline/news.py), are
 //   skipped here, and so are the names read from HoYoWiki (records/hoyowiki.json): skill, Mindscape Cinema,
-//   material and enemy names (the promotion material page's seal names included) and the multiplier row labels,
+//   material and enemy names (the promotion material page's seal names and the skill material page's item names included)
+//   and the multiplier row labels,
 //   which the pages give as each edition writes them.
 
 import { readFileSync, existsSync } from 'node:fs';
@@ -35,6 +36,8 @@ export default {
 		if (e) return hwNames(null, KEY[e[1]] ?? 'en');
 		const mt = String(path).match(/^(?:(zh-tw|zh-cn|ja|ko)\/)?materials\/?$/);
 		if (mt && HW) return Object.values(HW.promotion).flatMap((g) => g.steps.map((st) => st.item[KEY[mt[1]] ?? 'en'] ?? st.item.en));
+		const sm = String(path).match(/^(?:(zh-tw|zh-cn|ja|ko)\/)?skill-materials\/?$/);
+		if (sm && HW) return Object.values(HW.items).filter((n) => n.en !== 'Denny').map((n) => n[KEY[sm[1]] ?? 'en'] ?? n.en);
 		const m = String(path).match(/^(?:(zh-tw|zh-cn|ja|ko)\/)?agents\/([a-z0-9-]+)\/?$/);
 		const agent = m && AGENTS.find((a) => a.slug === m[2]);
 		const k = m ? KEY[m[1]] ?? 'en' : 'en';

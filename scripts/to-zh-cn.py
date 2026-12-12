@@ -10,7 +10,8 @@
 # Source URLs are kept as they are. An agent page's introduction, Agent Record and official videos are not
 # converted: they are replaced by what the official site's zh-cn edition gives (records/agents.json,
 # pipeline/intro.py, pipeline/news.py). Its skills, Mindscape Cinema and promotion materials, the enemy list
-# and the seal names of the promotion material page are replaced by what HoYoWiki's zh-cn edition gives (records/hoyowiki.json, pipeline/hoyowiki.py).
+# and the seal names of the promotion material page and the body of the skill material page are replaced by what HoYoWiki's zh-cn
+# edition gives (records/hoyowiki.json, pipeline/hoyowiki.py).
 # OpenCC's phrase mode (tw2sp) is not used: it rewrites game terms.
 
 import glob
@@ -83,6 +84,12 @@ def hoyowiki_cn(rel, body):
     if rel == 'enemies.md':
         # The whole body is the list.
         return '\n' + '\n'.join(hw.enemies_body(HW['enemies'], 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw'])))
+    if rel == 'skill-materials.md':
+        # The whole body is written from the record: item names from the zh-cn edition, or English where it has none.
+        agents = json.load(open(os.path.join(RECORDS, 'agents.json'), encoding='utf-8'))
+        facts = hw.skill_material_facts(HW_BY_SLUG, agents)
+        return '\n' + '\n'.join(hw.skill_materials_body(facts, HW['items'], agents, 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw']),
+                                                        lambda a: f"[{conv(a['name']['zh-tw'])}](/zh-cn/agents/{a['slug']}/)", lambda x: f'Lv.{x}'))
     if rel == 'materials.md':
         # The seal table: names from the zh-cn edition, or English where it has none.
         heading = cc.convert('## 各特性的認證章')
@@ -126,6 +133,7 @@ def videos_cn(rel, body):
 VOC = [
     ('驅動光碟', '驱动盘'), ('機率', '概率'), ('伺服器', '服务器'), ('透過', '通过'), ('介面', '界面'),
     ('資訊', '信息'), ('網路', '网络'), ('預設', '默认'), ('帳號', '账号'), ('登入', '登录'), ('自訂', '自定义'),
+    ('晶片', '芯片'),  # HoYoWiki's zh-cn edition: 基础物理芯片 for 基礎物理晶片
 ]
 
 
