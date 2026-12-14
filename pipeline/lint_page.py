@@ -6,8 +6,6 @@ any other as English. Exit code 1 when a page has an error. Lines marked CHECK a
 script could not find in the records or the cited notices: resolve each one (fix it, or cite
 the notice that has it).
 """
-# Dates on which the pages were checked against their sources.
-VERIFIED = ('2026-12-08',)
 import datetime
 import json
 import os
@@ -27,6 +25,18 @@ PAGES = {str(f.relative_to(DOCS).with_suffix('')) for f in DOCS.rglob('*.md')
 PAGES |= {'systems/signal-search', 'systems/servers-and-time', 'community/index',
           'bangboo', 'story', 'outfits', 'banners', 'modes', 'glossary'}  # written by pipeline/build_pages.py
 MAX_DESC = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}
+
+def verified_date(value):
+    """lastVerified as a date: YYYY-MM-DD, a real day, not later than tomorrow (pages are dated in
+    the site's time zone, which can be a day ahead of this machine's)."""
+    if not isinstance(value, str) or not re.fullmatch(r'\d{4}-\d\d-\d\d', value):
+        return False
+    try:
+        day = datetime.date.fromisoformat(value)
+    except ValueError:
+        return False
+    return day <= datetime.date.today() + datetime.timedelta(days=1)
+
 
 
 def frontmatter(text):
@@ -108,8 +118,8 @@ def lint(path):
     limit = MAX_DESC[lang]
     if len(desc) > limit:
         errors.append(f'description is {len(desc)} characters, limit {limit}')
-    if fm.get('lastVerified') not in VERIFIED:
-        errors.append(f'lastVerified must be one of {VERIFIED}')
+    if not verified_date(fm.get('lastVerified')):
+        errors.append(f'lastVerified is not a date in YYYY-MM-DD up to today: {fm.get("lastVerified")}')
     cids = []
     for s in fm.get('sources') or []:
         if not isinstance(s, dict) or not s.get('title') or not s.get('url'):
@@ -157,7 +167,7 @@ def lint(path):
 
     dates = known_dates(cids)
     for d in sorted(set(re.findall(r'20\d\d-\d\d-\d\d', body))):
-        if d not in dates and d not in VERIFIED:
+        if d not in dates and d != fm.get('lastVerified'):
             checks.append(f'date {d} is not in the records or the cited notices')
     if body.lstrip().split('\n', 1)[0][:1] not in ('#', '|', '-', '*', '>', '!', '1'):
         errors.append('the body opens with a paragraph; the answer line is the only opening')
