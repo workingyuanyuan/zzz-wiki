@@ -44,6 +44,7 @@
 //     and the enemy list, hold the names of records/hoyowiki.json in their language's edition, and
 //     nothing else under those headings.
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
+// Heading levels: h2, h3 and h4 get smaller in that order at every width (scripts/check-headings.mjs).
 //
 // Speed (scripts/check-pool.mjs): the checks that parse a page's HTML (1-5, 11, and the page side of
 // 15-18) run in worker threads, and their result is kept under a hash of the page's files, its
@@ -59,6 +60,7 @@ import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPa
 import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages, readPending } from '../src/lib/content-index.mjs';
 import { checkFound, headFacts } from './check-found.mjs';
+import { checkHeadings } from './check-headings.mjs';
 import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes, checkCommunity } from './check-page-text.mjs';
 import { checkProse } from './prose-review.mjs';
 import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
@@ -1061,6 +1063,7 @@ async function main() {
 	failures.push(...prose);
 
 	checkFound(DIST, pages, fail, { heads });
+	checkHeadings(fail);
 	cache.save();
 	console.log(`note: ${work.length - todo.length} of ${work.length} page checks came from the cache (node_modules/.cache/check-dist/; CHECK_CACHE=0 runs them all)`);
 
