@@ -1,76 +1,48 @@
 ---
 title: "Soldier 11 guide"
-description: "Bilibili creators' advice on Soldier 11: pulls and Mindscape Cinema, W-Engines and Drive Discs, teams, play."
+description: "Bilibili creators' advice on Soldier 11: W-Engines and Drive Discs, teams, play."
 aliases:
   - "「11號」攻略"
   - "「11号」攻略"
   - "「11호」 공략"
-appliesTo: "Version 2.5, CN server; 1 guide by 毕加丶 (Bilibili, published 2026-01-07; read 2026-12-08)"
-lastVerified: 2026-12-08
+appliesTo: "Version 3.4, CN server; 1 guide by 灵泉laiy (Bilibili, published 2026-12-11; read 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
-  - title: "【11号】偷偷比肩限定，传奇成长系喝汤王！加强版超详细攻略！音擎/驱动/主词条/配队/实战 (Bilibili, 毕加丶, 2026-01-07)"
-    url: https://www.bilibili.com/video/BV1i2qMBCEvJ/
+  - title: "【绝区零/完全解析】11号超详细潜能激发攻略 (Bilibili, 灵泉laiy, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV1g2khzhE7p/
 ---
-
-## Pulls and Mindscape Cinema
-
-| Advice ([毕加丶](https://www.bilibili.com/video/BV1i2qMBCEvJ/)) |
-| --- |
-| Soldier 11 has kept getting buffs, so if you like the agent, you can invest in Soldier 11 and keep using the agent. |
 
 ## W-Engines and Drive Discs
 
-| W-Engines ([毕加丶](https://www.bilibili.com/video/BV1i2qMBCEvJ/)) | Heartstring Nocturne, The Brimstone, Myriad Eclipse, Starlight Engine |
+| W-Engines ([灵泉laiy](https://www.bilibili.com/video/BV1g2khzhE7p/)) | The Brimstone, Cannon Rotor, Marcato Desire, Starlight Engine |
 | --- | --- |
-| 4-piece set | Hormone Punk or Puffer Electro or Inferno Metal |
-| 2-piece set | Puffer Electro |
-| Note | Main stats: ATK on slot 6; PEN Ratio or ATK on slot 5; CRIT Rate, CRIT DMG or ATK on slot 4. 2-piece: PEN Ratio (Puffer Electro) or a CRIT set. Target: CRIT Rate at 100%, then ATK and CRIT DMG as high as you can |
-
-|  | 毕加丶 |
-| --- | --- |
-| Tip | On the creator's card: Woodpecker Electro only with especially good pieces, since it needs its stacks kept up; Astral Voice costs total stats and its DMG Bonus is diluted. |
-| Tip | Inferno Metal gives the most useful stats and in theory is still the best set, though enemies' Anomaly bars got much tougher: use it with Lighter in the team plus a Fire Bangboo or similar; without a Fire teammate, take the other two sets. |
-| Tip | Hormone Punk is the general pick: its uptime is a problem, but without better Drive Discs it is acceptable even ignoring uptime, as for Evelyn. |
-| Tip | With Dialyn on the team, Puffer Electro is the most recommended: Dialyn's Chain Attack into Ultimate gives Soldier 11 the full set effect in the Stun burst without special technique. |
-| Reason | The creator does not recommend Dawn's Bloom beyond a stopgap: it boosts only Basic Attack DMG, while Skills, Chain Attacks and Ultimates deal much of the Stun-burst damage, and its large DMG Bonus is diluted. |
-| Reason | The creator's reason to fill CRIT Rate first: Soldier 11 gets a great deal of CRIT DMG from many sources (the card lists a teammate's King of the Summit, the environment, supports' own kits and their W-Engines), so only a full CRIT Rate makes the most of it. |
-| Tip | W-Engine order: Heartstring Nocturne, the signature of fellow Fire Attack agent Evelyn; then a high-Phase The Brimstone; if Ye Shunguang has your The Brimstone, another limited S-Rank signature such as Myriad Eclipse; failing all, Starlight Engine. |
+| 4-piece set | Inferno Metal or Puffer Electro |
+| 2-piece set | Woodpecker Electro or Puffer Electro or Branch & Blade Song |
+| Note | for free-to-play players, first choice the signature The Brimstone; the Battle Pass W-Engine Cannon Rotor also works; failing these, the max-refinement Marcato Desire given in an earlier event, or the free Starlight Engine from the toy shop. Drive Discs, main stats: CRIT Rate or CRIT DMG on slot 4, PEN Ratio or Fire DMG on slot 5, ATK on slot 6; sub-stats: CRIT Rate and CRIT DMG above ATK, ATK at or above PEN |
 
 ## Teams and rotations
 
-|  | [毕加丶](https://www.bilibili.com/video/BV1i2qMBCEvJ/) |
+### Soldier 11, Ju Fufu, Astra Yao
+
+|  | [灵泉laiy](https://www.bilibili.com/video/BV1g2khzhE7p/) |
 | --- | --- |
-| Tip | The Stun slot can also take Dialyn, whose Stun output is more than enough. |
+| Members | [Soldier 11](/agents/soldier-11/) + [Ju Fufu](/agents/ju-fufu/) + [Astra Yao](/agents/astra-yao/) |
+| Note | the team the creator uses for the demonstration, and the first of the creator's recommended teams |
+| Rotation | Open by tapping E with Astra Yao to start her performance, which raises the whole team's damage; then switch to Soldier 11 and tap E to start the fire blades. |
+| Rotation | Then have Soldier 11 block the enemy's red-flash attacks with the charged stance as much as possible; on a yellow flash, switch to Ju Fufu to parry. |
+| Rotation | Once the enemy is Stunned, have Soldier 11 use two Chain Attacks in turn, then Basic Attack until all the fire blades are spent, and use the Ultimate when it is ready. |
 
-### Soldier 11, Lighter, Astra Yao
+### Soldier 11, Koleda, Nicole
 
-|  | 毕加丶 |
+|  | 灵泉laiy |
 | --- | --- |
-| Members | [Soldier 11](/agents/soldier-11/) + [Lighter](/agents/lighter/) or [Dialyn](/agents/dialyn/) or [Trigger](/agents/trigger/) or [Qingyi](/agents/qingyi/) or [Ju Fufu](/agents/ju-fufu/) + [Astra Yao](/agents/astra-yao/) or [Lucy](/agents/lucy/) or [Nicole](/agents/nicole/) or [Caesar](/agents/caesar/) |
-| Note | one Stun agent plus one support, or simply two strong supports; the creator's reason: Soldier 11 is a standard Attack agent that benefits from DMG Bonus, ATK and Stun DMG multipliers, which very many agents provide |
-
-### Soldier 11, Lighter, Astra Yao
-
-|  | 毕加丶 |
-| --- | --- |
-| Members | [Soldier 11](/agents/soldier-11/) + [Lighter](/agents/lighter/) + [Astra Yao](/agents/astra-yao/) |
-| Note | a classic standard strong team for Soldier 11, tested over many versions |
-
-### Soldier 11, Dialyn, Lucy
-
-|  | 毕加丶 |
-| --- | --- |
-| Members | [Soldier 11](/agents/soldier-11/) + [Dialyn](/agents/dialyn/) + [Lucy](/agents/lucy/) |
-| Note | the creator's demo team against the tougher Wandering Hunter; the creator says Lighter suits that fight better as a teammate than Dialyn |
-| Rotation | Stun burst: just before the Stun, Dialyn uses three EX Special Attacks and Lucy refreshes the buff; then Dialyn opens with Chain Attack into Ultimate, and Soldier 11 enters with the Ultimate, triggering Puffer Electro. |
-| Rotation | Outside Stun: parry whenever possible, mixing in Lucy's EX Special Attack (the boar, for ATK) and Dialyn's EX Special Attack, while Soldier 11 lands timed fire-blade Basic Attacks and builds resources for the next Stun. |
+| Members | [Soldier 11](/agents/soldier-11/) + [Koleda](/agents/koleda/) + [Nicole](/agents/nicole/) |
+| Note | the second team the creator recommends |
 
 ## Skills and play
 
-|  | [毕加丶](https://www.bilibili.com/video/BV1i2qMBCEvJ/) |
+|  | [灵泉laiy](https://www.bilibili.com/video/BV1g2khzhE7p/) |
 | --- | --- |
-| Tip | When fire blades are available, timed Basic Attack presses let Soldier 11 attack faster. |
-| Tip | After the buff, red-flash attacks need not be dodged first: the new charged Basic Attack blocks damage, and EX Special Attack, Chain Attack and Ultimate each give one automatic parry. |
-| Tip | In the Stun window, land the enhanced fire blade after every Ultimate and Chain Attack; one Stun usually fits three of them. |
-| Tip | After the buff, Soldier 11's burst capability has risen notably. |
+| Reason | After the Potential Awakening, use Soldier 11's charged stance (held Basic Attack) often to block enemy attacks. The creator's reason: its follow-up gives a few more fire blades, a higher payoff than a plain Dodge Counter. |
+| Tip | Skills: the Core Skill must be maxed; Basic Attack, Special Attack and Ultimate as high as possible when resources allow; Dodge and Assist at level 6 or above is enough. |

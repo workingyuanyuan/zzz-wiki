@@ -28813,6 +28813,574 @@
    "agent": "真斗",
    "role": "damage",
    "value": "T4"
+  },
+  {
+   "source": "lingquan-soldier-11-3.4",
+   "kind": "reason",
+   "at": 131,
+   "topic": "play",
+   "text": {
+    "en": "After the Potential Awakening, use {agent:「11号」}'s charged stance (held Basic Attack) often to block enemy attacks. The creator's reason: its follow-up gives a few more fire blades, a higher payoff than a plain Dodge Counter.",
+    "zh-tw": "潛能激發後，實戰中多用{agent:「11号」}長按普通攻擊的蓄力架勢來格擋敵人的攻擊。創作者的理由：之後的追擊能多打出幾次火刀，收益比單純的閃避反擊高一些。",
+    "ja": "潜在覚醒後は、{agent:「11号」}の通常攻撃長押しの溜め構えを多用して敵の攻撃をガードする。投稿者の理由：その後の追撃で炎の斬撃を何回か多く出せるので、単純な回避反撃より得が大きい。",
+    "ko": "잠재 각성 후에는 {agent:「11号」}의 일반 공격을 길게 눌러 모으는 자세를 자주 써서 적의 공격을 막는다. 제작자의 이유: 그 뒤의 추가 공격으로 화염 베기를 몇 번 더 낼 수 있어 단순한 회피 반격보다 이득이 크다."
+   }
+  },
+  {
+   "source": "lingquan-soldier-11-3.4",
+   "kind": "team",
+   "at": 158,
+   "key": "11号橘福福耀嘉音",
+   "label": {
+    "en": "Soldier 11, Ju Fufu, Astra Yao",
+    "zh-tw": "「11號」橘福福耀嘉音",
+    "ja": "「11号」・橘福福・アストラ",
+    "ko": "「11호」·귤복복·아스트라"
+   },
+   "members": [
+    [
+     "「11号」"
+    ],
+    [
+     "橘福福"
+    ],
+    [
+     "耀嘉音"
+    ]
+   ],
+   "note": {
+    "en": "the team the creator uses for the demonstration, and the first of the creator's recommended teams",
+    "zh-tw": "創作者用來演示實戰用法的隊伍，也是創作者推薦的第一組隊伍",
+    "ja": "投稿者が実戦の使い方の実演に使う編成で、投稿者が勧める編成の一つ目でもある",
+    "ko": "제작자가 실전 사용법 시연에 쓰는 파티이자, 제작자가 추천하는 첫 번째 파티"
+   }
+  },
+  {
+   "source": "lingquan-soldier-11-3.4",
+   "kind": "rotation",
+   "team": "11号橘福福耀嘉音",
+   "at": 163,
+   "text": {
+    "en": "Open by tapping E with {agent:耀嘉音} to start her performance, which raises the whole team's damage; then switch to {agent:「11号」} and tap E to start the fire blades.",
+    "zh-tw": "開局先用{agent:耀嘉音}點按 E 鍵進入駐唱狀態，為全隊角色增傷；之後切換到{agent:「11号」}進場，點按 E 鍵開始打出火刀。",
+    "ja": "開幕は{agent:耀嘉音}で E を押して演奏状態に入り、チーム全員の与ダメージを上げる。次に{agent:「11号」}に替えて E を押し、炎の斬撃を出し始める。",
+    "ko": "개막에 {agent:耀嘉音}로 E를 눌러 공연 상태에 들어가 파티 전원의 피해를 올린다. 이어서 {agent:「11号」}로 바꿔 E를 눌러 화염 베기를 내기 시작한다."
+   }
+  },
+  {
+   "source": "lingquan-soldier-11-3.4",
+   "kind": "rotation",
+   "team": "11号橘福福耀嘉音",
+   "at": 171,
+   "text": {
+    "en": "Then have {agent:「11号」} block the enemy's red-flash attacks with the charged stance as much as possible; on a yellow flash, switch to {agent:橘福福} to parry.",
+    "zh-tw": "之後盡可能讓{agent:「11号」}用蓄力架勢格擋敵人的紅光攻擊；敵人閃黃光時就切{agent:橘福福}彈刀。",
+    "ja": "その後はできるだけ{agent:「11号」}の溜め構えで敵の赤い光の攻撃をガードし、黄色い光のときは{agent:橘福福}に替えてパリィする。",
+    "ko": "그다음 되도록 {agent:「11号」}의 모으는 자세로 적의 붉은 빛 공격을 막고, 노란 빛일 때는 {agent:橘福福}로 바꿔 패링한다."
+   }
+  },
+  {
+   "source": "lingquan-soldier-11-3.4",
+   "kind": "rotation",
+   "team": "11号橘福福耀嘉音",
+   "at": 178,
+   "text": {
+    "en": "Once the enemy is Stunned, have {agent:「11号」} use two Chain Attacks in turn, then Basic Attack until all the fire blades are spent, and use the Ultimate when it is ready.",
+    "zh-tw": "敵人失衡後，讓{agent:「11号」}依次打出兩次連攜技，之後普通攻擊把火刀次數全部打出，有終結技就開終結技。",
+    "ja": "敵がブレイクしたら{agent:「11号」}に連携スキルを2回続けて出させ、その後通常攻撃で炎の斬撃を使い切り、終結スキルがあれば使う。",
+    "ko": "적이 그로기가 되면 {agent:「11号」}가 콤보 스킬을 차례로 두 번 쓰게 하고, 그다음 일반 공격으로 화염 베기를 모두 쓰며, 궁극기가 있으면 쓴다."
+   }
+  },
+  {
+   "source": "lingquan-soldier-11-3.4",
+   "kind": "build",
+   "at": 246,
+   "wengines": [
+    "硫磺石",
+    "加农转子",
+    "强音热望",
+    "星徽引擎"
+   ],
+   "disc4": [
+    "炎狱重金属",
+    "河豚电音"
+   ],
+   "disc2": [
+    "啄木鸟电音",
+    "河豚电音",
+    "折枝剑歌"
+   ],
+   "note": {
+    "en": "for free-to-play players, first choice the signature {weng:硫磺石}; the Battle Pass W-Engine {weng:加农转子} also works; failing these, the max-refinement {weng:强音热望} given in an earlier event, or the free {weng:星徽引擎} from the toy shop. Drive Discs, main stats: CRIT Rate or CRIT DMG on slot 4, PEN Ratio or Fire DMG on slot 5, ATK on slot 6; sub-stats: CRIT Rate and CRIT DMG above ATK, ATK at or above PEN",
+    "zh-tw": "平民首選專屬音擎{weng:硫磺石}；大月卡音擎{weng:加农转子}也可以使用；以上都沒有的話，之前活動贈送的滿精煉音擎{weng:强音热望}，以及玩具店免費的{weng:星徽引擎}也可以使用。驅動光碟主屬性：4 號位暴擊率或暴擊傷害，5 號位穿透率或火屬性傷害加成，6 號位攻擊力；副屬性：暴擊率、暴擊傷害＞攻擊力≥穿透值",
+    "ja": "無課金なら第一候補はモチーフの{weng:硫磺石}。バトルパスの音動機{weng:加农转子}も使える。どれもなければ、以前のイベントで配られた改良ランク最大の{weng:强音热望}や、おもちゃ屋で無料の{weng:星徽引擎}でもよい。ドライバディスクはメインステータス：4番は会心率か会心ダメージ、5番は貫通率か炎属性ダメージ、6番は攻撃力。サブステータス：会心率・会心ダメージ＞攻撃力≧貫通値",
+    "ko": "무과금이라면 1순위는 전용 {weng:硫磺石}. 배틀 패스 W-엔진 {weng:加农转子}도 쓸 수 있다. 모두 없다면 예전 이벤트에서 준 최대 ★의 {weng:强音热望}나 장난감 가게에서 무료인 {weng:星徽引擎}도 된다. 드라이브 디스크는 메인 속성: 4번 치명타 확률 또는 치명타 피해, 5번 관통률 또는 불 속성 피해, 6번 공격력. 부속성: 치명타 확률·치명타 피해 > 공격력 ≥ 관통 수치"
+   }
+  },
+  {
+   "source": "lingquan-soldier-11-3.4",
+   "kind": "tip",
+   "at": 286,
+   "topic": "play",
+   "text": {
+    "en": "Skills: the Core Skill must be maxed; Basic Attack, Special Attack and Ultimate as high as possible when resources allow; Dodge and Assist at level 6 or above is enough.",
+    "zh-tw": "技能加點：核心技需要點滿；普通攻擊、特殊技、終結技在資源充足的情況下盡量都升滿；閃避和支援技 6 級以上即可。",
+    "ja": "スキル：コアスキルは最大まで。通常攻撃・特殊スキル・終結スキルは素材に余裕があればできるだけ最大に。回避と支援スキルはレベル6以上で十分。",
+    "ko": "스킬: 핵심 스킬은 최대로. 일반 공격·특수 스킬·궁극기는 재화가 충분하면 되도록 최대로. 회피와 지원 스킬은 6레벨 이상이면 된다."
+   }
+  },
+  {
+   "source": "lingquan-soldier-11-3.4",
+   "kind": "team",
+   "at": 303,
+   "key": "11号珂蕾妲妮可",
+   "label": {
+    "en": "Soldier 11, Koleda, Nicole",
+    "zh-tw": "「11號」珂蕾妲妮可",
+    "ja": "「11号」・クレタ・ニコ",
+    "ko": "「11호」·콜레다·니콜"
+   },
+   "members": [
+    [
+     "「11号」"
+    ],
+    [
+     "珂蕾妲"
+    ],
+    [
+     "妮可"
+    ]
+   ],
+   "note": {
+    "en": "the second team the creator recommends",
+    "zh-tw": "創作者推薦的第二組隊伍",
+    "ja": "投稿者が勧める二つ目の編成",
+    "ko": "제작자가 추천하는 두 번째 파티"
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "at": 13,
+   "topic": "gear",
+   "text": {
+    "en": "For {agent:挽昼}, CRIT DMG sub-stats are worth less than CRIT Rate and DEF% sub-stats; the creator's reason: an Armorer agent's critical damage value is fixed at a base 150%, so CRIT DMG is a wasted stat, and {agent:挽昼}'s conversion of CRIT DMG into CRIT Rate gains less than CRIT Rate itself.",
+    "zh-tw": "{agent:挽昼}的暴擊傷害副屬性不如暴擊率和大防禦副屬性；創作者的理由：鋒御角色的銳爆值固定為基礎 150%，暴傷其實是無效詞條，{agent:挽昼}雖能把暴擊傷害詞條轉成暴擊率，收益仍不如直接堆暴擊率。",
+    "ja": "{agent:挽昼}にとって会心ダメージのサブステータスは、会心率と防御力%のサブステータスより価値が低い。投稿者の理由：鋭御エージェントの会心時の倍率は基礎150%で固定なので会心ダメージは無駄なステータスで、{agent:挽昼}は会心ダメージを会心率に変換できるが、会心率を直接積むほどの伸びはない。",
+    "ko": "{agent:挽昼}에게 치명타 피해 부속성은 치명타 확률과 방어력% 부속성보다 가치가 낮다. 제작자의 이유: 단조 에이전트의 치명 피해 수치는 기본 150%로 고정이라 치명타 피해는 쓸모없는 스탯이고, {agent:挽昼}가 치명타 피해를 치명타 확률로 바꿀 수 있지만 치명타 확률을 직접 쌓는 것만 못하다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "at": 25,
+   "topic": "gear",
+   "text": {
+    "en": "CRIT Rate is the key stat for {agent:挽昼}: the higher the better, as the cap where more stops counting is hard to reach.",
+    "zh-tw": "暴擊率是{agent:挽昼}最關鍵的屬性：收益歸零的上限很難疊到，所以越高越好。",
+    "ja": "{agent:挽昼}にとって最も重要なステータスは会心率。伸びが止まる上限まで積むのは難しいので、高いほど良い。",
+    "ko": "{agent:挽昼}에게 가장 중요한 스탯은 치명타 확률이다. 효과가 사라지는 상한까지 쌓기는 어려우므로 높을수록 좋다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "gain",
+   "at": 263,
+   "item": {
+    "mindscape": 1
+   },
+   "value": {
+    "en": "a faster start, and a large improvement to everyday play",
+    "zh-tw": "加快啟動，大幅優化日常體驗",
+    "ja": "立ち上がりが速くなり、日常のプレイが大きく快適になる",
+    "ko": "시동이 빨라지고 일상 플레이가 크게 편해진다"
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "gain",
+   "at": 267,
+   "item": {
+    "mindscape": 2
+   },
+   "value": {
+    "en": "close to 25%, the largest gain of any of {agent:挽昼}'s Mindscape Cinemas",
+    "zh-tw": "接近 25%，是{agent:挽昼}提升最大的一個影畫",
+    "ja": "25%近く、{agent:挽昼}の心象映画で最も大きい伸び",
+    "ko": "25% 가까이, {agent:挽昼}의 형상 시네마 중 가장 큰 상승"
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "gain",
+   "at": 273,
+   "item": {
+    "mindscape": 6
+   },
+   "value": {
+    "en": "under 20% even counted generously, less than {ms:2}; {ms:3} to {ms:6} together about 40%, a very low return",
+    "zh-tw": "往高了算也不到 20%，甚至比{ms:2}還低；{ms:3}到{ms:6}四個影畫加起來約 40%，屬於非常低的一檔",
+    "ja": "高めに見積もっても20%未満で、{ms:2}より低い。{ms:3}〜{ms:6}の4つを合わせて約40%と、非常に低い部類",
+    "ko": "높게 잡아도 20% 미만으로 {ms:2}보다 낮다. {ms:3}~{ms:6} 네 개를 합쳐 약 40%로 매우 낮은 편"
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "at": 287,
+   "text": {
+    "en": "After getting {agent:挽昼}, the creator recommends {ms:1} before the signature W-Engine.",
+    "zh-tw": "拿到{agent:挽昼}本體之後，創作者推薦優先補{ms:1}，而不是專屬音擎。",
+    "ja": "{agent:挽昼}本体を入手した後は、モチーフ音動機より先に{ms:1}を勧める。",
+    "ko": "{agent:挽昼} 본체를 얻은 뒤에는 전용 W-엔진보다 {ms:1}을 먼저 권한다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "reason",
+   "at": 296,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's reason for {ms:1}: {agent:挽昼} gains 120 points of the resource on entering the field, so in everyday farming one enhanced Basic Attack on entry can end the fight, and defeating enemies gives a lot more.",
+    "zh-tw": "創作者推薦{ms:1}的理由：{agent:挽昼}進場就能獲得 120 點資源，日常刷本進場一個強化普攻就能直接結束戰鬥，擊敗敵人還能再拿大量資源。",
+    "ja": "{ms:1}を勧める理由：{agent:挽昼}は登場時に強化通常攻撃用のリソースを120持っているので、日常の周回では登場直後の強化通常攻撃1回で戦闘が終わることもあり、敵を倒すとさらに多く回復する。",
+    "ko": "{ms:1}을 권하는 이유: {agent:挽昼}는 등장 시 강화 일반 공격용 자원을 120 가지고 있어, 일상 파밍에서는 등장 직후 강화 일반 공격 한 번으로 전투가 끝나기도 하고, 적을 쓰러뜨리면 더 많이 채워진다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "reason",
+   "at": 308,
+   "topic": "gear",
+   "text": {
+    "en": "{ms:1} is clearly ahead of the signature W-Engine in daily farming and in Shiyu Defense's waves of small enemies; only in Deadly Assault's long single-target fights is the signature a few percent ahead.",
+    "zh-tw": "在日常刷本和式輿防衛戰這種多波次小怪的環境裡，{ms:1}的提升絕對比專武大；只有在危局強襲戰這種對單長軸的環境，專武會多出百分之幾。",
+    "ja": "日常の周回や雑魚ウェーブの多い式輿防衛戦では{ms:1}の方が明らかに上で、モチーフが数%上回るのは危局強襲戦のような単体相手の長期戦だけ。",
+    "ko": "일상 파밍과 잡몹 웨이브가 많은 시유 방어전에서는 {ms:1}이 확실히 앞서고, 전용 W-엔진이 몇 % 앞서는 것은 위험한 강습전 같은 단일 대상 장기전뿐이다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "at": 335,
+   "text": {
+    "en": "Taking {ms:1} first means one more S-Rank pull reaches {ms:2}, {agent:挽昼}'s largest gain.",
+    "zh-tw": "先抽{ms:1}的話，再加一金就能拿到{agent:挽昼}提升最大的{ms:2}。",
+    "ja": "先に{ms:1}を取れば、S級をもう1つ引くだけで{agent:挽昼}の最大の伸びである{ms:2}に届く。",
+    "ko": "{ms:1}을 먼저 얻으면 S급 하나만 더 뽑아 {agent:挽昼}의 가장 큰 상승인 {ms:2}에 닿는다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "reason",
+   "at": 343,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's reason for {ms:2}'s size: without it, only the enhanced Basic Attack's hit starts storing 60% of the key moves for the second Ultimate to release; with it, any move can start the storing, and any move can also store 30% of its value.",
+    "zh-tw": "創作者說明{ms:2}提升大的理由：原本要強化普攻命中後才會累積關鍵招式的 60%，由二段終結技引爆；有了{ms:2}之後任何招式都能開始累積，而且任何招式也都能累積 30% 的數值。",
+    "ja": "{ms:2}の伸びが大きい理由：本来は強化通常攻撃の命中後に限り、主要な技の60%が蓄積されて2段目の終結スキルで解放されるが、{ms:2}があればどの技でも蓄積が始まり、どの技も数値の30%を蓄積できる。",
+    "ko": "{ms:2}의 상승이 큰 이유: 원래는 강화 일반 공격이 적중한 뒤에만 주요 기술의 60%가 쌓여 2단 궁극기로 터지지만, {ms:2}가 있으면 어떤 기술로도 축적이 시작되고 어떤 기술이든 수치의 30%를 쌓을 수 있다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "at": 363,
+   "text": {
+    "en": "Pull order for {agent:挽昼}: {ms:1}, then {ms:2}, then the signature W-Engine {weng:蜃炎梦火}; beyond that the creator does not recommend pulling.",
+    "zh-tw": "{agent:挽昼}的補金順序：先抽{ms:1}，再抽{ms:2}，再抽專屬音擎{weng:蜃炎梦火}；再往上創作者就真的不推薦了。",
+    "ja": "{agent:挽昼}の課金順：{ms:1}、次に{ms:2}、次にモチーフ音動機{weng:蜃炎梦火}。それ以上は勧めない。",
+    "ko": "{agent:挽昼}의 투자 순서: {ms:1}, 다음 {ms:2}, 다음 전용 W-엔진 {weng:蜃炎梦火}. 그 이상은 권하지 않는다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "at": 395,
+   "topic": "gear",
+   "text": {
+    "en": "W-Engines against the signature {weng:蜃炎梦火} = 100%: {agent:克拉蕾}'s signature {weng:猩红渴望} about 90%, the best substitute; the New Eridu City Fund's {weng:血髓秘匣} at Phase 1 to 5 about 80% to 85%; the gadget store's {weng:喵运当头} at Phase 1 to 5 about 75% to 80%, the best free one; the event W-Engine {weng:烛光诡计} a little over 70%, the weakest but cheapest.",
+    "zh-tw": "音擎對比，以專屬{weng:蜃炎梦火}為 100%：{agent:克拉蕾}的專屬{weng:猩红渴望}約 90%，是最好的下位替代；麗都城募可兌換的{weng:血髓秘匣}精 1 到精 5 約 80%～85%；玩具店可兌換的{weng:喵运当头}精 1 到精 5 約 75%～80%，是不課金最好的選擇；活動贈送的{weng:烛光诡计}約 70% 多，最差但也最便宜。",
+    "ja": "音動機の比較（モチーフ{weng:蜃炎梦火}＝100%）：{agent:克拉蕾}のモチーフ{weng:猩红渴望}約90%で最良の代替、エリーファンドの{weng:血髓秘匣}は改良ランク1〜5で約80%〜85%、ホビーショップの{weng:喵运当头}は改良ランク1〜5で約75%〜80%と無課金で最良、イベント音動機{weng:烛光诡计}は70%強で最も弱いが最も安い。",
+    "ko": "W-엔진 비교(전용 {weng:蜃炎梦火}=100%): {agent:克拉蕾}의 전용 {weng:猩红渴望} 약 90%로 최고의 대체품, 리두 펀드의 {weng:血髓秘匣}는 ★1~★5에서 약 80%~85%, 장난감 가게의 {weng:喵运当头}는 ★1~★5에서 약 75%~80%로 무과금 최선, 이벤트 W-엔진 {weng:烛光诡计}는 70%대 초반으로 가장 약하지만 가장 싸다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "team",
+   "at": 432,
+   "key": "挽昼知更鸟击破",
+   "label": {
+    "en": "Sunbringer, support and Stun",
+    "zh-tw": "挽晝・支援・擊破",
+    "ja": "サンブリンガー・支援・撃破",
+    "ko": "태양을 가져온 자·지원·격파"
+   },
+   "members": [
+    [
+     "挽昼"
+    ],
+    [
+     "知更鸟",
+     "丽娜"
+    ],
+    [
+     "洛克茜",
+     "诺姆",
+     "橘福福",
+     "扳机",
+     "莱卡恩",
+     "珂蕾妲"
+    ]
+   ],
+   "note": {
+    "en": "{agent:知更鸟} for most players; Stun agents in the creator's tiers: {agent:洛克茜}, {agent:诺姆} and {agent:橘福福} top, {agent:扳机} middle, {agent:莱卡恩} and {agent:珂蕾妲} third",
+    "zh-tw": "常規玩家用{agent:知更鸟}；擊破依創作者的分檔：{agent:洛克茜}、{agent:诺姆}、{agent:橘福福}最高檔，{agent:扳机}中游，{agent:莱卡恩}和{agent:珂蕾妲}第三檔",
+    "ja": "ほとんどのプレイヤーは{agent:知更鸟}。撃破役は投稿者の段階順：{agent:洛克茜}・{agent:诺姆}・{agent:橘福福}が最上位、{agent:扳机}が中位、{agent:莱卡恩}と{agent:珂蕾妲}が第3段",
+    "ko": "대부분의 플레이어는 {agent:知更鸟}. 격파는 제작자의 등급 순: {agent:洛克茜}·{agent:诺姆}·{agent:橘福福} 최상위, {agent:扳机} 중위, {agent:莱卡恩}과 {agent:珂蕾妲} 3등급"
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "at": 434,
+   "topic": "teams",
+   "text": {
+    "en": "Support slot: {agent:知更鸟} at 0+0 is about equal to {agent:丽娜} at 1+1; {agent:丽娜} with {ms:1} and a high-Phase signature W-Engine can be used to push the ceiling, but most players should use {agent:知更鸟}.",
+    "zh-tw": "支援位：00 的{agent:知更鸟}約等於 11 的{agent:丽娜}；如果{agent:丽娜}有{ms:1}和高精煉專武，想追求上限也可以用，但大部分人還是推薦{agent:知更鸟}。",
+    "ja": "支援枠：0+0の{agent:知更鸟}は1+1の{agent:丽娜}とほぼ同等。{ms:1}と高改良ランクのモチーフを持つ{agent:丽娜}なら上限を狙って使えるが、大半の人には{agent:知更鸟}を勧める。",
+    "ko": "지원 자리: 0+0 {agent:知更鸟}는 1+1 {agent:丽娜}와 거의 같다. {ms:1}과 높은 재련의 전용 W-엔진을 가진 {agent:丽娜}라면 상한을 노려 쓸 수 있지만, 대부분에게는 {agent:知更鸟}를 권한다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "at": 448,
+   "topic": "teams",
+   "text": {
+    "en": "Stun agents in three tiers: top, {agent:洛克茜} with the signature W-Engine, {agent:诺姆} with the signature and {agent:橘福福} with {ms:1}, only a few percent apart; middle, {agent:扳机} with the signature, higher with {ms:1} and {ms:2}; third, {agent:莱卡恩} and {agent:珂蕾妲}.",
+    "zh-tw": "擊破角色分三檔：最高檔是有專武的{agent:洛克茜}、有專武的{agent:诺姆}和有{ms:1}的{agent:橘福福}，三者只差百分之幾；中游是有專武的{agent:扳机}，有{ms:1}和{ms:2}還能再往上；第三檔是{agent:莱卡恩}和{agent:珂蕾妲}。",
+    "ja": "撃破役は3段階：最上位はモチーフ持ちの{agent:洛克茜}、モチーフ持ちの{agent:诺姆}、{ms:1}の{agent:橘福福}で差は数%。中位はモチーフ持ちの{agent:扳机}で、{ms:1}と{ms:2}があればさらに上がる。第3段は{agent:莱卡恩}と{agent:珂蕾妲}。",
+    "ko": "격파 에이전트는 3등급: 최상위는 전용 W-엔진을 가진 {agent:洛克茜}, 전용을 가진 {agent:诺姆}, {ms:1} {agent:橘福福}로 차이는 몇 %뿐이다. 중위는 전용을 가진 {agent:扳机}로 {ms:1}과 {ms:2}가 있으면 더 오른다. 3등급은 {agent:莱卡恩}과 {agent:珂蕾妲}."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "at": 453,
+   "topic": "teams",
+   "text": {
+    "en": "For {agent:橘福福} in this team, {ms:1} matters and the signature W-Engine does not.",
+    "zh-tw": "這個隊伍裡的{agent:橘福福}，專武不重要，{ms:1}很重要。",
+    "ja": "この編成の{agent:橘福福}は、モチーフ音動機は重要でなく、{ms:1}が重要。",
+    "ko": "이 파티의 {agent:橘福福}는 전용 W-엔진은 중요하지 않고 {ms:1}이 중요하다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322087956177,
+   "text": {
+    "en": "The creator's pinned summary ranks {ms:2} above {ms:1} above the signature W-Engine, and puts the end point at 2+1.",
+    "zh-tw": "創作者置頂的總結：{ms:2}＞{ms:1}＞專武，2+1 到頭。",
+    "ja": "投稿者の固定コメントのまとめ：{ms:2}＞{ms:1}＞モチーフ音動機、2+1で打ち止め。",
+    "ko": "제작자의 고정 댓글 요약: {ms:2} > {ms:1} > 전용 W-엔진, 2+1에서 끝."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "reason",
+   "reply": 322098171873,
+   "topic": "gear",
+   "text": {
+    "en": "Asked why {ms:1} rather than the signature W-Engine: the creator's reason is that the signature is not overtuned.",
+    "zh-tw": "被問到為何推薦{ms:1}而非專武時，創作者的理由是專武真的不超模。",
+    "ja": "なぜモチーフ音動機でなく{ms:1}なのかと聞かれ、モチーフが飛び抜けて強くはないことを理由に挙げた。",
+    "ko": "왜 전용 W-엔진이 아니라 {ms:1}이냐는 질문에, 전용이 특별히 강하지 않다는 것을 이유로 들었다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "reason",
+   "reply": 322108974913,
+   "topic": "gear",
+   "text": {
+    "en": "Against picking the signature W-Engine over {ms:1} by default: {ms:1} makes everyday farming much smoother, enough to make {agent:挽昼} worth bringing out more often.",
+    "zh-tw": "針對「一命和專武無腦選專武」的說法，創作者認為{ms:1}讓日常刷本體驗好很多，平時會更願意把{agent:挽昼}拿出來玩。",
+    "ja": "{ms:1}とモチーフなら迷わずモチーフという意見に対し、{ms:1}があれば日常の周回がずっと快適で、{agent:挽昼}を普段から使いたくなるとしている。",
+    "ko": "{ms:1}과 전용이면 무조건 전용이라는 의견에 대해, {ms:1}이 있으면 일상 파밍이 훨씬 편해져 {agent:挽昼}를 평소에 더 자주 쓰게 된다고 본다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322098334529,
+   "text": {
+    "en": "{ms:1} first, and {ms:2} is easy to add afterwards.",
+    "zh-tw": "肯定是{ms:1}優先，而且之後也好補{ms:2}。",
+    "ja": "まず{ms:1}、その後{ms:2}も足しやすい。",
+    "ko": "먼저 {ms:1}, 그 뒤에 {ms:2}도 채우기 쉽다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322148193169,
+   "text": {
+    "en": "The creator recommends {ms:1} first to everyone, not only to players who own {agent:克拉蕾}'s signature W-Engine or the City Fund W-Engine; the gadget store's {weng:喵运当头} is enough.",
+    "zh-tw": "創作者這次推薦任何人都先抽{ms:1}，不限於有{agent:克拉蕾}專武或大月卡音擎的玩家；有玩具店可兌換的{weng:喵运当头}就行。",
+    "ja": "{agent:克拉蕾}のモチーフやエリーファンドの音動機を持つ人に限らず、誰にでも先に{ms:1}を勧める。ホビーショップの{weng:喵运当头}があれば十分。",
+    "ko": "{agent:克拉蕾}의 전용이나 리두 펀드 W-엔진이 있는 사람만이 아니라 누구에게나 {ms:1}을 먼저 권한다. 장난감 가게의 {weng:喵运当头}면 충분하다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322183555569,
+   "text": {
+    "en": "The creator grants that the signature W-Engine is cheaper to pull than {ms:1}, and leaves the choice to the player.",
+    "zh-tw": "創作者也承認專武會便宜一點，看個人選擇。",
+    "ja": "モチーフ音動機の方が{ms:1}より安く引けることは認め、選択は各自に任せている。",
+    "ko": "전용 W-엔진이 {ms:1}보다 싸게 뽑힌다는 점은 인정하며, 선택은 각자에게 맡긴다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322148576481,
+   "text": {
+    "en": "With {agent:挽昼} and {agent:知更鸟} at 0+0 and only one more S-Rank pull, the creator recommends {agent:挽昼}'s {ms:1}, and {ms:2} at a later rerun.",
+    "zh-tw": "00{agent:挽昼}、00{agent:知更鸟}只剩一金時，創作者推薦抽{agent:挽昼}的{ms:1}，復刻時再補{ms:2}。",
+    "ja": "{agent:挽昼}と{agent:知更鸟}が0+0でS級あと1つ分しかないなら、{agent:挽昼}の{ms:1}を引き、復刻で{ms:2}を足すことを勧める。",
+    "ko": "{agent:挽昼}와 {agent:知更鸟}가 0+0이고 S급 하나만 더 뽑을 수 있다면, {agent:挽昼}의 {ms:1}을 뽑고 복각 때 {ms:2}를 채우라고 권한다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "reply": 322160292337,
+   "topic": "gear",
+   "text": {
+    "en": "Use the better W-Engine of those you have; the City Fund's {weng:血髓秘匣} is stronger than the gadget store's {weng:喵运当头}.",
+    "zh-tw": "有哪個音擎更好就用哪個；大月卡的{weng:血髓秘匣}強於玩具店的{weng:喵运当头}。",
+    "ja": "持っている音動機のうち良い方を使う。エリーファンドの{weng:血髓秘匣}はホビーショップの{weng:喵运当头}より強い。",
+    "ko": "가진 W-엔진 중 더 좋은 것을 쓴다. 리두 펀드의 {weng:血髓秘匣}가 장난감 가게의 {weng:喵运当头}보다 강하다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322183609873,
+   "text": {
+    "en": "With {agent:挽昼} at 1+0, go to 2+0 rather than 1+1.",
+    "zh-tw": "{agent:挽昼} 10 的情況，肯定是補到 20，而不是 11。",
+    "ja": "{agent:挽昼}が1+0なら、1+1ではなく2+0にする。",
+    "ko": "{agent:挽昼}가 1+0이라면 1+1이 아니라 2+0으로 간다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322372493297,
+   "text": {
+    "en": "With {agent:挽昼} at 0+1 and {agent:知更鸟} at 0+0, take {agent:挽昼} to 2+1 first if you can, before {agent:知更鸟}'s signature W-Engine.",
+    "zh-tw": "01{agent:挽昼}、00{agent:知更鸟}的情況，有能力的話肯定先把{agent:挽昼}抽到 21，再考慮{agent:知更鸟}專武。",
+    "ja": "{agent:挽昼}が0+1、{agent:知更鸟}が0+0なら、できるだけ先に{agent:挽昼}を2+1にし、{agent:知更鸟}のモチーフはその後。",
+    "ko": "{agent:挽昼} 0+1, {agent:知更鸟} 0+0이라면 가능한 한 먼저 {agent:挽昼}를 2+1로 만들고, {agent:知更鸟}의 전용은 그 뒤다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322108386321,
+   "text": {
+    "en": "In version 3.4, past {agent:挽昼} 2+1, further pulls go only to {agent:知更鸟}, signature W-Engine first.",
+    "zh-tw": "以 3.4 版本而言，{agent:挽昼} 21 之後再往上加，確實只能加在{agent:知更鸟}身上，先抽專武。",
+    "ja": "バージョン3.4では、{agent:挽昼}が2+1になった後の上積みは{agent:知更鸟}だけで、まずモチーフ音動機。",
+    "ko": "3.4 버전 기준으로 {agent:挽昼} 2+1 이후의 추가 투자는 {agent:知更鸟}에게만 하며, 전용 W-엔진이 먼저다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322148460065,
+   "text": {
+    "en": "At {agent:挽昼} 2+1, {agent:知更鸟}'s signature W-Engine is not needed: in version 3.4, 2+1 is strong enough, and the creator sees no need to take the risk.",
+    "zh-tw": "{agent:挽昼} 21 時{agent:知更鸟}專武不是必要的：以 3.4 版本而言 21 的強度完全夠了，創作者認為不需要冒這個險。",
+    "ja": "{agent:挽昼}が2+1なら{agent:知更鸟}のモチーフは必須ではない。バージョン3.4では2+1で強さは十分で、投稿者はそのリスクを取る必要はないとみる。",
+    "ko": "{agent:挽昼} 2+1이면 {agent:知更鸟}의 전용은 필수가 아니다. 3.4 버전에서는 2+1로 충분히 강하며, 제작자는 그 위험을 감수할 필요가 없다고 본다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "pull",
+   "reply": 322573544417,
+   "text": {
+    "en": "With {agent:挽昼} at 2+1 and {agent:知更鸟} at 0+1, {agent:知更鸟}'s {ms:1} gains more than {agent:挽昼}'s {ms:3}.",
+    "zh-tw": "21{agent:挽昼}、01{agent:知更鸟}的情況，給{agent:知更鸟}補{ms:1}的提升比{agent:挽昼}的{ms:3}更高。",
+    "ja": "{agent:挽昼}が2+1、{agent:知更鸟}が0+1なら、{agent:挽昼}の{ms:3}より{agent:知更鸟}の{ms:1}の方が伸びが大きい。",
+    "ko": "{agent:挽昼} 2+1, {agent:知更鸟} 0+1이라면 {agent:挽昼}의 {ms:3}보다 {agent:知更鸟}의 {ms:1}이 더 큰 상승이다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "reply": 322311839473,
+   "topic": "gear",
+   "text": {
+    "en": "Asked whether about 118% CRIT Rate will do instead of 128%: higher is better, so push it as far as you can and keep farming Drive Discs later.",
+    "zh-tw": "被問到暴擊一定要堆到 128% 還是 118% 左右也行時，創作者說肯定越高越好，盡量堆，之後也有時間慢慢刷。",
+    "ja": "会心率は128%必要か、118%前後でもよいかと聞かれ、高いほど良いので可能な限り積み、後からゆっくり厳選すればよいと答えた。",
+    "ko": "치명타 확률을 128%까지 쌓아야 하는지, 118% 정도면 되는지 묻자, 높을수록 좋으니 최대한 쌓고 나중에 천천히 파밍하면 된다고 답했다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "reply": 322198165121,
+   "topic": "gear",
+   "text": {
+    "en": "Around 30 useful sub-stat rolls counts as a first finished build for {agent:挽昼}.",
+    "zh-tw": "{agent:挽昼}一般有 30 個左右的有效詞條就算小畢業了。",
+    "ja": "{agent:挽昼}は有効なサブステータスが30回分前後あれば、ひとまず完成とみてよい。",
+    "ko": "{agent:挽昼}는 유효 부속성이 30회 정도면 일단 완성으로 본다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "reply": 322196737329,
+   "topic": "teams",
+   "text": {
+    "en": "As the Stun agent, {agent:珂蕾妲} at 2+1 is about equal to {agent:橘福福} at 0+0; the creator leans to {agent:橘福福} as the simpler one to play.",
+    "zh-tw": "擊破位上，21 的{agent:珂蕾妲}剛好和 0 命的{agent:橘福福}差不多；創作者更偏向{agent:橘福福}，因為打起來無腦。",
+    "ja": "撃破枠では2+1の{agent:珂蕾妲}が0+0の{agent:橘福福}とほぼ同じ。投稿者は操作が簡単な{agent:橘福福}寄り。",
+    "ko": "격파 자리에서 2+1 {agent:珂蕾妲}는 0+0 {agent:橘福福}와 비슷하다. 제작자는 조작이 쉬운 {agent:橘福福} 쪽을 선호한다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "reply": 322108367921,
+   "topic": "teams",
+   "text": {
+    "en": "{agent:洛克茜} at 0+0 or {agent:扳机} at 0+1 depends on the player's hands; without the signature W-Engine, {agent:洛克茜}'s Daze is a problem.",
+    "zh-tw": "00{agent:洛克茜}和 01{agent:扳机}要看手法；{agent:洛克茜}沒專武時擊破是個問題。",
+    "ja": "0+0の{agent:洛克茜}か0+1の{agent:扳机}かは腕次第。モチーフがないと{agent:洛克茜}のブレイク力が問題になる。",
+    "ko": "0+0 {agent:洛克茜}와 0+1 {agent:扳机} 중에서는 조작 실력에 달렸다. 전용 W-엔진이 없으면 {agent:洛克茜}의 그로기 능력이 문제다."
+   }
+  },
+  {
+   "source": "wumingrunze-sunbringer",
+   "kind": "tip",
+   "reply": 322661469777,
+   "topic": "teams",
+   "text": {
+    "en": "Without an S-Rank Stun agent, an A-Rank one can stand in, but it is weak.",
+    "zh-tw": "沒有 S 級擊破時可以用 A 級角色代替，但是很弱。",
+    "ja": "S級の撃破役がいなければA級で代用できるが、かなり弱い。",
+    "ko": "S급 격파 에이전트가 없으면 A급으로 대신할 수 있지만 많이 약하다."
+   }
   }
  ]
 }

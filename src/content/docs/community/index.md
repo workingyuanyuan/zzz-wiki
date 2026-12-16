@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Zenless Zone Zero player guides: a tier list and advice on 64 agents from 68 guides on Bilibili."
+description: "Zenless Zone Zero player guides: a tier list and advice on 64 agents from 69 guides on Bilibili."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,14 +8,14 @@ aliases:
   - "ZZZ guides"
   - "絕區零攻略"
   - "绝区零攻略"
-appliesTo: "Version 1.0–3.4, CN server; 68 guides by 灵泉laiy, 毕加丶, 晓杰425, 请叫我952七, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组, 景风枫, 绝不是dd (Bilibili, published 2024-07-05 to 2026-12-06; read 2026-12-08, 2026-12-09)"
-lastVerified: 2026-12-09
+appliesTo: "Version 1.0–3.4, CN server; 69 guides by 灵泉laiy, 晓杰425, 毕加丶, 请叫我952七, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组, 景风枫, 吾名润泽, 绝不是dd (Bilibili, published 2024-07-05 to 2026-12-11; read 2026-12-08, 2026-12-09, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南 (Bilibili, 灵泉laiy, 2026-11-20)"
     url: https://www.bilibili.com/video/BV1uisp65EJG/
-  - title: "【11号】偷偷比肩限定，传奇成长系喝汤王！加强版超详细攻略！音擎/驱动/主词条/配队/实战 (Bilibili, 毕加丶, 2026-01-07)"
-    url: https://www.bilibili.com/video/BV1i2qMBCEvJ/
+  - title: "【绝区零/完全解析】11号超详细潜能激发攻略 (Bilibili, 灵泉laiy, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV1g2khzhE7p/
   - title: "【绝区零3.2】必开潜能推荐-珂蕾妲！两锤子直接失衡！真正的击破虚狩 (Bilibili, 晓杰425, 2026-09-09)"
     url: https://www.bilibili.com/video/BV1mXYx6BEew/
   - title: "【莱卡恩2.6】本来就强还加强？浪费机会还是好用？配队/武器音擎/驱动盘/实战玩法/加强攻略-雅狼苍/鲨狼妮/彷徨/爱芮 (Bilibili, 毕加丶, 2026-02-07)"
@@ -140,6 +140,8 @@ sources:
     url: https://www.bilibili.com/video/BV1mi1rzZEKk/
   - title: "【绝区零】挽昼攻略｜0+1底配就能打，影画提升有多大？玩法配队一次讲透！ (Bilibili, 景风枫, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1dU1vzxE1Z/
+  - title: "优先一命！挽昼加金优先级 武器队友选择 锋御机制全解！ (Bilibili, 吾名润泽, 2026-12-03)"
+    url: https://www.bilibili.com/video/BV13xkCzYEDM/
   - title: "【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池 (Bilibili, 梦轩dada, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1xZ16zREh1/
   - title: "【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！ (Bilibili, 粥粥的终极理解, 2026-12-02)"
@@ -226,7 +228,7 @@ sources:
 | Creator | Guide | Published | Server | Version | Subject |
 | --- | --- | --- | --- | --- | --- |
 | 灵泉laiy | [【绝区零/完全解析】平民物理新神 猫又超详细攻略指南](https://www.bilibili.com/video/BV1uisp65EJG/) | 2026-11-20 | CN server | Version 3.3 | [Nekomata](/agents/nekomata/) |
-| 毕加丶 | [【11号】偷偷比肩限定，传奇成长系喝汤王！加强版超详细攻略！音擎/驱动/主词条/配队/实战](https://www.bilibili.com/video/BV1i2qMBCEvJ/) | 2026-01-07 | CN server | Version 2.5 | [Soldier 11](/agents/soldier-11/) |
+| 灵泉laiy | [【绝区零/完全解析】11号超详细潜能激发攻略](https://www.bilibili.com/video/BV1g2khzhE7p/) | 2026-12-11 | CN server | Version 3.4 | [Soldier 11](/agents/soldier-11/) |
 | 晓杰425 | [【绝区零3.2】必开潜能推荐-珂蕾妲！两锤子直接失衡！真正的击破虚狩](https://www.bilibili.com/video/BV1mXYx6BEew/) | 2026-09-09 | CN server | Version 3.2 | [Koleda](/agents/koleda/) |
 | 毕加丶 | [【莱卡恩2.6】本来就强还加强？浪费机会还是好用？配队/武器音擎/驱动盘/实战玩法/加强攻略-雅狼苍/鲨狼妮/彷徨/爱芮](https://www.bilibili.com/video/BV1dVFnzPEMU/) | 2026-02-07 | CN server | Version 2.6 | [Lycaon](/agents/lycaon/) |
 | 请叫我952七 | [【绝区零】我说格莉丝才是蕾米埃尔最舒服的驾驶员，谁赞成？真正的大雷音式配队！](https://www.bilibili.com/video/BV1a7Y16PEPM/) | 2026-09-14 | CN server | Version 3.2 | [Grace](/agents/grace/) |
@@ -289,6 +291,7 @@ sources:
 | 梦轩dada | [【绝区零】维丹队最后一块拼图？菲欧妮值不值不值得抽 配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 菲欧妮卡池攻略](https://www.bilibili.com/video/BV1jGnv6yEww/) | 2026-10-21 | CN server | Version 3.3 | [Phoenix](/agents/phoenix/) |
 | 梦轩dada | [【绝区零】全新人权卡？堆料最猛的虚狩？挽昼值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 挽昼保姆级攻略 绝区零3.4卡池](https://www.bilibili.com/video/BV1mi1rzZEKk/) | 2026-12-02 | CN server | Version 3.4 | [Sunbringer](/agents/sunbringer/) |
 | 景风枫 | [【绝区零】挽昼攻略｜0+1底配就能打，影画提升有多大？玩法配队一次讲透！](https://www.bilibili.com/video/BV1dU1vzxE1Z/) | 2026-12-02 | CN server | Version 3.4 | [Sunbringer](/agents/sunbringer/) |
+| 吾名润泽 | [优先一命！挽昼加金优先级 武器队友选择 锋御机制全解！](https://www.bilibili.com/video/BV13xkCzYEDM/) | 2026-12-03 | CN server | Version 3.4 | [Sunbringer](/agents/sunbringer/) |
 | 梦轩dada | [【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池](https://www.bilibili.com/video/BV1xZ16zREh1/) | 2026-12-02 | CN server | Version 3.4 | [Robin](/agents/robin/) |
 | 粥粥的终极理解 | [【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！](https://www.bilibili.com/video/BV1tZ1YzrEZE/) | 2026-12-02 | CN server | Version 3.4 | [Robin](/agents/robin/) |
 | 绝不是dd | [绝区零3.4版本强度榜，挽昼强势来袭，联动角色知更鸟上线！](https://www.bilibili.com/video/BV1Bu1zzzEm2/) | 2026-12-02 | CN server | Version 3.4 | [Tier list](/community/tier-list/) |

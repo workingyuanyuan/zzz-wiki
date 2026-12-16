@@ -2,76 +2,6 @@
  "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
  "seen": [
   {
-   "id": "BV1iovaBTELo",
-   "published": "2025-12-30",
-   "reason": "a single showcase run, not a guide",
-   "creator": "爱拉Aira_",
-   "title": "潜能觉醒后的格莉丝如何？格莉丝主c逆环境vs布林格展示！差强人意！"
-  },
-  {
-   "id": "BV1FdicBhE16",
-   "published": "2026-01-02",
-   "reason": "a single 危局强袭战 run, not a guide",
-   "creator": "仓鼠开飞机",
-   "title": "低命格莉丝能打危局吗？23词潜能激发1级格莉丝无电弱满星妖鬼"
-  },
-  {
-   "id": "BV1J8r6BJEMC",
-   "published": "2026-01-13",
-   "reason": "explains the 潜能激发 moves only, with no build or team; the 3.2 guide BV1a7Y16PEPM was taken",
-   "creator": "蓝火柴_",
-   "title": "潜能激发详解：格莉丝"
-  },
-  {
-   "id": "BV1R5ooBbE6n",
-   "published": "2026-04-26",
-   "reason": "an older 2.7 video by the same creator; the 3.2 guide BV1a7Y16PEPM, which shows 格莉丝's own build and team, was taken",
-   "creator": "请叫我952七",
-   "title": "【绝区零】数值弱？没关系，如今她依旧是常驻S最有价值的代理人！"
-  },
-  {
-   "id": "BV1qV316nEbr",
-   "published": "2026-07-29",
-   "reason": "a newer full 猫又 guide (灵泉laiy, 3.3, BV1uisp65EJG) was taken",
-   "creator": "晓杰425",
-   "title": "【绝区零3.1】必开潜能推荐-猫又加强后保姆级攻略"
-  },
-  {
-   "id": "BV1BJ3Q66E4d",
-   "published": "2026-08-02",
-   "reason": "晓杰425's full 丽娜 guide BV184316rEEj (build, W-Engines, Drive Discs, teams in one video) was taken",
-   "creator": "-Cost-",
-   "title": "震惊绝区零！丽娜加强后竟成通解？"
-  },
-  {
-   "id": "BV1VM836aEmC",
-   "published": "2026-08-18",
-   "reason": "an operation guide from 3.1; the newer full guide BV1uisp65EJG (3.3) was taken",
-   "creator": "Lao木_",
-   "title": "加强版猫又，操作指南，简单易懂，牢猫神了！！！"
-  },
-  {
-   "id": "BV1M7t96BE7N",
-   "published": "2026-09-03",
-   "reason": "skill tricks only, with no build or team; the full guide BV1uisp65EJG was taken",
-   "creator": "蓝火柴_",
-   "title": "绝区零代理人小技巧：猫又篇"
-  },
-  {
-   "id": "BV1jWYM6vELM",
-   "published": "2026-09-10",
-   "reason": "a short overview with few views (about 1,600); 晓杰425's full 珂蕾妲 guide BV1mXYx6BEew was taken",
-   "creator": "破罐大鱼",
-   "title": "一个视频带你看加强后的社长珂蕾妲！"
-  },
-  {
-   "id": "BV1UrYy6ZE3t",
-   "published": "2026-09-14",
-   "reason": "a small channel (about 1,300 followers), a 3-minute video; no full 珂蕾妲 guide after the 3.2 潜能激发 by a sizeable creator was found",
-   "creator": "爱玩游戏的Key君",
-   "title": "三锤不失衡算炸单之人——珂蕾妲保姆级攻略"
-  },
-  {
    "id": "BV1U9ag6ZECA",
    "published": "2026-09-25",
    "decided": "2026-12-08 20:25",
@@ -240,6 +170,14 @@
    "reason": "a short comedic clip, not a guide"
   },
   {
+   "id": "BV1474i6DEC8",
+   "published": "2026-11-06",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "a single 危局强袭战 run, not a guide"
+  },
+  {
    "id": "BV1Qq4z6eEZ8",
    "published": "2026-11-06",
    "decided": "2026-12-09 08:38",
@@ -294,6 +232,14 @@
    "creator": "老袜不是老袜",
    "title": "【绝区零】诺姆/洛克茜复刻抽卡规划?挽昼需不需要诺姆？",
    "reason": "pull planning across banners, not a guide on one agent, made before 挽昼 was released"
+  },
+  {
+   "id": "BV14VW36iEwX",
+   "published": "2026-11-11",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "published 2026-11-11 11:30 UTC+8, before 赛维里安's channel opened (12:00 server time): played before release"
   },
   {
    "id": "BV1NAWj6UEXQ",
@@ -368,6 +314,14 @@
    "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
+   "id": "BV14oyszjEzp",
+   "published": "2026-11-20",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "pull planning across banners, not a guide on one agent, made before 挽昼 was released"
+  },
+  {
    "id": "BV1CKyxzgEs6",
    "published": "2026-11-20",
    "decided": "2026-12-09 08:38",
@@ -414,6 +368,14 @@
    "creator": "京京不是好吃嘴",
    "title": "【绝区零前瞻】绝区零前瞻抽卡规划！挽昼-知更鸟-诺姆要怎么抽？绝区零3.3-3.4-3.5抽卡规划-萌新老登要怎么抽？诺姆还要吗？累充要怎么选？",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1jVyWzoEa1",
+   "published": "2026-11-20",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "a single 危局强袭战 run, not a guide"
   },
   {
    "id": "BV1nRsi6BERX",
@@ -534,6 +496,14 @@
    "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
+   "id": "BV13s18zqEeQ",
+   "published": "2026-11-28",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
    "id": "BV18C14zoE6U",
    "published": "2026-11-28",
    "decided": "2026-12-09 08:38",
@@ -574,12 +544,28 @@
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
+   "id": "BV1VH18zzEAC",
+   "published": "2026-11-28",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
    "id": "BV1ak14ztEtd",
    "published": "2026-11-28",
    "decided": "2026-12-09 08:38",
    "creator": "老沐ocean",
    "title": "绝区零创作服:太爆了这输出！挽昼最简单最直接通俗易懂手法教学！冲！",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release (创作服, the test server, says the title)"
+  },
+  {
+   "id": "BV1g418zKEfc",
+   "published": "2026-11-28",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
    "id": "BV1ki1Az5Ega",
@@ -603,6 +589,14 @@
    "decided": "2026-12-09 08:38",
    "creator": "小琨爱小蛊",
    "title": "【绝区零】挽昼 0~6命保姆级攻略：T0天花板，闭着眼睛抽！实战操作手法细节/音擎/驱动盘/配队 详解。",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1wk1tz7ESu",
+   "published": "2026-11-28",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
@@ -678,12 +672,36 @@
    "reason": "pull planning across banners, not a guide on one agent; names agents of coming versions"
   },
   {
+   "id": "BV15k1kzCEGG",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "a four-minute stat-target and pull note on 挽昼, not a full guide; full 3.4 guides on 挽昼 taken"
+  },
+  {
    "id": "BV1BR1rz1EHD",
    "published": "2026-12-02",
    "decided": "2026-12-09 08:38",
    "creator": "渴望力量的胖ci君",
    "title": "知更鸟攻略！逆天轮椅！E一下80秒Buff！锋御专拐来了！绝区零3.4知更鸟/驱动盘/影画/攻略！",
    "reason": "a four-minute overview of 知更鸟 by a creator not watched; full 3.4 guides by 梦轩dada (BV1xZ16zREh1) and 粥粥的终极理解 (BV1tZ1YzrEZE) taken"
+  },
+  {
+   "id": "BV1CTkizaED7",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "a guide to one W-Engine (知更鸟's signature), a kind of guide the section has no page for"
+  },
+  {
+   "id": "BV1Cc1rzXEBP",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "whether to buy the paid Battle Pass tier, not a guide"
   },
   {
    "id": "BV1Dd1vzDEdY",
@@ -700,6 +718,22 @@
    "creator": "晓杰425",
    "title": "【绝区零】3.4版本纯新手开荒指南！拿满联动！抽满命挽昼，备战3.5休琪",
    "reason": "a progression and pull plan for new players, not a guide on one agent"
+  },
+  {
+   "id": "BV1F31Cz9E6f",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "a guide to one W-Engine (卡芙卡's signature), a kind of guide the section has no page for"
+  },
+  {
+   "id": "BV1JQ1rzUEoa",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "recorded on the test build: its game footage carries the watermark 当前版本为测试版本，不代表游戏最终品质"
   },
   {
    "id": "BV1JvkvzsE5o",
@@ -726,6 +760,14 @@
    "reason": "one team run through one rotation of Deadly Assault, a kind of guide the section has no page for"
   },
   {
+   "id": "BV1Z31zzTEG8",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "recorded on the test build: its game footage carries the watermark 当前版本为测试版本，不代表游戏最终品质"
+  },
+  {
    "id": "BV1dU1vzxEAN",
    "published": "2026-12-02",
    "decided": "2026-12-09 08:38",
@@ -750,12 +792,28 @@
    "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
+   "id": "BV1gv1ezjE6G",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "a five-minute overview of 知更鸟 by a creator not watched; full 3.4 guides by 梦轩dada (BV1xZ16zREh1) and 粥粥的终极理解 (BV1tZ1YzrEZE) taken"
+  },
+  {
    "id": "BV1kz1qzgEYn",
    "published": "2026-12-02",
    "decided": "2026-12-09 08:49",
    "creator": "老袜不是老袜",
    "title": "【绝区零】橘福福超进化虎破王！还可加入挽昼队伍！这次潜能加强真的站起来了！",
    "reason": "recorded on the test build: its game footage carries the watermark 当前版本为测试版本，不代表游戏最终品质; 毕加丶's 3.4 guide BV11B1rz4EV3 taken instead"
+  },
+  {
+   "id": "BV1mz1CzeE6r",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 22:34",
+   "creator": "",
+   "title": "",
+   "reason": "Choice of a reward, not a guide on one agent"
   },
   {
    "id": "BV19vk6zfEmz",
@@ -812,6 +870,46 @@
    "creator": "老袜不是老袜",
    "title": "【绝区零】挽昼最细面板讲解！暴击到底要多少？暴伤有没有用？二件套到底什么最好？",
    "reason": "a stat-target video on 挽昼 alone, not a full guide; full 3.4 guides by 梦轩dada (BV1mi1rzZEKk) and 景风枫 (BV1dU1vzxE1Z) taken"
+  },
+  {
+   "id": "BV18pCizLEeS",
+   "published": "2026-12-09",
+   "decided": "2026-12-16 22:33",
+   "creator": "",
+   "title": "",
+   "reason": "a game controller review, not a guide"
+  },
+  {
+   "id": "BV1YcCqzJE8p",
+   "published": "2026-12-09",
+   "decided": "2026-12-16 22:33",
+   "creator": "",
+   "title": "",
+   "reason": "a theory of the Drive Disc upgrade randomness across miHoYo games, not a guide on an agent"
+  },
+  {
+   "id": "nga:48080382",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 22:33",
+   "creator": "",
+   "title": "",
+   "reason": "skill tricks only, with no build or team; full 3.4 guides on 挽昼 taken"
+  },
+  {
+   "id": "BV158CHz5Ep1",
+   "published": "2026-12-11",
+   "decided": "2026-12-16 22:33",
+   "creator": "",
+   "title": "",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
+  },
+  {
+   "id": "BV1VnC4zdEbD",
+   "published": "2026-12-11",
+   "decided": "2026-12-16 22:33",
+   "creator": "",
+   "title": "",
+   "reason": "a 崩坏：星穹铁道 banner and event video, not a guide to this game"
   }
  ]
 }

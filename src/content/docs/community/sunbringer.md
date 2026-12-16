@@ -6,10 +6,12 @@ aliases:
   - "サンブリンガー攻略"
   - "태양을 가져온 자 공략"
   - "挽昼攻略"
-appliesTo: "Version 3.4, CN server; 2 guides by 梦轩dada, 景风枫 (Bilibili, published 2026-12-02; read 2026-12-08, 2026-12-09)"
-lastVerified: 2026-12-09
+appliesTo: "Version 3.4, CN server; 3 guides by 吾名润泽, 梦轩dada, 景风枫 (Bilibili, published 2026-12-02 to 2026-12-03; read 2026-12-08, 2026-12-09, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "优先一命！挽昼加金优先级 武器队友选择 锋御机制全解！ (Bilibili, 吾名润泽, 2026-12-03)"
+    url: https://www.bilibili.com/video/BV13xkCzYEDM/
   - title: "【绝区零】全新人权卡？堆料最猛的虚狩？挽昼值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 挽昼保姆级攻略 绝区零3.4卡池 (Bilibili, 梦轩dada, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1mi1rzZEKk/
   - title: "【绝区零】挽昼攻略｜0+1底配就能打，影画提升有多大？玩法配队一次讲透！ (Bilibili, 景风枫, 2026-12-02)"
@@ -17,6 +19,28 @@ sources:
 ---
 
 ## Pulls and Mindscape Cinema
+
+| Advice ([吾名润泽](https://www.bilibili.com/video/BV13xkCzYEDM/)) |
+| --- |
+| After getting Sunbringer, the creator recommends Mindscape Cinema 1 before the signature W-Engine. |
+| Taking Mindscape Cinema 1 first means one more S-Rank pull reaches Mindscape Cinema 2, Sunbringer's largest gain. |
+| Pull order for Sunbringer: Mindscape Cinema 1, then Mindscape Cinema 2, then the signature W-Engine Dragonfire Mirage; beyond that the creator does not recommend pulling. |
+| The creator's pinned summary ranks Mindscape Cinema 2 above Mindscape Cinema 1 above the signature W-Engine, and puts the end point at 2+1. |
+| Mindscape Cinema 1 first, and Mindscape Cinema 2 is easy to add afterwards. |
+| The creator recommends Mindscape Cinema 1 first to everyone, not only to players who own Claret's signature W-Engine or the City Fund W-Engine; the gadget store's Catty Luck is enough. |
+| The creator grants that the signature W-Engine is cheaper to pull than Mindscape Cinema 1, and leaves the choice to the player. |
+| With Sunbringer and Robin at 0+0 and only one more S-Rank pull, the creator recommends Sunbringer's Mindscape Cinema 1, and Mindscape Cinema 2 at a later rerun. |
+| With Sunbringer at 1+0, go to 2+0 rather than 1+1. |
+| With Sunbringer at 0+1 and Robin at 0+0, take Sunbringer to 2+1 first if you can, before Robin's signature W-Engine. |
+| In version 3.4, past Sunbringer 2+1, further pulls go only to Robin, signature W-Engine first. |
+| At Sunbringer 2+1, Robin's signature W-Engine is not needed: in version 3.4, 2+1 is strong enough, and the creator sees no need to take the risk. |
+| With Sunbringer at 2+1 and Robin at 0+1, Robin's Mindscape Cinema 1 gains more than Sunbringer's Mindscape Cinema 3. |
+
+| Item | Gain (吾名润泽) | Conditions |
+| --- | --- | --- |
+| Mindscape Cinema 1 | a faster start, and a large improvement to everyday play | — |
+| Mindscape Cinema 2 | close to 25%, the largest gain of any of Sunbringer's Mindscape Cinemas | — |
+| Mindscape Cinema 6 | under 20% even counted generously, less than Mindscape Cinema 2; Mindscape Cinema 3 to Mindscape Cinema 6 together about 40%, a very low return | — |
 
 | Advice ([梦轩dada](https://www.bilibili.com/video/BV1mi1rzZEKk/)) |
 | --- |
@@ -48,6 +72,20 @@ sources:
 | Mindscape Cinema 6 | around 20% overall: ignoring 15% of the enemy's DEF gives 11.7% to 18%, and the rest about 5% | the DEF-ignore part gains more the more DEF reduction the team already stacks |
 
 ## W-Engines and Drive Discs
+
+|  | [吾名润泽](https://www.bilibili.com/video/BV13xkCzYEDM/) |
+| --- | --- |
+| Tip | For Sunbringer, CRIT DMG sub-stats are worth less than CRIT Rate and DEF% sub-stats; the creator's reason: an Armorer agent's critical damage value is fixed at a base 150%, so CRIT DMG is a wasted stat, and Sunbringer's conversion of CRIT DMG into CRIT Rate gains less than CRIT Rate itself. |
+| Tip | CRIT Rate is the key stat for Sunbringer: the higher the better, as the cap where more stops counting is hard to reach. |
+| Reason | The creator's reason for Mindscape Cinema 1: Sunbringer gains 120 points of the resource on entering the field, so in everyday farming one enhanced Basic Attack on entry can end the fight, and defeating enemies gives a lot more. |
+| Reason | Mindscape Cinema 1 is clearly ahead of the signature W-Engine in daily farming and in Shiyu Defense's waves of small enemies; only in Deadly Assault's long single-target fights is the signature a few percent ahead. |
+| Reason | The creator's reason for Mindscape Cinema 2's size: without it, only the enhanced Basic Attack's hit starts storing 60% of the key moves for the second Ultimate to release; with it, any move can start the storing, and any move can also store 30% of its value. |
+| Tip | W-Engines against the signature Dragonfire Mirage = 100%: Claret's signature Crimson Thirst about 90%, the best substitute; the New Eridu City Fund's Bloodmarrow Coffer at Phase 1 to 5 about 80% to 85%; the gadget store's Catty Luck at Phase 1 to 5 about 75% to 80%, the best free one; the event W-Engine Candlelit Scheme a little over 70%, the weakest but cheapest. |
+| Reason | Asked why Mindscape Cinema 1 rather than the signature W-Engine: the creator's reason is that the signature is not overtuned. |
+| Reason | Against picking the signature W-Engine over Mindscape Cinema 1 by default: Mindscape Cinema 1 makes everyday farming much smoother, enough to make Sunbringer worth bringing out more often. |
+| Tip | Use the better W-Engine of those you have; the City Fund's Bloodmarrow Coffer is stronger than the gadget store's Catty Luck. |
+| Tip | Asked whether about 118% CRIT Rate will do instead of 128%: higher is better, so push it as far as you can and keep farming Drive Discs later. |
+| Tip | Around 30 useful sub-stat rolls counts as a first finished build for Sunbringer. |
 
 | W-Engines ([梦轩dada](https://www.bilibili.com/video/BV1mi1rzZEKk/)) | Dragonfire Mirage, Bloodmarrow Coffer, Catty Luck, Crimson Thirst, Candlelit Scheme |
 | --- | --- |
@@ -87,6 +125,22 @@ sources:
 | Tip | The A-Rank W-Engines, even at Phase 5, are close to 20% behind the signature; on the chart Catty Luck needs 148% CRIT Rate on the out-of-combat panel to cap, a lottery-level difficulty. |
 
 ## Teams and rotations
+
+|  | [吾名润泽](https://www.bilibili.com/video/BV13xkCzYEDM/) |
+| --- | --- |
+| Tip | Support slot: Robin at 0+0 is about equal to Rina at 1+1; Rina with Mindscape Cinema 1 and a high-Phase signature W-Engine can be used to push the ceiling, but most players should use Robin. |
+| Tip | Stun agents in three tiers: top, Roxy with the signature W-Engine, Norma with the signature and Ju Fufu with Mindscape Cinema 1, only a few percent apart; middle, Trigger with the signature, higher with Mindscape Cinema 1 and Mindscape Cinema 2; third, Lycaon and Koleda. |
+| Tip | For Ju Fufu in this team, Mindscape Cinema 1 matters and the signature W-Engine does not. |
+| Tip | As the Stun agent, Koleda at 2+1 is about equal to Ju Fufu at 0+0; the creator leans to Ju Fufu as the simpler one to play. |
+| Tip | Roxy at 0+0 or Trigger at 0+1 depends on the player's hands; without the signature W-Engine, Roxy's Daze is a problem. |
+| Tip | Without an S-Rank Stun agent, an A-Rank one can stand in, but it is weak. |
+
+### Sunbringer, support and Stun
+
+|  | 吾名润泽 |
+| --- | --- |
+| Members | [Sunbringer](/agents/sunbringer/) + [Robin](/agents/robin/) or [Rina](/agents/rina/) + [Roxy](/agents/roxy/) or [Norma](/agents/norma/) or [Ju Fufu](/agents/ju-fufu/) or [Trigger](/agents/trigger/) or [Lycaon](/agents/lycaon/) or [Koleda](/agents/koleda/) |
+| Note | Robin for most players; Stun agents in the creator's tiers: Roxy, Norma and Ju Fufu top, Trigger middle, Lycaon and Koleda third |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1mi1rzZEKk/) |
 | --- | --- |
