@@ -41,7 +41,7 @@ sources:
 
 | 分類 | 數量 |
 | --- | --- |
-| [代理人列表](/zh-tw/agents/) | 64 名（S 級 51 名） |
+| [代理人列表](/zh-tw/agents/) | 已推出 64 名（S 級 51 名） |
 | [音擎列表](/zh-tw/w-engines/) | 106 把 |
 | [驅動光碟列表](/zh-tw/drive-discs/) | 32 套 |
 | [邦布列表](/zh-tw/bangboo/) | 42 隻 |
@@ -52,6 +52,9 @@ sources:
 | [版本列表](/zh-tw/versions/) | 22 個，1.0 至 3.4 |
 | [屬性與特性](/zh-tw/systems/attributes/) | 7 種屬性、7 種特性 |
 | [陣營](/zh-tw/systems/factions/) | 22 個 |
+| [敵人列表](/zh-tw/enemies/) | 181 種 |
+| [突破材料](/zh-tw/materials/) | 7 種特性 |
+| [技能材料](/zh-tw/skill-materials/) | 5 種屬性 |
 | [用語對照](/zh-tw/glossary/) | 51 個用語，五種語言 |
 | [調頻](/zh-tw/systems/signal-search/) |  |
 | [伺服器與時間](/zh-tw/systems/servers-and-time/) |  |

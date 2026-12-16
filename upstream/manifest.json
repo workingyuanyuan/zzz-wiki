@@ -1,5 +1,5 @@
 {
-	"read": "2026-12-08",
+	"read": "2026-12-09",
 	"notices": [
 		{
 			"id": "167653",
@@ -212,8 +212,8 @@
 			"characters": 6664
 		},
 		"167559": {
-			"sha256": "bebb310e39e1dba3f9ce68269cc671078a32cc0ed549b1c445088aa9fea24a1b",
-			"characters": 48668
+			"sha256": "818e4d906c841953160dc3cfa8b1aa6dd6ba04cb23540d388b0788012d9d2bc5",
+			"characters": 48659
 		}
 	},
 	"gacha": [

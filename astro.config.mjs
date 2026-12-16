@@ -7,6 +7,7 @@ import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
+import { anchorLabel } from './src/lib/anchor-label.mjs';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 
 /** Page slugs in a folder of the English pages, without its index, in file-name order. */
@@ -66,7 +67,7 @@ export default defineConfig({
 				{
 					label: 'Systems',
 					translations: { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
-					items: [{ slug: 'systems/signal-search' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/combat' }, { slug: 'systems/drive-disc-stats' }, { slug: 'systems/attributes' }, { slug: 'systems/factions' }, { slug: 'glossary' }],
+					items: [{ slug: 'systems/signal-search' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/combat' }, { slug: 'systems/drive-disc-stats' }, { slug: 'enemies' }, { slug: 'materials' }, { slug: 'skill-materials' }, { slug: 'systems/attributes' }, { slug: 'systems/factions' }, { slug: 'glossary' }],
 				},
 				// The community section joins the sidebar once its index page is written.
 				...(existsSync(new URL('./src/content/docs/community/index.md', import.meta.url))
@@ -103,5 +104,7 @@ export default defineConfig({
 				}),
 			],
 		}),
+		// After Starlight: moves the heading anchor's hidden label to aria-label.
+		anchorLabel(),
 	],
 });

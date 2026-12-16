@@ -41,7 +41,7 @@ sources:
 
 | Section | Count |
 | --- | --- |
-| [Agent list](/agents/) | 64 agents (51 S-Rank) |
+| [Agent list](/agents/) | 64 released agents (51 S-Rank) |
 | [W-Engine list](/w-engines/) | 106 W-Engines |
 | [Drive Disc list](/drive-discs/) | 32 sets |
 | [Bangboo list](/bangboo/) | 42 Bangboo |
@@ -52,6 +52,9 @@ sources:
 | [Version list](/versions/) | 22 versions, 1.0 to 3.4 |
 | [Attributes and specialties](/systems/attributes/) | 7 attributes, 7 specialties |
 | [Factions](/systems/factions/) | 22 factions |
+| [Enemy list](/enemies/) | 181 enemies |
+| [Promotion materials](/materials/) | 7 specialties |
+| [Skill materials](/skill-materials/) | 5 attributes |
 | [Glossary](/glossary/) | 51 terms in five languages |
 | [Signal Search](/systems/signal-search/) |  |
 | [Servers and time](/systems/servers-and-time/) |  |

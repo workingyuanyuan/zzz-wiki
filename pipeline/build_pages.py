@@ -16,6 +16,9 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import intro  # noqa: E402
+import news  # noqa: E402
+import hoyowiki as hw  # noqa: E402
 import notice_text as nt  # noqa: E402
 from opencc import OpenCC  # noqa: E402
 
@@ -56,6 +59,11 @@ DISCS = load('drive-discs.json')
 VERSIONS = load('versions.json')
 BANNERS = load('banners.json')
 TERMS = load('terms.json')
+# Facts read from HoYoWiki (pipeline/hoyowiki.py): skill and Mindscape names, promotion materials, enemies.
+HW = load('hoyowiki.json') if os.path.exists(os.path.join(ROOT, 'records', 'hoyowiki.json')) else None
+HW_AGENTS = {int(k): v for k, v in HW['agents'].items()} if HW else {}
+# The attributes whose chips the skill material page lists (hoyowiki.listed_attributes).
+HW_ATTRS = hw.listed_attributes(hw.skill_material_facts({v['slug']: v for v in HW['agents'].values()}, AGENTS)) if HW else []
 PINS = load('pins.json')
 ENKA = PINS['enka']
 WENG_BY_ID = {w['id']: w for w in WENG}
@@ -105,6 +113,12 @@ def notice_url(nid):
 
 
 AGENTS_URL = f'{OFFICIAL}/en-us/main/character'
+# The other editions of the agent list: each language's page quotes the introduction its edition gives
+# (zh-cn by scripts/to-zh-cn.py), and every language lists all five so the source lists stay the same.
+AGENT_EDITIONS = [('zh-tw', {EN: 'Traditional Chinese', ZH: '繁體中文版', JA: '繁体字中国語版', KO: '중국어 번체판'}),
+                  ('zh-cn', {EN: 'Simplified Chinese', ZH: '簡體中文版', JA: '簡体字中国語版', KO: '중국어 간체판'}),
+                  ('ja-jp', {EN: 'Japanese', ZH: '日文版', JA: '日本語版', KO: '일본어판'}),
+                  ('ko-kr', {EN: 'Korean', ZH: '韓文版', JA: '韓国語版', KO: '한국어판'})]
 ENKA_URL = f"https://github.com/EnkaNetwork/API-docs/tree/{ENKA['commit']}/store/zzz"
 
 # --- Words ------------------------------------------------------------------------------
@@ -123,6 +137,12 @@ L = {
     'voice_zh': {EN: 'Chinese voice', ZH: '中文配音', JA: '中国語ボイス', KO: '중국어 성우'},
     'voice_ko': {EN: 'Korean voice', ZH: '韓語配音', JA: '韓国語ボイス', KO: '한국어 성우'},
     'profile': {EN: 'Profile', ZH: '基本資料', JA: '基本情報', KO: '기본 정보'},
+    'intro': {EN: 'Introduction', ZH: '代理人介紹', JA: 'エージェント紹介', KO: '에이전트 소개'},
+    'birthday': {EN: 'Birthday', ZH: '生日', JA: '誕生日', KO: '생일'},
+    'record': {EN: 'Agent Record', ZH: '代理人檔案', JA: 'エージェントファイル', KO: '에이전트 파일'},
+    'videos': {EN: 'Official videos', ZH: '官方影片', JA: '公式動画', KO: '공식 영상'},
+    'video': {EN: 'Video', ZH: '影片', JA: '動画', KO: '영상'},
+    'posted': {EN: 'Posted (UTC+8)', ZH: '發布日期（UTC+8）', JA: '公開日（UTC+8）', KO: '게시일 (UTC+8)'},
     'stats': {EN: 'Base stats', ZH: '基礎屬性', JA: '基礎ステータス', KO: '기본 스탯'},
     'stat': {EN: 'Stat', ZH: '屬性', JA: 'ステータス', KO: '스탯'},
     'channels': {EN: 'Signal Search channels', ZH: '調頻頻道', JA: '変調チャンネル', KO: '변조 채널'},
@@ -166,6 +186,11 @@ def rank(r, lang):
 
 def term(group, key, lang):
     return TERMS[group][key][lang]
+
+
+# A special form counts as its base attribute (the caveat of systems/attributes); the agent page's
+# attribute row says so, since a reader asked "is she Ether?" answered no from "Auric Ink (Ether)".
+FORM_COUNTS = {EN: ' (counts as {})', ZH: '（計為{}）', JA: '（{}として扱われる）', KO: ' ({} 속성으로 취급)'}
 
 
 def attr(a, lang):
@@ -277,9 +302,39 @@ def src_agents(lang):
                       JA: '公式サイト エージェント（HoYoverse）', KO: '공식 사이트 에이전트 (HoYoverse)'}[lang], 'url': AGENTS_URL}
 
 
+def src_agent_editions(lang):
+    return [{'title': {EN: f'Official site, Agents, {ed[EN]} edition (HoYoverse)', ZH: f'官方網站 代理人，{ed[ZH]}（HoYoverse）',
+                       JA: f'公式サイト エージェント、{ed[JA]}（HoYoverse）', KO: f'공식 사이트 에이전트, {ed[KO]} (HoYoverse)'}[lang],
+             'url': f'{OFFICIAL}/{code}/main/character'} for code, ed in AGENT_EDITIONS]
+
+
 def src_notice(nid, lang):
     title = nt.load(nid, EDITION[lang]).get('sTitle', '').strip()
     return {'title': title, 'url': notice_url(nid)}
+
+
+def src_hoyowiki(path, what, lang):
+    """A HoYoWiki page in its five editions, whose agreement the facts rest on (read in a browser;
+    pipeline/hoyowiki.py)."""
+    names = {'en-us': {EN: 'English', ZH: '英文', JA: '英語', KO: '영어'}, 'zh-tw': {EN: 'Traditional Chinese', ZH: '繁體中文', JA: '繁体字中国語', KO: '번체 중국어'},
+             'zh-cn': {EN: 'Simplified Chinese', ZH: '簡體中文', JA: '簡体字中国語', KO: '간체 중국어'}, 'ja-jp': {EN: 'Japanese', ZH: '日文', JA: '日本語', KO: '일본어'},
+             'ko-kr': {EN: 'Korean', ZH: '韓文', JA: '韓国語', KO: '한국어'}}
+    return [{'title': {EN: f'HoYoWiki, {what} ({names[ed][lang]} edition)', ZH: f'HoYoWiki：{what}（{names[ed][lang]}版）',
+                       JA: f'HoYoWiki：{what}（{names[ed][lang]}版）', KO: f'HoYoWiki: {what} ({names[ed][lang]}판)'}[lang],
+             'url': f'https://wiki.hoyolab.com/pc/zzz/{path}?lang={ed}'} for ed in names]
+
+
+def src_post(post, lang):
+    """A post of the official site's news channel, by the title its edition in this language gives."""
+    return {'title': post['title'][lang], 'url': notice_url(post['id'])}
+
+
+MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+
+def birthday(b, lang):
+    m, d = b['month'], b['day']
+    return {EN: f'{MONTHS[m - 1]} {d}', ZH: f'{m} 月 {d} 日', JA: f'{m}月{d}日', KO: f'{m}월 {d}일'}[lang]
 
 
 def src_enka(lang):
@@ -488,7 +543,7 @@ def agent_page(a, lang):
     d = describe_agent(a, lang)
     check_desc(f"agents/{a['slug']}", lang, d)
     rel = a['release']
-    sources = [src_agents(lang)]
+    sources = [src_agents(lang)] + (src_agent_editions(lang) if a['intro'] else [])
     notices = []
     if rel['notice']:
         notices.append(rel['notice'])
@@ -503,6 +558,14 @@ def agent_page(a, lang):
         if x not in notices:
             notices.append(x)
     sources += [src_notice(x, lang) for x in notices]
+    if a['birthday']:
+        sources += [src_post(p, lang) for p in a['birthday']['posts'] + ([a['birthday']['alias_post']] if a['birthday']['alias_post'] else [])]
+    sources += [src_post(v, lang) for v in a['videos']]
+    if a['record']:
+        sources.append(src_post(a['record'], lang))
+    hwr = HW_AGENTS.get(a['id'])
+    if hwr:
+        sources += src_hoyowiki(f"entry/{hwr['entry']}", n, lang)
     sources.append(src_enka(lang))
     sources.append(src_api_md(lang))
     if a['rarity'] == 'S' or a['id'] in STANDARD_A:
@@ -521,15 +584,15 @@ def agent_page(a, lang):
     body = [f"![{alt}](/art/agents/{a['slug']}.webp)", '']
     rows = [
         (L['rank'][lang], rank(a['rarity'], lang)),
-        (L['attribute'][lang], attr(a, lang) + (f" ({term('attribute', a['attribute'], lang)})" if a['attribute_form'] and lang == EN else
-                                               (f"（{term('attribute', a['attribute'], lang)}）" if a['attribute_form'] and lang in (ZH, JA) else
-                                                (f" ({term('attribute', a['attribute'], lang)})" if a['attribute_form'] else '')))),
+        (L['attribute'][lang], attr(a, lang) + (FORM_COUNTS[lang].format(term('attribute', a['attribute'], lang)) if a['attribute_form'] else '')),
         (L['specialty'][lang], term('specialty', a['specialty'], lang)),
     ]
     if a['faction']:
         rows.append((L['faction'][lang], a['faction'][lang]))
     if a['full_name'].get(lang) and a['full_name'][lang] != n:
         rows.append((L['full_name'][lang], a['full_name'][lang]))
+    if a['birthday']:
+        rows.append((L['birthday'][lang], birthday(a['birthday'], lang)))
     sw = WENG_BY_ID.get(a['signature_w_engine'])
     if sw:
         rows.append((L['signature'][lang], link(lang, sw['name'][lang], 'w-engines')))
@@ -540,6 +603,12 @@ def agent_page(a, lang):
         rows.append((W['outfits'][lang], link(lang, SEP[lang].join(o['names'][lang] for o in mine), 'outfits')))
     rows += voice_rows(a, lang)
     body += [f"## {L['profile'][lang]}", '', table([L['item'][lang], L['value'][lang]], rows), '']
+    if a['intro']:
+        body += intro_section(a, lang)
+    if a['record']:
+        body += [f"## {L['record'][lang]}", ''] + intro.quote(a['record']['html'][lang]) + ['']
+    if a['videos']:
+        body += [f"## {L['videos'][lang]}", ''] + news.video_table(a['videos'], lang, (L['video'][lang], L['posted'][lang])) + ['']
     srows = []
     for key, pid in STAT_ROWS:
         lv1, lv60 = a['stats']['lv1'].get(key), a['stats']['lv60'].get(key)
@@ -548,13 +617,27 @@ def agent_page(a, lang):
         srows.append((prop_name(pid, lang), prop_value(pid, lv1), prop_value(pid, lv60)))
     body += [f"## {L['stats'][lang]}", '', stats_intro(lang), '',
              table([L['stat'][lang], 'Lv. 1' if lang == EN else 'Lv.1', 'Lv. 60' if lang == EN else 'Lv.60'], srows), '']
-    body += promotion_section(a, lang) + core_section(a, lang)
+    body += promotion_section(a, lang)
+    if hwr:
+        body += hw.materials_section(hwr, HW['promotion'], lang, lang, lambda x: lv(x, lang))
+    body += core_section(a, lang)
+    if hwr:
+        body += hw.skill_sections(hwr, HW['items'], lang, lang, lambda x: lv(x, lang)) + hw.mindscape_section(hwr, lang, lang)
     crow = channel_rows(a, lang)
     if crow:
         body += [f"## {L['channels'][lang]}", '',
                  table([L['channel'][lang], L['version'][lang], L['featured'][lang], L['start'][lang], L['end'][lang]], crow), '']
     body += [f"## {L['names'][lang]}", '', table([L['language'][lang], L['name'][lang]], name_rows(a['name'], lang)), '']
     write(lang, f"agents/{a['slug']}", frontmatter(fm) + '\n' + '\n'.join(body))
+
+
+def intro_section(a, lang):
+    """The agent's line and introduction as the official site's edition in this language gives them."""
+    src = a['intro'][lang]
+    out = [f"## {L['intro'][lang]}", '']
+    if src['line']:
+        out += intro.quote(src['line']) + ['']
+    return out + intro.quote(src['html']) + ['']
 
 
 def agents_index(lang):
@@ -886,7 +969,7 @@ def season_label(n, lang):
 
 
 def chapter_label(c, lang):
-    """Chapter 4, Special Episode, Epilogue (A), Interlude; the season is the table's heading."""
+    """Chapter 4, Special Episode, Epilogue (A), Interlude, without the season (season_chapter adds it)."""
     k, n, part = c['kind'], c.get('number'), c.get('part')
     if k == 'chapter':
         return {EN: f'Chapter {n}', ZH: f'第{CN_NUM[n]}章', JA: f'第{CN_NUM[n]}章', KO: f'제{n}장'}[lang]
@@ -1057,7 +1140,7 @@ def story_page(lang):
           'aliases': aliases, 'sources': [src_notice(x, lang) for x in notices]}
     body = []
     for season in sorted({c['season'] for c in CHAPTERS}):
-        rows = [(chapter_label(c, lang), c['title'][lang] if c.get('title') else '—', vlink(lang, c['version']), requirement_text(c.get('requires', []), lang))
+        rows = [(season_chapter(c, lang), c['title'][lang] if c.get('title') else '—', vlink(lang, c['version']), requirement_text(c.get('requires', []), lang))
                 for c in CHAPTERS if c['season'] == season]
         body += [f"## {season_label(season, lang)}", '', table([W['chapter'][lang], W['title'][lang], L['version'][lang], W['requires'][lang]], rows), '']
     rows = []
@@ -1387,6 +1470,105 @@ def modes_page(lang):
     write(lang, 'modes', frontmatter(fm) + '\n' + '\n'.join(body))
 
 
+def enemies_page(lang):
+    es = HW['enemies']
+    d = {EN: f'Zenless Zone Zero enemies by the attributes they are weak or resistant to: {len(es)} enemies.',
+         ZH: f'《絕區零》敵人的弱點與抗性屬性，共 {len(es)} 種敵人。',
+         JA: f'『ゼンレスゾーンゼロ』のエネミーの弱点属性と耐性属性、{len(es)}種。',
+         KO: f'《젠레스 존 제로》 적의 약점 속성과 저항 속성, 적 {len(es)}종.'}[lang]
+    check_desc('enemies', lang, d)
+    # The variant prefixes as each edition writes them, from the enemy names ("Miasmic - Trinox").
+    # A prefix with no name in the page's edition stays as the English edition writes it.
+    def prefix(en):
+        found = [x for x in es if x['name']['en'].startswith(en + ' - ')]
+        e = next((x for x in found if x['name'][lang]), None)
+        return re.split(r'\s*[·・\-–]\s*|\s+', e['name'][lang], maxsplit=1)[0] if e else (en if found else None)
+    pre = [p for p in (prefix(x) for x in ('Miasmic', 'Ionized', 'Notorious', 'Integrated', 'Rewritten')) if p][:3]
+    if len(pre) < 3:
+        sys.exit('enemies: fewer than three variant prefixes for the caveat')
+    caveat = {EN: f'A variant of an enemy ({pre[0]}, {pre[1]}, {pre[2]} and the like) is a separate entry and can differ in weaknesses and resistances.',
+              ZH: f'同一敵人的變體（{pre[0]}、{pre[1]}、{pre[2]}等）是各自的條目，弱點與抗性可能不同。',
+              JA: f'同じエネミーの派生（{pre[0]}、{pre[1]}、{pre[2]}など）は別の項目で、弱点と耐性が異なることがある。',
+              KO: f'같은 적의 변종({pre[0]}, {pre[1]}, {pre[2]} 등)은 별도 항목이며 약점과 저항이 다를 수 있다.'}[lang]
+    title, aliases = names_of({EN: 'Enemy list', ZH: '敵人列表', JA: 'エネミー一覧', KO: '적 목록'}, lang, ['Enemies', 'Bestiary', '敵人圖鑑', '敌人图鉴'])
+    fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': HW['read'],
+          'aliases': aliases, 'sources': src_hoyowiki('aggregate/13', {EN: 'Enemies', ZH: '敵人', JA: 'エネミー', KO: '적'}[lang], lang)}
+    body = hw.enemies_body(es, lang, lang, lambda x: term('attribute', x, lang))
+    write(lang, 'enemies', frontmatter(fm) + '\n' + '\n'.join(body))
+
+
+
+MATERIALS_TITLE = {EN: 'Promotion materials', ZH: '突破材料', JA: '突破素材', KO: '돌파 재료'}
+
+
+def materials_page(lang):
+    """Promotion materials by specialty (records/hoyowiki.json): the seals of each specialty, and the Denny
+    and seals each promotion takes, which every specialty shares."""
+    P = HW['promotion']
+    amounts = {json.dumps([(s['level'], s['denny'], s['count']) for s in g['steps']]) for g in P.values()}
+    cols = hw.seal_columns(P)
+    if len(amounts) != 1 or not cols:
+        sys.exit('materials: the specialties differ in levels, Denny or seal counts; the page assumes they share them')
+    steps = next(iter(P.values()))['steps']
+    n = len(P)
+    d = {EN: f'Zenless Zone Zero agent promotion materials: Certification Seals of {n} specialties and Denny per promotion.',
+         ZH: f'《絕區零》代理人突破材料：{n} 種特性的認證章與每次突破的丁尼。',
+         JA: f'『ゼンレスゾーンゼロ』のエージェント突破素材：{n}特性の認証バッジと突破ごとのディニー。',
+         KO: f'《젠레스 존 제로》 에이전트 돌파 재료: {n}개 특성의 휘장과 돌파별 데니.'}[lang]
+    check_desc('materials', lang, d)
+    caveat = {EN: 'The seals depend on the agent\'s specialty alone; rank and attribute change nothing, and every specialty takes the same Denny and seal counts.',
+              ZH: '認證章只取決於代理人的特性，與 S 級或 A 級、屬性無關；每種特性所需的丁尼與認證章數量都相同。',
+              JA: '認証バッジはエージェントの特性だけで決まり、ランクや属性は関係しない。ディニーと認証バッジの数はどの特性も同じ。',
+              KO: '휘장은 에이전트의 특성으로만 정해지며 등급과 속성은 관계없다. 필요한 데니와 휘장 수는 모든 특성이 같다.'}[lang]
+    title, aliases = names_of(MATERIALS_TITLE, lang, ['Ascension materials', 'Certification Seals', '代理人突破材料', '認證章', '认证章', '認証バッジ', '휘장'])
+    what = {EN: 'Agents (each agent\'s entry)', ZH: '代理人（各代理人的條目）', JA: 'エージェント（各エージェントの項目）', KO: '에이전트 (각 에이전트 항목)'}[lang]
+    fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': HW['read'],
+          'aliases': aliases, 'sources': src_hoyowiki('aggregate/8', what, lang)}
+    spec_order = list(TERMS['specialty'])
+    seal = {EN: '{} seal', ZH: '{} 認證章', JA: '{}の認証バッジ', KO: '{} 휘장'}[lang]
+    heads = [seal.format(hw.seal_head(c, lang, lambda x: lv(x, lang))) for c in cols]
+    rows = []
+    for i, s in enumerate(steps):
+        rows.append([str(i + 1), lv(s['level'], lang), f"{s['denny']:,}"] + [f"{s['count']}" if s['level'] in c else '' for c in cols])
+    total = {EN: 'Total', ZH: '合計', JA: '合計', KO: '합계'}[lang]
+    rows.append([total, '', f"{sum(s['denny'] for s in steps):,}"] + [str(sum(s['count'] for s in steps if s['level'] in c)) for c in cols])
+    body = [f"## {({EN: 'Seals by specialty', ZH: '各特性的認證章', JA: '特性ごとの認証バッジ', KO: '특성별 휘장'})[lang]}", '']
+    body += hw.materials_by_specialty(P, spec_order, lang, lang, lambda x: term('specialty', x, lang), lambda x: lv(x, lang))
+    body += [f"## {({EN: 'Denny and seals per promotion', ZH: '每次突破的丁尼與認證章', JA: '突破ごとのディニーと認証バッジ', KO: '돌파별 데니와 휘장'})[lang]}", '',
+             table([{EN: 'Promotion', ZH: '突破', JA: '突破', KO: '돌파'}[lang],
+                    {EN: 'Level', ZH: '等級', JA: 'レベル', KO: '레벨'}[lang], {EN: 'Denny', ZH: '丁尼', JA: 'ディニー', KO: '데니'}[lang]] + heads, rows), '']
+    write(lang, 'materials', frontmatter(fm) + '\n' + '\n'.join(body))
+
+SKILL_MATERIALS_TITLE = {EN: 'Skill materials', ZH: '技能材料', JA: 'スキル素材', KO: '스킬 재료'}
+
+
+def skill_materials_page(lang):
+    """Skill and core skill level-up materials (records/hoyowiki.json): each attribute's chips, the Denny,
+    chips and items of each level, which every agent shares (hoyowiki.skill_material_facts stops when one
+    differs), and each agent's core skill items."""
+    by_slug = {v['slug']: v for v in HW['agents'].values()}
+    facts = hw.skill_material_facts(by_slug, AGENTS)
+    n = len(hw.listed_attributes(facts))
+    d = {EN: f'Zenless Zone Zero skill materials: chips of {n} attributes, Denny per level and each agent\'s core skill items.',
+         ZH: f'《絕區零》技能升級材料：{n} 種屬性的晶片、每級的丁尼與各代理人的核心技材料。',
+         JA: f'『ゼンレスゾーンゼロ』のスキル素材：{n}属性のチップ、レベルごとのディニー、各エージェントのコアスキル素材。',
+         KO: f'《젠레스 존 제로》 스킬 레벨업 재료: {n}개 속성의 칩, 레벨별 데니, 에이전트별 핵심 스킬 재료.'}[lang]
+    check_desc('skill-materials', lang, d)
+    caveat = {EN: 'The chips depend on the agent\'s attribute alone (a special attribute form takes its base attribute\'s chips); rank changes nothing, and each of the five skills takes the same Denny and chips.',
+              ZH: '晶片只取決於代理人的屬性（特殊屬性用其基礎屬性的晶片），與 S 級或 A 級無關；五項技能每級所需的丁尼與晶片都相同。',
+              JA: 'チップはエージェントの属性だけで決まり（特殊な属性は元の属性のチップを使う）、ランクは関係しない。5つのスキルはどれも同じディニーとチップを使う。',
+              KO: '칩은 에이전트의 속성으로만 정해지며(특수 속성은 기본 속성의 칩을 쓴다) 등급과는 관계없다. 다섯 스킬은 레벨마다 같은 데니와 칩을 쓴다.'}[lang]
+    title, aliases = names_of(SKILL_MATERIALS_TITLE, lang, ['Skill level-up materials', '技能升級素材', '技能升级素材', 'スキルレベルアップ素材', '스킬 레벨업 소재',
+                                                             'Core Skill level-up materials', '核心技升級素材', '核心技升级素材', 'コアスキルレベルアップ素材', '핵심 스킬 레벨업 소재',
+                                                             'Talent materials', 'Higher Dimensional Data', '高維資料', '高维数据', '高次元データ', '고차원 데이터'])
+    what = {EN: 'Agents (each agent\'s entry)', ZH: '代理人（各代理人的條目）', JA: 'エージェント（各エージェントの項目）', KO: '에이전트 (각 에이전트 항목)'}[lang]
+    fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': HW['read'],
+          'aliases': aliases, 'sources': src_hoyowiki('aggregate/8', what, lang)}
+    body = hw.skill_materials_body(facts, HW['items'], AGENTS, lang, lang, lambda x: term('attribute', x, lang),
+                                   lambda a: link(lang, a['name'][lang], f"agents/{a['slug']}"), lambda x: lv(x, lang))
+    write(lang, 'skill-materials', frontmatter(fm) + '\n' + '\n'.join(body))
+
+
 GLOSSARY_GROUPS = [
     ('search', {EN: 'Signal Search and currencies', ZH: '調頻與貨幣', JA: '変調と通貨', KO: '변조와 재화'}),
     ('game', {EN: 'Agents, gear and the world', ZH: '代理人、裝備與世界', JA: 'エージェント・装備・世界', KO: '에이전트, 장비, 세계'}),
@@ -1469,7 +1651,7 @@ def home(lang):
     ]
     sections = [
         (link(lang, {EN: 'Agent list', ZH: '代理人列表', JA: 'エージェント一覧', KO: '에이전트 목록'}[lang], 'agents'),
-         {EN: f'{len(AGENTS)} agents ({s} S-Rank)', ZH: f'{len(AGENTS)} 名（S 級 {s} 名）', JA: f'{len(AGENTS)}人（S級{s}人）', KO: f'{len(AGENTS)}명(S급 {s}명)'}[lang]),
+         {EN: f'{len(AGENTS)} released agents ({s} S-Rank)', ZH: f'已推出 {len(AGENTS)} 名（S 級 {s} 名）', JA: f'実装済み{len(AGENTS)}人（S級{s}人）', KO: f'출시 {len(AGENTS)}명(S급 {s}명)'}[lang]),
         (link(lang, {EN: 'W-Engine list', ZH: '音擎列表', JA: '音動機一覧', KO: 'W-엔진 목록'}[lang], 'w-engines'),
          {EN: f'{len(WENG)} W-Engines', ZH: f'{len(WENG)} 把', JA: f'{len(WENG)}個', KO: f'{len(WENG)}개'}[lang]),
         (link(lang, {EN: 'Drive Disc list', ZH: '驅動光碟列表', JA: 'ドライバディスク一覧', KO: '디스크 목록'}[lang], 'drive-discs'),
@@ -1492,6 +1674,12 @@ def home(lang):
         (link(lang, {EN: 'Factions', ZH: '陣營', JA: '陣営', KO: '진영'}[lang], 'systems/factions'),
          {EN: f'{len({a["faction"]["en"] for a in AGENTS if a["faction"]})} factions', ZH: f'{len({a["faction"]["en"] for a in AGENTS if a["faction"]})} 個',
           JA: f'{len({a["faction"]["en"] for a in AGENTS if a["faction"]})}陣営', KO: f'{len({a["faction"]["en"] for a in AGENTS if a["faction"]})}개'}[lang]),
+        *([(link(lang, {EN: 'Enemy list', ZH: '敵人列表', JA: 'エネミー一覧', KO: '적 목록'}[lang], 'enemies'),
+             {EN: f"{len(HW['enemies'])} enemies", ZH: f"{len(HW['enemies'])} 種", JA: f"{len(HW['enemies'])}種", KO: f"{len(HW['enemies'])}종"}[lang])] if HW else []),
+        *([(link(lang, MATERIALS_TITLE[lang], 'materials'),
+             {EN: f"{len(HW['promotion'])} specialties", ZH: f"{len(HW['promotion'])} 種特性", JA: f"{len(HW['promotion'])}特性", KO: f"{len(HW['promotion'])}개 특성"}[lang])] if HW else []),
+        *([(link(lang, SKILL_MATERIALS_TITLE[lang], 'skill-materials'),
+             {EN: f"{len(HW_ATTRS)} attributes", ZH: f"{len(HW_ATTRS)} 種屬性", JA: f"{len(HW_ATTRS)}属性", KO: f"{len(HW_ATTRS)}개 속성"}[lang])] if HW else []),
         (link(lang, {EN: 'Glossary', ZH: '用語對照', JA: '用語集', KO: '용어집'}[lang], 'glossary'),
          {EN: f'{len(GLOSSARY)} terms in five languages', ZH: f'{len(GLOSSARY)} 個用語，五種語言', JA: f'{len(GLOSSARY)}語、5言語', KO: f'{len(GLOSSARY)}개, 5개 언어'}[lang]),
     ]
@@ -1555,6 +1743,10 @@ def main():
         banners_page(lang)
         modes_page(lang)
         glossary_page(lang)
+        if HW:
+            enemies_page(lang)
+            materials_page(lang)
+            skill_materials_page(lang)
         home(lang)
     order = [a['slug'] for a in AGENTS]  # release order
     with open(os.path.join(ROOT, 'src', 'agent-order.json'), 'w', encoding='utf8') as f:

@@ -20,12 +20,34 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.0 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/165144
   - title: "3.0 버전 「꿈속을 헤매는 이의 고백」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "3.3 버전 기간 한정 채널(하반기)"
     url: https://zenless.hoyoverse.com/en-us/news/167269
+  - title: "생일 축하해, 노르마 | 절대 「Bang」해하지 마!"
+    url: https://zenless.hoyoverse.com/en-us/news/165358
+  - title: "에이전트 파일 | 노르마"
+    url: https://zenless.hoyoverse.com/en-us/news/163754
+  - title: "HoYoWiki: 노르마 (영어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=en-us
+  - title: "HoYoWiki: 노르마 (번체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=zh-tw
+  - title: "HoYoWiki: 노르마 (간체 중국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=zh-cn
+  - title: "HoYoWiki: 노르마 (일본어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=ja-jp
+  - title: "HoYoWiki: 노르마 (한국어판)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1085?lang=ko-kr
   - title: "EnkaNetwork/API-docs 게임 데이터 (게임 버전 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md (공식)"
@@ -45,6 +67,7 @@ sources:
 | 특성 | 격파 |
 | 진영 | 외무전략국 |
 | 전체 이름 | 노르마·할로웰 |
+| 생일 | 7월 26일 |
 | 전용 W-엔진 | [수석 조수](/ko/w-engines/) |
 | 추가 버전 | [3.0 버전](/ko/versions/3-0/) |
 | 획득 방법 | 독점 채널(한정) |
@@ -52,6 +75,31 @@ sources:
 | 일본어 성우 | 和泉風花 |
 | 중국어 성우 | 王晓彤 |
 | 한국어 성우 | 김윤채 |
+
+## 에이전트 소개
+
+> 「같은 무게의 레이더와 「Bangboo」가 로스캘리퍼에서 동시에 떨어지면, 누가 먼저 땅에 닿을까\~?」
+
+> 「노르마 님, 손님의 머리카락을 『전자기 펄스에 휩쓸린 새 둥지』 같다고 하시면 안 돼요. 다음에는 이렇게 표현해 보세요——『스타일이 참 생동감이 넘치시네요』. 자, 한번 따라 해보세요」\
+> ——벨리나가 〈외무전략국 공무 예절 지침서〉를 보완하고 있다
+>
+> 「파괴는 창조의 어머니라고 수석 기술 전문가님께서 자주 말씀하셨어요. 그래서 복도마다 30m 간격으로 소방 시설을 설치해 두었죠——창의력을 충분히 발휘하기 위해서요…」\
+> ——식은땀을 흘리는 외무전략국 직원
+>
+> 「웅나웅나웅나!(그 달콤한 말에 넘어가서 그녀의 함정에 빠지면…)」\
+> ——「Bangboo」의 말이 끝나자, 노르마 피해자 협력회의 「Bangboo」들은 깊은 침묵에 빠진다
+>
+> 「작전 코드B——웅나 탄막! 작전 코드A-쿵쿵 드릴! 작전 코드Z는——모르는 게 좋을 걸\~」\
+> ——노르마가 자신의 자랑스러운 무기 재고를 뽐내고 있다
+
+## 에이전트 파일
+
+> 「같은 무게의 레이더와 「Bangboo」가 로스캘리퍼에서 동시에 떨어지면, 누가 먼저 땅에 닿을까\~?」\
+> 노르마·할로웰
+>
+> 「부품 하나만 더 교체하면 완성이야\~ 끝나면 최신형 에테르 배터리를 보상으로 줄게!」\
+> 「지난번에 사흘 밤낮으로 빙글빙글 돌게 만든 건, 극히 드문 확률로 발생하는 특수 사례라고!」\
+> 「한번은 귀로 하루 종일 걸은 적도 있다고? 멋진데? 멋있으면 된 거야!」
 
 ## 기본 스탯
 
@@ -88,6 +136,16 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | Lv.50 | 5 | 6948 | 622 | 519 |
 | Lv.60 | 5 | 7799 | 687 | 582 |
 
+## 돌파 재료
+
+| 돌파 | 레벨 | 데니 | 재료 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 초급 격파 휘장 ×4 |
+| 2 | Lv.20 | 56,000 | 고급 격파 휘장 ×12 |
+| 3 | Lv.30 | 120,000 | 고급 격파 휘장 ×20 |
+| 4 | Lv.40 | 200,000 | 파괴자 휘장 ×10 |
+| 5 | Lv.50 | 400,000 | 파괴자 휘장 ×20 |
+
 ## 핵심 스킬 강화
 
 6회의 강화는 각각 스탯 하나를 올린다. 누적은 그 강화까지 오른 값의 합계다.
@@ -100,6 +158,50 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | 4 | 기본 공격력 +25 | 치명타 확률 +9.6%, 기본 공격력 +50 |
 | 5 | 치명타 확률 +4.8% | 치명타 확률 +14.4%, 기본 공격력 +50 |
 | 6 | 기본 공격력 +25 | 치명타 확률 +14.4%, 기본 공격력 +75 |
+
+## 스킬
+
+| 유형 | 이름 |
+| --- | --- |
+| 일반 공격 | 일반 공격: 공학적 안전장치 / 일반 공격: 모자 트릭 |
+| 회피 | 회피: 개발 규범 / 대시 공격: 데드라인 러시 / 회피 반격: 규정 준수 테스트 |
+| 지원 스킬 | 빠른 지원: 쿵쿵 엄호 / 패링 지원: 기술 장벽 / 지원 돌격: 기술 제압 |
+| 특수 스킬 | 특수 스킬: 고온 용단 / 강화 특수 스킬: 웅나 탄막 / 특수 스킬: 사격 연습 / 강화 특수 스킬: 화력 실험 |
+| 콤보 스킬·궁극기 | 콤보 스킬: 맹렬한 드릴링 / 궁극기: 우세 화력 학설 |
+| 핵심 스킬 | 핵심 패시브: 정밀 유도 / 추가 능력: 다수의 이점 |
+
+### 스킬 레벨업 소재
+
+| 레벨 | 데니 | 소재 |
+| --- | --- | --- |
+| Lv.2 | 2,000 | 기본 화상 칩 ×2 |
+| Lv.3 | 3,000 | 기본 화상 칩 ×3 |
+| Lv.4 | 6,000 | 심화 화상 칩 ×2 |
+| Lv.5 | 9,000 | 심화 화상 칩 ×3 |
+| Lv.6 | 12,000 | 심화 화상 칩 ×4 |
+| Lv.7 | 18,000 | 심화 화상 칩 ×6 |
+| Lv.8 | 45,000 | 특화 화상 칩 ×5 |
+| Lv.10 | 90,000 | 특화 화상 칩 ×10 |
+| Lv.12 | 135,000 | 특화 화상 칩 ×15, 「햄스터 우리」 접근기 ×1 |
+
+### 핵심 스킬 레벨업 소재
+
+| 레벨 | 데니 | 소재 |
+| --- | --- | --- |
+| A | 5,000 |  |
+| B | 12,000 | Higher Dimensional Data: Deep Erosion Circuit ×2 |
+| C | 28,000 | Higher Dimensional Data: Deep Erosion Circuit ×4 |
+
+## 형상 시네마
+
+| 시네마 | 이름 |
+| --- | --- |
+| 1 | 극단적인 비전론자 |
+| 2 | 보편적 통일성의 공리 |
+| 3 | 타고난 악당의 역설 |
+| 4 | 우성 「Bangboo」 학설 |
+| 5 | 웅나 대폭발 |
+| 6 | 천재의 제1원인 |
 
 ## 변조 채널
 

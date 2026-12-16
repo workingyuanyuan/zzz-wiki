@@ -63,44 +63,44 @@ sources:
 | --- | --- | --- | --- |
 | Prologue | The Hare and the Proxy | [Version 1.0](/versions/1-0/) | — |
 | Prologue - Intermission | — | [Version 1.0](/versions/1-0/) | — |
-| Chapter 1 | Cat's Lost & Found | [Version 1.0](/versions/1-0/) | — |
+| Season 1 Chapter 1 | Cat's Lost & Found | [Version 1.0](/versions/1-0/) | — |
 | Chapter 1 - Intermission | — | [Version 1.0](/versions/1-0/) | — |
-| Chapter 2 | A Call From the Hollow's Heart | [Version 1.0](/versions/1-0/) | — |
+| Season 1 Chapter 2 | A Call From the Hollow's Heart | [Version 1.0](/versions/1-0/) | — |
 | Chapter 2 - Intermission | — | [Version 1.0](/versions/1-0/) | — |
-| Chapter 2 Interlude | Mission Unthinkable | [Version 1.0](/versions/1-0/) | — |
+| Season 1 Chapter 2 Interlude | Mission Unthinkable | [Version 1.0](/versions/1-0/) | — |
 | Chapter 2 Interlude - Intermission | — | [Version 1.0](/versions/1-0/) | — |
-| Chapter 3 | The Midnight Pursuit | [Version 1.0](/versions/1-0/) | — |
+| Season 1 Chapter 3 | The Midnight Pursuit | [Version 1.0](/versions/1-0/) | — |
 | Special Episode | Undercover R&B | [Version 1.1](/versions/1-1/) | Clear Season 1 Chapter 3 "The Midnight Pursuit" |
-| Chapter 4 | Tour de Inferno | [Version 1.2](/versions/1-2/) | Clear Special Episode "Undercover R&B" |
+| Season 1 Chapter 4 | Tour de Inferno | [Version 1.2](/versions/1-2/) | Clear Special Episode "Undercover R&B" |
 | Special Episode | Virtual Revenge | [Version 1.3](/versions/1-3/) | Clear "Leisurely Lull: Unexpected New Customer" |
-| Chapter 5 | A Storm of Falling Stars | [Version 1.4](/versions/1-4/) | Clear Season 1 Chapter 4 "Tour de Inferno", Special Episode "Virtual Revenge" |
+| Season 1 Chapter 5 | A Storm of Falling Stars | [Version 1.4](/versions/1-4/) | Clear Season 1 Chapter 4 "Tour de Inferno", Special Episode "Virtual Revenge" |
 | Special Episode | Astra-nomical Moment | [Version 1.5](/versions/1-5/) | Clear "Leisurely Lull: Goldfinch's Escape" |
-| Epilogue (A) | Bury Your Tears With the Past (A) | [Version 1.6](/versions/1-6/) | Clear "Leisurely Lull: Goldfinch's Escape", Special Episode "Astra-nomical Moment" |
-| Epilogue (B) | Bury Your Tears With the Past (B) | [Version 1.7](/versions/1-7/) | Clear Season 1 Epilogue (A) "Bury Your Tears With the Past (A)" |
+| Season 1 Epilogue (A) | Bury Your Tears With the Past (A) | [Version 1.6](/versions/1-6/) | Clear "Leisurely Lull: Goldfinch's Escape", Special Episode "Astra-nomical Moment" |
+| Season 1 Epilogue (B) | Bury Your Tears With the Past (B) | [Version 1.7](/versions/1-7/) | Clear Season 1 Epilogue (A) "Bury Your Tears With the Past (A)" |
 
 ## Season 2
 
 | Chapter | Title | Version | Requirement |
 | --- | --- | --- | --- |
-| Chapter 1 | Where Clouds Embrace the Dawn | [Version 2.0](/versions/2-0/) | Clear Season 1 Epilogue (B) "Bury Your Tears With the Past (B)" |
-| Chapter 2 | The Impending Crash of Waves | [Version 2.1](/versions/2-1/) | Clear Season 2 Chapter 1 "Where Clouds Embrace the Dawn" |
-| Chapter 3 | Do Not Go Gentle Into That Good Night | [Version 2.2](/versions/2-2/) | Clear Season 2 Chapter 2 "The Impending Crash of Waves" |
-| Chapter 4 | Memories of Dreams Bygone | [Version 2.3](/versions/2-3/) | Clear Season 2 Chapter 3 "Do Not Go Gentle Into That Good Night" |
-| Chapter 5 | On the Precipice of the Abyss | [Version 2.4](/versions/2-4/) | Clear Season 2 Chapter 4 "Memories of Dreams Bygone" |
-| Chapter 6 | To Be Fuel for the Night | [Version 2.5](/versions/2-5/) | Clear Season 2 Chapter 5 "On the Precipice of the Abyss" |
-| Interlude | Encore for an Old Dream | [Version 2.6](/versions/2-6/) | Clear Season 2 Chapter 6 "To Be Fuel for the Night" |
-| Epilogue (A) | New: Eridan Sunset (A) | [Version 2.7](/versions/2-7/) | Clear Season 2 Interlude "Encore for an Old Dream" |
-| Epilogue (B) | New: Eridan Sunset (B) | [Version 2.8](/versions/2-8/) | Clear Season 2 Epilogue (A) "New: Eridan Sunset (A)" |
+| Season 2 Chapter 1 | Where Clouds Embrace the Dawn | [Version 2.0](/versions/2-0/) | Clear Season 1 Epilogue (B) "Bury Your Tears With the Past (B)" |
+| Season 2 Chapter 2 | The Impending Crash of Waves | [Version 2.1](/versions/2-1/) | Clear Season 2 Chapter 1 "Where Clouds Embrace the Dawn" |
+| Season 2 Chapter 3 | Do Not Go Gentle Into That Good Night | [Version 2.2](/versions/2-2/) | Clear Season 2 Chapter 2 "The Impending Crash of Waves" |
+| Season 2 Chapter 4 | Memories of Dreams Bygone | [Version 2.3](/versions/2-3/) | Clear Season 2 Chapter 3 "Do Not Go Gentle Into That Good Night" |
+| Season 2 Chapter 5 | On the Precipice of the Abyss | [Version 2.4](/versions/2-4/) | Clear Season 2 Chapter 4 "Memories of Dreams Bygone" |
+| Season 2 Chapter 6 | To Be Fuel for the Night | [Version 2.5](/versions/2-5/) | Clear Season 2 Chapter 5 "On the Precipice of the Abyss" |
+| Season 2 Interlude | Encore for an Old Dream | [Version 2.6](/versions/2-6/) | Clear Season 2 Chapter 6 "To Be Fuel for the Night" |
+| Season 2 Epilogue (A) | New: Eridan Sunset (A) | [Version 2.7](/versions/2-7/) | Clear Season 2 Interlude "Encore for an Old Dream" |
+| Season 2 Epilogue (B) | New: Eridan Sunset (B) | [Version 2.8](/versions/2-8/) | Clear Season 2 Epilogue (A) "New: Eridan Sunset (A)" |
 
 ## Season 3
 
 | Chapter | Title | Version | Requirement |
 | --- | --- | --- | --- |
-| Chapter 1 | A Sleepwalker's Confession | [Version 3.0](/versions/3-0/) | Clear Season 2 Epilogue (B) "New: Eridan Sunset (B)" |
-| Chapter 2 | The Long Goodbye | [Version 3.1](/versions/3-1/) | Clear Season 3 Chapter 1 "A Sleepwalker's Confession" |
-| Chapter 3 | Their Secret Histories | [Version 3.2](/versions/3-2/) | Clear Season 3 Chapter 2 "The Long Goodbye" |
-| Chapter 4 | Journey to the Sky | [Version 3.3](/versions/3-3/) | Clear Season 3 Chapter 3 "Their Secret Histories" |
-| Chapter 5 | The Finality of the Day | [Version 3.4](/versions/3-4/) | Clear Season 3 Chapter 4 "Journey to the Sky" |
+| Season 3 Chapter 1 | A Sleepwalker's Confession | [Version 3.0](/versions/3-0/) | Clear Season 2 Epilogue (B) "New: Eridan Sunset (B)" |
+| Season 3 Chapter 2 | The Long Goodbye | [Version 3.1](/versions/3-1/) | Clear Season 3 Chapter 1 "A Sleepwalker's Confession" |
+| Season 3 Chapter 3 | Their Secret Histories | [Version 3.2](/versions/3-2/) | Clear Season 3 Chapter 2 "The Long Goodbye" |
+| Season 3 Chapter 4 | Journey to the Sky | [Version 3.3](/versions/3-3/) | Clear Season 3 Chapter 3 "Their Secret Histories" |
+| Season 3 Chapter 5 | The Finality of the Day | [Version 3.4](/versions/3-4/) | Clear Season 3 Chapter 4 "Journey to the Sky" |
 
 ## Agent stories
 

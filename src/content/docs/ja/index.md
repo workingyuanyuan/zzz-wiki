@@ -41,7 +41,7 @@ sources:
 
 | 分類 | 数 |
 | --- | --- |
-| [エージェント一覧](/ja/agents/) | 64人（S級51人） |
+| [エージェント一覧](/ja/agents/) | 実装済み64人（S級51人） |
 | [音動機一覧](/ja/w-engines/) | 106個 |
 | [ドライバディスク一覧](/ja/drive-discs/) | 32セット |
 | [ボンプ一覧](/ja/bangboo/) | 42体 |
@@ -52,6 +52,9 @@ sources:
 | [バージョン一覧](/ja/versions/) | 22バージョン、1.0〜3.4 |
 | [属性と特性](/ja/systems/attributes/) | 7属性・7特性 |
 | [陣営](/ja/systems/factions/) | 22陣営 |
+| [エネミー一覧](/ja/enemies/) | 181種 |
+| [突破素材](/ja/materials/) | 7特性 |
+| [スキル素材](/ja/skill-materials/) | 5属性 |
 | [用語集](/ja/glossary/) | 51語、5言語 |
 | [変調](/ja/systems/signal-search/) |  |
 | [サーバーと時間](/ja/systems/servers-and-time/) |  |

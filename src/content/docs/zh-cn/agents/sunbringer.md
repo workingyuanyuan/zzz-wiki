@@ -15,10 +15,30 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.4版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4版本「长日终尽」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "代理人档案｜挽昼"
+    url: https://zenless.hoyoverse.com/en-us/news/166997
+  - title: "HoYoWiki：挽昼（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=en-us
+  - title: "HoYoWiki：挽昼（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-tw
+  - title: "HoYoWiki：挽昼（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-cn
+  - title: "HoYoWiki：挽昼（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ja-jp
+  - title: "HoYoWiki：挽昼（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -34,7 +54,7 @@ sources:
 | 项目 | 内容 |
 | --- | --- |
 | 等级 | S 级 |
-| 属性 | 燎源（火） |
+| 属性 | 燎源（计为火） |
 | 特性 | 锋御 |
 | 阵营 | 罗斯凯利法 |
 | 专属音擎 | [蜃炎梦火](/zh-cn/w-engines/) |
@@ -45,6 +65,31 @@ sources:
 | 日语配音 | 大原さやか |
 | 中文配音 | 张若瑜 |
 | 韩语配音 | 소연 |
+
+## 代理人介绍
+
+> 「『挽昼』——这个名字是世界的期许，也是我们三人并肩的承诺。」
+
+> 「那个，你们三个的账，我可记下了…谁说辉金的事了！我是说，你们这么多年藏着秘密不说，就知道逞强，擅自让自己陷入危险的事。等你们顺利解决危机，必须得全须全尾地回来，我是要一一跟你们算账的！」\
+> ——克拉蕾
+>
+> 「真像是她会做的事啊…总是沉默着，把苦难留给自己，把希望留给未来。你们当然不是她，但却是她的理想、她的期许、她的爱…所以，需要的时候尽管把我当作老友吧，我很乐意把这份希望送往更高的地方。」\
+> ——蕾米埃尔
+>
+> 「每个罗斯凯利法的孩子，都是听着挽昼大人的故事长大的，对挽昼大人的坚信，是一件不需要证明的事。哪怕天空倾毁在眼前，只要挽昼大人们的身影不曾离去，罗斯凯利法就不会坠落。」\
+> ——一位平凡的罗斯凯利法公民
+>
+> 「挽昼，你和教授一直都不一样，你一直都能看见，不是吗？」\
+> ——████████
+
+## 代理人档案
+
+> 「『挽昼』——这个名字是世界的期许，也是我们三人并肩的承诺。」\
+> 挽昼
+>
+> 「哪怕天空注定沉寂，罗斯凯利法也绝不俯首。」\
+> 「所以，抬头吧。让人类看见我们仍立于此处。」\
+> 「若黎明不至，我们便踏碎长夜。」
 
 ## 基础属性
 
@@ -81,6 +126,16 @@ sources:
 | Lv.50 | 5 | 5110 | 567 | 392 |
 | Lv.60 | 5 | 5736 | 626 | 441 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | Basic Armorer Certification Seal ×4 |
+| 2 | Lv.20 | 56,000 | Advanced Armorer Certification Seal ×12 |
+| 3 | Lv.30 | 120,000 | Advanced Armorer Certification Seal ×20 |
+| 4 | Lv.40 | 200,000 | Bladebearer Certification Seal ×10 |
+| 5 | Lv.50 | 400,000 | Bladebearer Certification Seal ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -94,6 +149,35 @@ sources:
 | 5 | 暴击率 +4.8% | 暴击率 +24% |
 | 6 | 暴击率 +4.8% | 暴击率 +28.8% |
 
+## 技能
+
+### 技能升级素材
+
+| 等级 | 丁尼 | 素材 |
+| --- | --- | --- |
+| Lv.2 | 2,000 | 基础引燃芯片 ×2 |
+| Lv.3 | 3,000 | 基础引燃芯片 ×3 |
+| Lv.4 | 6,000 | 进阶引燃芯片 ×2 |
+| Lv.5 | 9,000 | 进阶引燃芯片 ×3 |
+| Lv.6 | 12,000 | 进阶引燃芯片 ×4 |
+| Lv.7 | 18,000 | 进阶引燃芯片 ×6 |
+| Lv.8 | 45,000 | 特化引燃芯片 ×5 |
+| Lv.9 | 67,500 | 特化引燃芯片 ×8 |
+| Lv.10 | 90,000 | 特化引燃芯片 ×10 |
+| Lv.11 | 112,500 | 特化引燃芯片 ×12 |
+| Lv.12 | 135,000 | 特化引燃芯片 ×15、「仓鼠笼」访问器 ×1 |
+
+### 核心技升级素材
+
+| 等级 | 丁尼 | 素材 |
+| --- | --- | --- |
+| A | 5,000 |  |
+| B | 12,000 | 高维数据：劣梦残纱 ×2 |
+| C | 28,000 | 高维数据：劣梦残纱 ×4 |
+| D | 60,000 | 高维数据：劣梦残纱 ×9、劫日凶刃 ×2 |
+| E | 100,000 | 高维数据：劣梦残纱 ×15、劫日凶刃 ×3 |
+| F | 200,000 | 高维数据：劣梦残纱 ×30、劫日凶刃 ×4 |
+
 ## 调频频段
 
 | 频段 | 版本 | 概率提升 | 开始 | 结束 |
@@ -105,7 +189,7 @@ sources:
 | 语言 | 名称 |
 | --- | --- |
 | 英文 | Sunbringer |
-| 繁体中文 | 挽昼 |
+| 繁体中文 | 挽晝 |
 | 简体中文 | 挽昼 |
 | 日文 | サンブリンガー |
 | 韩文 | 태양을 가져온 자 |

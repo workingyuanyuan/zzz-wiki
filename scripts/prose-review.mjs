@@ -4,7 +4,9 @@
 // Rules about page text that need judgment (text about the page or the site, a sentence that
 // restates another, prose that names its source as the speaker) have no fixed wording, so a
 // pattern catches only the phrasings already seen. A reader reads each unit of
-// the site's own prose once; the units it passes are recorded, hashed, in reviews/prose-ledger.json.
+// the site's own prose once; the units it passes are recorded, hashed, in reviews/prose-ledger.json,
+// and so are the units it flags, which `run` does not send again: a flagged unit passes only when its
+// wording changes or it is accepted, never by asking again until a reader lets it through.
 // `pnpm verify` fails for a unit that is not in the ledger, so new or changed wording cannot go
 // live unread. The deploy needs no model: it only compares hashes.
 //
@@ -20,19 +22,21 @@
 //   node scripts/prose-review.mjs run [--jobs 4] [--limit N]   a reader reads them; passes are recorded
 //   node scripts/prose-review.mjs accept <hash> <reason>       record a unit the reader flagged wrongly
 //
+// Each save merges with the ledger as it is on disk at that moment, so runs and accepts of other
+// sessions on the same checkout are kept.
+//
 // `run` prints each flagged unit with its page and the rule; fix the page, build, and run again.
 // The reader is the shell command in PROSE_READER: it gets the prompt on stdin and prints its
 // answer on stdout. Which model reads is the choice of the agent that runs it. A batch whose reader
 // fails (a quota, a timeout) stays unread; run again later and only the unread units are read.
 
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawn } from 'node:child_process';
-import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
-import { availableParallelism } from 'node:os';
+import { createRequire } from 'node:module';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { JSDOM, VirtualConsole } from 'jsdom';
+import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
 import site from './prose-site.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
@@ -102,12 +106,12 @@ function sentences(text) {
 export function unitsOf(doc, page, names = nameMasker([page])) {
 	const skip = (site.skip?.(page.path, page.lang) || []).map(squash).filter((s) => s.length > 1).sort((a, b) => b.length - a.length);
 	const out = [];
-	const push = (kind, raw) => {
+	const push = (kind, raw, head) => {
 		let text = squash(raw || '');
 		for (const s of skip) if (text.includes(s)) text = squash(text.split(s).join(' '));
 		const masked = mask(text, names);
 		if (size(masked.replace(/⟨[名引]⟩/g, '')) < (kind === 'cell' ? 8 : 3)) return;
-		out.push({ kind, text, key: sha(masked) });
+		out.push(head ? { kind, text, key: sha(masked), head } : { kind, text, key: sha(masked) });
 	};
 	push('title', page.title);
 	push('answer', page.answer);
@@ -126,7 +130,11 @@ export function unitsOf(doc, page, names = nameMasker([page])) {
 		const tag = el.tagName.toLowerCase();
 		if (/^h\d$/.test(tag)) push('heading', el.textContent);
 		else if (tag === 'tr') push('table head', [...el.children].map((c) => squash(c.textContent)).join(' | '));
-		else if (tag === 'td') push('cell', el.textContent);
+		else if (tag === 'td') {
+			// a cell is read with its table's header row, which can name whose words the cells hold
+			const head = el.closest('table')?.querySelector('thead tr');
+			push('cell', el.textContent, head ? [...head.children].map((c) => squash(c.textContent)).join(' | ') : undefined);
+		}
 		else {
 			if (el.closest('li') && el.closest('li') !== el) continue;
 			const own = el.cloneNode(true);
@@ -139,69 +147,99 @@ export function unitsOf(doc, page, names = nameMasker([page])) {
 	return out;
 }
 
+// jsdom takes a quarter of a second to load; a run whose pages are all cached does without it.
 function jsdom(html) {
-	const virtualConsole = new VirtualConsole();
-	return new JSDOM(html, { virtualConsole });
+	const { JSDOM, VirtualConsole } = createRequire(import.meta.url)('jsdom');
+	return new JSDOM(html, { virtualConsole: new VirtualConsole() });
+}
+
+/** The ledger's entries under the current rubric: every one is dropped when the rubric changed. */
+function current(rubric) {
+	const ledger = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : {};
+	if (ledger.rubric !== rubric) return { read: [], accepted: {}, flagged: {} };
+	return { read: ledger.read || [], accepted: ledger.accepted || {}, flagged: ledger.flagged || {} };
 }
 
 function loadLedger() {
 	const rubric = sha(readFileSync(RUBRIC, 'utf8'));
-	const ledger = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : { rubric, read: [], accepted: {} };
-	const current = ledger.rubric === rubric;
-	return { rubric, ledger, known: new Set(current ? [...ledger.read, ...Object.keys(ledger.accepted || {})] : []) };
+	const ledger = current(rubric);
+	return { rubric, ledger, known: new Set([...ledger.read, ...Object.keys(ledger.accepted)]) };
 }
 
-function saveLedger(rubric, read, accepted) {
+/**
+ * Adds to the ledger on disk: units read, accepted and flagged. A unit read or accepted is no longer
+ * flagged; `live`, when given, drops the flags of units no page has any more.
+ */
+function saveLedger(rubric, add, live) {
 	mkdirSync(join(ROOT, 'reviews'), { recursive: true });
-	const body = { rubric, read: [...new Set(read)].sort(), accepted: Object.fromEntries(Object.entries(accepted).sort()) };
-	writeFileSync(LEDGER, JSON.stringify(body, null, '\t') + '\n');
-}
-
-/** The units of some pages, in order: [[page index, units], ...]. */
-function unitsOfPages(dist, from, to) {
-	const all = sitePages(dist);
-	const names = nameMasker(all);
-	const pages = all.filter((p) => !derived(p.path));
-	const out = [];
-	for (let i = from; i < Math.min(to, pages.length); i++) {
-		const file = join(dist, pages[i].path, 'index.html');
-		if (!existsSync(file)) continue;
-		const dom = jsdom(readFileSync(file, 'utf8'));
-		out.push([i, unitsOf(dom.window.document, pages[i], names)]);
-		dom.window.close();
+	const now = current(rubric);
+	const read = [...new Set([...now.read, ...(add.read || [])])].sort();
+	const accepted = { ...now.accepted, ...(add.accepted || {}) };
+	const passed = new Set([...read, ...Object.keys(accepted)]);
+	const flagged = Object.fromEntries(Object.entries({ ...now.flagged, ...(add.flagged || {}) })
+		.filter(([k]) => !passed.has(k) && (!live || live.has(k))).sort());
+	const body = { rubric, read, accepted: Object.fromEntries(Object.entries(accepted).sort()) };
+	if (Object.keys(flagged).length) body.flagged = flagged;
+	// Beside the ledger, so the rename never crosses file systems; removed when the save fails.
+	const tmp = `${LEDGER}.${process.pid}.tmp`;
+	try {
+		writeFileSync(tmp, JSON.stringify(body, null, '\t') + '\n');
+		renameSync(tmp, LEDGER);
+	} finally {
+		rmSync(tmp, { force: true });
 	}
-	return out;
 }
 
-// jsdom keeps about 1 MB of every window it made, closed or not, until the thread ends: a site of
-// 10,000 pages ran out of an 8 GB heap. Each batch of pages is read in a worker thread of its own,
-// whose memory goes when it exits.
-const PER_WORKER = 400;
+/** One page's units: the page's file in dist/, read with the names of every page masked. */
+let unitContext;
+function unitsOfPage(dist, i) {
+	if (unitContext?.dist !== dist) {
+		const all = sitePages(dist);
+		unitContext = { dist, names: nameMasker(all), pages: all.filter((p) => !derived(p.path)) };
+	}
+	const page = unitContext.pages[i];
+	const dom = jsdom(readFileSync(join(dist, page.path, 'index.html'), 'utf8'));
+	const units = unitsOf(dom.window.document, page, unitContext.names);
+	dom.window.close();
+	return units;
+}
 
-/** Every page's units, with the page they first appear on. */
+/**
+ * Every page's units, with the page they first appear on. Pages are read in worker threads
+ * (scripts/check-pool.mjs); a page's units are kept in a cache under a hash of its HTML, its
+ * index.json entry, the text it shows as given, the names of every page and these scripts.
+ */
 async function allUnits(dist = DIST) {
-	const pages = sitePages(dist).filter((p) => !derived(p.path));
-	const ranges = [];
-	for (let i = 0; i < pages.length; i += PER_WORKER) ranges.push([i, i + PER_WORKER]);
-	const results = [];
-	const queue = [...ranges];
-	await Promise.all(
-		Array.from({ length: Math.max(1, Math.min(availableParallelism() - 1, 4)) }, async () => {
-			while (queue.length) {
-				const [from, to] = queue.shift();
-				results.push(
-					await new Promise((resolve, reject) => {
-						const w = new Worker(new URL(import.meta.url), { workerData: { proseUnits: { dist, from, to } } });
-						w.once('message', resolve);
-						w.once('error', reject);
-						w.once('exit', (code) => code && reject(new Error(`prose worker exited ${code}`)));
-					})
-				);
-			}
-		})
+	const all = sitePages(dist);
+	const pages = all.filter((p) => !derived(p.path));
+	const cache = new PageCache(ROOT, 'prose-units');
+	const common = hash(
+		codeHash(ROOT),
+		all.map((p) => [p.title, p.aliases || []])
 	);
+	const lists = new Array(pages.length);
+	const skipHashes = new Map();
+	const todo = [];
+	pages.forEach((page, i) => {
+		const file = join(dist, page.path, 'index.html');
+		if (!existsSync(file)) return;
+		// A site whose skip() is slow (it parses the page) names what skip() reads in skipKey() instead.
+		const skipped = site.skipKey ? site.skipKey(page.path, page.lang) : (site.skip?.(page.path, page.lang) ?? null);
+		// skip() often returns one large list for every page of a language: hash each list once.
+		if (skipped && typeof skipped === 'object' && !skipHashes.has(skipped)) skipHashes.set(skipped, hash(skipped));
+		const key = hash(common, page, skipHashes.get(skipped) ?? skipped, fileHash(file));
+		if (cache.has(key)) lists[i] = cache.get(key);
+		else todo.push({ i, key });
+	});
+	const done = await runPool(new URL(import.meta.url), 'prose-units', todo.map(({ i }) => ({ dist, i })));
+	todo.forEach(({ i, key }, n) => {
+		lists[i] = done[n];
+		cache.set(key, done[n]);
+	});
+	cache.save();
 	const units = new Map();
-	for (const [i, list] of results.flat().sort((a, b) => a[0] - b[0])) {
+	lists.forEach((list, i) => {
+		if (!list) return;
 		const page = pages[i];
 		let prev = '';
 		for (const u of list) {
@@ -209,7 +247,7 @@ async function allUnits(dist = DIST) {
 			units.get(u.key).pages++;
 			prev = u.text;
 		}
-	}
+	});
 	return units;
 }
 
@@ -256,10 +294,12 @@ async function run(args) {
 	const jobs = Number(args[args.indexOf('--jobs') + 1]) || 4;
 	const limit = args.includes('--limit') ? Number(args[args.indexOf('--limit') + 1]) : Infinity;
 	const { rubric, ledger, known } = loadLedger();
-	const read = ledger.rubric === rubric ? [...ledger.read] : [];
-	const accepted = ledger.rubric === rubric ? { ...(ledger.accepted || {}) } : {};
-	const pending = [...(await allUnits()).values()].filter((u) => !known.has(u.key)).slice(0, limit);
-	console.log(`${pending.length} unit(s) to read`);
+	const units = await allUnits();
+	const unread = [...units.values()].filter((u) => !known.has(u.key));
+	// Flagged by an earlier run: listed again, not read again.
+	const earlier = unread.filter((u) => ledger.flagged[u.key]).map((u) => ({ ...u, ...ledger.flagged[u.key], earlier: true }));
+	const pending = unread.filter((u) => !ledger.flagged[u.key]).slice(0, limit);
+	console.log(`${pending.length} unit(s) to read${earlier.length ? `, ${earlier.length} flagged earlier (fix the page, or accept)` : ''}`);
 	const rules = readFileSync(RUBRIC, 'utf8');
 	const batches = [];
 	for (let i = 0; i < pending.length; i += 80) batches.push(pending.slice(i, i + 80));
@@ -267,7 +307,7 @@ async function run(args) {
 	let done = 0;
 	let failed = 0;
 	const work = async (batch) => {
-		const items = batch.map((u, i) => ({ i, page: u.page, title: u.title, answer: u.answer, before: u.prev, kind: u.kind, text: u.text }));
+		const items = batch.map((u, i) => ({ i, page: u.page, title: u.title, answer: u.answer, before: u.prev, ...(u.head ? { table_head: u.head } : {}), kind: u.kind, text: u.text }));
 		const prompt = `${rules}\n\n## Units\n\n${JSON.stringify(items, null, 1)}\n`;
 		let answers;
 		for (let attempt = 0; attempt < 2 && !answers; attempt++) {
@@ -280,44 +320,51 @@ async function run(args) {
 				}
 			}
 		}
+		const read = [];
+		const flagged = {};
 		if (answers) {
 			batch.forEach((u, i) => {
 				const a = answers[i];
 				if (a?.ok === true) read.push(u.key);
-				else if (a) flags.push({ ...u, rule: a.rule, why: a.why });
+				else if (a) {
+					flags.push({ ...u, rule: a.rule, why: a.why });
+					flagged[u.key] = { rule: a.rule, why: a.why };
+				}
 			});
 		}
 		done += batch.length;
-		saveLedger(rubric, read, accepted);
+		saveLedger(rubric, { read, flagged });
 		console.log(`${done}/${pending.length} done: ${done - failed - flags.length} passed, ${flags.length} flagged, ${failed} failed`);
 	};
 	const queue = [...batches];
 	await Promise.all(Array.from({ length: jobs }, async () => {
 		while (queue.length) await work(queue.shift());
 	}));
+	saveLedger(rubric, {}, new Set(units.keys()));
+	flags.push(...earlier);
 	mkdirSync(DIST, { recursive: true });
 	writeFileSync(join(DIST, 'prose-flags.json'), JSON.stringify(flags, null, 1));
-	for (const f of flags) console.log(`- ${f.page} [${f.rule}] ${f.text}\n  ${f.why} (${f.key}, on ${f.pages} page(s))`);
+	for (const f of flags) console.log(`- ${f.page} [${f.rule}]${f.earlier ? ' (flagged earlier)' : ''} ${f.text}\n  ${f.why} (${f.key}, on ${f.pages} page(s))`);
 	console.log(`${flags.length} flagged, ${failed} not read (reader failed); the list is in dist/prose-flags.json`);
 	if (failed) process.exitCode = 1;
 }
 
-if (!isMainThread && workerData?.proseUnits) {
-	const { dist, from, to } = workerData.proseUnits;
-	parentPort.postMessage(unitsOfPages(dist, from, to));
+if (poolTask('prose-units')) {
+	await servePool(({ dist, i }) => unitsOfPage(dist, i));
 } else if (process.argv[1] === fileURLToPath(import.meta.url)) {
 	const [cmd, ...args] = process.argv.slice(2);
 	if (cmd === 'status') {
-		const { known } = loadLedger();
+		const { ledger, known } = loadLedger();
 		const units = [...(await allUnits()).values()];
 		const unread = units.filter((u) => !known.has(u.key));
-		console.log(`${units.length} units, ${unread.length} unread`);
-		for (const u of unread.slice(0, 20)) console.log(`- ${u.page} [${u.kind}] ${u.text.slice(0, 100)}`);
+		const flagged = unread.filter((u) => ledger.flagged[u.key]);
+		console.log(`${units.length} units, ${unread.length} unread, ${flagged.length} of them flagged (fix the page, or accept)`);
+		for (const u of [...flagged, ...unread.filter((u) => !ledger.flagged[u.key])].slice(0, 20)) console.log(`- ${u.page} [${ledger.flagged[u.key] ? `flagged: ${ledger.flagged[u.key].rule}` : u.kind}] ${u.text.slice(0, 100)}`);
 	} else if (cmd === 'run') {
 		await run(args);
 	} else if (cmd === 'accept' && args.length >= 2) {
-		const { rubric, ledger } = loadLedger();
-		saveLedger(rubric, ledger.rubric === rubric ? ledger.read : [], { ...(ledger.rubric === rubric ? ledger.accepted : {}), [args[0]]: args.slice(1).join(' ') });
+		const { rubric } = loadLedger();
+		saveLedger(rubric, { accepted: { [args[0]]: args.slice(1).join(' ') } });
 		console.log(`accepted ${args[0]}`);
 	} else {
 		console.error('usage: node scripts/prose-review.mjs status | run [--jobs N] [--limit N] | accept <hash> <reason>');

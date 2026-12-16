@@ -1,11 +1,13 @@
 {
- "about": "The site's question list: what readers ask about Zenless Zone Zero, in their own words, with the expected answer, the qualifier that is easy to miss, and the page that holds them. Answers were written by the author of the site from the official notices, the official Signal Search details, the official agent list and the Enka.Network store at the pinned commit (game version 3.4), and checked against those sources, not against the site. An answer passes only if it gives the expected answer AND the qualifier. At most 3 fetches per question, starting from the start URL.",
+ "about": "The site's question list: what readers ask about Zenless Zone Zero, in their own words, with the expected answer, the qualifier that is easy to miss, and the page that holds them. Answers were written by the author of the site from the official notices, the official Signal Search details, the official agent list and the Enka.Network store at the pinned commit (game version 3.4); q13 to q25 (added 2026-12-10) from HoYoWiki's agent and enemy entries, the version notices, players' measurements and a named creator's guide, through the records the pages are written from. Answers were checked against those sources, not against the site. An answer passes only if it gives the expected answer AND the qualifier (q23 has none: the answer alone passes). At most 3 fetches per question, starting from the start URL.",
  "budget": "At most 3 fetches per question, starting from the start URL.",
  "questions": [
   {
    "id": "q01",
    "question": "In Zenless Zone Zero's W-Engine banner, how many pulls until a guaranteed S-Rank, and what is the chance it is the featured W-Engine?",
-   "variants": ["絕區零音擎池幾抽保底？抽到S級時是限定音擎的機率多少？"],
+   "variants": [
+    "絕區零音擎池幾抽保底？抽到S級時是限定音擎的機率多少？"
+   ],
    "answer": "At most 80 searches for an S-Rank W-Engine; 75% that it is the featured one, and after a miss the next S-Rank is the featured one.",
    "qualifier": "The guarantee count carries over only between W-Engine Channels; Exclusive (agent) Channels keep a separate count.",
    "page": "systems/signal-search"
@@ -13,7 +15,9 @@
   {
    "id": "q02",
    "question": "Will Sunbringer ever be in the standard banner? Which S-Rank agents are in the standard banner?",
-   "variants": ["挽晝之後會進常駐池嗎？常駐池有哪些S級代理人？"],
+   "variants": [
+    "挽晝之後會進常駐池嗎？常駐池有哪些S級代理人？"
+   ],
    "answer": "No: Sunbringer is a limited S-Rank agent and limited S-Rank agents never join the Star-Studded Cast Stable Channel. Its S-Rank agents are Nekomata, Soldier 11, Koleda, Lycaon, Grace and Rina.",
    "qualifier": "Custom Search in Exclusive Channels can also offer Caesar, Yanagi and Zhu Yuan as non-featured S-Ranks (channels of 2026-12-02), but they are not in Star-Studded Cast.",
    "page": "systems/signal-search"
@@ -21,7 +25,9 @@
   {
    "id": "q03",
    "question": "When do the version 3.4 limited banners end for a player on the America server, in UTC+8?",
-   "variants": ["3.4版本限時頻道在美服什麼時候結束？換算成UTC+8是幾點？"],
+   "variants": [
+    "3.4版本限時頻道在美服什麼時候結束？換算成UTC+8是幾點？"
+   ],
    "answer": "They end 2027-01-12 14:59 server time, which on the America server (UTC-5) is 2027-01-13 03:59 UTC+8.",
    "qualifier": "Server time is each server's own clock; the Japanese and Korean notices give 15:59 JST/KST, the Asia server's end, which is not the America end. The UTC-5 offset rests on a secondary source.",
    "page": "systems/servers-and-time"
@@ -29,7 +35,9 @@
   {
    "id": "q04",
    "question": "What time did the version 3.4 update start, and when could the new banners be pulled?",
-   "variants": ["3.4版本幾點開始更新？新卡池什麼時候開？"],
+   "variants": [
+    "3.4版本幾點開始更新？新卡池什麼時候開？"
+   ],
    "answer": "Maintenance started 2026-12-02 06:00 (UTC+8) on every server at once and was expected to take about 5 hours; the banners opened 'after the update', when maintenance ended.",
    "qualifier": "The update is one instant on all servers (07:00 JST/KST), unlike banner end times, which are server time.",
    "page": "versions/3-4"
@@ -37,7 +45,9 @@
   {
    "id": "q05",
    "question": "What attribute, specialty and faction is Sunbringer in ZZZ?",
-   "variants": ["挽晝是什麼屬性、特性、陣營？"],
+   "variants": [
+    "挽晝是什麼屬性、特性、陣營？"
+   ],
    "answer": "S-Rank, Genesis Flare attribute, Armorer specialty, faction Roscaelifer; added in version 3.4.",
    "qualifier": "Genesis Flare is a special form that counts as Fire.",
    "page": "agents/sunbringer"
@@ -45,7 +55,9 @@
   {
    "id": "q06",
    "question": "What is Ellen's base ATK at level 60?",
-   "variants": ["艾蓮60級基礎攻擊力多少？"],
+   "variants": [
+    "艾蓮60級基礎攻擊力多少？"
+   ],
    "answer": "938 (135 at level 1).",
    "qualifier": "At promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.",
    "page": "agents/ellen"
@@ -53,7 +65,9 @@
   {
    "id": "q07",
    "question": "In which versions did Miyabi's banner run?",
-   "variants": ["雅的卡池在哪幾個版本開過？"],
+   "variants": [
+    "雅的卡池在哪幾個版本開過？"
+   ],
    "answer": "Honed Blade of Reflection in version 1.4 (after the 1.4 update, 2024-12-18, to 2025-01-21 14:59 server time) and in version 2.1 (after the 2.1 update, 2025-07-16, to 2025-08-06 11:59 server time).",
    "qualifier": "End times are server time; notices sometimes call her by her full name, Hoshimi Miyabi (星見雅).",
    "page": "agents/miyabi"
@@ -61,7 +75,9 @@
   {
    "id": "q08",
    "question": "What does the Woodpecker Electro 2-piece Drive Disc bonus give?",
-   "variants": ["啄木鳥電音2件套效果是什麼？"],
+   "variants": [
+    "啄木鳥電音2件套效果是什麼？"
+   ],
    "answer": "CRIT Rate +8%.",
    "qualifier": "Each set also has a 4-piece effect; the 2-piece bonus is one stat.",
    "page": "drive-discs"
@@ -69,7 +85,9 @@
   {
    "id": "q09",
    "question": "Is Yixuan an Ether agent?",
-   "variants": ["儀玄是以太屬性嗎？"],
+   "variants": [
+    "儀玄是以太屬性嗎？"
+   ],
    "answer": "Her attribute is Auric Ink, a special form that counts as Ether; she is an S-Rank Rupture agent of Yunkui Summit, added in version 2.0.",
    "qualifier": "Auric Ink counts as its base attribute Ether.",
    "page": "agents/yixuan"
@@ -77,7 +95,9 @@
   {
    "id": "q10",
    "question": "What platforms is Zenless Zone Zero on, and when did it launch?",
-   "variants": ["絕區零在哪些平台？什麼時候上線？"],
+   "variants": [
+    "絕區零在哪些平台？什麼時候上線？"
+   ],
    "answer": "Released worldwide 2024-07-04 10:00 (UTC+8) on PlayStation 5, PC, iOS and Android; version 3.4 also lists Xbox Series X|S.",
    "qualifier": "Xbox Series X|S was not a launch platform.",
    "page": "index"
@@ -85,7 +105,9 @@
   {
    "id": "q11",
    "question": "Which ZZZ faction has the most agents?",
-   "variants": ["絕區零哪個陣營的代理人最多？"],
+   "variants": [
+    "絕區零哪個陣營的代理人最多？"
+   ],
    "answer": "Sons of Calydon, with 6 released agents (Caesar, Lucy, Lighter, Burnice, Piper, Pulchra).",
    "qualifier": "The faction is the one the official agent list files each agent under.",
    "page": "systems/factions"
@@ -93,10 +115,142 @@
   {
    "id": "q12",
    "question": "How many agents does ZZZ have, and how many are S-Rank?",
-   "variants": ["絕區零目前有幾個代理人？S級幾個？"],
+   "variants": [
+    "絕區零目前有幾個代理人？S級幾個？"
+   ],
    "answer": "64 released agents through version 3.4: 51 S-Rank and 13 A-Rank.",
    "qualifier": "Only released agents count: an agent of a version's second half is released when its banner opens.",
    "page": "agents/index"
+  },
+  {
+   "id": "q13",
+   "question": "Which Certification Seals does a Stun agent need to promote at levels 40 and 50 in ZZZ, and how many?",
+   "variants": [
+    "絕區零擊破代理人40級和50級突破要什麼認證章？各幾個？"
+   ],
+   "answer": "Buster Certification Seal: 10 at Lv. 40 and 20 at Lv. 50, with 200,000 and 400,000 Denny.",
+   "qualifier": "The seals depend on the specialty alone, not on rank or attribute; every specialty takes the same counts.",
+   "page": "materials"
+  },
+  {
+   "id": "q14",
+   "question": "What is the Miasma Priest enemy weak to and resistant to?",
+   "variants": [
+    "穢息司祭弱什麼屬性？抗什麼？"
+   ],
+   "answer": "Weak to Ether; resistant to Ice.",
+   "qualifier": "Variants of an enemy are separate entries and can differ in weaknesses and resistances.",
+   "page": "enemies"
+  },
+  {
+   "id": "q15",
+   "question": "How does the Bangboo banner work in ZZZ: what does it cost and how many pulls guarantee an S-Rank Bangboo?",
+   "variants": [
+    "邦布頻道用什麼抽？幾抽保底S級邦布？"
+   ],
+   "answer": "Paid with Boopons; an S-Rank within 80 searches, always the Bangboo the player selected (A-Rank or higher within 10).",
+   "qualifier": "Its guarantee count is its own, not shared with any other channel.",
+   "page": "systems/signal-search"
+  },
+  {
+   "id": "q16",
+   "question": "When was Deadly Assault added to ZZZ and what do you need to unlock it?",
+   "variants": [
+    "危局強襲戰什麼時候開放？解鎖條件是什麼？"
+   ],
+   "answer": "Version 1.4; it opened 2024-12-20 04:00 server time and needs Inter-Knot Lv. 40 and a clear of Shiyu Defense.",
+   "qualifier": "The opening is server time, read on each server's own clock, not the UTC+8 moment of the update.",
+   "page": "modes"
+  },
+  {
+   "id": "q17",
+   "question": "How much does Ellen's On Campus outfit cost?",
+   "variants": [
+    "艾蓮的「從週一到週五」時裝多少錢？"
+   ],
+   "answer": "Monochrome ×1,280 in the shop; added in version 1.5.",
+   "qualifier": "That is the regular price: a new shop outfit sells at a discount until a date its version notice gives.",
+   "page": "outfits"
+  },
+  {
+   "id": "q18",
+   "question": "Which version added Season 2 Chapter 1 of the ZZZ main story, and what must be cleared first?",
+   "variants": [
+    "絕區零第二章（第二季第一章）是哪個版本？要先通關什麼？"
+   ],
+   "answer": "Version 2.0: Season 2 Chapter 1 \"Where Clouds Embrace the Dawn\", after clearing Season 1 Epilogue (B) \"Bury Your Tears With the Past (B)\".",
+   "qualifier": "Chapter numbers start again in each season; Season 1 ran to Chapter 5 and an epilogue in two parts.",
+   "page": "story"
+  },
+  {
+   "id": "q19",
+   "question": "What is the Bangboo Channel called in the Chinese versions of ZZZ?",
+   "variants": [
+    "邦布頻道在簡體版叫什麼？"
+   ],
+   "answer": "邦布頻道 in the Traditional Chinese edition, 邦布频段 in the Simplified Chinese (mainland) edition.",
+   "qualifier": "The mainland edition writes 频段 where the Traditional edition writes 頻道, not a character conversion of it.",
+   "page": "glossary"
+  },
+  {
+   "id": "q20",
+   "question": "What is Deep Sea Visitor's base ATK at max level?",
+   "variants": [
+    "深海訪客滿級基礎攻擊力多少？"
+   ],
+   "answer": "713 at Lv. 60 (48 at Lv. 1), with CRIT Rate 24% (9.6% at Lv. 1).",
+   "qualifier": "The Lv. 60 value follows an approximate formula (Lv. 1 × 14.87), not a reading of the game.",
+   "page": "w-engines"
+  },
+  {
+   "id": "q21",
+   "question": "How much damage does Shatter deal in ZZZ?",
+   "variants": [
+    "碎冰傷害是多少？"
+   ],
+   "answer": "500% of ATK; Frostbite also makes the enemy take 10% more CRIT DMG.",
+   "qualifier": "Values were measured by players in versions 1.0 to 2.1, not given by the game.",
+   "page": "systems/combat"
+  },
+  {
+   "id": "q22",
+   "question": "What main stats can a slot 5 Drive Disc roll?",
+   "variants": [
+    "5號位驅動盤主詞條有哪些？"
+   ],
+   "answer": "HP%, ATK%, DEF%, PEN Ratio or an attribute's DMG Bonus.",
+   "qualifier": "Wind DMG Bonus exists only from version 3.0; slots 1 to 3 have fixed main stats.",
+   "page": "systems/drive-disc-stats"
+  },
+  {
+   "id": "q23",
+   "question": "What is Miyabi's Mindscape Cinema 6 called, and what is her Ultimate called?",
+   "variants": [
+    "雅的六影畫叫什麼？終結技叫什麼？"
+   ],
+   "answer": "Mindscape Cinema 6: Prodigious Talent; Ultimate: Lingering Snow.",
+   "qualifier": "",
+   "page": "agents/miyabi"
+  },
+  {
+   "id": "q24",
+   "question": "Should I pull Miyabi's Mindscape Cinema 2? What do guides say?",
+   "variants": [
+    "雅的二影值得抽嗎？攻略怎麼說？"
+   ],
+   "answer": "梦轩dada's guide advises against it for players who study play (too little return for its cost, about 12% more damage); Mindscape Cinema 1 is better value; 0+1 is already comfortable.",
+   "qualifier": "It is a named creator's view for the version they played, not game data.",
+   "page": "community/miyabi"
+  },
+  {
+   "id": "q25",
+   "question": "When did Roxy's banner run in version 3.2?",
+   "variants": [
+    "洛克茜的卡池3.2什麼時候開？什麼時候結束？"
+   ],
+   "answer": "Cindernight Respite, 2026-09-30 12:00 to 2026-10-20 14:59 server time, with Corin and Billy as featured A-Ranks.",
+   "qualifier": "Both are server time, read on each server's own clock; only starts at a version update are one UTC+8 moment.",
+   "page": "banners"
   }
  ]
 }

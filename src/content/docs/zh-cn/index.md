@@ -41,7 +41,7 @@ sources:
 
 | 分类 | 数量 |
 | --- | --- |
-| [代理人列表](/zh-cn/agents/) | 64 名（S 级 51 名） |
+| [代理人列表](/zh-cn/agents/) | 已推出 64 名（S 级 51 名） |
 | [音擎列表](/zh-cn/w-engines/) | 106 把 |
 | [驱动盘列表](/zh-cn/drive-discs/) | 32 套 |
 | [邦布列表](/zh-cn/bangboo/) | 42 只 |
@@ -52,6 +52,9 @@ sources:
 | [版本列表](/zh-cn/versions/) | 22 个，1.0 至 3.4 |
 | [属性与特性](/zh-cn/systems/attributes/) | 7 种属性、7 种特性 |
 | [阵营](/zh-cn/systems/factions/) | 22 个 |
+| [敌人列表](/zh-cn/enemies/) | 181 种 |
+| [突破材料](/zh-cn/materials/) | 7 种特性 |
+| [技能材料](/zh-cn/skill-materials/) | 5 种属性 |
 | [用语对照](/zh-cn/glossary/) | 51 个用语，五种语言 |
 | [调频](/zh-cn/systems/signal-search/) |  |
 | [服务器与时间](/zh-cn/systems/servers-and-time/) |  |

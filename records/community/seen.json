@@ -2,6 +2,69 @@
  "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
  "seen": [
   {
+   "id": "BV1iovaBTELo",
+   "published": "2025-12-30",
+   "reason": "a single showcase run, not a guide",
+   "creator": "爱拉Aira_",
+   "title": "潜能觉醒后的格莉丝如何？格莉丝主c逆环境vs布林格展示！差强人意！"
+  },
+  {
+   "id": "BV1FdicBhE16",
+   "published": "2026-01-02",
+   "reason": "a single 危局强袭战 run, not a guide",
+   "creator": "仓鼠开飞机",
+   "title": "低命格莉丝能打危局吗？23词潜能激发1级格莉丝无电弱满星妖鬼"
+  },
+  {
+   "id": "BV1J8r6BJEMC",
+   "published": "2026-01-13",
+   "reason": "explains the 潜能激发 moves only, with no build or team; the 3.2 guide BV1a7Y16PEPM was taken",
+   "creator": "蓝火柴_",
+   "title": "潜能激发详解：格莉丝"
+  },
+  {
+   "id": "BV1R5ooBbE6n",
+   "published": "2026-04-26",
+   "reason": "an older 2.7 video by the same creator; the 3.2 guide BV1a7Y16PEPM, which shows 格莉丝's own build and team, was taken",
+   "creator": "请叫我952七",
+   "title": "【绝区零】数值弱？没关系，如今她依旧是常驻S最有价值的代理人！"
+  },
+  {
+   "id": "BV1qV316nEbr",
+   "published": "2026-07-29",
+   "reason": "a newer full 猫又 guide (灵泉laiy, 3.3, BV1uisp65EJG) was taken",
+   "creator": "晓杰425",
+   "title": "【绝区零3.1】必开潜能推荐-猫又加强后保姆级攻略"
+  },
+  {
+   "id": "BV1BJ3Q66E4d",
+   "published": "2026-08-02",
+   "reason": "晓杰425's full 丽娜 guide BV184316rEEj (build, W-Engines, Drive Discs, teams in one video) was taken",
+   "creator": "-Cost-",
+   "title": "震惊绝区零！丽娜加强后竟成通解？"
+  },
+  {
+   "id": "BV1VM836aEmC",
+   "published": "2026-08-18",
+   "reason": "an operation guide from 3.1; the newer full guide BV1uisp65EJG (3.3) was taken",
+   "creator": "Lao木_",
+   "title": "加强版猫又，操作指南，简单易懂，牢猫神了！！！"
+  },
+  {
+   "id": "BV1M7t96BE7N",
+   "published": "2026-09-03",
+   "reason": "skill tricks only, with no build or team; the full guide BV1uisp65EJG was taken",
+   "creator": "蓝火柴_",
+   "title": "绝区零代理人小技巧：猫又篇"
+  },
+  {
+   "id": "BV1jWYM6vELM",
+   "published": "2026-09-10",
+   "reason": "a short overview with few views (about 1,600); 晓杰425's full 珂蕾妲 guide BV1mXYx6BEew was taken",
+   "creator": "破罐大鱼",
+   "title": "一个视频带你看加强后的社长珂蕾妲！"
+  },
+  {
    "id": "BV1UrYy6ZE3t",
    "published": "2026-09-14",
    "reason": "a small channel (about 1,300 followers), a 3-minute video; no full 珂蕾妲 guide after the 3.2 潜能激发 by a sizeable creator was found",
@@ -359,13 +422,6 @@
    "creator": "柒神皮蛋怪",
    "title": "城郊幻境全首领点位一图流，看完不再漏碎片【绝区零搜打撤】",
    "reason": "a collection route, not a guide"
-  },
-  {
-   "id": "BV1uisp65EJG",
-   "published": "2026-11-20",
-   "reason": "a small channel (about 7,700 followers); no full 猫又 guide after the 3.1 潜能激发 by a sizeable creator was found",
-   "creator": "灵泉laiy",
-   "title": "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南"
   },
   {
    "id": "BV1xAyxzGEyw",

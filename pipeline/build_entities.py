@@ -22,6 +22,8 @@ from pathlib import Path
 
 import opencc
 
+import news
+
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "records"
 CACHE = ROOT / "cache"
@@ -29,6 +31,8 @@ PINS = json.loads((REC / "pins.json").read_text(encoding="utf-8"))
 ENKA = CACHE / "enka" / PINS["enka"]["commit"]
 OFFICIAL = CACHE / "official"
 EDITIONS = {"en": "en-us", "zh-tw": "zh-tw", "ja": "ja-jp", "ko": "ko-kr"}
+# The character list is also read in the global site's zh-cn edition, for the agents' introductions.
+INTRO_EDITIONS = {**EDITIONS, "zh-cn": "zh-cn"}
 LANGS = ["en", "zh-tw", "zh-cn", "ja", "ko"]
 T2S = opencc.OpenCC("tw2s")
 
@@ -111,7 +115,7 @@ def main() -> int:
         return {l: locs[l].get(key, "") for l in LANGS}
 
     # Official characters, matched to Enka ids by the English name.
-    chars = {l: load(OFFICIAL / f"characters-{e}.json") for l, e in EDITIONS.items()}
+    chars = {l: load(OFFICIAL / f"characters-{e}.json") for l, e in INTRO_EDITIONS.items()}
     factions = {l: load(OFFICIAL / f"factions-{e}.json") for l, e in EDITIONS.items()}
     faction_by_channel = {}
     for l, items in factions.items():
@@ -148,6 +152,12 @@ def main() -> int:
         iid = official.get(k)
         return next((x for x in chars[lang] if x["iInfoId"] == iid), None) if iid else None
 
+    # Names of the agents and W-Engines that are not released, in every language: an introduction that
+    # names one is left out whole (a quotation is not cut), as no page names an unreleased entry.
+    unreleased = {n for kind, store in (("agent", avatars), ("w-engine", weapons)) for k, v in store.items()
+                  if (kind, k) not in rel for n in loc(v.get("Name") or v.get("ItemName")).values() if len(n) >= 2}
+    left_out = []
+
     agents = []
     for k, av in avatars.items():
         r = rel.get(("agent", k))
@@ -174,6 +184,18 @@ def main() -> int:
                 img = (ext.get("new-chara-cover-inner") or ext.get("chara-cover-inner") or [])
                 if img:
                     art = {"url": img[0]["url"], "official_id": x["iInfoId"]}
+        # The introduction and the line, as each edition gives them (HTML), in all five editions or none.
+        intro = {}
+        for l in INTRO_EDITIONS:
+            x = official_entry(k, l)
+            if x and x["sContent"].strip():
+                intro[l] = {"line": json.loads(x["sExt"]).get("chara-line", "").strip(), "html": x["sContent"]}
+        if intro and len(intro) != len(INTRO_EDITIONS):
+            sys.exit(f"{short['en']}: introduction only in {sorted(intro)}")
+        named = sorted({n for x in intro.values() for n in unreleased if n in x["line"] + x["html"]})
+        if named:
+            left_out.append((short["en"], named))
+            intro = {}
         if full.get("zh-tw") and T2S.convert(short["zh-tw"]) == short["zh-cn"]:
             full["zh-cn"] = T2S.convert(full["zh-tw"])
         weapon = str(av.get("WeaponId"))
@@ -196,6 +218,7 @@ def main() -> int:
             "core": core_steps(av),
             "release": {k2: r[k2] for k2 in ("version", "date", "clock", "notice")},
             "art": art,
+            "intro": intro or None,
         })
     for a in agents:
         # The table by promotion and the core skill steps add up to the Lv. 1 and Lv. 60 rows.
@@ -205,6 +228,17 @@ def main() -> int:
             if first[s_] != a["stats"]["lv1"][s_] or last[s_] + total.get(pid, 0) != a["stats"]["lv60"][s_]:
                 sys.exit(f"{a['name']['en']}: {s_} by promotion does not add up to the Lv. 1 / Lv. 60 values")
     agents.sort(key=lambda a: (tuple(int(x) for x in a["release"]["version"].split(".")), a["release"]["date"] or "", a["id"]))
+
+    # Birthdays, official videos and Agent Records from the news channel (pipeline/news.py), in five editions.
+    news_items = {k: load(OFFICIAL / f"news-{e}.json") for k, e in news.EDITIONS.items()}
+    official_names = {(json.loads(x["sExt"]).get(f) or "").strip().lower() for x in chars["en"] for f in ("chara-name-en", "chara-name")}
+    official_names |= {locs["en"].get(v["Name"], "").lower() for v in avatars.values()}
+    official_names.discard("")
+    birthdays, videos, records, news_left_out = news.posts(news_items, agents, unreleased, official_names)
+    for a in agents:
+        a["birthday"] = birthdays.get(a["id"])
+        a["videos"] = videos.get(a["id"], [])
+        a["record"] = records.get(a["id"])
 
     sig = {a["signature_w_engine"]: a["id"] for a in agents if a["signature_w_engine"]}
     wengines = []
@@ -238,6 +272,12 @@ def main() -> int:
         (REC / name).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"agents {len(agents)}, W-Engines {len(wengines)}, Drive Disc sets {len(discs)}")
     print("no official entry:", [a["name"]["en"] for a in agents if not a["full_name"]])
+    print("no introduction:", [a["name"]["en"] for a in agents if not a["intro"]])
+    print("introduction left out, names an unreleased entry:", left_out)
+    print("no birthday post:", [a["name"]["en"] for a in agents if not a["birthday"]])
+    print("videos:", sum(len(a["videos"]) for a in agents), "for", sum(bool(a["videos"]) for a in agents), "agents")
+    print("Agent Records:", sum(bool(a["record"]) for a in agents), "agents; none for", [a["name"]["en"] for a in agents if not a["record"]])
+    print("news post left out (names an unreleased entry, or a name no official post ties to an agent):", news_left_out)
     print("no faction:", sorted({(a["name"]["en"], a["faction_channel"]) for a in agents if not a["faction"]}))
     return 0
 

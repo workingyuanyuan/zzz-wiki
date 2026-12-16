@@ -26,6 +26,14 @@ sources:
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/en-us.json
   - title: "調頻說明：邦布頻道「卓越搭檔」（遊戲內機率頁的資料）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/en-us.json
+  - title: "調頻說明：常駐頻道「熱門卡司」，簡體中文版（遊戲內機率頁的資料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/zh-cn.json
+  - title: "調頻說明：獨家頻道「燃夜為晝」，簡體中文版（遊戲內機率頁的資料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/zh-cn.json
+  - title: "調頻說明：音擎頻道「蜃炎夢火」，簡體中文版（遊戲內機率頁的資料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/zh-cn.json
+  - title: "調頻說明：邦布頻道「卓越搭檔」，簡體中文版（遊戲內機率頁的資料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/zh-cn.json
 ---
 
 ## 機率與保底
@@ -60,7 +68,7 @@ sources:
 | 代理人 | [貓又](/zh-tw/agents/nekomata/)、[「11號」](/zh-tw/agents/soldier-11/)、[珂蕾妲](/zh-tw/agents/koleda/)、[萊卡恩](/zh-tw/agents/lycaon/)、[格莉絲](/zh-tw/agents/grace/)、[麗娜](/zh-tw/agents/rina/) |
 | 音擎 | 鋼鐵肉墊、硫磺石、燃獄齒輪、拘縛者、嵌合編譯器、啜泣搖籃（[音擎](/zh-tw/w-engines/)） |
 
-限定 S 級代理人與音擎不會進入「熱門卡司」。獨家頻道的 S 級是該頻道的限定代理人加上這六名常駐代理人；音擎頻道的 S 級是該頻道的限定音擎加上這六把常駐音擎。
+限定 S 級代理人與音擎不會進入「熱門卡司」，訂製調頻把它列為獨家頻道或音擎頻道的非機率提升 S 級時也一樣。未使用訂製調頻時，獨家頻道的 S 級是該頻道的限定代理人加上這六名常駐代理人；音擎頻道的 S 級是該頻道的限定音擎加上這六把常駐音擎。
 
 ## 訂製調頻
 
@@ -82,21 +90,21 @@ sources:
 
 ## 名稱
 
-| English | 繁體中文 | 日本語 | 한국어 |
-| --- | --- | --- | --- |
-| Signal Search | 調頻 | 変調 | 변조 |
-| Stable Channel | 常駐頻道 | 常設チャンネル | 일반 채널 |
-| Star-Studded Cast | 熱門卡司 | 話題のキャスト | 인기 출연진 |
-| Exclusive Channel | 獨家頻道 | 独占チャンネル | 독점 채널 |
-| W-Engine Channel | 音擎頻道 | 音動機チャンネル | W-엔진 채널 |
-| Bangboo Channel | 邦布頻道 | ボンプチャンネル | Bangboo 채널 |
-| Master Tape | 原裝母帶 | 未加工マスターテープ | 오리지널 마스터 테이프 |
-| Encrypted Master Tape | 加密母帶 | 暗号化マスターテープ | 기밀 마스터 테이프 |
-| Boopon | 邦布券 | ボンプチケット | Bangboo 티켓 |
-| Custom Search | 訂製調頻 | カスタム変調 | 커스텀 변조 |
-| Agent Focus | 代理人特寫 | クローズアップ | 에이전트 클로즈업 |
-| Residual Signal | 訊號餘波 | 余波シグナル | 잔류 신호 |
-| Fading Signal | 訊號殘響 | 残響シグナル | 잔향 신호 |
-| Special Invitation Letter | 特邀請柬 | 特別招待状 | 특별 초대장 |
-| Signal Shop | 訊源清單 | 発信源ストア | 신호 상점 |
-| Collectible Exchange | 珍藏兌換 | セレクトストア | 소장품 교환 |
+| English | 繁體中文 | 简体中文 | 日本語 | 한국어 |
+| --- | --- | --- | --- | --- |
+| Signal Search | 調頻 | 调频 | 変調 | 변조 |
+| Stable Channel | 常駐頻道 | 常驻频段 | 常設チャンネル | 일반 채널 |
+| Star-Studded Cast | 熱門卡司 | 热门卡司 | 話題のキャスト | 인기 출연진 |
+| Exclusive Channel | 獨家頻道 | 独家频段 | 独占チャンネル | 독점 채널 |
+| W-Engine Channel | 音擎頻道 | 音擎频段 | 音動機チャンネル | W-엔진 채널 |
+| Bangboo Channel | 邦布頻道 | 邦布频段 | ボンプチャンネル | Bangboo 채널 |
+| Master Tape | 原裝母帶 | 原装母带 | 未加工マスターテープ | 오리지널 마스터 테이프 |
+| Encrypted Master Tape | 加密母帶 | 加密母带 | 暗号化マスターテープ | 기밀 마스터 테이프 |
+| Boopon | 邦布券 | 邦布券 | ボンプチケット | Bangboo 티켓 |
+| Custom Search | 訂製調頻 | 定制调频 | カスタム変調 | 커스텀 변조 |
+| Agent Focus | 代理人特寫 | 代理人特写 | クローズアップ | 에이전트 클로즈업 |
+| Residual Signal | 訊號餘波 | 信号余波 | 余波シグナル | 잔류 신호 |
+| Fading Signal | 訊號殘響 | 信号残响 | 残響シグナル | 잔향 신호 |
+| Special Invitation Letter | 特邀請柬 | 特邀请柬 | 特別招待状 | 특별 초대장 |
+| Signal Shop | 訊源清單 | 信源清单 | 発信源ストア | 신호 상점 |
+| Collectible Exchange | 珍藏兌換 | 珍藏兑换 | セレクトストア | 소장품 교환 |

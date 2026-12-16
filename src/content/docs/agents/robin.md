@@ -19,6 +19,18 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "Version 3.4 \"The Finality of the Day\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "Agent Record | Robin"
+    url: https://zenless.hoyoverse.com/en-us/news/166646
+  - title: "HoYoWiki, Robin (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=en-us
+  - title: "HoYoWiki, Robin (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=zh-tw
+  - title: "HoYoWiki, Robin (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=zh-cn
+  - title: "HoYoWiki, Robin (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=ja-jp
+  - title: "HoYoWiki, Robin (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1229?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -45,6 +57,15 @@ sources:
 | Japanese voice | Nazuka Kaori / Song vocals: Chevy |
 | Chinese voice | 钱琛 / 歌：Chevy |
 | Korean voice | 신온유/ 노래: Chevy |
+
+## Agent Record
+
+> "Don't be afraid of the stage — try to feel it instead. Start by counting your breaths. One, two, three... Feeling any better?"\
+> Robin
+>
+> "If you ever need someone more experienced to help out on set, don't hesitate to ask! You can come find me anytime\~"\
+> "I believe that a stunning performance is never the result of a solo act, but rather the symphony we all create together."\
+> "I'm looking forward to sharing the stage with you all."
 
 ## Base stats
 
@@ -81,6 +102,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 7799 | 612 | 629 |
 | Lv. 60 | 5 | 8754 | 675 | 706 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Defense Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Defense Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Defense Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Defender Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Defender Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -93,6 +124,28 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | Base ATK +25 | Percent HP +12%, Base ATK +50 |
 | 5 | Percent HP +6% | Percent HP +18%, Base ATK +50 |
 | 6 | Base ATK +25 | Percent HP +18%, Base ATK +75 |
+
+## Skills
+
+| Type | Names |
+| --- | --- |
+| Basic Attack | Basic Attack: Gentle Notes |
+| Dodge | Dodge: Sway to the Music / Dash Attack: Musical Featherstep / Dodge Counter: Twinkling Rhythm |
+| Assist | Entry Skill: Moment of Starglow / Quick Assist: Last-Minute Entrance / Defensive Assist: Soundwave Reverb / Assist Follow-Up: Shining Aid / Counter Assist: Neverending Harmony / Assist Follow-Up: Perfect Rhythm |
+| Special Attack | Special Attack: All Voices Sing With Me / Special Attack: Songs in Harmony / EX Special Attack: Seismic Chorus |
+| Chain Attack and Ultimate | Chain Attack: Booming Beat / Ultimate: Stellar Concerto |
+| Core Skill | Core Passive: Polyphonic Resonance / Additional Ability: Rhythmic Resonance |
+
+## Mindscape Cinema
+
+| Cinema | Name |
+| --- | --- |
+| 1 | Life Is Like a Song |
+| 2 | Talent and Dedication |
+| 3 | Why Do We Sing? |
+| 4 | Onstage and Backstage |
+| 5 | The Song Ends, but We Remain |
+| 6 | The Sky Is Where Birds Belong |
 
 ## Signal Search channels
 

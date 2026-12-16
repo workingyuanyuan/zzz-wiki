@@ -15,10 +15,30 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.4 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "Version 3.4 \"The Finality of the Day\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/167559
+  - title: "Agent Record | Sunbringer"
+    url: https://zenless.hoyoverse.com/en-us/news/166997
+  - title: "HoYoWiki, Sunbringer (English edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=en-us
+  - title: "HoYoWiki, Sunbringer (Traditional Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-tw
+  - title: "HoYoWiki, Sunbringer (Simplified Chinese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=zh-cn
+  - title: "HoYoWiki, Sunbringer (Japanese edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ja-jp
+  - title: "HoYoWiki, Sunbringer (Korean edition)"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/1227?lang=ko-kr
   - title: "EnkaNetwork/API-docs, game data store (game version 3.4)"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs, docs/zzz/api.md (Formulas)"
@@ -34,7 +54,7 @@ sources:
 | Item | Value |
 | --- | --- |
 | Rank | S-Rank |
-| Attribute | Genesis Flare (Fire) |
+| Attribute | Genesis Flare (counts as Fire) |
 | Specialty | Armorer |
 | Faction | Roscaelifer |
 | Signature W-Engine | [Dragonfire Mirage](/w-engines/) |
@@ -45,6 +65,31 @@ sources:
 | Japanese voice | Oohara Sayaka |
 | Chinese voice | 张若瑜 |
 | Korean voice | 소연 |
+
+## Introduction
+
+> "'Sunbringer'... That name carries the world's hope, and the promise the three of us made while standing side by side."
+
+> "You three better be paying me back for this... Who said anything about Porcelloy!? I'm talking about how you've been hiding secrets all these years, always playing tough and throwing yourselves into danger without telling anyone! Once you've dealt with this crisis, you three better come back in one piece, because I've got a bone to pick with each and every one of you!"\
+> — Claret
+>
+> "That's just like her... Always staying silent, keeping the suffering to yourselves and entrusting hope to the future. You're not her, of course, but you are her ideals, her aspirations, and her love... So whenever you need it, feel free to treat me like an old friend. I'd be more than happy to carry that hope to even greater heights."\
+> — Remielle
+>
+> "Every child of Roscaelifer grows up hearing stories of the Sunbringers. Our trust in them is something that needs no proof. Even if the sky itself were to shatter before our eyes, Roscaelifer will never fall so long as the Sunbringers stand among us."\
+> — An ordinary citizen of Roscaelifer
+>
+> "Sunbringer, you've always been different from the Professor. You've always been able to see, haven't you?"\
+> ——████████
+
+## Agent Record
+
+> "'Sunbringer'... That name carries the world's hope, and the promise the three of us made while standing side by side."\
+> Sunbringer
+>
+> "Even if the sky is destined to fall silent, Roscaelifer will never bow down."\
+> "So lift your head. Let the people see that we still stand."\
+> "If dawn won't arrive, we'll shatter the night ourselves."
 
 ## Base stats
 
@@ -81,6 +126,16 @@ Base HP, ATK and DEF without core skill enhancements. Each promotion raises the 
 | Lv. 50 | 5 | 5110 | 567 | 392 |
 | Lv. 60 | 5 | 5736 | 626 | 441 |
 
+## Promotion materials
+
+| Promotion | Level | Denny | Material |
+| --- | --- | --- | --- |
+| 1 | Lv. 10 | 24,000 | Basic Armorer Certification Seal ×4 |
+| 2 | Lv. 20 | 56,000 | Advanced Armorer Certification Seal ×12 |
+| 3 | Lv. 30 | 120,000 | Advanced Armorer Certification Seal ×20 |
+| 4 | Lv. 40 | 200,000 | Bladebearer Certification Seal ×10 |
+| 5 | Lv. 50 | 400,000 | Bladebearer Certification Seal ×20 |
+
 ## Core skill enhancements
 
 Each of the six enhancements adds to one stat; the total is the bonus after that enhancement.
@@ -93,6 +148,35 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | 4 | CRIT Rate +4.8% | CRIT Rate +19.2% |
 | 5 | CRIT Rate +4.8% | CRIT Rate +24% |
 | 6 | CRIT Rate +4.8% | CRIT Rate +28.8% |
+
+## Skills
+
+### Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| Lv. 2 | 2,000 | Basic Burn Chip ×2 |
+| Lv. 3 | 3,000 | Basic Burn Chip ×3 |
+| Lv. 4 | 6,000 | Advanced Burn Chip ×2 |
+| Lv. 5 | 9,000 | Advanced Burn Chip ×3 |
+| Lv. 6 | 12,000 | Advanced Burn Chip ×4 |
+| Lv. 7 | 18,000 | Advanced Burn Chip ×6 |
+| Lv. 8 | 45,000 | Specialized Burn Chip ×5 |
+| Lv. 9 | 67,500 | Specialized Burn Chip ×8 |
+| Lv. 10 | 90,000 | Specialized Burn Chip ×10 |
+| Lv. 11 | 112,500 | Specialized Burn Chip ×12 |
+| Lv. 12 | 135,000 | Specialized Burn Chip ×15, Hamster Cage Pass ×1 |
+
+### Core Skill level-up materials
+
+| Level | Denny | Materials |
+| --- | --- | --- |
+| A | 5,000 |  |
+| B | 12,000 | Higher Dimensional Data: Tattered Dreamveil ×2 |
+| C | 28,000 | Higher Dimensional Data: Tattered Dreamveil ×4 |
+| D | 60,000 | Higher Dimensional Data: Tattered Dreamveil ×9, Doomsday Blade ×2 |
+| E | 100,000 | Higher Dimensional Data: Tattered Dreamveil ×15, Doomsday Blade ×3 |
+| F | 200,000 | Higher Dimensional Data: Tattered Dreamveil ×30, Doomsday Blade ×4 |
 
 ## Signal Search channels
 

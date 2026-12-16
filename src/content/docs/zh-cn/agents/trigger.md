@@ -15,12 +15,38 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "「冥目幽华」调频说明"
     url: https://zenless.hoyoverse.com/en-us/news/155217
   - title: "1.6版本「在被遗忘的废墟之上」更新说明"
     url: https://zenless.hoyoverse.com/en-us/news/154662
   - title: "2.2版本限时频段（上期）"
     url: https://zenless.hoyoverse.com/en-us/news/159104
+  - title: "生日快乐「扳机」｜今天的风是花粉夹心"
+    url: https://zenless.hoyoverse.com/en-us/news/155546
+  - title: "生日快乐「扳机」｜暗中观察"
+    url: https://zenless.hoyoverse.com/en-us/news/163609
+  - title: "《绝区零》「扳机」角色展示｜特别营救"
+    url: https://zenless.hoyoverse.com/en-us/news/155234
+  - title: "代理人档案｜「扳机」"
+    url: https://zenless.hoyoverse.com/en-us/news/129653
+  - title: "HoYoWiki：「扳机」（英文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=en-us
+  - title: "HoYoWiki：「扳机」（繁体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=zh-tw
+  - title: "HoYoWiki：「扳机」（简体中文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=zh-cn
+  - title: "HoYoWiki：「扳机」（日文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=ja-jp
+  - title: "HoYoWiki：「扳机」（韩文版）"
+    url: https://wiki.hoyolab.com/pc/zzz/entry/620?lang=ko-kr
   - title: "EnkaNetwork/API-docs 游戏资料（游戏版本 3.4）"
     url: https://github.com/EnkaNetwork/API-docs/tree/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz
   - title: "EnkaNetwork/API-docs docs/zzz/api.md（公式）"
@@ -39,6 +65,7 @@ sources:
 | 属性 | 电 |
 | 特性 | 击破 |
 | 阵营 | 奥波勒斯小队 |
+| 生日 | 4 月 21 日 |
 | 专属音擎 | [索魂影眸](/zh-cn/w-engines/) |
 | 加入版本 | [1.6 版](/zh-cn/versions/1-6/) |
 | 取得方式 | 独家频段（限定） |
@@ -46,6 +73,37 @@ sources:
 | 日语配音 | 南条爱乃 |
 | 中文配音 | 秦紫翼 |
 | 韩语配音 | 임은지 |
+
+## 代理人介绍
+
+> 「我，看到你了。」
+
+> 「她不怎么提起过去的事…但我绝对相信她的意志、能力、直觉以及打理宿舍的能力。」\
+> ——「11号」
+>
+> 「好动听的口琴声…不对，这附近没人啊？有、有鬼？！」\
+> ——丝毫没发现附近草垛里趴着个人的防卫军士兵
+>
+> 「正因深知苦海尽头并无彼岸，所以我等撑桨渡河之举，才是存在的证明。」\
+> ——某个曾被标注阵亡之人的合成音
+>
+> 「20个红豆包在8秒前瞬间售罄，而街头已经难以寻到红豆包的香气，看来…遇到对手了。」\
+> ——月城柳
+
+## 代理人档案
+
+> 「我，看到你了。」\
+> 扳机
+>
+> 「我会找到引发旧都陷落的真正罪魁祸首，让他们得到应有的报应。」\
+> 「如果引渡我前往真相的船夫要向我收取代价…我可以押上我的这条性命。」\
+> 「让守护的意志驾驭仇恨，我便拥有了瞄向真相的准心。」
+
+## 官方影片
+
+| 影片 | 发布日期（UTC+8） |
+| --- | --- |
+| [《绝区零》扳机角色展示 \| 特别营救](https://www.youtube.com/watch?v=q-Y0AqzOxQI) | 2025-03-28 |
 
 ## 基础属性
 
@@ -82,6 +140,16 @@ sources:
 | Lv.50 | 5 | 7058 | 612 | 535 |
 | Lv.60 | 5 | 7923 | 675 | 600 |
 
+## 突破材料
+
+| 突破 | 等级 | 丁尼 | 材料 |
+| --- | --- | --- | --- |
+| 1 | Lv.10 | 24,000 | 初阶击破认证章 ×4 |
+| 2 | Lv.20 | 56,000 | 高阶击破认证章 ×12 |
+| 3 | Lv.30 | 120,000 | 高阶击破认证章 ×20 |
+| 4 | Lv.40 | 200,000 | 破阵者认证章 ×10 |
+| 5 | Lv.50 | 400,000 | 破阵者认证章 ×20 |
+
 ## 核心技强化
 
 六次强化各提升一项属性；累计为该次强化后的加成总和。
@@ -95,6 +163,54 @@ sources:
 | 5 | 基础冲击力 +6 | 基础冲击力 +18、基础攻击力 +50 |
 | 6 | 基础攻击力 +25 | 基础冲击力 +18、基础攻击力 +75 |
 
+## 技能
+
+| 类型 | 名称 |
+| --- | --- |
+| 普通攻击 | 普通攻击：冷膛射击 / 普通攻击：无音狙杀 / 普通攻击：协奏狙杀 / 普通攻击：协奏狙杀·冥狱 |
+| 闪避 | 闪避：魂隐 / 冲刺攻击：怨魂返 / 闪避反击：极魂罚 |
+| 支援技 | 快速支援：冷枪援护 / 招架支援：死线偏移 / 支援突击：殛雷穿心 |
+| 特殊技 | 特殊技：幽闪 / 强化特殊技：幽闪花葬 |
+| 连携技与终结技 | 连携技：冥河之引 / 终结技：冥府挽歌 |
+| 核心技 | 核心被动：破隙幽瞳 / 额外能力：灵目银灯 |
+
+### 技能升级素材
+
+| 等级 | 丁尼 | 素材 |
+| --- | --- | --- |
+| Lv.2 | 2,000 | 基础电击芯片 ×2 |
+| Lv.3 | 3,000 | 基础电击芯片 ×3 |
+| Lv.4 | 6,000 | 进阶电击芯片 ×2 |
+| Lv.5 | 9,000 | 进阶电击芯片 ×3 |
+| Lv.6 | 12,000 | 进阶电击芯片 ×4 |
+| Lv.7 | 18,000 | 进阶电击芯片 ×6 |
+| Lv.9 | 67,500 | 特化电击芯片 ×8 |
+| Lv.10 | 90,000 | 特化电击芯片 ×10 |
+| Lv.11 | 112,500 | 特化电击芯片 ×12 |
+| Lv.12 | 135,000 | 特化电击芯片 ×15、「仓鼠笼」访问器 ×1 |
+
+### 核心技升级素材
+
+| 等级 | 丁尼 | 素材 |
+| --- | --- | --- |
+| A | 5,000 |  |
+| B | 12,000 | 高维数据：索命切割 ×2 |
+| C | 28,000 | 高维数据：索命切割 ×4 |
+| D | 60,000 | 腥风之握 ×2、高维数据：索命切割 ×9 |
+| E | 100,000 | 腥风之握 ×3、高维数据：索命切割 ×15 |
+| F | 200,000 | 腥风之握 ×4、高维数据：索命切割 ×30 |
+
+## 意象影画
+
+| 影画 | 名称 |
+| --- | --- |
+| 1 | 精准感知 |
+| 2 | 「以太视域」 |
+| 3 | 《归乡》 |
+| 4 | 匿息隐踪 |
+| 5 | 锁定的意志 |
+| 6 | 冥河彼岸 |
+
 ## 调频频段
 
 | 频段 | 版本 | 概率提升 | 开始 | 结束 |
@@ -107,7 +223,7 @@ sources:
 | 语言 | 名称 |
 | --- | --- |
 | 英文 | Trigger |
-| 繁体中文 | 「扳机」 |
+| 繁体中文 | 「扳機」 |
 | 简体中文 | 「扳机」 |
 | 日文 | 「トリガー」 |
 | 韩文 | 「트리거」 |

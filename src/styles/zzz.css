@@ -56,6 +56,7 @@
 	--sl-text-h1: 1.9rem;
 	--sl-text-h2: 1.35rem;
 	--sl-text-h3: 1.1rem;
+	--sl-text-h4: 1rem;
 }
 
 /* Simplified Chinese pages take Simplified fonts, so punctuation sits where mainland readers expect it. */

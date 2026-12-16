@@ -26,6 +26,14 @@ sources:
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/en-us.json
   - title: "변조 설명: Bangboo 채널 「뛰어난 파트너」(게임 내 확률 페이지 데이터)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/en-us.json
+  - title: "변조 설명: 일반 채널 「인기 출연진」, 간체 중국어판(게임 내 확률 페이지 데이터)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/zh-cn.json
+  - title: "변조 설명: 독점 채널 「밤을 태워 이룬 낮」, 간체 중국어판(게임 내 확률 페이지 데이터)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/zh-cn.json
+  - title: "변조 설명: W-엔진 채널 「몽환의 흑염」, 간체 중국어판(게임 내 확률 페이지 데이터)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/zh-cn.json
+  - title: "변조 설명: Bangboo 채널 「뛰어난 파트너」, 간체 중국어판(게임 내 확률 페이지 데이터)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/zh-cn.json
 ---
 
 ## 확률과 천장
@@ -60,7 +68,7 @@ sources:
 | 에이전트 | [네코마타](/ko/agents/nekomata/), [「11호」](/ko/agents/soldier-11/), [콜레다](/ko/agents/koleda/), [리카온](/ko/agents/lycaon/), [그레이스](/ko/agents/grace/), [리나](/ko/agents/rina/) |
 | W-엔진 | 스틸 쿠션, 유황석, 헬파이어 기어, 구속된 자, 감입 컴파일러, 흐느끼는 요람([W-엔진](/ko/w-engines/)) |
 
-한정 S급 에이전트와 W-엔진은 「인기 출연진」에 추가되지 않는다. 독점 채널의 S급은 해당 채널의 한정 에이전트와 상시 에이전트 6명이고, W-엔진 채널의 S급은 해당 채널의 한정 W-엔진과 상시 W-엔진 6개다.
+한정 S급 에이전트와 W-엔진은 「인기 출연진」에 추가되지 않으며, 커스텀 변조로 독점 채널이나 W-엔진 채널의 확률 UP 대상이 아닌 S급으로 고를 수 있는 경우도 마찬가지다. 커스텀 변조를 쓰지 않으면 독점 채널의 S급은 해당 채널의 한정 에이전트와 상시 에이전트 6명이고, W-엔진 채널의 S급은 해당 채널의 한정 W-엔진과 상시 W-엔진 6개다.
 
 ## 커스텀 변조
 
@@ -82,21 +90,21 @@ S급 W-엔진은 하나마다 잔류 신호 x40, A급 W-엔진은 잔류 신호 
 
 ## 명칭
 
-| English | 繁體中文 | 日本語 | 한국어 |
-| --- | --- | --- | --- |
-| Signal Search | 調頻 | 変調 | 변조 |
-| Stable Channel | 常駐頻道 | 常設チャンネル | 일반 채널 |
-| Star-Studded Cast | 熱門卡司 | 話題のキャスト | 인기 출연진 |
-| Exclusive Channel | 獨家頻道 | 独占チャンネル | 독점 채널 |
-| W-Engine Channel | 音擎頻道 | 音動機チャンネル | W-엔진 채널 |
-| Bangboo Channel | 邦布頻道 | ボンプチャンネル | Bangboo 채널 |
-| Master Tape | 原裝母帶 | 未加工マスターテープ | 오리지널 마스터 테이프 |
-| Encrypted Master Tape | 加密母帶 | 暗号化マスターテープ | 기밀 마스터 테이프 |
-| Boopon | 邦布券 | ボンプチケット | Bangboo 티켓 |
-| Custom Search | 訂製調頻 | カスタム変調 | 커스텀 변조 |
-| Agent Focus | 代理人特寫 | クローズアップ | 에이전트 클로즈업 |
-| Residual Signal | 訊號餘波 | 余波シグナル | 잔류 신호 |
-| Fading Signal | 訊號殘響 | 残響シグナル | 잔향 신호 |
-| Special Invitation Letter | 特邀請柬 | 特別招待状 | 특별 초대장 |
-| Signal Shop | 訊源清單 | 発信源ストア | 신호 상점 |
-| Collectible Exchange | 珍藏兌換 | セレクトストア | 소장품 교환 |
+| English | 繁體中文 | 简体中文 | 日本語 | 한국어 |
+| --- | --- | --- | --- | --- |
+| Signal Search | 調頻 | 调频 | 変調 | 변조 |
+| Stable Channel | 常駐頻道 | 常驻频段 | 常設チャンネル | 일반 채널 |
+| Star-Studded Cast | 熱門卡司 | 热门卡司 | 話題のキャスト | 인기 출연진 |
+| Exclusive Channel | 獨家頻道 | 独家频段 | 独占チャンネル | 독점 채널 |
+| W-Engine Channel | 音擎頻道 | 音擎频段 | 音動機チャンネル | W-엔진 채널 |
+| Bangboo Channel | 邦布頻道 | 邦布频段 | ボンプチャンネル | Bangboo 채널 |
+| Master Tape | 原裝母帶 | 原装母带 | 未加工マスターテープ | 오리지널 마스터 테이프 |
+| Encrypted Master Tape | 加密母帶 | 加密母带 | 暗号化マスターテープ | 기밀 마스터 테이프 |
+| Boopon | 邦布券 | 邦布券 | ボンプチケット | Bangboo 티켓 |
+| Custom Search | 訂製調頻 | 定制调频 | カスタム変調 | 커스텀 변조 |
+| Agent Focus | 代理人特寫 | 代理人特写 | クローズアップ | 에이전트 클로즈업 |
+| Residual Signal | 訊號餘波 | 信号余波 | 余波シグナル | 잔류 신호 |
+| Fading Signal | 訊號殘響 | 信号残响 | 残響シグナル | 잔향 신호 |
+| Special Invitation Letter | 特邀請柬 | 特邀请柬 | 特別招待状 | 특별 초대장 |
+| Signal Shop | 訊源清單 | 信源清单 | 発信源ストア | 신호 상점 |
+| Collectible Exchange | 珍藏兌換 | 珍藏兑换 | セレクトストア | 소장품 교환 |
