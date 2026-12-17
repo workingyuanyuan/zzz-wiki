@@ -29381,6 +29381,686 @@
     "ja": "S級の撃破役がいなければA級で代用できるが、かなり弱い。",
     "ko": "S급 격파 에이전트가 없으면 A급으로 대신할 수 있지만 많이 약하다."
    }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "gain",
+   "at": 59,
+   "item": {
+    "weng": "星韵流彩"
+   },
+   "value": {
+    "en": "({agent:知更鸟}'s signature) about 4,000 Deadly Assault points in the creator's test before release, which the creator now calls an underestimate",
+    "zh-tw": "（{agent:知更鸟}的專屬音擎）創作者在上線前測試時，有無專武的危局強襲戰分數差約 4000，創作者現在認為當時低估了",
+    "ja": "（{agent:知更鸟}のモチーフ）実装前のテストで危局強襲戦のスコア差は約4000。投稿者は今ではこれを過小評価だったとしている",
+    "ko": "({agent:知更鸟}의 전용) 출시 전 테스트에서 위험한 강습전 점수 차이 약 4000. 제작자는 지금은 이를 과소평가였다고 본다"
+   },
+   "cond": {
+    "en": "tested with {agent:挽昼} at 0+1; with {agent:挽昼} at 2+1 the loop improves and the gap grows",
+    "zh-tw": "當時測試的是 0+1 的{agent:挽昼}；2+1 的{agent:挽昼}循環提高後差距更大",
+    "ja": "テストは0+1の{agent:挽昼}。2+1の{agent:挽昼}ではスキル回しが良くなり差が広がる",
+    "ko": "테스트는 0+1 {agent:挽昼}. 2+1 {agent:挽昼}에서는 순환이 좋아져 차이가 더 커진다"
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "gain",
+   "at": 76,
+   "item": {
+    "weng": "星韵流彩"
+   },
+   "value": {
+    "en": "({agent:知更鸟}'s signature) from about 55,000 points to a kill at 65,000 on the first Deadly Assault boss of 3.4",
+    "zh-tw": "（{agent:知更鸟}的專屬音擎）3.4 危局強襲戰第一個首領從約 5 萬 5 提升到直接擊殺的 65000 分",
+    "ja": "（{agent:知更鸟}のモチーフ）3.4の危局強襲戦の最初のボスで、約55000点から撃破の65000点へ",
+    "ko": "({agent:知更鸟}의 전용) 3.4 위험한 강습전 첫 보스에서 약 55000점에서 처치(65000점)로"
+   },
+   "cond": {
+    "en": "{agent:挽昼} at 2+1, {agent:「扳机」} at 1+2, {agent:知更鸟} from 0+0 to 0+1; played with the creator's ordinary-player hands",
+    "zh-tw": "2+1 {agent:挽昼}、1+2 {agent:「扳机」}，{agent:知更鸟}從 0+0 到 0+1；創作者自稱普通玩家的手法",
+    "ja": "2+1の{agent:挽昼}、1+2の{agent:「扳机」}、{agent:知更鸟}は0+0から0+1へ。投稿者いわく一般プレイヤーの腕前",
+    "ko": "2+1 {agent:挽昼}, 1+2 {agent:「扳机」}, {agent:知更鸟}는 0+0에서 0+1로. 제작자 말로는 평범한 플레이어의 실력"
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "team",
+   "at": 85,
+   "key": "挽昼扳机知更鸟",
+   "label": {
+    "en": "Sunbringer, Trigger, Robin",
+    "zh-tw": "挽晝・扳機・知更鳥",
+    "ja": "サンブリンガー・トリガー・ロビン",
+    "ko": "태양을 가져온 자·트리거·로빈"
+   },
+   "members": [
+    [
+     "挽昼"
+    ],
+    [
+     "「扳机」"
+    ],
+    [
+     "知更鸟"
+    ]
+   ],
+   "note": {
+    "en": "the creator's team for the 65,000-point kill: {agent:挽昼} 2+1, {agent:「扳机」} 1+2, {agent:知更鸟} 0+1 with {weng:星韵流彩}",
+    "zh-tw": "創作者擊殺拿到 65000 分的隊伍：2+1 {agent:挽昼}、1+2 {agent:「扳机」}、帶{weng:星韵流彩}的 0+1 {agent:知更鸟}",
+    "ja": "投稿者が65000点で撃破した編成：2+1の{agent:挽昼}、1+2の{agent:「扳机」}、{weng:星韵流彩}を持つ0+1の{agent:知更鸟}",
+    "ko": "제작자가 65000점으로 처치한 파티: 2+1 {agent:挽昼}, 1+2 {agent:「扳机」}, {weng:星韵流彩}를 든 0+1 {agent:知更鸟}"
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "at": 89,
+   "text": {
+    "en": "To strengthen {agent:挽昼}, spend S-Rank pulls on {agent:知更鸟}: for a {agent:挽昼} that is both comfortable and strong, {agent:知更鸟}'s signature {weng:星韵流彩} is much needed, and its gain even exceeds {agent:挽昼}'s {ms:1}.",
+    "zh-tw": "想補強{agent:挽昼}，就給{agent:知更鸟}加金：想讓{agent:挽昼}爽玩又有高強度，{agent:知更鸟}的專屬音擎{weng:星韵流彩}非常需要，提升甚至超越{agent:挽昼}的{ms:1}。",
+    "ja": "{agent:挽昼}を強化したいなら{agent:知更鸟}にS級を回す。快適かつ強い{agent:挽昼}には{agent:知更鸟}のモチーフ{weng:星韵流彩}が強く必要で、その伸びは{agent:挽昼}の{ms:1}をも上回る。",
+    "ko": "{agent:挽昼}를 강화하려면 {agent:知更鸟}에 S급을 투자하라. 편하고 강한 {agent:挽昼}를 원한다면 {agent:知更鸟}의 전용 {weng:星韵流彩}가 꼭 필요하며, 그 상승은 {agent:挽昼}의 {ms:1}보다도 크다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "reason",
+   "at": 101,
+   "topic": "gear",
+   "text": {
+    "en": "{weng:星韵流彩} is a real step up from {agent:凯撒}'s signature {weng:奔袭獠牙} on {agent:知更鸟}; the creator's reason: with {agent:挽昼} you parry by habit, as it pays more, and often forget to Perfect Dodge, and then {weng:奔袭獠牙} gives nothing.",
+    "zh-tw": "{weng:星韵流彩}對比{agent:知更鸟}之前用的{agent:凯撒}專屬音擎{weng:奔袭獠牙}是實打實的大提升；創作者的理由：用{agent:挽昼}實戰時會下意識去格擋彈刀，畢竟收益高，極限閃避則常常忘記，一忘記{weng:奔袭獠牙}就等於白板。",
+    "ja": "{agent:知更鸟}に持たせていた{agent:凯撒}のモチーフ{weng:奔袭獠牙}と比べ、{weng:星韵流彩}は確かな大きい伸び。投稿者の理由：{agent:挽昼}では見返りが大きいので無意識にパリィし、パーフェクト回避はよく忘れる。忘れると{weng:奔袭獠牙}は効果なしと同じになる。",
+    "ko": "{agent:知更鸟}에게 쓰던 {agent:凯撒}의 전용 {weng:奔袭獠牙}에 비해 {weng:星韵流彩}는 확실히 큰 상승이다. 제작자의 이유: {agent:挽昼}로는 이득이 커서 무의식적으로 패링하고 퍼펙트 회피는 자주 잊는데, 잊으면 {weng:奔袭獠牙}는 아무 효과도 없는 것과 같다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "gain",
+   "at": 120,
+   "item": {
+    "weng": "星韵流彩"
+   },
+   "value": {
+    "en": "({agent:知更鸟}'s signature) close to 20%, and more depending on the player's hands",
+    "zh-tw": "（{agent:知更鸟}的專屬音擎）接近 20%，視手法還能更高",
+    "ja": "（{agent:知更鸟}のモチーフ）20%近く、腕前次第でさらに高い",
+    "ko": "({agent:知更鸟}의 전용) 20% 가까이, 실력에 따라 더 높다"
+   },
+   "cond": {
+    "en": "{agent:挽昼} at 2+1, {agent:知更鸟} at 0+1 against 0+0",
+    "zh-tw": "2+1 {agent:挽昼}，0+1 {agent:知更鸟}對比 0+0",
+    "ja": "2+1の{agent:挽昼}で、0+1の{agent:知更鸟}を0+0と比べて",
+    "ko": "2+1 {agent:挽昼}에서 0+1 {agent:知更鸟}를 0+0과 비교"
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "at": 139,
+   "text": {
+    "en": "In the creator's view an agent's signature W-Engine costs less to get than a Mindscape Cinema.",
+    "zh-tw": "在創作者眼中，角色專屬音擎比影畫便宜。",
+    "ja": "投稿者の見方では、エージェントのモチーフ音動機は心象映画より安く手に入る。",
+    "ko": "제작자가 보기에 에이전트의 전용 W-엔진은 형상 시네마보다 싸게 얻을 수 있다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "reason",
+   "at": 155,
+   "topic": "teams",
+   "text": {
+    "en": "The creator's view of Armorer agents: they have few DMG buffs of their own and lack DMG bonus, DEF reduction and Stun DMG, so they take buffs very well and are not diluted as easily as Attack agents, and Sharp DMG bonus is a separate multiplier; this is what makes {agent:知更鸟}'s signature W-Engine worth so much.",
+    "zh-tw": "創作者對鋒御的看法：鋒御代理人自身幾乎沒有增傷拐，缺的就是增傷、減防和失衡易傷，所以特別能吃拐，不像強攻職業容易稀釋，而銳化增傷也是獨立乘區；這也更加體現了{agent:知更鸟}專屬音擎的含金量。",
+    "ja": "投稿者の鋭御についての理由：鋭御エージェントは自前のダメージバフがほとんどなく、足りないのはダメージアップ、防御力ダウン、ブレイク被ダメージ上昇なので、バフをよく活かせ、強攻のように薄まりにくい。鋭撃ダメージアップも独立した乗算枠。だからこそ{agent:知更鸟}のモチーフ音動機の価値が高い。",
+    "ko": "단조에 대한 제작자의 이유: 단조 에이전트는 자체 피해 버프가 거의 없고 부족한 것이 피해 증가, 방어력 감소, 그로기 피해 증가라서 버프를 아주 잘 받고, 강공처럼 쉽게 희석되지 않으며, 예리 피해 증가도 독립 곱연산 구간이다. 그래서 {agent:知更鸟}의 전용 W-엔진의 가치가 크다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "tip",
+   "at": 170,
+   "topic": "gear",
+   "text": {
+    "en": "Since Armorer agents have so little DMG bonus of their own, build {agent:挽昼}'s Drive Discs properly; otherwise the gap is quite large.",
+    "zh-tw": "鋒御自身缺增傷，所以{agent:挽昼}的驅動光碟練度要好好弄，不然差距還蠻大的。",
+    "ja": "鋭御は自前のダメージアップが乏しいので、{agent:挽昼}のドライバディスクはしっかり育てること。そうしないと差はかなり大きい。",
+    "ko": "단조는 자체 피해 증가가 부족하니 {agent:挽昼}의 디스크는 제대로 육성해야 한다. 그렇지 않으면 차이가 꽤 크다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "at": 191,
+   "text": {
+    "en": "The creator, who does not chase scores, killed the first Deadly Assault boss of 3.4 with ordinary play, and judges {agent:挽昼}'s strength fully adequate in low, mid and high investment teams alike.",
+    "zh-tw": "本來不是凹分玩家的創作者也以普通手法擊殺了 3.4 危局強襲戰的第一個首領，認為{agent:挽昼}的強度絕對合格，不管是低、中、高金配隊。",
+    "ja": "スコアを詰めるタイプではない投稿者も、普通の腕前で3.4の危局強襲戦の最初のボスを撃破し、{agent:挽昼}の強さは低・中・高投資どの編成でも十分合格だとしている。",
+    "ko": "점수를 파고드는 편이 아닌 제작자도 평범한 실력으로 3.4 위험한 강습전 첫 보스를 처치했고, {agent:挽昼}의 강함은 저·중·고투자 파티 어디서든 충분히 합격이라고 본다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "reply": 326942337856,
+   "text": {
+    "en": "{agent:挽昼}'s {ms:2} alone gains more than {agent:知更鸟}'s signature W-Engine, which gains more than {ms:1}; but whoever goes for {ms:1} should go on to {ms:2}.",
+    "zh-tw": "單{agent:挽昼}的{ms:2}提升肯定比{agent:知更鸟}專武大，{agent:知更鸟}專武則大於{ms:1}；但追了{ms:1}就肯定要追到{ms:2}。",
+    "ja": "{agent:挽昼}の{ms:2}単体は{agent:知更鸟}のモチーフ音動機より伸びが大きく、そのモチーフは{ms:1}より大きい。ただし{ms:1}を狙うなら{ms:2}まで狙うべき。",
+    "ko": "{agent:挽昼}의 {ms:2} 하나는 {agent:知更鸟}의 전용 W-엔진보다 상승이 크고, 그 전용은 {ms:1}보다 크다. 다만 {ms:1}을 노린다면 {ms:2}까지 가야 한다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "reply": 326927375024,
+   "text": {
+    "en": "If you aim for {agent:挽昼} at 2+1, pull {agent:挽昼} first; if not, add {agent:知更鸟}'s signature W-Engine.",
+    "zh-tw": "要追 2+1 {agent:挽昼}就優先抽{agent:挽昼}，不然就補{agent:知更鸟}專武。",
+    "ja": "2+1の{agent:挽昼}を目指すなら{agent:挽昼}を優先、そうでなければ{agent:知更鸟}のモチーフ音動機を足す。",
+    "ko": "2+1 {agent:挽昼}를 목표로 한다면 {agent:挽昼}를 먼저 뽑고, 아니라면 {agent:知更鸟}의 전용 W-엔진을 채운다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "reply": 326611282336,
+   "text": {
+    "en": "{agent:知更鸟}'s signature W-Engine is good to have in reserve, but not a must unless you chase full stars on Deadly Assault's top difficulty.",
+    "zh-tw": "{agent:知更鸟}專武有備無患，但不追求危局強襲戰絕境滿星的話倒是不強求。",
+    "ja": "{agent:知更鸟}のモチーフ音動機は備えとしてあると良いが、危局強襲戦の最高難度で満点の星を狙わないなら必須ではない。",
+    "ko": "{agent:知更鸟}의 전용 W-엔진은 있으면 든든하지만, 위험한 강습전 최고 난도에서 만점 별을 노리지 않는다면 필수는 아니다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "reply": 326996838864,
+   "text": {
+    "en": "With {agent:挽昼} at 2+1 and {agent:知更鸟} at 0+0 holding {agent:凯撒}'s signature W-Engine, one more S-Rank pull is best spent on {agent:知更鸟}'s signature W-Engine rather than {agent:知更鸟}'s {ms:1}: the best value.",
+    "zh-tw": "2+1 {agent:挽昼}、0+0 {agent:知更鸟}帶{agent:凯撒}專武時，再加一金的話，補{agent:知更鸟}專武比{agent:知更鸟}的{ms:1}性價比最高。",
+    "ja": "{agent:挽昼}が2+1、{agent:知更鸟}が0+0で{agent:凯撒}のモチーフを持たせている場合、S級をもう1つ足すなら{agent:知更鸟}の{ms:1}より{agent:知更鸟}のモチーフ音動機が最もコスパが良い。",
+    "ko": "{agent:挽昼} 2+1, {agent:知更鸟} 0+0에 {agent:凯撒}의 전용을 들린 상태라면, S급 하나를 더할 때 {agent:知更鸟}의 {ms:1}보다 {agent:知更鸟}의 전용 W-엔진이 가장 가성비가 좋다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "gain",
+   "reply": 326668897456,
+   "item": {
+    "mindscape": 6
+   },
+   "value": {
+    "en": "actually not great value",
+    "zh-tw": "其實性價比不高",
+    "ja": "実はコスパが高くない",
+    "ko": "사실 가성비가 높지 않다"
+   },
+   "cond": {
+    "en": "it depends mainly on which teammates {agent:挽昼} ends up with",
+    "zh-tw": "主要看最終服務{agent:挽昼}的隊友是誰",
+    "ja": "主に最終的にどの味方が{agent:挽昼}を支えるか次第",
+    "ko": "주로 최종적으로 {agent:挽昼}를 받쳐 줄 동료가 누구인지에 달렸다"
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "reply": 326669307808,
+   "text": {
+    "en": "Without the means for {agent:挽昼} at 2+1, {agent:挽昼} at 0+1 with {agent:知更鸟} at 0+1 is enough to play comfortably.",
+    "zh-tw": "沒條件抽 2+1 {agent:挽昼}的話，0+1 {agent:知更鸟}配 0+1 {agent:挽昼}就行，足夠爽玩了。",
+    "ja": "2+1の{agent:挽昼}に届かないなら、0+1の{agent:挽昼}と0+1の{agent:知更鸟}で十分楽しく遊べる。",
+    "ko": "2+1 {agent:挽昼}가 어렵다면 0+1 {agent:挽昼}와 0+1 {agent:知更鸟}면 충분히 즐겁게 플레이할 수 있다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "reply": 326627898176,
+   "text": {
+    "en": "New players should first build several teams; {agent:挽昼} at 0+1 with {agent:知更鸟} at 0+1 is enough.",
+    "zh-tw": "新手先追求多套隊伍吧，0+1 {agent:挽昼}配 0+1 {agent:知更鸟}夠用了。",
+    "ja": "新規プレイヤーはまず複数の編成を揃えるべきで、0+1の{agent:挽昼}と0+1の{agent:知更鸟}で十分。",
+    "ko": "새로 시작한 플레이어는 먼저 여러 파티를 갖추는 것이 좋고, 0+1 {agent:挽昼}와 0+1 {agent:知更鸟}면 충분하다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "pull",
+   "reply": 326996887712,
+   "text": {
+    "en": "With {agent:挽昼} at 3+1, {agent:知更鸟} at 0+1 is enough.",
+    "zh-tw": "3+1 {agent:挽昼}的話，{agent:知更鸟}補個 0+1 就夠用了。",
+    "ja": "{agent:挽昼}が3+1なら、{agent:知更鸟}は0+1で十分。",
+    "ko": "{agent:挽昼}가 3+1이라면 {agent:知更鸟}는 0+1이면 충분하다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "tip",
+   "reply": 326646385792,
+   "topic": "play",
+   "text": {
+    "en": "With {agent:「扳机」} in the team, {agent:挽昼} is easy to play: no need to plan one or two spear throws per burst; use resources whenever you have them, as spending them outside the Stun also pays well.",
+    "zh-tw": "帶{agent:「扳机」}本身就很輪椅，不需要考慮單投還是雙投；有資源就用，非失衡期收益也高。",
+    "ja": "{agent:「扳机」}がいれば{agent:挽昼}は簡単で、槍を1回投げるか2回投げるかを考える必要はない。リソースがあれば使えばよく、ブレイク外でも見返りは大きい。",
+    "ko": "{agent:「扳机」}가 있으면 {agent:挽昼}는 쉽다. 창을 한 번 던질지 두 번 던질지 고민할 필요 없이, 자원이 있으면 쓰면 되고 그로기 밖에서도 이득이 크다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "tip",
+   "reply": 326609734112,
+   "topic": "teams",
+   "text": {
+    "en": "With {agent:挽昼} at 2+1 and {agent:知更鸟} at 0+1, take {agent:洛克茜} at 0+1 over {agent:「扳机」} at 0+1 as the Stun agent.",
+    "zh-tw": "2+1 {agent:挽昼}、0+1 {agent:知更鸟}的隊伍，擊破位在 0+1 {agent:洛克茜}和 0+1 {agent:「扳机」}之間選{agent:洛克茜}。",
+    "ja": "2+1の{agent:挽昼}と0+1の{agent:知更鸟}なら、撃破役は0+1の{agent:「扳机」}より0+1の{agent:洛克茜}。",
+    "ko": "2+1 {agent:挽昼}와 0+1 {agent:知更鸟}라면 격파 요원은 0+1 {agent:「扳机」}보다 0+1 {agent:洛克茜}를 고른다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "tip",
+   "reply": 326668983760,
+   "topic": "teams",
+   "text": {
+    "en": "With {agent:挽昼} at 6+1, taking {agent:知更鸟} from 0+1 to 1+1 should gain over 15%, less against low-DEF enemies; the creator's reason: the DEF ignore adds to the other DEF effects, so its value depends on the enemy.",
+    "zh-tw": "6+1 {agent:挽昼}時，{agent:知更鸟}從 0+1 到 1+1 的提升應該有 15% 以上，打低防怪就會低一些；創作者的理由：無視防禦是加法計算，收益要看環境，低防與高防怪不同。",
+    "ja": "{agent:挽昼}が6+1のとき、{agent:知更鸟}を0+1から1+1にすると15%以上は伸びるはずだが、防御力の低い敵では下がる。投稿者の理由：防御無視は加算で計算されるため、敵によって効果が変わる。",
+    "ko": "{agent:挽昼}가 6+1일 때 {agent:知更鸟}를 0+1에서 1+1로 올리면 15% 이상 오를 것이지만, 방어력이 낮은 적에게는 낮아진다. 제작자의 이유: 방어 무시는 합연산이라 적에 따라 효과가 달라진다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "tip",
+   "reply": 326627811824,
+   "topic": "gear",
+   "text": {
+    "en": "With two copies of {weng:星韵流彩}, the spare can be kept in storage if refining gains little.",
+    "zh-tw": "抽到兩把{weng:星韵流彩}時，如果疊層收益不大，可以把多的一把留著放倉庫。",
+    "ja": "{weng:星韵流彩}が2本出た場合、重ねても伸びが小さいなら、予備は倉庫に残しておけばよい。",
+    "ko": "{weng:星韵流彩}가 두 개 나왔을 때 재련 이득이 크지 않다면 남는 하나는 창고에 보관해 두면 된다."
+   }
+  },
+  {
+   "source": "952qi-sunbringer",
+   "kind": "tip",
+   "reply": 326646220256,
+   "topic": "gear",
+   "text": {
+    "en": "Energy Regen on {agent:知更鸟} is of no use in combat and can be swapped out, though it may help a little in the extraction mode.",
+    "zh-tw": "{agent:知更鸟}帶能量自動回復沒用，可以換掉，但在搜打撤玩法可能有點用。",
+    "ja": "{agent:知更鸟}のエネルギー自動回復は戦闘では役に立たず入れ替えてよいが、探索・脱出型のモードでは少し役立つかもしれない。",
+    "ko": "{agent:知更鸟}의 에너지 자동 회복은 전투에서 쓸모없어 바꿔도 되지만, 탐색·탈출형 모드에서는 조금 도움이 될 수 있다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "pull",
+   "at": 116,
+   "text": {
+    "en": "The creator rates {agent:挽昼} a must-pull and, on the path 0+1, 1+1, 2+1, 6+1, 6+5, marks 0+1 and 2+1, calling 2+1 fairly important.",
+    "zh-tw": "創作者把{agent:挽昼}列為必抽，並在 01、11、21、61、65 的路線中標出 01 和 21，認為 21 比較重要。",
+    "ja": "投稿者は{agent:挽昼}を必ず引くキャラとし、0+1・1+1・2+1・6+1・6+5の道筋のうち0+1と2+1に印を付け、2+1がかなり重要だとしている。",
+    "ko": "제작자는 {agent:挽昼}를 필수 뽑기로 보고, 0+1·1+1·2+1·6+1·6+5 경로 중 0+1과 2+1에 표시하며 2+1이 꽤 중요하다고 한다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "reason",
+   "at": 119,
+   "topic": "gear",
+   "text": {
+    "en": "In the creator's experience, {agent:挽昼} plays more comfortably the more copies you have: clearing small enemies, overall damage and the mechanics all become more complete.",
+    "zh-tw": "創作者的個人感受：{agent:挽昼}命座越高玩起來越舒服，不論清雜、整體傷害還是機制都會越來越完整。",
+    "ja": "投稿者の感想では、{agent:挽昼}は凸が進むほど快適になり、雑魚処理・全体の火力・仕組みのどれもがより完成していく。",
+    "ko": "제작자의 체감으로는 {agent:挽昼}는 돌파가 높을수록 플레이가 편해지며, 잡몹 처리·전체 딜·메커니즘 모두 점점 완성된다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "gain",
+   "at": 140,
+   "item": {
+    "mindscape": 1
+   },
+   "value": {
+    "en": "13.04% in single-hit damage over 0+1, plus a fast start and small-enemy clearing; very strong for Shiyu Defense",
+    "zh-tw": "單段直傷對比 01 提升 13.04%，另有開局啟動和清雜；對防衛戰來說非常強",
+    "ja": "単発の直接ダメージで0+1比13.04%、さらに開幕の立ち上がりと雑魚処理。式輿防衛戦では非常に強い",
+    "ko": "단타 직접 피해가 0+1 대비 13.04%, 여기에 빠른 시동과 잡몹 처리. 시유 방어전에서 매우 강하다"
+   },
+   "cond": {
+    "en": "the creator's test for every row: single-hit damage in the training ground against {agent:挽昼} at 0+1 (signature W-Engine at Phase 1), team {agent:挽昼} + {agent:知更鸟} + {agent:洛克茜} at 6+5; the 15% RES reduction of {ms:1} counts for about 13%",
+    "zh-tw": "創作者每一列的測試：訓練場單段直傷，以 01 的{agent:挽昼}（專武精 1）為底，隊伍{agent:挽昼}＋{agent:知更鸟}＋65 的{agent:洛克茜}；{ms:1}的 15% 減抗折合約 13%",
+    "ja": "各行共通の投稿者のテスト：訓練場での単発ダメージ、基準は0+1の{agent:挽昼}（モチーフ改良ランク1）、編成は{agent:挽昼}＋{agent:知更鸟}＋6+5の{agent:洛克茜}。{ms:1}の耐性ダウン15%は約13%に相当",
+    "ko": "모든 행에 공통인 제작자의 테스트: 훈련장 단타 피해, 기준은 0+1 {agent:挽昼}(전용 W-엔진 ★1), 파티는 {agent:挽昼} + {agent:知更鸟} + 6+5 {agent:洛克茜}. {ms:1}의 저항 감소 15%는 약 13%에 해당"
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "gain",
+   "at": 172,
+   "item": {
+    "mindscape": 2
+   },
+   "value": {
+    "en": "0% in single-hit damage, but about 15% to 20% in real combat; with {ms:1}, one of the two key ones",
+    "zh-tw": "單段直傷提升為 0，但整體實戰提升約 15%～20%；與{ms:1}同為關鍵影畫",
+    "ja": "単発ダメージは0%だが、実戦全体では約15%〜20%。{ms:1}と並ぶ重要な心象映画",
+    "ko": "단타 피해 상승은 0%지만 실전 전체로는 약 15%~20%. {ms:1}과 함께 핵심 형상 시네마"
+   },
+   "cond": {
+    "en": "the creator's reason: all damage now builds up the stored damage, faster and more of it, and its release rises to 135%",
+    "zh-tw": "創作者的理由：全部傷害都能積攢燼痕，積攢的效率和質量都更好，燼滅提升到 135%",
+    "ja": "投稿者の理由：すべてのダメージが蓄積に回り、溜まる速さも量も増え、解放ダメージが135%に上がる",
+    "ko": "제작자의 이유: 모든 피해가 축적되고 축적 속도와 양이 늘며, 해방 피해가 135%로 오른다"
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "gain",
+   "at": 207,
+   "item": {
+    "mindscape": 3
+   },
+   "value": {
+    "en": "9.09% over 2+1 (23.32% over 0+1); skill levels",
+    "zh-tw": "對比 21 提升 9.09%（對比 01 為 23.32%）；技能等級",
+    "ja": "2+1比9.09%（0+1比23.32%）、スキルレベル",
+    "ko": "2+1 대비 9.09%(0+1 대비 23.32%), 스킬 레벨"
+   },
+   "cond": {
+    "en": "{ms:3} and {ms:5} together about 20%, a fair amount",
+    "zh-tw": "{ms:3}和{ms:5}加起來也有約 20%，相當可觀",
+    "ja": "{ms:3}と{ms:5}を合わせて約20%と、なかなかの伸び",
+    "ko": "{ms:3}과 {ms:5}를 합치면 약 20%로 꽤 크다"
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "gain",
+   "at": 218,
+   "item": {
+    "mindscape": 4
+   },
+   "value": {
+    "en": "4.219% over 3+1 (28.52% over 0+1); its 10% DMG bonus counts for about 5%",
+    "zh-tw": "對比 31 提升 4.219%（對比 01 為 28.52%）；其中 10% 增傷折合約 5%",
+    "ja": "3+1比4.219%（0+1比28.52%）、うちダメージ10%アップは約5%相当",
+    "ko": "3+1 대비 4.219%(0+1 대비 28.52%), 그중 피해 10% 증가는 약 5%에 해당"
+   },
+   "cond": {
+    "en": "mainly serves {ms:6}; the gain is smaller than players may expect",
+    "zh-tw": "主要為{ms:6}服務，提升可能沒有大家想的那麼大",
+    "ja": "主に{ms:6}のための心象映画で、伸びは期待ほど大きくない",
+    "ko": "주로 {ms:6}를 위한 것으로, 상승은 기대만큼 크지 않다"
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "gain",
+   "at": 207,
+   "item": {
+    "mindscape": 5
+   },
+   "value": {
+    "en": "8.33% over 4+1 (39.24% over 0+1); skill levels",
+    "zh-tw": "對比 41 提升 8.33%（對比 01 為 39.24%）；技能等級",
+    "ja": "4+1比8.33%（0+1比39.24%）、スキルレベル",
+    "ko": "4+1 대비 8.33%(0+1 대비 39.24%), 스킬 레벨"
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "gain",
+   "at": 237,
+   "item": {
+    "mindscape": 6
+   },
+   "value": {
+    "en": "11.51% over 5+1, 55.27% over 0+1; not a large gain",
+    "zh-tw": "對比 51 提升 11.51%，對比 01 為 55.27%；提升並不算大",
+    "ja": "5+1比11.51%、0+1比55.27%。大きな伸びではない",
+    "ko": "5+1 대비 11.51%, 0+1 대비 55.27%. 큰 상승은 아니다"
+   },
+   "cond": {
+    "en": "a plain gain: 15% of the enemy's DEF ignored",
+    "zh-tw": "很直白的提升：無視 15% 防禦",
+    "ja": "単純な伸びで、防御力15%無視",
+    "ko": "단순한 상승: 방어력 15% 무시"
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "tip",
+   "at": 201,
+   "topic": "gear",
+   "text": {
+    "en": "{agent:挽昼}'s Mindscape Cinemas each give gains in the 10% to 20% range, none of the outsized 30% kind.",
+    "zh-tw": "{agent:挽昼}的影畫提升都在百分之十幾到百分之二十，沒有那種百分之三十的離譜提升。",
+    "ja": "{agent:挽昼}の心象映画の伸びはどれも10%台から20%程度で、30%のような突出したものはない。",
+    "ko": "{agent:挽昼}의 형상 시네마 상승은 모두 10%대에서 20% 정도로, 30% 같은 과한 것은 없다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "gain",
+   "at": 274,
+   "item": {
+    "weng": "蜃炎梦火"
+   },
+   "value": {
+    "en": "13.53% from Phase 1 to Phase 5, a standard gain of about 14%",
+    "zh-tw": "精 1 到精 5 提升 13.53%，標準的約 14% 提升",
+    "ja": "改良ランク1から5で13.53%、標準的な約14%の伸び",
+    "ko": "★1에서 ★5로 13.53%, 표준적인 약 14% 상승"
+   },
+   "cond": {
+    "en": "measured at {ms:6}, single-hit damage, the creator's test team",
+    "zh-tw": "在{ms:6}時測得，單段直傷，創作者的測試隊伍",
+    "ja": "{ms:6}で測定、単発ダメージ、投稿者のテスト編成",
+    "ko": "{ms:6}에서 측정, 단타 피해, 제작자의 테스트 파티"
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "tip",
+   "at": 284,
+   "topic": "gear",
+   "text": {
+    "en": "Over 0+1, {agent:挽昼} at 6+5 gains 76.29% in single-hit damage, under 80%; counting the mechanics of {ms:2}, {ms:4} and {ms:6}, the creator puts the real effect near or above 100%.",
+    "zh-tw": "65 的{agent:挽昼}對比 01 的單段直傷提升只有 76.29%，不到 80%；但加上{ms:2}、{ms:4}、{ms:6}的機制，創作者認為實際效果接近甚至超過 100%。",
+    "ja": "6+5の{agent:挽昼}は0+1比で単発ダメージ76.29%と80%に届かないが、{ms:2}・{ms:4}・{ms:6}の仕組みを含めると実際の効果は100%前後かそれ以上とみている。",
+    "ko": "6+5 {agent:挽昼}는 0+1 대비 단타 피해가 76.29%로 80%에 못 미치지만, {ms:2}·{ms:4}·{ms:6}의 메커니즘을 더하면 실제 효과는 100% 안팎이거나 그 이상이라고 본다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "tip",
+   "at": 41,
+   "topic": "gear",
+   "text": {
+    "en": "Build {agent:挽昼} to 128% CRIT Rate on the panel with the signature W-Engine at Phase 1, or 120% at Phase 5, so as to reach 200% in combat, then stack as much DEF as you can; the creator counts 40% from the Core Skill, 12% from the set and 20% from the W-Engine.",
+    "zh-tw": "{agent:挽昼}的面板暴擊率：專武精 1 要 128%，精 5 要 120%，以確保實戰 200% 暴擊，之後盡量多堆防禦力；創作者的計算是核心技 40%、套裝 12%、武器 20%。",
+    "ja": "{agent:挽昼}の会心率はモチーフ改良ランク1なら画面上128%、ランク5なら120%にして実戦で200%に届かせ、あとは防御力をできるだけ積む。投稿者の内訳はコアスキル40%、セット12%、音動機20%。",
+    "ko": "{agent:挽昼}의 패널 치명타 확률은 전용 W-엔진 ★1이면 128%, ★5면 120%로 맞춰 실전 200%를 확보하고, 그 뒤 방어력을 최대한 쌓는다. 제작자의 계산은 핵심 스킬 40%, 세트 12%, W-엔진 20%."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "tip",
+   "at": 56,
+   "topic": "gear",
+   "text": {
+    "en": "Ignore CRIT DMG on {agent:挽昼}: the creator says it is converted into CRIT Rate and does not affect damage.",
+    "zh-tw": "{agent:挽昼}不用管暴擊傷害：創作者說暴傷會直接轉化為暴擊率，不影響傷害。",
+    "ja": "{agent:挽昼}の会心ダメージは気にしなくてよい。投稿者の説明では会心率に変換され、ダメージには影響しない。",
+    "ko": "{agent:挽昼}의 치명타 피해는 신경 쓰지 않아도 된다. 제작자 설명으로는 치명타 확률로 전환되어 피해에 영향을 주지 않는다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "reason",
+   "at": 73,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's reason for 200% CRIT Rate: past 200%, {agent:挽昼}'s damage is settled a second time.",
+    "zh-tw": "創作者要求 200% 暴擊的理由：超過 200% 之後，{agent:挽昼}的傷害可以第二次結算。",
+    "ja": "会心率200%を求める投稿者の理由：200%を超えると{agent:挽昼}のダメージがもう一度計算される。",
+    "ko": "치명타 확률 200%를 요구하는 제작자의 이유: 200%를 넘으면 {agent:挽昼}의 피해가 한 번 더 정산된다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "build",
+   "at": 464,
+   "wengines": [
+    "蜃炎梦火",
+    "猩红渴望",
+    "血髓秘匣",
+    "喵运当头"
+   ],
+   "disc4": [
+    "星之碑",
+    "荆棘玫瑰"
+   ],
+   "disc2": [
+    "荆棘玫瑰",
+    "炎狱重金属",
+    "啄木鸟电音",
+    "河豚电音"
+   ],
+   "note": {
+    "en": "W-Engines in the creator's tiers: signature, then S tier {weng:猩红渴望}, then A tier {weng:血髓秘匣} at Phase 5 and {weng:喵运当头}; any of the four 2-piece sets, whichever is better; with {agent:丽娜} in the team, 4-piece {disc:荆棘玫瑰} with 2-piece {disc:河豚电音}; the creator's full finish is 4-piece {disc:星之碑} with 2-piece {disc:荆棘玫瑰}; main stats DEF% in slot 6, CRIT Rate in slot 4, Fire DMG in slot 5 (PEN Ratio with {disc:河豚电音})",
+    "zh-tw": "音擎依創作者的分級：專武，S 級{weng:猩红渴望}，A 級精 5 的{weng:血髓秘匣}和{weng:喵运当头}；2 件套四選一，哪個好帶哪個；隊伍帶{agent:丽娜}時用 4 件{disc:荆棘玫瑰}＋2 件{disc:河豚电音}；創作者的大畢業是 4 件{disc:星之碑}＋2 件{disc:荆棘玫瑰}；主屬性 6 號位防禦力、4 號位暴擊率、5 號位火屬性傷害（配{disc:河豚电音}時為穿透率）",
+    "ja": "音動機は投稿者の格付け順：モチーフ、Sランクの{weng:猩红渴望}、Aランクの改良ランク5の{weng:血髓秘匣}と{weng:喵运当头}。2セットは4つのうち良いもの。{agent:丽娜}がいれば4セット{disc:荆棘玫瑰}＋2セット{disc:河豚电音}。投稿者の最終完成形は4セット{disc:星之碑}＋2セット{disc:荆棘玫瑰}。メインステータスは6番防御力%、4番会心率、5番炎属性ダメージ（{disc:河豚电音}なら貫通率）",
+    "ko": "W-엔진은 제작자의 등급 순: 전용, S급 {weng:猩红渴望}, A급 ★5 {weng:血髓秘匣}와 {weng:喵运当头}. 2세트는 넷 중 더 좋은 것. {agent:丽娜}가 있으면 4세트 {disc:荆棘玫瑰} + 2세트 {disc:河豚电音}. 제작자의 최종 완성은 4세트 {disc:星之碑} + 2세트 {disc:荆棘玫瑰}. 주 속성은 6번 방어력%, 4번 치명타 확률, 5번 불 속성 피해({disc:河豚电音}이면 관통률)"
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "tip",
+   "at": 471,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's finished-build targets: from 0+1 to 6+1, 128% CRIT Rate with 2,400 to 2,600 DEF on about 30 useful sub-stat rolls, and 2,800 DEF on 35 rolls for a full finish; at 6+5, 120% CRIT Rate with 2,660 to 2,800 DEF on 32 rolls, and 2,940 DEF on 35 rolls for a full finish; with {agent:丽娜}, 124% CRIT Rate and 2,400 DEF or more.",
+    "zh-tw": "創作者的畢業面板：01 到 61 為 128% 暴擊、2400～2600 防禦力、約 30 有效詞條的小畢業，大畢業 2800 防禦力、35 詞條；65 為 120% 暴擊、2660～2800 防禦力、32 詞條的小畢業，大畢業 2940 防禦力、35 詞條；帶{agent:丽娜}時為 124% 暴擊、2400 以上防禦力。",
+    "ja": "投稿者の完成目標：0+1〜6+1は会心率128%、防御力2400〜2600、有効サブステータス約30回で一応の完成、最終完成は防御力2800・35回。6+5は会心率120%、防御力2660〜2800・32回で一応の完成、最終完成は防御力2940・35回。{agent:丽娜}と組むなら会心率124%、防御力2400以上。",
+    "ko": "제작자의 완성 목표: 0+1~6+1은 치명타 확률 128%, 방어력 2400~2600, 유효 부속성 약 30회로 1차 완성, 최종 완성은 방어력 2800·35회. 6+5는 치명타 확률 120%, 방어력 2660~2800·32회로 1차 완성, 최종 완성은 방어력 2940·35회. {agent:丽娜}와 함께라면 치명타 확률 124%, 방어력 2400 이상."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "tip",
+   "at": 382,
+   "topic": "gear",
+   "text": {
+    "en": "Slot 5: in the creator's tests from 0+1 to 6+5, Fire DMG and DEF% stay close; PEN Ratio is about level before {ms:6} and falls behind from {ms:6}, whose 15% DEF ignore lifts PEN from 24% to 39%, and it would gain less still if teammates add PEN.",
+    "zh-tw": "5 號位：創作者從 01 測到 65，火屬性傷害和防禦力拉不太開；穿透率在{ms:6}之前差不多，從{ms:6}開始落後，因為{ms:6}的 15% 無視防禦讓穿透從 24% 變成 39%，若其他角色再提供穿透，收益會更低。",
+    "ja": "5番：投稿者の0+1〜6+5のテストでは炎属性ダメージと防御力%はほぼ互角。貫通率は{ms:6}までは同程度だが{ms:6}から遅れる。{ms:6}の防御15%無視で貫通が24%から39%になるためで、他のキャラが貫通を足せばさらに伸びは下がる。",
+    "ko": "5번: 제작자의 0+1~6+5 테스트에서 불 속성 피해와 방어력%는 거의 비슷하다. 관통률은 {ms:6} 전까지는 비슷하지만 {ms:6}부터 뒤처진다. {ms:6}의 방어력 15% 무시로 관통이 24%에서 39%가 되기 때문이며, 다른 캐릭터가 관통을 더하면 효율은 더 낮아진다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "tip",
+   "at": 409,
+   "topic": "gear",
+   "text": {
+    "en": "Swapping slot 5 between Fire DMG and DEF% (30% each) changed damage by only about 1% to 1.5%, so changing the 2-piece set gains even less; pick the 2-piece freely.",
+    "zh-tw": "5 號位火屬性傷害和防禦力都是 30%，創作者換 5 號位的差距也只有約 1%～1.5%，所以換 2 件套的提升不可能比這更大，2 件套隨意選。",
+    "ja": "5番の炎属性ダメージと防御力%はどちらも30%で、入れ替えても差は約1%〜1.5%しかない。2セットを替えてもそれ以上の差は出ないので、2セットは自由に選んでよい。",
+    "ko": "5번의 불 속성 피해와 방어력%는 둘 다 30%이며, 바꿔도 차이는 약 1%~1.5%뿐이다. 2세트를 바꿔도 그보다 클 수 없으니 2세트는 자유롭게 고르면 된다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "tip",
+   "at": 514,
+   "topic": "gear",
+   "text": {
+    "en": "Sub-stats: at 6+5, three more DEF% rolls raised single-hit damage from 6,165,857 to 6,393,892, about 1.23% per roll; around 32 useful rolls, one DEF% roll is worth about 1%.",
+    "zh-tw": "副屬性收益：65 時多 3 個防禦力百分比詞條，單段直傷從 6165857 升到 6393892，每個約 1.23%；在 32 詞條左右的小畢業時，一個防禦力詞條約提升 1%。",
+    "ja": "サブステータス：6+5で防御力%を3回分増やすと単発ダメージが6,165,857から6,393,892に上がり、1回あたり約1.23%。有効32回前後なら防御力%1回で約1%。",
+    "ko": "부속성: 6+5에서 방어력% 3회를 더하자 단타 피해가 6,165,857에서 6,393,892로 올라 1회당 약 1.23%. 유효 32회 정도에서는 방어력% 1회가 약 1%."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "pull",
+   "at": 537,
+   "text": {
+    "en": "Even with W-Engines recommended, the creator would rather raise {agent:挽昼}'s Mindscape Cinema: the higher, the better she plays.",
+    "zh-tw": "推薦完音擎後，創作者仍比較推薦給{agent:挽昼}補影畫：命座越高，體驗感越好。",
+    "ja": "音動機を挙げたうえで、投稿者はやはり{agent:挽昼}の心象映画を進める方を勧める。凸が高いほど使い心地が良い。",
+    "ko": "W-엔진을 추천한 뒤에도 제작자는 {agent:挽昼}의 형상 시네마를 올리는 쪽을 더 권한다. 높을수록 플레이 체감이 좋다."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "tip",
+   "at": 544,
+   "topic": "play",
+   "text": {
+    "en": "Skill levels: Core Skill F; Basic Attack 12, Dodge 9 (can be left), Assist 11 (12 if you like), Special Attack 12, Chain Attack 12.",
+    "zh-tw": "技能加點：核心技 F；普通攻擊 12、閃避 9（可以不點）、支援技 11（特別喜歡也可以 12）、特殊技 12、連攜技 12。",
+    "ja": "スキルレベル：コアスキルF。通常攻撃12、回避9（上げなくてよい）、支援スキル11（好みで12）、特殊スキル12、連携スキル12。",
+    "ko": "스킬 레벨: 핵심 스킬 F. 일반 공격 12, 회피 9(올리지 않아도 됨), 지원 스킬 11(원하면 12), 특수 스킬 12, 콤보 스킬 12."
+   }
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "team",
+   "at": 420,
+   "key": "挽昼知更鸟击破",
+   "label": {
+    "en": "Sunbringer, Robin and Stun",
+    "zh-tw": "挽晝・知更鳥・擊破",
+    "ja": "サンブリンガー・ロビン・撃破",
+    "ko": "태양을 가져온 자·로빈·격파"
+   },
+   "members": [
+    [
+     "挽昼"
+    ],
+    [
+     "知更鸟"
+    ],
+    [
+     "洛克茜",
+     "诺姆",
+     "橘福福",
+     "扳机",
+     "珂蕾妲"
+    ]
+   ]
+  },
+  {
+   "source": "jingjing-sunbringer",
+   "kind": "team",
+   "at": 421,
+   "key": "挽昼知更鸟丽娜",
+   "label": {
+    "en": "Sunbringer, Robin and Rina",
+    "zh-tw": "挽晝・知更鳥・麗娜",
+    "ja": "サンブリンガー・ロビン・リナ",
+    "ko": "태양을 가져온 자·로빈·리나"
+   },
+   "members": [
+    [
+     "挽昼"
+    ],
+    [
+     "知更鸟"
+    ],
+    [
+     "丽娜"
+    ]
+   ]
   }
  ]
 }

@@ -6,19 +6,40 @@ aliases:
   - "サンブリンガー攻略"
   - "태양을 가져온 자 공략"
   - "挽昼攻略"
-appliesTo: "Version 3.4, CN server; 3 guides by 吾名润泽, 梦轩dada, 景风枫 (Bilibili, published 2026-12-02 to 2026-12-03; read 2026-12-08, 2026-12-09, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 3.4, CN server; 5 guides by 请叫我952七, 吾名润泽, 梦轩dada, 景风枫, 京京不是好吃嘴 (Bilibili, published 2026-12-02 to 2026-12-10; read 2026-12-08, 2026-12-09, 2026-12-16, 2026-12-17)"
+lastVerified: 2026-12-17
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【绝区零】你的挽昼没伤害？我猜你一定是没抽知更鸟专武吧！ (Bilibili, 请叫我952七, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1jjC7zqEM2/
   - title: "优先一命！挽昼加金优先级 武器队友选择 锋御机制全解！ (Bilibili, 吾名润泽, 2026-12-03)"
     url: https://www.bilibili.com/video/BV13xkCzYEDM/
   - title: "【绝区零】全新人权卡？堆料最猛的虚狩？挽昼值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 挽昼保姆级攻略 绝区零3.4卡池 (Bilibili, 梦轩dada, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1mi1rzZEKk/
   - title: "【绝区零】挽昼攻略｜0+1底配就能打，影画提升有多大？玩法配队一次讲透！ (Bilibili, 景风枫, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1dU1vzxE1Z/
+  - title: "【挽昼01-65测评-正式服】正式服挽昼01-65测评！命座武器提升！毕业面板！技能加点！武器推荐！副词条提升！驱动2件套和5号位推荐！ (Bilibili, 京京不是好吃嘴, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1H41kz9Ep2/
 ---
 
 ## Pulls and Mindscape Cinema
+
+| Advice ([请叫我952七](https://www.bilibili.com/video/BV1jjC7zqEM2/)) |
+| --- |
+| To strengthen Sunbringer, spend S-Rank pulls on Robin: for a Sunbringer that is both comfortable and strong, Robin's signature Iridescent Starsong is much needed, and its gain even exceeds Sunbringer's Mindscape Cinema 1. |
+| In the creator's view an agent's signature W-Engine costs less to get than a Mindscape Cinema. |
+| The creator, who does not chase scores, killed the first Deadly Assault boss of 3.4 with ordinary play, and judges Sunbringer's strength fully adequate in low, mid and high investment teams alike. |
+| Sunbringer's Mindscape Cinema 2 alone gains more than Robin's signature W-Engine, which gains more than Mindscape Cinema 1; but whoever goes for Mindscape Cinema 1 should go on to Mindscape Cinema 2. |
+| If you aim for Sunbringer at 2+1, pull Sunbringer first; if not, add Robin's signature W-Engine. |
+| Robin's signature W-Engine is good to have in reserve, but not a must unless you chase full stars on Deadly Assault's top difficulty. |
+| With Sunbringer at 2+1 and Robin at 0+0 holding Caesar's signature W-Engine, one more S-Rank pull is best spent on Robin's signature W-Engine rather than Robin's Mindscape Cinema 1: the best value. |
+| Without the means for Sunbringer at 2+1, Sunbringer at 0+1 with Robin at 0+1 is enough to play comfortably. |
+| New players should first build several teams; Sunbringer at 0+1 with Robin at 0+1 is enough. |
+| With Sunbringer at 3+1, Robin at 0+1 is enough. |
+
+| Item | Gain (请叫我952七) | Conditions |
+| --- | --- | --- |
+| Mindscape Cinema 6 | actually not great value | it depends mainly on which teammates Sunbringer ends up with |
 
 | Advice ([吾名润泽](https://www.bilibili.com/video/BV13xkCzYEDM/)) |
 | --- |
@@ -71,7 +92,34 @@ sources:
 | Mindscape Cinema 5 | 8% to 9% (skill levels +2) | — |
 | Mindscape Cinema 6 | around 20% overall: ignoring 15% of the enemy's DEF gives 11.7% to 18%, and the rest about 5% | the DEF-ignore part gains more the more DEF reduction the team already stacks |
 
+| Advice ([京京不是好吃嘴](https://www.bilibili.com/video/BV1H41kz9Ep2/)) |
+| --- |
+| The creator rates Sunbringer a must-pull and, on the path 0+1, 1+1, 2+1, 6+1, 6+5, marks 0+1 and 2+1, calling 2+1 fairly important. |
+| Even with W-Engines recommended, the creator would rather raise Sunbringer's Mindscape Cinema: the higher, the better she plays. |
+
+| Item | Gain (京京不是好吃嘴) | Conditions |
+| --- | --- | --- |
+| Mindscape Cinema 1 | 13.04% in single-hit damage over 0+1, plus a fast start and small-enemy clearing; very strong for Shiyu Defense | the creator's test for every row: single-hit damage in the training ground against Sunbringer at 0+1 (signature W-Engine at Phase 1), team Sunbringer + Robin + Roxy at 6+5; the 15% RES reduction of Mindscape Cinema 1 counts for about 13% |
+| Mindscape Cinema 2 | 0% in single-hit damage, but about 15% to 20% in real combat; with Mindscape Cinema 1, one of the two key ones | the creator's reason: all damage now builds up the stored damage, faster and more of it, and its release rises to 135% |
+| Mindscape Cinema 3 | 9.09% over 2+1 (23.32% over 0+1); skill levels | Mindscape Cinema 3 and Mindscape Cinema 5 together about 20%, a fair amount |
+| Mindscape Cinema 4 | 4.219% over 3+1 (28.52% over 0+1); its 10% DMG bonus counts for about 5% | mainly serves Mindscape Cinema 6; the gain is smaller than players may expect |
+| Mindscape Cinema 5 | 8.33% over 4+1 (39.24% over 0+1); skill levels | — |
+| Mindscape Cinema 6 | 11.51% over 5+1, 55.27% over 0+1; not a large gain | a plain gain: 15% of the enemy's DEF ignored |
+
 ## W-Engines and Drive Discs
+
+| Item | Gain ([请叫我952七](https://www.bilibili.com/video/BV1jjC7zqEM2/)) | Conditions |
+| --- | --- | --- |
+| Iridescent Starsong | (Robin's signature) about 4,000 Deadly Assault points in the creator's test before release, which the creator now calls an underestimate | tested with Sunbringer at 0+1; with Sunbringer at 2+1 the loop improves and the gap grows |
+| Iridescent Starsong | (Robin's signature) from about 55,000 points to a kill at 65,000 on the first Deadly Assault boss of 3.4 | Sunbringer at 2+1, Trigger at 1+2, Robin from 0+0 to 0+1; played with the creator's ordinary-player hands |
+| Iridescent Starsong | (Robin's signature) close to 20%, and more depending on the player's hands | Sunbringer at 2+1, Robin at 0+1 against 0+0 |
+
+|  | 请叫我952七 |
+| --- | --- |
+| Reason | Iridescent Starsong is a real step up from Caesar's signature Tusks of Fury on Robin; the creator's reason: with Sunbringer you parry by habit, as it pays more, and often forget to Perfect Dodge, and then Tusks of Fury gives nothing. |
+| Tip | Since Armorer agents have so little DMG bonus of their own, build Sunbringer's Drive Discs properly; otherwise the gap is quite large. |
+| Tip | With two copies of Iridescent Starsong, the spare can be kept in storage if refining gains little. |
+| Tip | Energy Regen on Robin is of no use in combat and can be swapped out, though it may help a little in the extraction mode. |
 
 |  | [吾名润泽](https://www.bilibili.com/video/BV13xkCzYEDM/) |
 | --- | --- |
@@ -124,7 +172,43 @@ sources:
 | Tip | W-Engine chart, signature Dragonfire Mirage = 100%: Crimson Thirst 86.27%, Bloodmarrow Coffer at Phase 5 81.47%, Catty Luck at Phase 5 78.33%, Candlelit Scheme at Phase 5 77.97%, Bloodmarrow Coffer at Phase 1 76.81%. |
 | Tip | The A-Rank W-Engines, even at Phase 5, are close to 20% behind the signature; on the chart Catty Luck needs 148% CRIT Rate on the out-of-combat panel to cap, a lottery-level difficulty. |
 
+| W-Engines ([京京不是好吃嘴](https://www.bilibili.com/video/BV1H41kz9Ep2/)) | Dragonfire Mirage, Crimson Thirst, Bloodmarrow Coffer, Catty Luck |
+| --- | --- |
+| 4-piece set | Monument of the Star or Thorned Rose |
+| 2-piece set | Thorned Rose or Inferno Metal or Woodpecker Electro or Puffer Electro |
+| Note | W-Engines in the creator's tiers: signature, then S tier Crimson Thirst, then A tier Bloodmarrow Coffer at Phase 5 and Catty Luck; any of the four 2-piece sets, whichever is better; with Rina in the team, 4-piece Thorned Rose with 2-piece Puffer Electro; the creator's full finish is 4-piece Monument of the Star with 2-piece Thorned Rose; main stats DEF% in slot 6, CRIT Rate in slot 4, Fire DMG in slot 5 (PEN Ratio with Puffer Electro) |
+
+| Item | Gain (京京不是好吃嘴) | Conditions |
+| --- | --- | --- |
+| Dragonfire Mirage | 13.53% from Phase 1 to Phase 5, a standard gain of about 14% | measured at Mindscape Cinema 6, single-hit damage, the creator's test team |
+
+|  | 京京不是好吃嘴 |
+| --- | --- |
+| Tip | Build Sunbringer to 128% CRIT Rate on the panel with the signature W-Engine at Phase 1, or 120% at Phase 5, so as to reach 200% in combat, then stack as much DEF as you can; the creator counts 40% from the Core Skill, 12% from the set and 20% from the W-Engine. |
+| Tip | Ignore CRIT DMG on Sunbringer: the creator says it is converted into CRIT Rate and does not affect damage. |
+| Reason | The creator's reason for 200% CRIT Rate: past 200%, Sunbringer's damage is settled a second time. |
+| Reason | In the creator's experience, Sunbringer plays more comfortably the more copies you have: clearing small enemies, overall damage and the mechanics all become more complete. |
+| Tip | Sunbringer's Mindscape Cinemas each give gains in the 10% to 20% range, none of the outsized 30% kind. |
+| Tip | Over 0+1, Sunbringer at 6+5 gains 76.29% in single-hit damage, under 80%; counting the mechanics of Mindscape Cinema 2, Mindscape Cinema 4 and Mindscape Cinema 6, the creator puts the real effect near or above 100%. |
+| Tip | Slot 5: in the creator's tests from 0+1 to 6+5, Fire DMG and DEF% stay close; PEN Ratio is about level before Mindscape Cinema 6 and falls behind from Mindscape Cinema 6, whose 15% DEF ignore lifts PEN from 24% to 39%, and it would gain less still if teammates add PEN. |
+| Tip | Swapping slot 5 between Fire DMG and DEF% (30% each) changed damage by only about 1% to 1.5%, so changing the 2-piece set gains even less; pick the 2-piece freely. |
+| Tip | The creator's finished-build targets: from 0+1 to 6+1, 128% CRIT Rate with 2,400 to 2,600 DEF on about 30 useful sub-stat rolls, and 2,800 DEF on 35 rolls for a full finish; at 6+5, 120% CRIT Rate with 2,660 to 2,800 DEF on 32 rolls, and 2,940 DEF on 35 rolls for a full finish; with Rina, 124% CRIT Rate and 2,400 DEF or more. |
+| Tip | Sub-stats: at 6+5, three more DEF% rolls raised single-hit damage from 6,165,857 to 6,393,892, about 1.23% per roll; around 32 useful rolls, one DEF% roll is worth about 1%. |
+
 ## Teams and rotations
+
+|  | [请叫我952七](https://www.bilibili.com/video/BV1jjC7zqEM2/) |
+| --- | --- |
+| Reason | The creator's view of Armorer agents: they have few DMG buffs of their own and lack DMG bonus, DEF reduction and Stun DMG, so they take buffs very well and are not diluted as easily as Attack agents, and Sharp DMG bonus is a separate multiplier; this is what makes Robin's signature W-Engine worth so much. |
+| Tip | With Sunbringer at 2+1 and Robin at 0+1, take Roxy at 0+1 over Trigger at 0+1 as the Stun agent. |
+| Tip | With Sunbringer at 6+1, taking Robin from 0+1 to 1+1 should gain over 15%, less against low-DEF enemies; the creator's reason: the DEF ignore adds to the other DEF effects, so its value depends on the enemy. |
+
+### Sunbringer, Trigger, Robin
+
+|  | 请叫我952七 |
+| --- | --- |
+| Members | [Sunbringer](/agents/sunbringer/) + [Trigger](/agents/trigger/) + [Robin](/agents/robin/) |
+| Note | the creator's team for the 65,000-point kill: Sunbringer 2+1, Trigger 1+2, Robin 0+1 with Iridescent Starsong |
 
 |  | [吾名润泽](https://www.bilibili.com/video/BV13xkCzYEDM/) |
 | --- | --- |
@@ -198,7 +282,23 @@ sources:
 | Members | [Sunbringer](/agents/sunbringer/) + [Robin](/agents/robin/) + [Rina](/agents/rina/) or [Nicole](/agents/nicole/) |
 | Note | works because Sunbringer parries and builds Daze well; both teams have higher Stun quality than Robin with Koleda; Nicole is hard to play, so with no Stun agent but Koleda, try Rina |
 
+### Sunbringer, Robin and Stun
+
+|  | [京京不是好吃嘴](https://www.bilibili.com/video/BV1H41kz9Ep2/) |
+| --- | --- |
+| Members | [Sunbringer](/agents/sunbringer/) + [Robin](/agents/robin/) + [Roxy](/agents/roxy/) or [Norma](/agents/norma/) or [Ju Fufu](/agents/ju-fufu/) or [Trigger](/agents/trigger/) or [Koleda](/agents/koleda/) |
+
+### Sunbringer, Robin and Rina
+
+|  | 京京不是好吃嘴 |
+| --- | --- |
+| Members | [Sunbringer](/agents/sunbringer/) + [Robin](/agents/robin/) + [Rina](/agents/rina/) |
+
 ## Skills and play
+
+|  | [请叫我952七](https://www.bilibili.com/video/BV1jjC7zqEM2/) |
+| --- | --- |
+| Tip | With Trigger in the team, Sunbringer is easy to play: no need to plan one or two spear throws per burst; use resources whenever you have them, as spending them outside the Stun also pays well. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1mi1rzZEKk/) |
 | --- | --- |
@@ -217,3 +317,7 @@ sources:
 | Tip | Skills: Dodge is hardly used; max everything else. |
 | Tip | After a burst Sunbringer often still holds plenty of resources: spend them outside the Stun on a small burst of the spear plus two super EX Special Attacks; handle the boss's gold flashes and Sunbringer is fairly easy to play well. |
 | Tip | With Mindscape Cinema 1, Sunbringer clears Shiyu Defense waves and farming stages fast: in a domain, open with Robin's Special Attack instead of the Ultimate so that Sunbringer comes in by Quick Assist and clears the screen with the spear. |
+
+|  | [京京不是好吃嘴](https://www.bilibili.com/video/BV1H41kz9Ep2/) |
+| --- | --- |
+| Tip | Skill levels: Core Skill F; Basic Attack 12, Dodge 9 (can be left), Assist 11 (12 if you like), Special Attack 12, Chain Attack 12. |

@@ -274,6 +274,14 @@
    "reason": "published 2026-11-11 09:30 UTC+8, before 赛维里安's channel opened (12:00 server time): played before release"
   },
   {
+   "id": "BV1rtWL6kEBN",
+   "published": "2026-11-11",
+   "decided": "2026-12-17 08:13",
+   "creator": "请叫我952七",
+   "title": "【绝区零】赛维里安测评，适合萌新二三队，督察梦可以追，反正有挽昼兜底！",
+   "reason": "published 2026-11-11 12:42 UTC+8, 42 minutes after 赛维里安 channel opened (12:00 server time): an 8-minute evaluation with a built agent was played before release; it also leans on 挽昼, unreleased then"
+  },
+  {
    "id": "BV11LWe6YEK7",
    "published": "2026-11-13",
    "decided": "2026-12-09 08:38",
@@ -478,6 +486,14 @@
    "creator": "鸡米花是个毛怪",
    "title": "绝区零」从夯到未来可期排名3.4角色卡池，虚狩登场，售后在即，抽数究竟怎么分配？",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1UQ17z8E4g",
+   "published": "2026-11-26",
+   "decided": "2026-12-17 08:13",
+   "creator": "吾名润泽",
+   "title": "绝区零累冲兑换优先级 橘福福加强归来 柚叶卡芙卡队友 角色武器全解！",
+   "reason": "Choice of a reward (cumulative top-up exchange priority across several agents and W-Engines), not a guide on one agent"
   },
   {
    "id": "BV1hP17zYEzm",
@@ -792,12 +808,30 @@
    "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
+   "id": "BV1fu1zzBENb",
+   "published": "2026-12-02",
+   "decided": "2026-12-17 08:13",
+   "creator": "蒼空の夕雲",
+   "title": "【绝区零】3.4版本 卡芙卡＋南宫羽＋柚叶，是最佳配队吗？！",
+   "reason": "卡芙卡 is in neither records/agents.json nor records/released.json, so no name resolves and pnpm verify fails her name; waits for the agent to be added to the fact records",
+   "held": true
+  },
+  {
    "id": "BV1gv1ezjE6G",
    "published": "2026-12-02",
    "decided": "2026-12-16 22:34",
    "creator": "",
    "title": "",
    "reason": "a five-minute overview of 知更鸟 by a creator not watched; full 3.4 guides by 梦轩dada (BV1xZ16zREh1) and 粥粥的终极理解 (BV1tZ1YzrEZE) taken"
+  },
+  {
+   "id": "BV1iZ1rzCEKb",
+   "published": "2026-12-02",
+   "decided": "2026-12-17 08:13",
+   "creator": "晓杰425",
+   "title": "【绝区零】3.4新手开荒必练轮椅-卡芙卡全攻略教程",
+   "reason": "卡芙卡 is in neither records/agents.json nor records/released.json, so no name resolves and pnpm verify fails her name; waits for the agent to be added to the fact records",
+   "held": true
   },
   {
    "id": "BV1kz1qzgEYn",
@@ -814,6 +848,15 @@
    "creator": "",
    "title": "",
    "reason": "Choice of a reward, not a guide on one agent"
+  },
+  {
+   "id": "BV1z91rzjESU",
+   "published": "2026-12-02",
+   "decided": "2026-12-17 08:13",
+   "creator": "晓杰425",
+   "title": "【绝区零3.4】卡芙卡值得抽吗？联动角色配队好配，开荒有强度，建议抽",
+   "reason": "卡芙卡 is in neither records/agents.json nor records/released.json, so no name resolves and pnpm verify fails her name; waits for the agent to be added to the fact records",
+   "held": true
   },
   {
    "id": "BV19vk6zfEmz",
