@@ -162,6 +162,14 @@
    "reason": "published before 挽昼 was released (2026-12-02): played before release"
   },
   {
+   "id": "BV1KZ4367EkF",
+   "published": "2026-11-03",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "advice on buying an account, not a guide"
+  },
+  {
    "id": "BV1n14g6iEoX",
    "published": "2026-11-03",
    "decided": "2026-12-09 08:38",
@@ -176,6 +184,14 @@
    "creator": "",
    "title": "",
    "reason": "a single 危局强袭战 run, not a guide"
+  },
+  {
+   "id": "BV1K94a66Ehh",
+   "published": "2026-11-06",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
    "id": "BV1Qq4z6eEZ8",
@@ -282,11 +298,43 @@
    "reason": "published 2026-11-11 12:42 UTC+8, 42 minutes after 赛维里安 channel opened (12:00 server time): an 8-minute evaluation with a built agent was played before release; it also leans on 挽昼, unreleased then"
   },
   {
+   "id": "BV1NVWR6xEcF",
+   "published": "2026-11-12",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "account review and progression planning for new and returning players, not a guide on one agent"
+  },
+  {
+   "id": "BV1SUWo6uEVT",
+   "published": "2026-11-12",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "pull advice made before 挽昼 was released (2026-12-02)"
+  },
+  {
+   "id": "BV1vHWU6dEGZ",
+   "published": "2026-11-12",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "advice on buying an account, not a guide; with planning for new and returning players, not a guide on one agent"
+  },
+  {
    "id": "BV11LWe6YEK7",
    "published": "2026-11-13",
    "decided": "2026-12-09 08:38",
    "creator": "老袜不是老袜",
    "title": "【绝区零】11月13日防卫战刷新！水温平常！赛维里安配队推荐-实战演示！",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
+  },
+  {
+   "id": "BV1czWh6nEGB",
+   "published": "2026-11-13",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
    "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
@@ -298,12 +346,36 @@
    "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
+   "id": "BV1Rusj6qEyE",
+   "published": "2026-11-15",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "account review and progression planning for new and returning players, not a guide on one agent"
+  },
+  {
    "id": "BV1HXsF6PEs4",
    "published": "2026-11-16",
    "decided": "2026-12-09 08:38",
    "creator": "老袜不是老袜",
    "title": "【绝区零】赛维里安版本-最新全角色强度榜！",
    "reason": "a version-3.3 tier list, older than the 3.4 tier lists the section shows (laowa-tier-3.4, juebushidd-tier-3.4)"
+  },
+  {
+   "id": "BV16ss66yEJx",
+   "published": "2026-11-18",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "an account showcase, not a guide"
+  },
+  {
+   "id": "BV11wse6KEpC",
+   "published": "2026-11-20",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
    "id": "BV138yxz9ETq",
@@ -394,12 +466,28 @@
    "reason": "a collection route, not a guide"
   },
   {
+   "id": "BV1rsypz8EVX",
+   "published": "2026-11-20",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release; a summary of the preview stream"
+  },
+  {
    "id": "BV1xAyxzGEyw",
    "published": "2026-11-20",
    "decided": "2026-12-09 08:38",
    "creator": "梦轩dada",
    "title": "【绝区零】送疯了！联动知更鸟白送！额外领二十抽！虚狩版本大的来了！3.4前瞻直播省流总结 3.4卡池前瞻配队及抽取建议攻略！",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release; a summary of the preview stream"
+  },
+  {
+   "id": "BV1C6yYzcE47",
+   "published": "2026-11-21",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "advice on buying an account, not a guide"
   },
   {
    "id": "BV1FwyhzEELd",
@@ -449,6 +537,14 @@
    "title": "【绝区零】累计充值三选一自选推荐！柚叶/橘福福/伊芙琳/卡芙卡专武怎么选?"
   },
   {
+   "id": "BV1rMy5zuE3s",
+   "published": "2026-11-22",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "Choice of a reward, not a guide on one agent; published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
    "id": "BV1V6ynzkEVo",
    "published": "2026-11-23",
    "decided": "2026-12-09 08:38",
@@ -465,12 +561,36 @@
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
+   "id": "BV1ciyQz1ESz",
+   "published": "2026-11-24",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a showcase of saved pulls, not a guide"
+  },
+  {
+   "id": "BV1dmyQzTELs",
+   "published": "2026-11-24",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
    "id": "BV188yGzjEd7",
    "published": "2026-11-25",
    "decided": "2026-12-09 08:38",
    "creator": "老猫不是猫CC",
    "title": "【绝区零】挽昼机制拆解！不是无脑强？0+1很稳，但影画别上头！平民3金怎么分配？技能机制/驱动盘/武器/配队",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1GqyrzNEvT",
+   "published": "2026-11-25",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a one-minute showcase of one Drive Disc, not a guide"
   },
   {
    "id": "BV1KcyqzVELT",
@@ -504,11 +624,27 @@
    "reason": "test-server news on 挽昼 before release, not a guide"
   },
   {
+   "id": "BV1oQ1jzrEJa",
+   "published": "2026-11-26",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "account review and progression planning for new and returning players, not a guide on one agent"
+  },
+  {
    "id": "BV1Jf1pzcEUV",
    "published": "2026-11-27",
    "decided": "2026-12-09 08:38",
    "creator": "老袜不是老袜",
    "title": "【绝区零】11月27日防卫战刷新！水温平常！赛维里安洛克茜实况-实战演示！",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
+  },
+  {
+   "id": "BV1LA1HzSEML",
+   "published": "2026-11-27",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
    "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
@@ -544,6 +680,14 @@
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
+   "id": "BV1J31uzdEtc",
+   "published": "2026-11-28",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
    "id": "BV1Ku1PzXEF1",
    "published": "2026-11-28",
    "decided": "2026-12-09 08:38",
@@ -566,6 +710,14 @@
    "creator": "",
    "title": "",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV1Vn18zgE1U",
+   "published": "2026-11-28",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "Choice of a reward, not a guide on one agent; published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
    "id": "BV1ak14ztEtd",
@@ -608,12 +760,28 @@
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
+   "id": "BV1uY1uzrEvr",
+   "published": "2026-11-28",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "news on coming versions, not a guide"
+  },
+  {
    "id": "BV1wk1tz7ESu",
    "published": "2026-11-28",
    "decided": "2026-12-16 22:34",
    "creator": "",
    "title": "",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
+  },
+  {
+   "id": "BV11p1gzTELp",
+   "published": "2026-11-29",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release; 毕加丶's 3.4 橘福福 guide (bijia-ju-fufu-3.4) is taken"
   },
   {
    "id": "BV12n1yziEDq",
@@ -656,6 +824,14 @@
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
+   "id": "BV1vJ1XzuEyL",
+   "published": "2026-11-30",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "advice on buying an account, not a guide"
+  },
+  {
    "id": "BV12J1hzfEuv",
    "published": "2026-12-01",
    "decided": "2026-12-09 08:38",
@@ -670,6 +846,22 @@
    "creator": "毕加丶",
    "title": "",
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release, not on 3.4 live servers"
+  },
+  {
+   "id": "BV1H51izBEXN",
+   "published": "2026-12-01",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "community gossip, not a guide"
+  },
+  {
+   "id": "BV1TZ19zAEC6",
+   "published": "2026-12-01",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
    "id": "BV1g51dzgEyA",
@@ -694,6 +886,14 @@
    "creator": "",
    "title": "",
    "reason": "a four-minute stat-target and pull note on 挽昼, not a full guide; full 3.4 guides on 挽昼 taken"
+  },
+  {
+   "id": "BV16U1rzSE5o",
+   "published": "2026-12-02",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a 149-second stream clip on 挽昼's build; the same creator's full 3.4 test of 挽昼 (BV1H41kz9Ep2) is taken"
   },
   {
    "id": "BV1BR1rz1EHD",
@@ -915,6 +1115,30 @@
    "reason": "a stat-target video on 挽昼 alone, not a full guide; full 3.4 guides by 梦轩dada (BV1mi1rzZEKk) and 景风枫 (BV1dU1vzxE1Z) taken"
   },
   {
+   "id": "BV1CzCPz5EtV",
+   "published": "2026-12-06",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a one-minute showcase of one Drive Disc, not a guide"
+  },
+  {
+   "id": "BV14DC5z2EGn",
+   "published": "2026-12-07",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a pull session, not a guide"
+  },
+  {
+   "id": "BV11rChzoEHL",
+   "published": "2026-12-09",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a method for sorting and discarding Drive Discs, not a guide on one agent"
+  },
+  {
    "id": "BV18pCizLEeS",
    "published": "2026-12-09",
    "decided": "2026-12-16 22:33",
@@ -953,6 +1177,46 @@
    "creator": "",
    "title": "",
    "reason": "a 崩坏：星穹铁道 banner and event video, not a guide to this game"
+  },
+  {
+   "id": "BV1bwCWz3E3r",
+   "published": "2026-12-11",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
+  },
+  {
+   "id": "BV1cqC1zoEEx",
+   "published": "2026-12-13",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "account review and progression planning for new and returning players, not a guide on one agent"
+  },
+  {
+   "id": "BV13qUFzZEro",
+   "published": "2026-12-14",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a progression and pull plan for new players, not a guide on one agent"
+  },
+  {
+   "id": "BV1mfUMzyEns",
+   "published": "2026-12-15",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "advice on buying an account, not a guide"
+  },
+  {
+   "id": "BV1vbmUzeE8K",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 08:05",
+   "creator": "",
+   "title": "",
+   "reason": "a showcase of a damage bug (异放 on 挽昼's 燎原 anomaly) that the creator's replies say was fixed on 2026-12-16, not a guide"
   }
  ]
 }
