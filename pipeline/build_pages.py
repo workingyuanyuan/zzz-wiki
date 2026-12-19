@@ -755,7 +755,7 @@ def drive_discs(lang):
     sources = [src_enka(lang)] + [src_notice(v['notice'], lang) for v in VERSIONS if v['notice'] in notices]
     fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': LAUNCH['read'],
           'aliases': aliases, 'sources': sources + launch_disc_sources(lang)}
-    body = [table([L['name'][lang], L['bonus2'][lang], L['added'][lang], W['drops'][lang]], rows), '']
+    body = [table([L['name'][lang], L['bonus2'][lang], L['added'][lang], launch_drop_heading(lang)], rows), '']
     write(lang, 'drive-discs', frontmatter(fm) + '\n' + '\n'.join(body))
 
 
@@ -1265,14 +1265,19 @@ def disc_drop(d, lang, renamed=False):
     return f"{mode[lang]}{SPACE[lang] if lang in (EN, KO) else ''}{quoted(stage[lang], lang)}"
 
 
-def version_disc_table(discs, lang):
+def launch_drop_heading(lang):
+    return W['drops'][lang] + ('（1.0 版關卡名由簡中轉為繁體）' if lang == ZH else '')
+
+
+def version_disc_table(discs, lang, *, launch=False):
     rows = [(link(lang, DISC_BY_ID[d['id']]['name'][lang].strip(), 'drive-discs'), disc_drop(d, lang)) for d in discs]
-    return [f"## {W['discs_h'][lang]}", '', table([L['name'][lang], W['drops'][lang]], rows), '']
+    heading = launch_drop_heading(lang) if launch else W['drops'][lang]
+    return [f"## {W['discs_h'][lang]}", '', table([L['name'][lang], heading], rows), '']
 
 
 def version_extra(v, lang):
     """The sections of a version page written from records/version-content.json: only those with rows."""
-    body = version_disc_table(LAUNCH_DISCS, lang) if v['version'] == LAUNCH['version'] else []
+    body = version_disc_table(LAUNCH_DISCS, lang, launch=True) if v['version'] == LAUNCH['version'] else []
     r = VC_BY.get(v['version'])
     if not r:
         return body
@@ -1526,11 +1531,10 @@ def enemies_page(lang):
               JA: f'同じエネミーの派生（{pre[0]}、{pre[1]}、{pre[2]}など）は別の項目で、弱点と耐性が異なることがある。',
               KO: f'같은 적의 변종({pre[0]}, {pre[1]}, {pre[2]} 등)은 별도 항목이며 약점과 저항이 다를 수 있다.'}[lang]
     title, aliases = names_of({EN: 'Enemy list', ZH: '敵人列表', JA: 'エネミー一覧', KO: '적 목록'}, lang, ['Enemies', 'Bestiary', '敵人圖鑑', '敌人图鉴'])
-    fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': HW['read'],
+    fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': HW['enemies_read'],
           'aliases': aliases, 'sources': src_hoyowiki('aggregate/13', {EN: 'Enemies', ZH: '敵人', JA: 'エネミー', KO: '적'}[lang], lang)}
     added = {e['version'] for e in es if 'version' in e}
     fm['sources'] += [src_notice(v['notice'], lang) for v in VERSIONS if v['version'] in added]
-    fm['lastVerified'] = max(HW['read'], HW['enemy_versions_checked'])
     body = hw.enemies_body(es, lang, lang, lambda x: term('attribute', x, lang))
     write(lang, 'enemies', frontmatter(fm) + '\n' + '\n'.join(body))
 

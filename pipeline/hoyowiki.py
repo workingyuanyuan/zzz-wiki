@@ -747,8 +747,9 @@ def main():
         "agents": rec_agents,
         "promotion": promotion,
         "items": {e: items[e] for e in sorted(items, key=int)},
-        # First notice cross-check, or the date of the next full HoYoWiki reading.
-        "enemy_versions_checked": max("2026-12-19", reading["read"][:10]),
+        # Resumed readings can span several days. Older files have just the file's start date.
+        "enemies_read": min(reading["enemies"].get(ed, {}).get("read", reading["read"])[:10]
+                            for ed in EDITIONS.values()),
         "enemies": enemies,
         "newest_named_enemy_entry": newest,
     }

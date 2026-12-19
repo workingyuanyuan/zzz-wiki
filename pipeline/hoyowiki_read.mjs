@@ -71,8 +71,10 @@ async function cards(url, nameSel, enemies = false) {
       const name = el.textContent.trim();
       if (enemies && /^\+\d+$/.test(name)) continue; // An overflow badge opens the same entry as its name.
       el.click();
+      // Only a synchronous open belongs to this click. A late one may be from a previous card.
+      const openedOnClick = opened.length === 1;
       await new Promise((r) => setTimeout(r, 120));
-      if (!el.isConnected || el.textContent.trim() !== name || opened.length !== 1) continue;
+      if (!openedOnClick || !el.isConnected || el.textContent.trim() !== name || opened.length !== 1) continue;
       const m = (opened[0] || '').match(/entry\/(\d+)/);
       const card = el.closest('.tw-flex-1') || el.parentElement;
       const icons = (label) => {
@@ -196,8 +198,10 @@ async function agentEntry(id, ed) {
 
 try {
   if (WHAT === 'agents' || WHAT === 'all') {
-    if (!data.agentIds) {
-      data.agentIds = (await cards('https://wiki.hoyolab.com/pc/zzz/aggregate/8?lang=en-us', 'main .tw-font-zzz')).list.map(({ id, name }) => ({ id, name }));
+    if (!data.agentIds?.length) {
+      const { list } = await cards('https://wiki.hoyolab.com/pc/zzz/aggregate/8?lang=en-us', 'main .tw-font-zzz');
+      if (!list.length) throw new Error('Empty agent list');
+      data.agentIds = list.map(({ id, name }) => ({ id, name }));
       save();
       console.log('agents listed', data.agentIds.length);
       await sleep(PAUSE);
@@ -281,7 +285,7 @@ try {
       // Capture the id, name and both icon lists on the same card. A second pass can see a different order.
       const { labels, list } = await cards(`https://wiki.hoyolab.com/pc/zzz/aggregate/13?lang=${ed}`, 'main .tw-font-zzz', true);
       if (!list.length || new Set(list.map((x) => x.id)).size !== list.length) throw new Error(`Invalid enemy list in ${ed}`);
-      data.enemies[ed] = { labels, list };
+      data.enemies[ed] = { read: new Date().toISOString(), labels, list };
       save();
       console.log('enemies', ed, list.length, labels);
       await sleep(PAUSE);

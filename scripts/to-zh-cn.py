@@ -166,8 +166,10 @@ KEEP_COLUMNS = {'繁體中文', '日本語', '日文', '其他語言'}
 KEEP_ROWS = {'繁體中文', '日文'}
 CELL = re.compile(r'(?<!\\)\|')
 KANA = re.compile('[\u3040-\u30ff]')
-# Text after conversion that must read otherwise: a sentence that names the Traditional term itself.
+# Text specific to the Traditional edition. The launch stage names are already in Simplified Chinese.
 FIXES = {
+    'drive-discs.md': [('掉落（1.0 版关卡名由简中转为繁体）', '掉落')],
+    'versions/1-0.md': [('掉落（1.0 版关卡名由简中转为繁体）', '掉落')],
     'glossary.md': [('繁体中文版的「频段」在简体版是「频段」，如邦布频段为「邦布频段」',
                      '繁体中文版的「頻道」在简体版是「频段」，如邦布頻道为「邦布频段」')],
 }
