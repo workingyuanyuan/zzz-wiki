@@ -755,7 +755,7 @@ def drive_discs(lang):
     sources = [src_enka(lang)] + [src_notice(v['notice'], lang) for v in VERSIONS if v['notice'] in notices]
     fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': LAUNCH['read'],
           'aliases': aliases, 'sources': sources + launch_disc_sources(lang)}
-    body = [table([L['name'][lang], L['bonus2'][lang], L['added'][lang], launch_drop_heading(lang)], rows), '']
+    body = [table([L['name'][lang], L['bonus2'][lang], L['added'][lang], W['drops'][lang]], rows), '']
     write(lang, 'drive-discs', frontmatter(fm) + '\n' + '\n'.join(body))
 
 
@@ -1265,19 +1265,14 @@ def disc_drop(d, lang, renamed=False):
     return f"{mode[lang]}{SPACE[lang] if lang in (EN, KO) else ''}{quoted(stage[lang], lang)}"
 
 
-def launch_drop_heading(lang):
-    return W['drops'][lang] + ('（1.0 版關卡名由簡中轉為繁體）' if lang == ZH else '')
-
-
-def version_disc_table(discs, lang, *, launch=False):
+def version_disc_table(discs, lang):
     rows = [(link(lang, DISC_BY_ID[d['id']]['name'][lang].strip(), 'drive-discs'), disc_drop(d, lang)) for d in discs]
-    heading = launch_drop_heading(lang) if launch else W['drops'][lang]
-    return [f"## {W['discs_h'][lang]}", '', table([L['name'][lang], heading], rows), '']
+    return [f"## {W['discs_h'][lang]}", '', table([L['name'][lang], W['drops'][lang]], rows), '']
 
 
 def version_extra(v, lang):
     """The sections of a version page written from records/version-content.json: only those with rows."""
-    body = version_disc_table(LAUNCH_DISCS, lang, launch=True) if v['version'] == LAUNCH['version'] else []
+    body = version_disc_table(LAUNCH_DISCS, lang) if v['version'] == LAUNCH['version'] else []
     r = VC_BY.get(v['version'])
     if not r:
         return body
