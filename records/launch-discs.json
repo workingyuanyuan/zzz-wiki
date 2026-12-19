@@ -1,0 +1,148 @@
+{
+ "_about": "HoYoWiki entry ids and Enka set ids. Versions from en-us and ja-jp. Stage names from en-us, ja-jp, ko-kr and zh-cn, converted from zh-cn for zh-tw. Notice 161086 renames the mode in 2.4.",
+ "read": "2026-12-19",
+ "version": "1.0",
+ "mode": {
+  "en": "Routine Cleanup",
+  "zh-tw": "定期清剿",
+  "ja": "定期掃討",
+  "ko": "정기 소탕"
+ },
+ "renamed": {
+  "notice": 161086,
+  "mode": {
+   "en": "Area Patrol",
+   "zh-tw": "區域巡防",
+   "ja": "区域防衛",
+   "ko": "구역 순찰"
+  }
+ },
+ "stages": [
+  {
+   "name": {
+    "en": "Tower and Cannon",
+    "ja": "高塔と巨砲",
+    "ko": "탑과 대포",
+    "zh-cn": "高塔与巨炮",
+    "zh-tw": "高塔與巨炮"
+   },
+   "sets": [
+    {
+     "id": 31000,
+     "entry": 127,
+     "name": "Woodpecker Electro"
+    },
+    {
+     "id": 31500,
+     "entry": 132,
+     "name": "Soul Rock"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Madman and Follower",
+    "ja": "狂人と追従者",
+    "ko": "미치광이와 추종자",
+    "zh-cn": "疯子与追随者",
+    "zh-tw": "瘋子與追隨者"
+   },
+   "sets": [
+    {
+     "id": 31100,
+     "entry": 128,
+     "name": "Puffer Electro"
+    },
+    {
+     "id": 32200,
+     "entry": 133,
+     "name": "Inferno Metal"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hunter and Hound",
+    "ja": "狩人と忠犬",
+    "ko": "사냥꾼과 충견",
+    "zh-cn": "猎人与忠犬",
+    "zh-tw": "獵人與忠犬"
+   },
+   "sets": [
+    {
+     "id": 31200,
+     "entry": 129,
+     "name": "Shockstar Disco"
+    },
+    {
+     "id": 32400,
+     "entry": 135,
+     "name": "Thunder Metal"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sharp Fang and Blunt Axe",
+    "ja": "鋭牙と鈍斧",
+    "ko": "송곳니와 무딘 도끼",
+    "zh-cn": "锐牙与钝斧",
+    "zh-tw": "銳牙與鈍斧"
+   },
+   "sets": [
+    {
+     "id": 31300,
+     "entry": 130,
+     "name": "Freedom Blues"
+    },
+    {
+     "id": 32500,
+     "entry": 136,
+     "name": "Polar Metal"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fist and Gun",
+    "ja": "悪拳と凶銃",
+    "ko": "주먹과 총",
+    "zh-cn": "恶拳与凶枪",
+    "zh-tw": "惡拳與兇槍"
+   },
+   "sets": [
+    {
+     "id": 31400,
+     "entry": 131,
+     "name": "Hormone Punk"
+    },
+    {
+     "id": 32600,
+     "entry": 137,
+     "name": "Fanged Metal"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Monster and Weirdo",
+    "ja": "怪獣と怪客",
+    "ko": "괴수와 괴짜",
+    "zh-cn": "怪兽与怪客",
+    "zh-tw": "怪獸與怪客"
+   },
+   "sets": [
+    {
+     "id": 31600,
+     "entry": 5,
+     "name": "Swing Jazz"
+    },
+    {
+     "id": 32300,
+     "entry": 134,
+     "name": "Chaotic Metal"
+    }
+   ]
+  }
+ ]
+}

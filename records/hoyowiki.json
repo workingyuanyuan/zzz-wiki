@@ -1,5 +1,5 @@
 {
- "_about": "Facts read from HoYoWiki (wiki.hoyolab.com) in a browser, written by pipeline/hoyowiki.py. Keys of skills and Mindscape names: record keys of the five editions; null is unknown. multipliers: per skill, rows of a label per edition and the values at Lv. 1 to 16 ('-': none at that level); materials: level-up materials of the five skill groups (Lv. 2 to 12) and of the core skill (A to F), as [item entry, count], the item names in items.",
+ "_about": "Facts read from HoYoWiki (wiki.hoyolab.com) in a browser, written by pipeline/hoyowiki.py. Keys of skills and Mindscape names: record keys of the five editions; null is unknown. multipliers: per skill, rows of a label per edition and the values at Lv. 1 to 16 ('-': none at that level); materials: level-up materials of the five skill groups (Lv. 2 to 12) and of the core skill (A to F), as [item entry, count], the item names in items. Enemy version: explicit addition in a released update notice (records/versions.json).",
  "read": "2026-12-11",
  "agents": {
   "1011": {
@@ -89244,6 +89244,7 @@
    "ko": "재앙의 날의 흉인"
   }
  },
+ "enemies_read": "2026-12-19",
  "enemies": [
   {
    "entry": "6",
@@ -89331,7 +89332,7 @@
     "zh-tw": "初生死路屠夫",
     "zh-cn": "初生死路屠夫",
     "ja": "初生のデッドエンドブッチャー",
-    "ko": null
+    "ko": "갓 태어난 죽음의 도살자"
    },
    "weak": [
     "Ether",
@@ -89778,7 +89779,8 @@
    ],
    "res": [
     "Elec"
-   ]
+   ],
+   "version": "1.2"
   },
   {
    "entry": "448",
@@ -90371,7 +90373,8 @@
    ],
    "res": [
     "Ice"
-   ]
+   ],
+   "version": "1.2"
   },
   {
    "entry": "487",
@@ -90405,7 +90408,8 @@
    ],
    "res": [
     "Ice"
-   ]
+   ],
+   "version": "1.2"
   },
   {
    "entry": "489",
@@ -90439,7 +90443,8 @@
    ],
    "res": [
     "Ice"
-   ]
+   ],
+   "version": "1.2"
   },
   {
    "entry": "491",
@@ -90700,7 +90705,8 @@
    ],
    "res": [
     "Ether"
-   ]
+   ],
+   "version": "1.2"
   },
   {
    "entry": "509",
@@ -90958,7 +90964,8 @@
    ],
    "res": [
     "Elec"
-   ]
+   ],
+   "version": "1.2"
   },
   {
    "entry": "528",
@@ -90987,7 +90994,8 @@
     "Ether",
     "Ice"
    ],
-   "res": null
+   "res": null,
+   "version": "1.3"
   },
   {
    "entry": "536",
@@ -91003,7 +91011,8 @@
    ],
    "res": [
     "Fire"
-   ]
+   ],
+   "version": "1.3"
   },
   {
    "entry": "548",
@@ -91034,7 +91043,8 @@
     "Ether",
     "Ice"
    ],
-   "res": null
+   "res": null,
+   "version": "1.4"
   },
   {
    "entry": "599",
@@ -91063,7 +91073,8 @@
     "Fire",
     "Physics"
    ],
-   "res": null
+   "res": null,
+   "version": "1.5"
   },
   {
    "entry": "601",
@@ -91091,7 +91102,8 @@
    "weak": null,
    "res": [
     "Fire"
-   ]
+   ],
+   "version": "1.4"
   },
   {
    "entry": "603",
@@ -91106,7 +91118,8 @@
     "Fire",
     "Physics"
    ],
-   "res": null
+   "res": null,
+   "version": "1.3"
   },
   {
    "entry": "604",
@@ -91122,7 +91135,8 @@
    ],
    "res": [
     "Ice"
-   ]
+   ],
+   "version": "1.5"
   },
   {
    "entry": "605",
@@ -91154,7 +91168,8 @@
    ],
    "res": [
     "Ice"
-   ]
+   ],
+   "version": "1.5"
   },
   {
    "entry": "607",
@@ -91169,7 +91184,8 @@
     "Ether",
     "Ice"
    ],
-   "res": null
+   "res": null,
+   "version": "1.4"
   },
   {
    "entry": "608",
@@ -91184,7 +91200,8 @@
     "Ether",
     "Ice"
    ],
-   "res": null
+   "res": null,
+   "version": "1.4"
   },
   {
    "entry": "609",
@@ -91199,7 +91216,8 @@
     "Ether",
     "Ice"
    ],
-   "res": null
+   "res": null,
+   "version": "1.5"
   },
   {
    "entry": "610",
@@ -91214,7 +91232,8 @@
     "Ether",
     "Ice"
    ],
-   "res": null
+   "res": null,
+   "version": "1.4"
   },
   {
    "entry": "611",
@@ -91245,7 +91264,8 @@
    ],
    "res": [
     "Fire"
-   ]
+   ],
+   "version": "1.6"
   },
   {
    "entry": "655",
@@ -91260,7 +91280,8 @@
     "Ether",
     "Ice"
    ],
-   "res": null
+   "res": null,
+   "version": "1.6"
   },
   {
    "entry": "656",
@@ -91292,7 +91313,8 @@
     "Ether",
     "Ice"
    ],
-   "res": null
+   "res": null,
+   "version": "1.7"
   },
   {
    "entry": "763",
@@ -91514,7 +91536,8 @@
     "Ether",
     "Physics"
    ],
-   "res": null
+   "res": null,
+   "version": "2.1"
   },
   {
    "entry": "881",
@@ -91531,7 +91554,8 @@
    ],
    "res": [
     "Ether"
-   ]
+   ],
+   "version": "2.1"
   },
   {
    "entry": "882",
@@ -91548,7 +91572,8 @@
    ],
    "res": [
     "Fire"
-   ]
+   ],
+   "version": "2.1"
   },
   {
    "entry": "918",
@@ -91563,7 +91588,8 @@
     "Elec",
     "Fire"
    ],
-   "res": null
+   "res": null,
+   "version": "2.3"
   },
   {
    "entry": "919",
@@ -91578,7 +91604,8 @@
     "Elec",
     "Fire"
    ],
-   "res": null
+   "res": null,
+   "version": "2.3"
   },
   {
    "entry": "920",
@@ -91595,7 +91622,8 @@
    ],
    "res": [
     "Ether"
-   ]
+   ],
+   "version": "2.2"
   },
   {
    "entry": "921",
@@ -91663,7 +91691,8 @@
    ],
    "res": [
     "Ice"
-   ]
+   ],
+   "version": "2.2"
   },
   {
    "entry": "938",
@@ -91680,7 +91709,8 @@
    ],
    "res": [
     "Elec"
-   ]
+   ],
+   "version": "2.3"
   },
   {
    "entry": "939",
@@ -91696,7 +91726,8 @@
    ],
    "res": [
     "Physics"
-   ]
+   ],
+   "version": "2.3"
   },
   {
    "entry": "940",
@@ -91712,7 +91743,8 @@
    ],
    "res": [
     "Physics"
-   ]
+   ],
+   "version": "2.3"
   },
   {
    "entry": "941",
@@ -91774,7 +91806,8 @@
    ],
    "res": [
     "Physics"
-   ]
+   ],
+   "version": "2.3"
   },
   {
    "entry": "945",
@@ -91839,7 +91872,8 @@
    ],
    "res": [
     "Elec"
-   ]
+   ],
+   "version": "2.8"
   },
   {
    "entry": "1091",
@@ -91870,7 +91904,8 @@
    "weak": [
     "Ether"
    ],
-   "res": null
+   "res": null,
+   "version": "3.0"
   },
   {
    "entry": "1183",
@@ -91887,7 +91922,8 @@
    ],
    "res": [
     "Physics"
-   ]
+   ],
+   "version": "3.1"
   },
   {
    "entry": "1184",
@@ -91904,7 +91940,8 @@
    ],
    "res": [
     "Physics"
-   ]
+   ],
+   "version": "3.1"
   },
   {
    "entry": "1203",
@@ -91919,7 +91956,8 @@
     "Fire",
     "Wind"
    ],
-   "res": null
+   "res": null,
+   "version": "3.2"
   },
   {
    "entry": "1204",
@@ -91934,7 +91972,8 @@
     "Fire",
     "Wind"
    ],
-   "res": null
+   "res": null,
+   "version": "3.2"
   },
   {
    "entry": "1205",
@@ -91949,7 +91988,8 @@
     "Fire",
     "Wind"
    ],
-   "res": null
+   "res": null,
+   "version": "3.2"
   },
   {
    "entry": "1206",
@@ -91966,13 +92006,14 @@
    ],
    "res": [
     "Physics"
-   ]
+   ],
+   "version": "3.2"
   },
   {
    "entry": "1207",
    "name": {
     "en": "Kusarikku",
-    "zh-tw": null,
+    "zh-tw": "庫薩里庫",
     "zh-cn": "库萨里库",
     "ja": "クサリク",
     "ko": "쿠사리쿠"
@@ -91983,7 +92024,8 @@
    ],
    "res": [
     "Ice"
-   ]
+   ],
+   "version": "3.2"
   },
   {
    "entry": "1210",
@@ -91997,7 +92039,8 @@
    "weak": [
     "Elec"
    ],
-   "res": null
+   "res": null,
+   "version": "3.2"
   },
   {
    "entry": "1211",
@@ -92011,7 +92054,8 @@
    "weak": [
     "Elec"
    ],
-   "res": null
+   "res": null,
+   "version": "3.2"
   },
   {
    "entry": "1212",
@@ -92025,7 +92069,8 @@
    "weak": [
     "Elec"
    ],
-   "res": null
+   "res": null,
+   "version": "3.2"
   },
   {
    "entry": "1213",
@@ -92039,7 +92084,8 @@
    "weak": [
     "Elec"
    ],
-   "res": null
+   "res": null,
+   "version": "3.2"
   },
   {
    "entry": "1214",
@@ -92056,7 +92102,8 @@
    ],
    "res": [
     "Ice"
-   ]
+   ],
+   "version": "3.2"
   }
  ],
  "newest_named_enemy_entry": 1234

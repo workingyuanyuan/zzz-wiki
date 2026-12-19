@@ -1,7 +1,7 @@
 """Check one page without a build.
 
 Usage: python3 -I pipeline/lint_page.py <page.md> [...]
-A page under a zh-tw/, ja/ or ko/ folder is checked as Traditional Chinese, Japanese or Korean,
+A page under a zh-tw/, zh-cn/, ja/ or ko/ folder is checked as Chinese, Japanese or Korean,
 any other as English. Exit code 1 when a page has an error. Lines marked CHECK are dates the
 script could not find in the records or the cited notices: resolve each one (fix it, or cite
 the notice that has it).
@@ -24,7 +24,7 @@ PAGES = {str(f.relative_to(DOCS).with_suffix('')) for f in DOCS.rglob('*.md')
          if f.relative_to(DOCS).parts[0] not in ('zh-tw', 'zh-cn', 'ja', 'ko')}
 PAGES |= {'systems/signal-search', 'systems/servers-and-time', 'community/index',
           'bangboo', 'story', 'outfits', 'banners', 'modes', 'glossary'}  # written by pipeline/build_pages.py
-MAX_DESC = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}
+MAX_DESC = {'en': 110, 'zh-tw': 70, 'zh-cn': 70, 'ja': 70, 'ko': 90}
 
 def verified_date(value):
     """lastVerified as a date: YYYY-MM-DD, a real day, not later than tomorrow (pages are dated in
@@ -95,9 +95,8 @@ def lint(path):
     errors, checks = [], []
     text = open(path, encoding='utf8').read()
     norm = path.replace(os.sep, '/')
-    m = re.search(r'src/content/docs/(zh-tw|ja|ko)/', norm) or re.search(r'(?:^|/)(zh-tw|ja|ko)/', norm)
+    m = re.search(r'src/content/docs/(zh-tw|zh-cn|ja|ko)/', norm) or re.search(r'(?:^|/)(zh-tw|zh-cn|ja|ko)/', norm)
     lang = m.group(1) if m else 'en'
-    zh = lang == 'zh-tw'
     fm, body = frontmatter(text)
     if fm is None:
         return ['no frontmatter'], []
@@ -159,7 +158,7 @@ def lint(path):
             errors.append(f'link in a {lang} page must start with /{lang}/: {target}')
         if lang == 'en' and re.match(r'/(zh-tw|zh-cn|ja|ko)/', t):
             errors.append(f'link in an English page must not carry a language prefix: {target}')
-        page = re.sub(r'^/(zh-tw|ja|ko)/', '/', t).strip('/')
+        page = re.sub(r'^/(zh-tw|zh-cn|ja|ko)/', '/', t).strip('/')
         if (page or 'index') not in PAGES and (page + '/index') not in PAGES:
             errors.append(f'link to a page that is not planned: {target}')
     if re.search(r'\]\((?!/|https?://)', body):
