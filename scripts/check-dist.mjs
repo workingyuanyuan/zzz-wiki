@@ -42,7 +42,8 @@
 //     language's edition word for word (records/agents.json, and cache/official when present).
 // 18. HoYoWiki facts as recorded: an agent page's skill, skill multiplier, level-up material, Mindscape Cinema and promotion material tables,
 //     and the enemy list, hold the names of records/hoyowiki.json in their language's edition, and
-//     nothing else under those headings.
+//     nothing else under those headings. Launch sets and stages match records/launch-discs.json
+//     on both the Drive Disc list and the 1.0 page.
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 // Heading levels: h2, h3 and h4 get smaller in that order at every width (scripts/check-headings.mjs).
 //
@@ -120,6 +121,7 @@ const closeWindows = () => {
 function recordsOf(id) {
 	const bare = bareId(id);
 	if (/^agents\/[^/]+$/.test(bare)) return ['records/agents.json', 'records/hoyowiki.json'];
+	if (bare === 'drive-discs' || bare === 'versions/1-0') return ['records/launch-discs.json', 'records/drive-discs.json'];
 	if (bare === 'enemies' || bare === 'materials') return ['records/hoyowiki.json', 'records/terms.json'];
 	if (bare === 'skill-materials') return ['records/hoyowiki.json', 'records/terms.json', 'records/agents.json'];
 	return [];
@@ -160,7 +162,7 @@ const textOf = (html) => jsdom(`<div>${html}</div>`).window.document.body.textCo
 
 /**
  * The page side of checks 15-18: the quotations, birthday, videos and HoYoWiki tables of an agent
- * page, and the enemy, promotion material and skill material tables, against records/agents.json,
+ * page, and the launch Drive Disc, enemy, promotion material and skill material tables, against records/launch-discs.json, records/agents.json,
  * records/hoyowiki.json and records/terms.json. `doc` is the page as parsed, nothing removed.
  */
 function recordChecks(doc, id, fail) {
@@ -256,6 +258,25 @@ function recordChecks(doc, id, fail) {
 				}
 			}
 		}
+	} else if (bare === 'drive-discs' || bare === 'versions/1-0') {
+		const launch = json('records/launch-discs.json');
+		const sets = new Map(json('records/drive-discs.json').map((d) => [d.id, d.name]));
+		const index = bare === 'drive-discs';
+		const mode = index ? launch.renamed.mode : launch.mode;
+		const label = k === 'zh-cn' ? mode['zh-tw'].replace('區', '区') : mode[k];
+		const rows = [...doc.querySelectorAll('main table tbody tr')];
+		for (const stage of launch.stages) {
+			const title = stage.name[k];
+			const drop = label + (k === 'en' ? ` "${title}"` : `${k === 'ko' ? ' ' : ''}「${title}」`);
+			for (const d of stage.sets) {
+				const name = sets.get(d.id)?.[k]?.trim();
+				const found = rows.filter((r) => r.cells[0]?.textContent.trim() === name);
+				if (found.length !== 1 || found[0].cells[index ? 3 : 1]?.textContent.trim() !== drop ||
+					(index && !found[0].cells[2]?.querySelector('a[href$="/versions/1-0/"]')?.textContent.includes(launch.version))) {
+					fail(id, `missing or incorrect launch Drive Disc release or drop for ${d.name}`);
+				}
+			}
+		}
 	} else if (bare === 'enemies' && hw) {
 		// 18. One section per set of weaknesses, its heading in the page's attribute terms (records/terms.json;
 		// zh-cn: the zh-tw term converted), then a table of its enemies with their weaknesses and resistances (blank
@@ -274,7 +295,7 @@ function recordChecks(doc, id, fail) {
 			if (el.tagName === 'H2') head = el.textContent.trim();
 			else for (const tr of el.querySelectorAll('tbody tr')) got.push(JSON.stringify([head, ...[...tr.cells].map((c) => c.textContent.trim())]));
 		}
-		const want = hw.enemies.map((e) => JSON.stringify([e.weak?.length ? fmt + sorted(e.weak).map(termOf).join(wsep) : OTHER, e.name[k] ?? e.name.en, sorted(e.weak).map(termOf).join(SEP), sorted(e.res).map(termOf).join(SEP)]));
+		const want = hw.enemies.map((e) => JSON.stringify([e.weak?.length ? fmt + sorted(e.weak).map(termOf).join(wsep) : OTHER, e.name[k] ?? e.name.en, sorted(e.weak).map(termOf).join(SEP), sorted(e.res).map(termOf).join(SEP), e.version ?? '—']));
 		got.sort();
 		want.sort();
 		if (JSON.stringify(got) !== JSON.stringify(want)) fail(id, 'the enemy tables differ from records/hoyowiki.json');
@@ -741,6 +762,7 @@ async function main() {
 	const hw = existsSync(hwFile) ? json('records/hoyowiki.json') : null;
 	const recordPages = new Set(agents.flatMap((a) => LOCALES.map((locale) => agentPage(a, locale))));
 	for (const locale of LOCALES) {
+		for (const bare of ['drive-discs', 'versions/1-0']) recordPages.add(idInLocale(bare, locale));
 		for (const bare of ['enemies', 'materials', 'skill-materials']) {
 			const id = (locale.dir ? `${locale.dir}/` : '') + bare;
 			if (hw && existsSync(join(DIST, fileOf(id)))) recordPages.add(id);

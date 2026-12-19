@@ -82,6 +82,23 @@ OUTFITS = [dict(o, version=r['version'], notice=r['notice']) for r in VC['versio
 MODES = [dict(m, version=r['version'], notice=r['notice']) for r in VC['versions'] for m in r['modes']]
 MODE_BY = {m['key']: m for m in MODES}
 DISC_ADDED = {d['id']: dict(d, version=r['version'], notice=r['notice']) for r in VC['versions'] for d in r['drive_discs']}
+# The launch announcement dates the game but does not list its sets. HoYoWiki gives
+# each set's release and stage. Never assign 1.0 by exclusion from later notices.
+LAUNCH = load('launch-discs.json')
+LAUNCH_DISCS = []
+DISC_BY_ID = {x['id']: x for x in DISCS}
+for stage in LAUNCH['stages']:
+    for disc in stage['sets']:
+        i = disc['id']
+        if DISC_BY_ID[i]['name'][EN] != disc['name'] or i in DISC_ADDED:
+            sys.exit(f"Drive Disc {i}: name mismatch or duplicate release")
+        release = dict(disc, version=LAUNCH['version'], notice=VERSION_BY[LAUNCH['version']]['notice'],
+                       drop={'mode': LAUNCH['mode'], 'stage': stage['name']})
+        DISC_ADDED[i] = release
+        LAUNCH_DISCS.append(release)
+if (LAUNCH['version'] != '1.0' or len(LAUNCH['stages']) != 6 or any(len(s['sets']) != 2 for s in LAUNCH['stages'])
+        or len({x['entry'] for x in LAUNCH_DISCS}) != 12):
+    sys.exit('Expected 12 distinct HoYoWiki entries for the launch sets')
 STABLE = {(s['kind'], s['id']): dict(s, version=r['version'], notice=r['notice']) for r in VC['versions'] for s in r['stable']}
 
 
@@ -712,24 +729,32 @@ def w_engines(lang):
     write(lang, 'w-engines', frontmatter(fm) + '\n' + '\n'.join(body))
 
 
+def launch_disc_sources(lang):
+    return [{'title': f"{DISC_BY_ID[d['id']]['name'][lang]} ({ed})",
+             'url': f"https://wiki.hoyolab.com/pc/zzz/entry/{d['entry']}?lang={ed}"}
+            for d in LAUNCH_DISCS for ed in ('en-us', 'ja-jp', 'ko-kr', 'zh-cn')]
+
+
 def drive_discs(lang):
-    d = {EN: f'There are {len(DISCS)} Drive Disc sets; each raises one stat when 2 of its pieces are equipped.',
-         ZH: f'驅動光碟共 {len(DISCS)} 套，每套裝備 2 件時提升一項屬性。',
-         JA: f'ドライバディスクは{len(DISCS)}セットあり、どのセットも2つ装備すると1つのステータスが上がる。',
-         KO: f'디스크는 {len(DISCS)}세트이며, 각 세트는 2개를 장착하면 스탯 하나가 오른다.'}[lang]
+    d = {EN: f'The {len(DISCS)} Drive Disc sets in Zenless Zone Zero have 2-piece and 4-piece effects.',
+         ZH: f'《絕區零》共有 {len(DISCS)} 套驅動光碟，每套都有 2 件套與 4 件套效果。',
+         JA: f'『ゼンレスゾーンゼロ』のドライバディスクは{len(DISCS)}種類あり、それぞれに2セット効果と4セット効果がある。',
+         KO: f'《젠레스 존 제로》의 디스크 {len(DISCS)}종에는 각각 2세트 효과와 4세트 효과가 있다.'}[lang]
     check_desc('drive-discs', lang, d)
-    caveat = {EN: 'Each set also has a 4-piece effect, which works only with 4 pieces of the set equipped.',
-              ZH: '每套另有 4 件套效果，需同時裝備 4 件才生效。',
-              JA: '各セットには4セット効果もあり、4つ装備したときに発動する。',
-              KO: '각 세트에는 4세트 효과도 있으며, 4개를 장착해야 발동한다.'}[lang]
+    caveat = {EN: 'Routine Cleanup was renamed Area Patrol in version 2.4.',
+              ZH: '「定期清剿」在 2.4 版更名為「區域巡防」。',
+              JA: 'Ver.2.4で「定期掃討」の名称が「区域防衛」に変更された。',
+              KO: '2.4 버전에서 「정기 소탕」의 명칭이 「구역 순찰」로 변경됐다.'}[lang]
     rows = []
     for x in sorted(DISCS, key=lambda x: x['id']):
         bonus = ', '.join(f"{prop_name(p['property'], lang)} +{prop_value(p['property'], p['value'])}" for p in x['set_bonus_2']) or L['no_stat'][lang]
         add = DISC_ADDED.get(x['id'])
-        rows.append((x['name'][lang].strip(), bonus, vlink(lang, add['version']) if add else '—', disc_drop(add, lang) if add else '—'))
+        rows.append((x['name'][lang].strip(), bonus, vlink(lang, add['version']) if add else '—', disc_drop(add, lang, renamed=True) if add else '—'))
     title, aliases = names_of({EN: 'Drive Disc list', ZH: '驅動光碟列表', JA: 'ドライバディスク一覧', KO: '디스크 목록'}, lang)
-    fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': TODAY,
-          'aliases': aliases, 'sources': [src_enka(lang)] + [src_notice(n, lang) for n in dict.fromkeys(d['notice'] for d in DISC_ADDED.values())]}
+    notices = {x['notice'] for x in DISC_ADDED.values()} | {LAUNCH['renamed']['notice']}
+    sources = [src_enka(lang)] + [src_notice(v['notice'], lang) for v in VERSIONS if v['notice'] in notices]
+    fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': LAUNCH['read'],
+          'aliases': aliases, 'sources': sources + launch_disc_sources(lang)}
     body = [table([L['name'][lang], L['bonus2'][lang], L['added'][lang], W['drops'][lang]], rows), '']
     write(lang, 'drive-discs', frontmatter(fm) + '\n' + '\n'.join(body))
 
@@ -820,6 +845,9 @@ def version_page(v, lang):
     if ws:
         wrows = [(link(lang, w['name'][lang], 'w-engines'), w['rarity'], term('specialty', w['specialty'], lang)) for w in ws]
         body += [f"## {L['new_weng'][lang]}", '', table([L['name'][lang], L['rank'][lang], L['specialty'][lang]], wrows), '']
+    if ver == LAUNCH['version']:
+        sources.extend(launch_disc_sources(lang))
+        fm['lastVerified'] = LAUNCH['read']
     body += version_extra(v, lang)
     if banners:
         brows = []
@@ -1229,16 +1257,25 @@ def outfits_page(lang):
     write(lang, 'outfits', frontmatter(fm) + '\n' + '\n'.join(body))
 
 
-def disc_drop(d, lang):
-    return f"{d['drop']['mode'][lang]}{SPACE[lang] if lang in (EN, KO) else ''}{quoted(d['drop']['stage'][lang], lang)}"
+def disc_drop(d, lang, renamed=False):
+    mode = d['drop']['mode']
+    if renamed and mode == LAUNCH['mode']:
+        mode = LAUNCH['renamed']['mode']
+    stage = d['drop']['stage']
+    return f"{mode[lang]}{SPACE[lang] if lang in (EN, KO) else ''}{quoted(stage[lang], lang)}"
+
+
+def version_disc_table(discs, lang):
+    rows = [(link(lang, DISC_BY_ID[d['id']]['name'][lang].strip(), 'drive-discs'), disc_drop(d, lang)) for d in discs]
+    return [f"## {W['discs_h'][lang]}", '', table([L['name'][lang], W['drops'][lang]], rows), '']
 
 
 def version_extra(v, lang):
     """The sections of a version page written from records/version-content.json: only those with rows."""
+    body = version_disc_table(LAUNCH_DISCS, lang) if v['version'] == LAUNCH['version'] else []
     r = VC_BY.get(v['version'])
     if not r:
-        return []
-    body = []
+        return body
     bb = {(b['id'], b['names']['en']): b for b in BANGBOO}
     if r['bangboo']:
         rows = []
@@ -1253,9 +1290,7 @@ def version_extra(v, lang):
         rows = [(outfit_owner(o, lang), o['names'][lang], outfit_obtain(o, lang)) for o in r['outfits']]
         body += [f"## {W['outfits_h'][lang]}", '', table([W['character'][lang], W['outfit'][lang], W['obtained'][lang]], rows), '']
     if r['drive_discs']:
-        dby = {x['id']: x for x in DISCS}
-        rows = [(link(lang, dby[d['id']]['name'][lang].strip(), 'drive-discs'), disc_drop(d, lang)) for d in r['drive_discs']]
-        body += [f"## {W['discs_h'][lang]}", '', table([L['name'][lang], W['drops'][lang]], rows), '']
+        body += version_disc_table(r['drive_discs'], lang)
     if r['modes']:
         rows = [(m['names'][lang], opens_text(m['available'], v['version'], lang),
                  requirement_text(m['requires']['after'], lang, m['requires']['inter_knot'])) for m in r['modes']]
@@ -1493,6 +1528,9 @@ def enemies_page(lang):
     title, aliases = names_of({EN: 'Enemy list', ZH: '敵人列表', JA: 'エネミー一覧', KO: '적 목록'}, lang, ['Enemies', 'Bestiary', '敵人圖鑑', '敌人图鉴'])
     fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': HW['read'],
           'aliases': aliases, 'sources': src_hoyowiki('aggregate/13', {EN: 'Enemies', ZH: '敵人', JA: 'エネミー', KO: '적'}[lang], lang)}
+    added = {e['version'] for e in es if 'version' in e}
+    fm['sources'] += [src_notice(v['notice'], lang) for v in VERSIONS if v['version'] in added]
+    fm['lastVerified'] = max(HW['read'], HW['enemy_versions_checked'])
     body = hw.enemies_body(es, lang, lang, lambda x: term('attribute', x, lang))
     write(lang, 'enemies', frontmatter(fm) + '\n' + '\n'.join(body))
 

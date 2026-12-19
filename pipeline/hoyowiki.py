@@ -51,6 +51,7 @@ import opencc
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import news  # noqa: E402
+import notice_text  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "records"
@@ -481,6 +482,43 @@ def released_notice_text():
     return re.sub(r"\s+", " ", html.unescape(" ".join(text)))
 
 
+def date_enemies(enemies):
+    """Match complete names in the additions list in at least two editions of a released notice.
+    A variant, visual update or balance change does not date the underlying enemy."""
+    patterns = {
+        "en": r"(?:Adds (?:the )?)?[Nn]ew enem(?:y|ies)[:,]? (.+?)(?: have been added)?\.?",
+        "zh-tw": r"新增了敵人(「.+」)。",
+        "ja": r"(?:新たな)?(?:敵|エネミー)(「.+」)(?:を追加しました|が登場)。",
+        "ko": r"(?:신규 )?적 (「.+」)[을를이가]? (?:신규 )?추가(?:했습니다\.|되었습니다\.)?",
+    }
+
+    def key(name):
+        return re.sub(r'[\s「」『』"·・—-]', '', name).casefold()
+
+    for v in json.loads((REC / "versions.json").read_text(encoding="utf-8")):
+        names = {}
+        for lang, pattern in patterns.items():
+            names[lang] = []
+            for line in re.split(r"[●•\n]", notice_text.text(v["notice"], EDITIONS[lang])):
+                m = re.fullmatch(pattern, line.strip())
+                if m:
+                    if lang == "en":
+                        # The English list puts the separating comma inside a closing quote in 3.0.
+                        items = re.split(r',? and |, ', m[1].replace(',"', '",'))
+                    else:
+                        items = re.findall("「([^」]+)」", m[1])
+                    names[lang].extend(map(key, items))
+        if len({len(items) for items in names.values()}) != 1:
+            sys.exit(f"{v['notice']}: enemy list lengths differ between editions")
+        for row in zip(*names.values()):
+            hits = [e for e in enemies if sum(bool(e["name"][lang]) and key(e["name"][lang]) == name
+                                             for lang, name in zip(names, row)) >= 2]
+            if len(hits) > 1 or any("version" in e for e in hits):
+                sys.exit(f"{v['notice']}: ambiguous enemy addition {row}")
+            if hits:
+                hits[0]["version"] = v["version"]
+
+
 def birthdays(reading):
     """Compare HoYoWiki's Birthday field (English entries) with the birthdays of records/agents.json.
     Prints only; HoYoWiki is a second witness here, not a source of a page."""
@@ -652,7 +690,16 @@ def main():
             rec_agents[a["id"]]["promotion"] = a["specialty"]
 
     # Enemies.
-    lists = {k: {x["id"]: x for x in reading["enemies"].get(e, {}).get("list", []) if x["id"]} for k, e in EDITIONS.items()}
+    # Older readings also caught "+3"/"+5" badges that open the same card.
+    # Never let one overwrite the name, or pick the last of two conflicting entries.
+    lists = {}
+    for k, ed in EDITIONS.items():
+        lists[k] = {}
+        for x in reading["enemies"].get(ed, {}).get("list", []):
+            if not x["id"] or re.fullmatch(r"\+\d+", x["name"]):
+                continue
+            if lists[k].setdefault(x["id"], x) != x:
+                sys.exit(f"Conflicting enemy cards for {ed} entry {x['id']}")
     ids = sorted({i for v in lists.values() for i in v}, key=int)
     text = released_notice_text()
     named = [i for i in ids if lists["en"].get(i) and lists["en"][i]["name"] in text]
@@ -689,16 +736,19 @@ def main():
             continue
         enemies.append({"entry": i, "name": name, "weak": weak, "res": res})
 
+    date_enemies(enemies)
     out = {
         "_about": "Facts read from HoYoWiki (wiki.hoyolab.com) in a browser, written by pipeline/hoyowiki.py. "
                   "Keys of skills and Mindscape names: record keys of the five editions; null is unknown. "
                   "multipliers: per skill, rows of a label per edition and the values at Lv. 1 to 16 ('-': none at that level); "
                   "materials: level-up materials of the five skill groups (Lv. 2 to 12) and of the core skill (A to F), "
-                  "as [item entry, count], the item names in items.",
+                  "as [item entry, count], the item names in items. Enemy version: explicit addition in a released update notice (records/versions.json).",
         "read": reading["read"][:10],
         "agents": rec_agents,
         "promotion": promotion,
         "items": {e: items[e] for e in sorted(items, key=int)},
+        # First notice cross-check, or the date of the next full HoYoWiki reading.
+        "enemy_versions_checked": max("2026-12-19", reading["read"][:10]),
         "enemies": enemies,
         "newest_named_enemy_entry": newest,
     }
@@ -723,6 +773,7 @@ LABELS = {
     "promotion": {"en": "Promotion", "zh-tw": "突破", "ja": "突破", "ko": "돌파"},
     "level": {"en": "Level", "zh-tw": "等級", "ja": "レベル", "ko": "레벨"},
     "material": {"en": "Material", "zh-tw": "材料", "ja": "素材", "ko": "재료"},
+    "added": {"en": "Added in", "zh-tw": "加入版本", "ja": "実装バージョン", "ko": "추가 버전"},
     "enemy": {"en": "Enemy", "zh-tw": "敵人", "ja": "エネミー", "ko": "적"},
     "weak": {"en": "Weaknesses", "zh-tw": "弱點", "ja": "弱点", "ko": "약점"},
     "res": {"en": "Resistances", "zh-tw": "抗性", "ja": "耐性", "ko": "저항"},
@@ -898,9 +949,12 @@ def enemies_body(enemies, key, lab, attr_name):
         return e["name"][key] or e["name"]["en"]
     def attrs(xs):
         return ATTR_SEP[l].join(attr_name(x) for x in sorted(xs or [], key=ATTR_ORDER.index))
+    def version(v):
+        prefix = "" if key == "en" else f"/{key}"
+        return f"[{v}]({prefix}/versions/{v.replace('.', '-')}/)" if v else "—"
     def section(head, es):
-        rows = [(esc(name(e)), attrs(e["weak"]), attrs(e["res"])) for e in sorted(es, key=lambda e: name(e).lower())]
-        return [f"## {head}", ""] + _table([lab_of(LABELS[x], lab) for x in ("enemy", "weak", "res")], rows) + [""]
+        rows = [(esc(name(e)), attrs(e["weak"]), attrs(e["res"]), version(e.get("version"))) for e in sorted(es, key=lambda e: name(e).lower())]
+        return [f"## {head}", ""] + _table([lab_of(LABELS[x], lab) for x in ("enemy", "weak", "res", "added")], rows) + [""]
     weak = collections.defaultdict(list)
     for e in enemies:
         weak[tuple(sorted(e["weak"] or [], key=ATTR_ORDER.index))].append(e)

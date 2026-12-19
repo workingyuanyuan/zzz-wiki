@@ -44,7 +44,7 @@ async function open(url) {
 }
 
 // Entry ids of the cards on an aggregate page: each card opens its entry with window.open.
-async function cards(url, nameSel) {
+async function cards(url, nameSel, enemies = false) {
   await open(url);
   await sleep(4000);
   // Scroll until the list has not grown for five tries in a row (the next batch can take seconds).
@@ -55,15 +55,24 @@ async function cards(url, nameSel) {
     still = m === n ? still + 1 : 0;
     n = m;
   }
-  return await page.evaluate(async (nameSel) => {
+  return await page.evaluate(async ({ nameSel, enemies }) => {
+    const labels = [];
+    if (enemies) {
+      const spans = [...document.querySelectorAll('main span')].filter((s) => s.nextElementSibling?.classList.contains('tw-flex'));
+      labels.push(...spans.slice(0, 2).map((s) => s.textContent.trim()));
+      if (labels.length !== 2 || !labels.every(Boolean) || labels[0] === labels[1]) throw new Error('Missing enemy labels');
+    }
     const opened = [];
     window.open = (u) => { opened.push(u); return null; };
     const out = [];
     const names = [...document.querySelectorAll(nameSel)];
     for (const el of names) {
       opened.length = 0;
+      const name = el.textContent.trim();
+      if (enemies && /^\+\d+$/.test(name)) continue; // An overflow badge opens the same entry as its name.
       el.click();
       await new Promise((r) => setTimeout(r, 120));
+      if (!el.isConnected || el.textContent.trim() !== name || opened.length !== 1) continue;
       const m = (opened[0] || '').match(/entry\/(\d+)/);
       const card = el.closest('.tw-flex-1') || el.parentElement;
       const icons = (label) => {
@@ -71,10 +80,10 @@ async function cards(url, nameSel) {
         if (!span || !span.nextElementSibling) return null;
         return [...span.nextElementSibling.querySelectorAll('img')].map((i) => (i.getAttribute('src') || '').split('/').pop().split('.')[0]);
       };
-      out.push({ id: m ? m[1] : null, name: el.textContent.trim(), weak: icons('__W__'), res: icons('__R__') });
+      if (m) out.push({ id: m[1], name, weak: icons(labels[0]), res: icons(labels[1]) });
     }
-    return out;
-  }, nameSel);
+    return { labels, list: out };
+  }, { nameSel, enemies });
 }
 
 async function agentEntry(id, ed) {
@@ -188,7 +197,7 @@ async function agentEntry(id, ed) {
 try {
   if (WHAT === 'agents' || WHAT === 'all') {
     if (!data.agentIds) {
-      data.agentIds = (await cards('https://wiki.hoyolab.com/pc/zzz/aggregate/8?lang=en-us', 'main .tw-font-zzz')).map(({ id, name }) => ({ id, name }));
+      data.agentIds = (await cards('https://wiki.hoyolab.com/pc/zzz/aggregate/8?lang=en-us', 'main .tw-font-zzz')).list.map(({ id, name }) => ({ id, name }));
       save();
       console.log('agents listed', data.agentIds.length);
       await sleep(PAUSE);
@@ -269,27 +278,9 @@ try {
   if (WHAT === 'enemies' || WHAT === 'all') {
     for (const ed of EDITIONS) {
       if (data.enemies[ed]) continue;
-      await open(`https://wiki.hoyolab.com/pc/zzz/aggregate/13?lang=${ed}`);
-      await sleep(3000);
-      // The two labels in this edition, read from the first card.
-      const labels = await page.evaluate(() => {
-        const spans = [...document.querySelectorAll('main span')].filter((s) => s.nextElementSibling && s.nextElementSibling.classList.contains('tw-flex'));
-        return [spans[0] && spans[0].textContent.trim(), spans[1] && spans[1].textContent.trim()];
-      });
-      const sel = 'main .tw-font-zzz';
-      let list = await cards(`https://wiki.hoyolab.com/pc/zzz/aggregate/13?lang=${ed}`, sel);
-      // Re-read icons with this edition's labels.
-      list = await page.evaluate(({ sel, labels }) => {
-        return [...document.querySelectorAll(sel)].map((el) => {
-          const card = el.closest('.tw-flex-1') || el.parentElement;
-          const icons = (label) => {
-            const span = [...card.querySelectorAll('span')].find((s) => s.textContent.trim() === label);
-            if (!span || !span.nextElementSibling) return null;
-            return [...span.nextElementSibling.querySelectorAll('img')].map((i) => (i.getAttribute('src') || '').split('/').pop().split('.')[0]);
-          };
-          return { name: el.textContent.trim(), weak: icons(labels[0]), res: icons(labels[1]) };
-        });
-      }, { sel, labels }).then((icons) => list.map((x, i) => ({ ...x, weak: icons[i] && icons[i].weak, res: icons[i] && icons[i].res })));
+      // Capture the id, name and both icon lists on the same card. A second pass can see a different order.
+      const { labels, list } = await cards(`https://wiki.hoyolab.com/pc/zzz/aggregate/13?lang=${ed}`, 'main .tw-font-zzz', true);
+      if (!list.length || new Set(list.map((x) => x.id)).size !== list.length) throw new Error(`Invalid enemy list in ${ed}`);
       data.enemies[ed] = { labels, list };
       save();
       console.log('enemies', ed, list.length, labels);
