@@ -1131,6 +1131,14 @@
    "reason": "a pull session, not a guide"
   },
   {
+   "id": "BV1nhC8z1EGx",
+   "published": "2026-12-08",
+   "decided": "2026-12-21 07:22",
+   "creator": "",
+   "title": "",
+   "reason": "a strategy for the time-limited event 启幕编演, not a guide on one agent; a kind of guide the section has no page for"
+  },
+  {
    "id": "BV11rChzoEHL",
    "published": "2026-12-09",
    "decided": "2026-12-18 08:05",
@@ -1217,6 +1225,22 @@
    "creator": "",
    "title": "",
    "reason": "a showcase of a damage bug (异放 on 挽昼's 燎原 anomaly) that the creator's replies say was fixed on 2026-12-16, not a guide"
+  },
+  {
+   "id": "BV116UtzbE8S",
+   "published": "2026-12-18",
+   "decided": "2026-12-21 07:22",
+   "creator": "",
+   "title": "",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
+  },
+  {
+   "id": "BV1MoUbzqEE9",
+   "published": "2026-12-18",
+   "decided": "2026-12-21 07:22",
+   "creator": "",
+   "title": "",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   }
  ]
 }
