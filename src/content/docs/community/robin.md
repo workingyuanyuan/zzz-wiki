@@ -6,10 +6,12 @@ aliases:
   - "ロビン攻略"
   - "로빈 공략"
   - "知更鸟攻略"
-appliesTo: "Version 3.4, CN server; 2 guides by 梦轩dada, 粥粥的终极理解 (Bilibili, published 2026-12-02; read 2026-12-08, 2026-12-09)"
-lastVerified: 2026-12-09
+appliesTo: "Version 3.4, CN server; 3 guides by 京京不是好吃嘴, 梦轩dada, 粥粥的终极理解 (Bilibili, published 2026-12-02 to 2026-12-19; read 2026-12-08, 2026-12-09, 2026-12-22)"
+lastVerified: 2026-12-22
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【知更鸟怎么抽？】知更鸟该如何抽取？00-01-11-21-61-65！超详细知更鸟五类抽取分析！ (Bilibili, 京京不是好吃嘴, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1WBUqzQEfu/
   - title: "【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池 (Bilibili, 梦轩dada, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1xZ16zREh1/
   - title: "【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！ (Bilibili, 粥粥的终极理解, 2026-12-02)"
@@ -17,6 +19,17 @@ sources:
 ---
 
 ## Pulls and Mindscape Cinema
+
+| Advice ([京京不是好吃嘴](https://www.bilibili.com/video/BV1WBUqzQEfu/)) |
+| --- |
+| The creator's chart of Robin's gain for Sunbringer: 0+0 60.96%, 0+1 90.23%, 1+0 90.69%, 1+1 125.36%, 2+1 151.38%, 3+1 156.88%, 5+1 161.30%, 6+1 192.91%, 6+5 222.38%; step by step, 0+1 adds 18.76% over 0+0, 1+0 18.47% over 0+0, 1+1 18.47% over 0+1, 2+1 11.54% over 1+1, and 6+5 10.06% over 6+1. |
+| 0+0 Robin is for players with the monthly pass, no other spending, or too few pulls, with Sunbringer anywhere from 0+0 to 2+1: put Sunbringer first, and aim only at the Polychrome rewards, not at 30,000 points in Deadly Assault's top difficulty. |
+| With Sunbringer at 0+0 or 0+1 and Robin at 0+0, the rewards of Shiyu Defense and Deadly Assault come with ease, as long as you do not chase 30,000 points in Deadly Assault's top difficulty; the creator speaks of ordinary play. |
+| The creator recommends Robin's signature W-Engine (0+1) only once Sunbringer is at 2+1 or 6+1; its aim is 30,000 points in Deadly Assault's top difficulty in every period of Sunbringer's version, provided the third member is not too weak. |
+| 1+1 Robin is a spender's choice, for Sunbringer at 2+1 to 6+5: the creator calls 1+1 the most important step of Robin's gain for Sunbringer, and its aim is high scores, even grinding for 65,000 points in Deadly Assault's top difficulty, and a longer useful life for Sunbringer. |
+| 2+1 Robin aims at 65,000 points in Deadly Assault's top difficulty every period; the creator's chart pairs it with Sunbringer at 6+1 to 6+5, and calls a 6 Mindscape Cinema Void Hunter with two supports at 2+1 the standard for 65,000. |
+| How far to pull Robin depends on your goal, your pulls and your Sunbringer. |
+| 6+1 to 6+5 is for big spenders; the creator notes that Robin's Mindscape Cinema 3, Mindscape Cinema 5 and Mindscape Cinema 6 give a fairly large gain, rare for a support, since many supports gain nothing from Mindscape Cinema 6. |
 
 | Advice ([梦轩dada](https://www.bilibili.com/video/BV1xZ16zREh1/)) |
 | --- |
@@ -85,6 +98,11 @@ sources:
 | Tip | Third tier: any W-Engine with an HP sub-stat, of any specialty, as long as HP reaches the target; with one the team DPS is a little over 80% of that with the signature. |
 
 ## Teams and rotations
+
+|  | [京京不是好吃嘴](https://www.bilibili.com/video/BV1WBUqzQEfu/) |
+| --- | --- |
+| Reason | The creator calls Robin the strongest and best-suited teammate for Sunbringer, with no second. |
+| Reason | The creator's test: one hit of Sunbringer at 6+5 does 3,641,868 with Roxy at 6+5 and 4,648,460 with Robin at 6+5, so Robin's buff is the stronger of the two. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1xZ16zREh1/) |
 | --- | --- |

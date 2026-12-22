@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《絕區零》玩家攻略：Bilibili 上 71 份攻略的強度榜與對 64 名代理人的建議。"
+description: "《絕區零》玩家攻略：Bilibili 上 72 份攻略的強度榜與對 64 名代理人的建議。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "ZZZ guides"
   - "絕區零攻略"
   - "绝区零攻略"
-appliesTo: "1.0–3.4 版，國服；灵泉laiy、晓杰425、毕加丶、请叫我952七、粥粥的终极理解、夢軒dada、打游戏的老二、猫冬MT、老襪不是老襪、龙四爷攻略组、景风枫、京京不是好吃嘴、吾名润泽、绝不是dd的 71 份攻略（Bilibili，2024-07-05 至 2026-12-11 發布，2026-12-08、2026-12-09、2026-12-16、2026-12-17 讀取）"
-lastVerified: 2026-12-17
+appliesTo: "1.0–3.4 版，國服；灵泉laiy、晓杰425、毕加丶、请叫我952七、粥粥的终极理解、夢軒dada、打游戏的老二、猫冬MT、老襪不是老襪、龙四爷攻略组、景风枫、京京不是好吃嘴、吾名润泽、绝不是dd的 72 份攻略（Bilibili，2024-07-05 至 2026-12-19 發布，2026-12-08、2026-12-09、2026-12-16、2026-12-17、2026-12-22 讀取）"
+lastVerified: 2026-12-22
 caveat: "每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。"
 sources:
   - title: "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南（Bilibili，灵泉laiy，2026-11-20）"
@@ -150,6 +150,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xZ16zREh1/
   - title: "【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！（Bilibili，粥粥的终极理解，2026-12-02）"
     url: https://www.bilibili.com/video/BV1tZ1YzrEZE/
+  - title: "【知更鸟怎么抽？】知更鸟该如何抽取？00-01-11-21-61-65！超详细知更鸟五类抽取分析！（Bilibili，京京不是好吃嘴，2026-12-19）"
+    url: https://www.bilibili.com/video/BV1WBUqzQEfu/
   - title: "绝区零3.4版本强度榜，挽昼强势来袭，联动角色知更鸟上线！（Bilibili，绝不是dd，2026-12-02）"
     url: https://www.bilibili.com/video/BV1Bu1zzzEm2/
   - title: "【绝区零】挽昼版本-最新全角色强度榜！（Bilibili，老襪不是老襪，2026-12-06）"
@@ -300,5 +302,6 @@ sources:
 | 请叫我952七 | [【绝区零】你的挽昼没伤害？我猜你一定是没抽知更鸟专武吧！](https://www.bilibili.com/video/BV1jjC7zqEM2/) | 2026-12-10 | 國服 | 3.4 版 | [挽晝](/zh-tw/agents/sunbringer/) |
 | 夢軒dada | [【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池](https://www.bilibili.com/video/BV1xZ16zREh1/) | 2026-12-02 | 國服 | 3.4 版 | [知更鳥](/zh-tw/agents/robin/) |
 | 粥粥的终极理解 | [【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！](https://www.bilibili.com/video/BV1tZ1YzrEZE/) | 2026-12-02 | 國服 | 3.4 版 | [知更鳥](/zh-tw/agents/robin/) |
+| 京京不是好吃嘴 | [【知更鸟怎么抽？】知更鸟该如何抽取？00-01-11-21-61-65！超详细知更鸟五类抽取分析！](https://www.bilibili.com/video/BV1WBUqzQEfu/) | 2026-12-19 | 國服 | 3.4 版 | [知更鳥](/zh-tw/agents/robin/) |
 | 绝不是dd | [绝区零3.4版本强度榜，挽昼强势来袭，联动角色知更鸟上线！](https://www.bilibili.com/video/BV1Bu1zzzEm2/) | 2026-12-02 | 國服 | 3.4 版 | [強度榜](/zh-tw/community/tier-list/) |
 | 老襪不是老襪 | [【绝区零】挽昼版本-最新全角色强度榜！](https://www.bilibili.com/video/BV1BECMz5EPE/) | 2026-12-06 | 國服 | 3.4 版 | [強度榜](/zh-tw/community/tier-list/) |

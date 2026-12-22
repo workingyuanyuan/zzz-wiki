@@ -30061,6 +30061,118 @@
      "丽娜"
     ]
    ]
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "reason",
+   "at": 59,
+   "topic": "teams",
+   "text": {
+    "en": "The creator calls {agent:知更鸟} the strongest and best-suited teammate for {agent:挽昼}, with no second.",
+    "zh-tw": "創作者認為{agent:知更鸟}是{agent:挽昼}最強、最適配的隊友，沒有之一。",
+    "ja": "投稿者は{agent:知更鸟}を{agent:挽昼}にとって最も強く、最も相性の良い仲間だとし、並ぶ者はいないという。",
+    "ko": "제작자는 {agent:知更鸟}를 {agent:挽昼}에게 가장 강하고 가장 잘 맞는 동료라고 하며, 견줄 상대가 없다고 한다."
+   }
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "reason",
+   "at": 68,
+   "topic": "teams",
+   "text": {
+    "en": "The creator's test: one hit of {agent:挽昼} at 6+5 does 3,641,868 with {agent:洛克茜} at 6+5 and 4,648,460 with {agent:知更鸟} at 6+5, so {agent:知更鸟}'s buff is the stronger of the two.",
+    "zh-tw": "創作者的測試：65 的{agent:挽昼}單段傷害，配 65 的{agent:洛克茜}為 3641868，配 65 的{agent:知更鸟}為 4648460，兩者的增傷反而是{agent:知更鸟}更強。",
+    "ja": "投稿者のテスト：6+5の{agent:挽昼}の単発ダメージは、6+5の{agent:洛克茜}と組むと3,641,868、6+5の{agent:知更鸟}と組むと4,648,460で、バフは{agent:知更鸟}の方が強い。",
+    "ko": "제작자의 테스트: 6+5 {agent:挽昼}의 단타 피해는 6+5 {agent:洛克茜}와 함께면 3,641,868, 6+5 {agent:知更鸟}와 함께면 4,648,460으로, 버프는 {agent:知更鸟} 쪽이 더 강하다."
+   }
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "pull",
+   "at": 40,
+   "text": {
+    "en": "The creator's chart of {agent:知更鸟}'s gain for {agent:挽昼}: 0+0 60.96%, 0+1 90.23%, 1+0 90.69%, 1+1 125.36%, 2+1 151.38%, 3+1 156.88%, 5+1 161.30%, 6+1 192.91%, 6+5 222.38%; step by step, 0+1 adds 18.76% over 0+0, 1+0 18.47% over 0+0, 1+1 18.47% over 0+1, 2+1 11.54% over 1+1, and 6+5 10.06% over 6+1.",
+    "zh-tw": "創作者列出{agent:知更鸟}對{agent:挽昼}的提升：00 為 60.96%、01 為 90.23%、10 為 90.69%、11 為 125.36%、21 為 151.38%、31 為 156.88%、51 為 161.30%、61 為 192.91%、65 為 222.38%；逐級來看，01 對 00 提升 18.76%，10 對 00 提升 18.47%，11 對 01 提升 18.47%，21 對 11 提升 11.54%，65 對 61 提升 10.06%。",
+    "ja": "投稿者の表による{agent:知更鸟}の{agent:挽昼}への上昇幅：0+0は60.96%、0+1は90.23%、1+0は90.69%、1+1は125.36%、2+1は151.38%、3+1は156.88%、5+1は161.30%、6+1は192.91%、6+5は222.38%。段階ごとでは0+1が0+0比18.76%、1+0が0+0比18.47%、1+1が0+1比18.47%、2+1が1+1比11.54%、6+5が6+1比10.06%。",
+    "ko": "제작자의 표에 따른 {agent:知更鸟}의 {agent:挽昼} 상승폭: 0+0 60.96%, 0+1 90.23%, 1+0 90.69%, 1+1 125.36%, 2+1 151.38%, 3+1 156.88%, 5+1 161.30%, 6+1 192.91%, 6+5 222.38%. 단계별로는 0+1이 0+0 대비 18.76%, 1+0이 0+0 대비 18.47%, 1+1이 0+1 대비 18.47%, 2+1이 1+1 대비 11.54%, 6+5가 6+1 대비 10.06%."
+   }
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "pull",
+   "at": 155,
+   "text": {
+    "en": "0+0 {agent:知更鸟} is for players with the monthly pass, no other spending, or too few pulls, with {agent:挽昼} anywhere from 0+0 to 2+1: put {agent:挽昼} first, and aim only at the Polychrome rewards, not at 30,000 points in Deadly Assault's top difficulty.",
+    "zh-tw": "00 的{agent:知更鸟}適合只買月卡、零課或抽數不足的玩家，{agent:挽昼}在 00 到 21 之間：優先保證{agent:挽昼}，目標只是拿到菲林，不追危局強襲戰絕境 3 萬分。",
+    "ja": "0+0の{agent:知更鸟}は、月パスのみ・無課金・ガチャ回数が足りないプレイヤー向けで、{agent:挽昼}は0+0〜2+1。{agent:挽昼}を優先し、目標はポリクロームの報酬だけで、危局強襲戦の最高難度で3万点は追わない。",
+    "ko": "0+0 {agent:知更鸟}는 월정액만 사거나 무과금이거나 뽑기 횟수가 부족한 플레이어용이며, {agent:挽昼}는 0+0에서 2+1 사이. {agent:挽昼}를 우선하고, 목표는 필름 보상뿐이며 위험한 강습전 최고 난도 3만 점은 노리지 않는다."
+   }
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "pull",
+   "at": 203,
+   "text": {
+    "en": "With {agent:挽昼} at 0+0 or 0+1 and {agent:知更鸟} at 0+0, the rewards of Shiyu Defense and Deadly Assault come with ease, as long as you do not chase 30,000 points in Deadly Assault's top difficulty; the creator speaks of ordinary play.",
+    "zh-tw": "00 或 01 的{agent:挽昼}配 00 的{agent:知更鸟}，式輿防衛戰和危局強襲戰的獎勵隨便拿，只要不追絕境 3 萬分就沒問題；創作者討論的是普通手法。",
+    "ja": "0+0か0+1の{agent:挽昼}と0+0の{agent:知更鸟}で、式輿防衛戦と危局強襲戦の報酬は楽に取れる。最高難度で3万点を追わなければ問題ない。投稿者は普通の操作を前提にしている。",
+    "ko": "0+0이나 0+1 {agent:挽昼}에 0+0 {agent:知更鸟}로도 시유 방어전과 위험한 강습전 보상은 쉽게 얻는다. 최고 난도 3만 점만 노리지 않으면 문제없다. 제작자는 보통 수준의 조작을 전제로 한다."
+   }
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "pull",
+   "at": 225,
+   "text": {
+    "en": "The creator recommends {agent:知更鸟}'s signature W-Engine (0+1) only once {agent:挽昼} is at 2+1 or 6+1; its aim is 30,000 points in Deadly Assault's top difficulty in every period of {agent:挽昼}'s version, provided the third member is not too weak.",
+    "zh-tw": "創作者只在{agent:挽昼}已經 21 或 61 時才推薦補{agent:知更鸟}的專武（01）；目的是在{agent:挽昼}版本的每期危局強襲戰絕境都拿到 3 萬分，前提是第三人別太差。",
+    "ja": "投稿者が{agent:知更鸟}のモチーフ音動機（0+1）を勧めるのは、{agent:挽昼}がすでに2+1か6+1の場合だけ。目的は{agent:挽昼}のバージョンの毎期、危局強襲戦の最高難度で3万点を取ることで、3人目が弱すぎないことが前提。",
+    "ko": "제작자는 {agent:挽昼}가 이미 2+1이나 6+1일 때만 {agent:知更鸟}의 전용 W-엔진(0+1)을 권한다. 목적은 {agent:挽昼} 버전의 매 시즌 위험한 강습전 최고 난도에서 3만 점을 얻는 것이며, 세 번째 멤버가 너무 약하지 않아야 한다."
+   }
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "pull",
+   "at": 275,
+   "text": {
+    "en": "1+1 {agent:知更鸟} is a spender's choice, for {agent:挽昼} at 2+1 to 6+5: the creator calls 1+1 the most important step of {agent:知更鸟}'s gain for {agent:挽昼}, and its aim is high scores, even grinding for 65,000 points in Deadly Assault's top difficulty, and a longer useful life for {agent:挽昼}.",
+    "zh-tw": "11 的{agent:知更鸟}是氪佬的選擇，配 21 到 65 的{agent:挽昼}：創作者認為 11 是{agent:知更鸟}對{agent:挽昼}增傷最關鍵的一檔，目標是盡量保證高分、甚至凹危局強襲戰絕境 65000 分，並延長{agent:挽昼}的壽命。",
+    "ja": "1+1の{agent:知更鸟}は課金者向けの選択で、{agent:挽昼}は2+1〜6+5。投稿者は1+1を{agent:知更鸟}による{agent:挽昼}の強化で最も重要な段階とし、目的は高得点の確保、さらには危局強襲戦の最高難度で65,000点を狙うこと、そして{agent:挽昼}を長く使うことだという。",
+    "ko": "1+1 {agent:知更鸟}는 과금 플레이어의 선택으로, {agent:挽昼}는 2+1~6+5. 제작자는 1+1을 {agent:知更鸟}가 {agent:挽昼}에게 주는 강화에서 가장 중요한 단계로 보며, 목적은 높은 점수 확보, 나아가 위험한 강습전 최고 난도 65,000점 도전, 그리고 {agent:挽昼}를 오래 쓰는 것이다."
+   }
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "pull",
+   "at": 305,
+   "text": {
+    "en": "2+1 {agent:知更鸟} aims at 65,000 points in Deadly Assault's top difficulty every period; the creator's chart pairs it with {agent:挽昼} at 6+1 to 6+5, and calls a 6 Mindscape Cinema Void Hunter with two supports at 2+1 the standard for 65,000.",
+    "zh-tw": "21 的{agent:知更鸟}目標是每一期危局強襲戰絕境都拿 65000 分；創作者的表把它配給 61 到 65 的{agent:挽昼}，並說六命虛狩加兩個 21 輔助是拿絕境 65000 的標配。",
+    "ja": "2+1の{agent:知更鸟}は危局強襲戦の最高難度で毎期65,000点を目指す選択。投稿者の表では6+1〜6+5の{agent:挽昼}と組み、心象映画6の虚狩りと2+1のサポート2人が65,000点の標準だという。",
+    "ko": "2+1 {agent:知更鸟}는 위험한 강습전 최고 난도에서 매 시즌 65,000점을 노리는 선택이다. 제작자의 표는 이를 6+1~6+5 {agent:挽昼}와 짝짓고, 형상 시네마 6 공허 사냥꾼과 2+1 서포터 둘이 65,000점의 표준이라고 한다."
+   }
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "pull",
+   "at": 358,
+   "text": {
+    "en": "How far to pull {agent:知更鸟} depends on your goal, your pulls and your {agent:挽昼}.",
+    "zh-tw": "{agent:知更鸟}要抽到哪一檔，完全看你的目標、你的抽數和你{agent:挽昼}的情況。",
+    "ja": "{agent:知更鸟}をどこまで引くかは、目標、ガチャ回数、そして{agent:挽昼}の状況次第。",
+    "ko": "{agent:知更鸟}를 어디까지 뽑을지는 목표, 뽑기 횟수, 그리고 {agent:挽昼}의 상태에 달려 있다."
+   }
+  },
+  {
+   "source": "jingjing-robin",
+   "kind": "pull",
+   "at": 367,
+   "text": {
+    "en": "6+1 to 6+5 is for big spenders; the creator notes that {agent:知更鸟}'s {ms:3}, {ms:5} and {ms:6} give a fairly large gain, rare for a support, since many supports gain nothing from {ms:6}.",
+    "zh-tw": "61 到 65 是養服大哥的選擇；創作者特別指出{agent:知更鸟}的{ms:3}、{ms:5}和{ms:6}都有不小的提升，這很難得，以前很多輔助的{ms:6}是沒有提升的。",
+    "ja": "6+1〜6+5は重課金者向け。投稿者は、{agent:知更鸟}の{ms:3}・{ms:5}・{ms:6}にはかなり大きな伸びがあると強調する。多くのサポートは{ms:6}で伸びないので珍しいという。",
+    "ko": "6+1~6+5는 고과금 플레이어용이다. 제작자는 {agent:知更鸟}의 {ms:3}, {ms:5}, {ms:6}에 꽤 큰 상승이 있다고 강조하며, 많은 서포터의 {ms:6}에는 상승이 없었기에 드물다고 한다."
+   }
   }
  ]
 }
