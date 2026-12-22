@@ -21,7 +21,7 @@ By the owner (2026-12-08) unless marked `agent`; the owner may change an agent's
 - Service (agent): the global service; its four official editions are the sources of names in English, Traditional Chinese, Japanese and Korean, Enka's `zh-cn` strings of Simplified names. Global and mainland services update at the same time.
 - Clock (agent): a date keeps the kind its notice gives. A version update is one instant for every server (the notice's UTC+8 time); "server time" in a notice is each server's own clock (America UTC-5, Europe UTC+1, Asia and TW/HK/MO UTC+8; no notice gives them, so `systems/servers-and-time` cites them to a secondary source with a footnote). The Japanese and Korean editions write server times as the Asia server's clock in JST or KST. Each date in the records says which kind it is.
 - Look (owner, 2026-12-08): taken from the game's interface as its official trailers show it, not from another site: lime pill tabs with heavy condensed italics (section headings, the current section and page), thick black bezels on rounded dark panels (tables), a white chat bubble (the answer line), the Proxy's case file in cream paper with stitching and spiral binding (page notes), a polaroid with a paper clip (agent art), halftone dots on the ground. Barlow Condensed 800 italic (SIL OFL 1.1) for Latin display text; Chinese, Japanese and Korean stay upright. Continuous motion: diagonal stripes drifting behind the sidebar, the lime mark before the site name pulsing like a recording light; the article does not move.
-- `pnpm upstream` runs every day in a workflow that keeps one issue; the issue names only our pages and released ids, never a string or an id that only the newer source holds.
+- `../site-watch.sh` runs `pnpm upstream` every day (`../WATCH.md`); its report names only our pages and released ids, never a string or an id that only the newer source holds.
 
 ## Commands
 
@@ -41,7 +41,7 @@ After a change to a record or a new pin, run the scripts in the order `pipeline/
 ## Content rules
 
 - Pages live in `src/content/docs/` and its language folders. Addresses use the official English name in lower case with hyphens: `agents/ellen`, `versions/3-4`. A section's index page is `<section>/index.md`.
-- Written by script, never by hand: agent pages, `agents/index`, `w-engines/`, `drive-discs/`, `enemies`, `materials`, `skill-materials`, the dated tables of version pages, `systems/factions`, `systems/attributes`, `community/`, and every `zh-cn` page.
+- Written by script, never by hand: the home page, `agents/`, `versions/`, `w-engines`, `drive-discs`, `bangboo`, `outfits`, `story`, `banners`, `modes`, `glossary`, `enemies`, `materials`, `skill-materials`, `systems/factions`, `systems/attributes`, `community/`, and every `zh-cn` page.
 - Every page has `aliases`; title and aliases are the same set in every language, and the Simplified title is among the aliases of the `zh-tw` page.
 - Links and images are root-relative without the site's sub-path: `/agents/ellen/`, `/art/agents/ellen.webp`. Links in `zh-tw`, `ja` and `ko` pages start with `/zh-tw/`, `/ja/`, `/ko/`; image paths do not.
 - Description limits: English 110, Chinese 70, Japanese 70, Korean 90 characters.
