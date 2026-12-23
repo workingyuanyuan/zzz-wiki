@@ -10,13 +10,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 46,
+  "base": {
+   "property": 12101,
+   "value": 46
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 684,
+   "base": 684,
    "secondary": 2400
   },
   "signature_of": 1021,
@@ -38,13 +41,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 46,
+  "base": {
+   "property": 12101,
+   "value": 46
+  },
   "secondary": {
    "property": 12102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 684,
+   "base": 684,
    "secondary": 3000
   },
   "signature_of": 1041,
@@ -66,13 +72,16 @@
   },
   "rarity": "S",
   "specialty": "Rupture",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 11102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1051,
@@ -94,13 +103,16 @@
   },
   "rarity": "S",
   "specialty": "Defense",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 12202,
    "value": 720
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 1800
   },
   "signature_of": 1071,
@@ -122,13 +134,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 50,
+  "base": {
+   "property": 12101,
+   "value": 50
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 743,
+   "base": 743,
    "secondary": 2400
   },
   "signature_of": 1091,
@@ -150,13 +165,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 46,
+  "base": {
+   "property": 12101,
+   "value": 46
+  },
   "secondary": {
    "property": 12202,
    "value": 720
   },
   "lv60": {
-   "base_atk": 684,
+   "base": 684,
    "secondary": 1800
   },
   "signature_of": 1101,
@@ -178,13 +196,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 46,
+  "base": {
+   "property": 12101,
+   "value": 46
+  },
   "secondary": {
    "property": 12202,
    "value": 720
   },
   "lv60": {
-   "base_atk": 684,
+   "base": 684,
    "secondary": 1800
   },
   "signature_of": 1141,
@@ -206,13 +227,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 12202,
    "value": 720
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 1800
   },
   "signature_of": 1161,
@@ -234,13 +258,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 12102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1171,
@@ -262,13 +289,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 46,
+  "base": {
+   "property": 12101,
+   "value": 46
+  },
   "secondary": {
    "property": 23103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 684,
+   "base": 684,
    "secondary": 2400
   },
   "signature_of": 1181,
@@ -290,13 +320,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 2400
   },
   "signature_of": 1191,
@@ -318,13 +351,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 21103,
    "value": 1920
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 4800
   },
   "signature_of": 1201,
@@ -346,13 +382,16 @@
   },
   "rarity": "S",
   "specialty": "Support",
-  "base_atk": 46,
+  "base": {
+   "property": 12101,
+   "value": 46
+  },
   "secondary": {
    "property": 23103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 684,
+   "base": 684,
    "secondary": 2400
   },
   "signature_of": 1211,
@@ -374,13 +413,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 12102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1221,
@@ -402,13 +444,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 21103,
    "value": 1920
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 4800
   },
   "signature_of": 1241,
@@ -430,13 +475,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 12202,
    "value": 720
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 1800
   },
   "signature_of": 1251,
@@ -458,13 +506,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 31203,
    "value": 36
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 90
   },
   "signature_of": 1261,
@@ -486,13 +537,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 2400
   },
   "signature_of": 1291,
@@ -514,13 +568,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 30502,
    "value": 2400
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 6000
   },
   "signature_of": 1301,
@@ -542,13 +599,16 @@
   },
   "rarity": "S",
   "specialty": "Support",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 12102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1311,
@@ -570,13 +630,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 2400
   },
   "signature_of": 1321,
@@ -598,13 +661,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 31203,
    "value": 36
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 90
   },
   "signature_of": 1331,
@@ -626,13 +692,16 @@
   },
   "rarity": "S",
   "specialty": "Defense",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 11102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1341,
@@ -654,13 +723,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 2400
   },
   "signature_of": 1361,
@@ -682,13 +754,16 @@
   },
   "rarity": "S",
   "specialty": "Rupture",
-  "base_atk": 50,
+  "base": {
+   "property": 12101,
+   "value": 50
+  },
   "secondary": {
    "property": 11102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 743,
+   "base": 743,
    "secondary": 3000
   },
   "signature_of": 1371,
@@ -710,13 +785,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 21103,
    "value": 1920
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 4800
   },
   "signature_of": 1381,
@@ -738,13 +816,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 12102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1391,
@@ -766,13 +847,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 12102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1401,
@@ -794,13 +878,16 @@
   },
   "rarity": "S",
   "specialty": "Support",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 30502,
    "value": 2400
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 6000
   },
   "signature_of": 1411,
@@ -822,13 +909,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 50,
+  "base": {
+   "property": 12101,
+   "value": 50
+  },
   "secondary": {
    "property": 21103,
    "value": 1920
   },
   "lv60": {
-   "base_atk": 743,
+   "base": 743,
    "secondary": 4800
   },
   "signature_of": 1431,
@@ -850,13 +940,16 @@
   },
   "rarity": "S",
   "specialty": "Support",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 11102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1451,
@@ -878,13 +971,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 2400
   },
   "signature_of": 1461,
@@ -906,13 +1002,16 @@
   },
   "rarity": "S",
   "specialty": "Rupture",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 11102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1471,
@@ -934,13 +1033,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 2400
   },
   "signature_of": 1481,
@@ -962,13 +1064,16 @@
   },
   "rarity": "S",
   "specialty": "Support",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 30502,
    "value": 2400
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 6000
   },
   "signature_of": 1491,
@@ -990,13 +1095,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 31402,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1501,
@@ -1018,13 +1126,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 31402,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1511,
@@ -1046,13 +1157,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 30502,
    "value": 2400
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 6000
   },
   "signature_of": 1521,
@@ -1074,13 +1188,16 @@
   },
   "rarity": "S",
   "specialty": "Rupture",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 11102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1531,
@@ -1102,13 +1219,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 31402,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1541,
@@ -1130,13 +1250,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 12102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1551,
@@ -1158,13 +1281,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 30502,
    "value": 2400
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 6000
   },
   "signature_of": 1561,
@@ -1186,13 +1312,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 2400
   },
   "signature_of": 1571,
@@ -1214,13 +1343,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 50,
+  "base": {
+   "property": 12101,
+   "value": 50
+  },
   "secondary": {
    "property": 12102,
    "value": 1440
   },
   "lv60": {
-   "base_atk": 743,
+   "base": 743,
    "secondary": 3600
   },
   "signature_of": 1581,
@@ -1242,13 +1374,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 21103,
    "value": 1920
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 4800
   },
   "signature_of": 1591,
@@ -1270,13 +1405,16 @@
   },
   "rarity": "S",
   "specialty": "Armorer",
-  "base_atk": 30,
+  "base": {
+   "property": 13101,
+   "value": 30
+  },
   "secondary": {
    "property": 13102,
    "value": 1920
   },
   "lv60": {
-   "base_atk": 446,
+   "base": 446,
    "secondary": 4800
   },
   "signature_of": 1601,
@@ -1298,13 +1436,16 @@
   },
   "rarity": "S",
   "specialty": "Armorer",
-  "base_atk": 29,
+  "base": {
+   "property": 13101,
+   "value": 29
+  },
   "secondary": {
    "property": 13102,
    "value": 1920
   },
   "lv60": {
-   "base_atk": 431,
+   "base": 431,
    "secondary": 4800
   },
   "signature_of": 1611,
@@ -1326,13 +1467,16 @@
   },
   "rarity": "S",
   "specialty": "Stun",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 30502,
    "value": 2400
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 6000
   },
   "signature_of": 1621,
@@ -1354,13 +1498,16 @@
   },
   "rarity": "S",
   "specialty": "Attack",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 20103,
    "value": 960
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 2400
   },
   "signature_of": 1631,
@@ -1382,13 +1529,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 31402,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1641,
@@ -1410,13 +1560,16 @@
   },
   "rarity": "S",
   "specialty": "Anomaly",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 30502,
    "value": 2400
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 6000
   },
   "signature_of": null,
@@ -1438,13 +1591,16 @@
   },
   "rarity": "S",
   "specialty": "Defense",
-  "base_atk": 48,
+  "base": {
+   "property": 12101,
+   "value": 48
+  },
   "secondary": {
    "property": 11102,
    "value": 1200
   },
   "lv60": {
-   "base_atk": 713,
+   "base": 713,
    "secondary": 3000
   },
   "signature_of": 1661,
@@ -1466,13 +1622,16 @@
   },
   "rarity": "A",
   "specialty": "Attack",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2500
   },
   "signature_of": null,
@@ -1494,13 +1653,16 @@
   },
   "rarity": "A",
   "specialty": "Support",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 23103,
    "value": 800
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2000
   },
   "signature_of": null,
@@ -1522,13 +1684,16 @@
   },
   "rarity": "A",
   "specialty": "Anomaly",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 31203,
    "value": 30
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 75
   },
   "signature_of": null,
@@ -1550,13 +1715,16 @@
   },
   "rarity": "A",
   "specialty": "Attack",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2500
   },
   "signature_of": null,
@@ -1578,13 +1746,16 @@
   },
   "rarity": "A",
   "specialty": "Stun",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 30502,
    "value": 2000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 5000
   },
   "signature_of": null,
@@ -1606,13 +1777,16 @@
   },
   "rarity": "A",
   "specialty": "Stun",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12202,
    "value": 600
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 1500
   },
   "signature_of": null,
@@ -1634,13 +1808,16 @@
   },
   "rarity": "A",
   "specialty": "Defense",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 11102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2500
   },
   "signature_of": null,
@@ -1662,13 +1839,16 @@
   },
   "rarity": "A",
   "specialty": "Anomaly",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2500
   },
   "signature_of": null,
@@ -1690,13 +1870,16 @@
   },
   "rarity": "A",
   "specialty": "Anomaly",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 31203,
    "value": 30
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 75
   },
   "signature_of": null,
@@ -1718,13 +1901,16 @@
   },
   "rarity": "A",
   "specialty": "Defense",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 13102,
    "value": 1600
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 4000
   },
   "signature_of": null,
@@ -1746,13 +1932,16 @@
   },
   "rarity": "A",
   "specialty": "Defense",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2500
   },
   "signature_of": null,
@@ -1774,13 +1963,16 @@
   },
   "rarity": "A",
   "specialty": "Rupture",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2500
   },
   "signature_of": null,
@@ -1802,13 +1994,16 @@
   },
   "rarity": "A",
   "specialty": "Attack",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2500
   },
   "signature_of": null,
@@ -1830,13 +2025,16 @@
   },
   "rarity": "A",
   "specialty": "Rupture",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 11102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2500
   },
   "signature_of": null,
@@ -1858,13 +2056,16 @@
   },
   "rarity": "A",
   "specialty": "Attack",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 20103,
    "value": 800
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2000
   },
   "signature_of": null,
@@ -1886,13 +2087,16 @@
   },
   "rarity": "A",
   "specialty": "Defense",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12202,
    "value": 600
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 1500
   },
   "signature_of": null,
@@ -1914,13 +2118,16 @@
   },
   "rarity": "A",
   "specialty": "Armorer",
-  "base_atk": 24,
+  "base": {
+   "property": 13101,
+   "value": 24
+  },
   "secondary": {
    "property": 13102,
    "value": 1600
   },
   "lv60": {
-   "base_atk": 356,
+   "base": 356,
    "secondary": 4000
   },
   "signature_of": null,
@@ -1942,13 +2149,16 @@
   },
   "rarity": "A",
   "specialty": "Anomaly",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 31203,
    "value": 30
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 75
   },
   "signature_of": null,
@@ -1970,13 +2180,16 @@
   },
   "rarity": "A",
   "specialty": "Rupture",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 11102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2500
   },
   "signature_of": null,
@@ -1998,13 +2211,16 @@
   },
   "rarity": "A",
   "specialty": "Stun",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12202,
    "value": 600
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 1500
   },
   "signature_of": null,
@@ -2026,13 +2242,16 @@
   },
   "rarity": "A",
   "specialty": "Armorer",
-  "base_atk": 24,
+  "base": {
+   "property": 13101,
+   "value": 24
+  },
   "secondary": {
    "property": 20103,
    "value": 800
   },
   "lv60": {
-   "base_atk": 356,
+   "base": 356,
    "secondary": 2000
   },
   "signature_of": null,
@@ -2054,13 +2273,16 @@
   },
   "rarity": "A",
   "specialty": "Armorer",
-  "base_atk": 24,
+  "base": {
+   "property": 13101,
+   "value": 24
+  },
   "secondary": {
    "property": 13102,
    "value": 1600
   },
   "lv60": {
-   "base_atk": 356,
+   "base": 356,
    "secondary": 4000
   },
   "signature_of": null,
@@ -2082,13 +2304,16 @@
   },
   "rarity": "A",
   "specialty": "Stun",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 12202,
    "value": 600
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 1500
   },
   "signature_of": 1011,
@@ -2110,13 +2335,16 @@
   },
   "rarity": "A",
   "specialty": "Support",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 30502,
    "value": 2000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 5000
   },
   "signature_of": 1031,
@@ -2138,13 +2366,16 @@
   },
   "rarity": "A",
   "specialty": "Attack",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 2500
   },
   "signature_of": 1061,
@@ -2166,13 +2397,16 @@
   },
   "rarity": "A",
   "specialty": "Attack",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 2500
   },
   "signature_of": 1081,
@@ -2194,13 +2428,16 @@
   },
   "rarity": "A",
   "specialty": "Attack",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 30502,
    "value": 2000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 5000
   },
   "signature_of": 1111,
@@ -2222,13 +2459,16 @@
   },
   "rarity": "A",
   "specialty": "Defense",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 13102,
    "value": 1600
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 4000
   },
   "signature_of": 1121,
@@ -2250,13 +2490,16 @@
   },
   "rarity": "A",
   "specialty": "Support",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 2500
   },
   "signature_of": 1131,
@@ -2278,13 +2521,16 @@
   },
   "rarity": "A",
   "specialty": "Support",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 30502,
    "value": 2000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 5000
   },
   "signature_of": 1151,
@@ -2306,13 +2552,16 @@
   },
   "rarity": "A",
   "specialty": "Defense",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 2500
   },
   "signature_of": 1271,
@@ -2334,13 +2583,16 @@
   },
   "rarity": "A",
   "specialty": "Anomaly",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 2500
   },
   "signature_of": 1281,
@@ -2362,13 +2614,16 @@
   },
   "rarity": "A",
   "specialty": "Stun",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 12202,
    "value": 600
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 1500
   },
   "signature_of": 1351,
@@ -2390,13 +2645,16 @@
   },
   "rarity": "A",
   "specialty": "Defense",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 12102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 2500
   },
   "signature_of": 1421,
@@ -2418,13 +2676,16 @@
   },
   "rarity": "A",
   "specialty": "Rupture",
-  "base_atk": 42,
+  "base": {
+   "property": 12101,
+   "value": 42
+  },
   "secondary": {
    "property": 11102,
    "value": 1000
   },
   "lv60": {
-   "base_atk": 624,
+   "base": 624,
    "secondary": 2500
   },
   "signature_of": 1441,
@@ -2446,13 +2707,16 @@
   },
   "rarity": "A",
   "specialty": "Attack",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 20103,
    "value": 800
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 2000
   },
   "signature_of": null,
@@ -2474,13 +2738,16 @@
   },
   "rarity": "A",
   "specialty": "Support",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 30502,
    "value": 2000
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 5000
   },
   "signature_of": null,
@@ -2502,13 +2769,16 @@
   },
   "rarity": "A",
   "specialty": "Stun",
-  "base_atk": 40,
+  "base": {
+   "property": 12101,
+   "value": 40
+  },
   "secondary": {
    "property": 12202,
    "value": 600
   },
   "lv60": {
-   "base_atk": 594,
+   "base": 594,
    "secondary": 1500
   },
   "signature_of": null,
@@ -2530,13 +2800,16 @@
   },
   "rarity": "B",
   "specialty": "Attack",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 12102,
    "value": 800
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 2000
   },
   "signature_of": null,
@@ -2558,13 +2831,16 @@
   },
   "rarity": "B",
   "specialty": "Attack",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 12102,
    "value": 800
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 2000
   },
   "signature_of": null,
@@ -2586,13 +2862,16 @@
   },
   "rarity": "B",
   "specialty": "Attack",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 20103,
    "value": 640
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 1600
   },
   "signature_of": null,
@@ -2614,13 +2893,16 @@
   },
   "rarity": "B",
   "specialty": "Support",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 12102,
    "value": 800
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 2000
   },
   "signature_of": null,
@@ -2642,13 +2924,16 @@
   },
   "rarity": "B",
   "specialty": "Support",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 30502,
    "value": 1600
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 4000
   },
   "signature_of": null,
@@ -2670,13 +2955,16 @@
   },
   "rarity": "B",
   "specialty": "Support",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 11102,
    "value": 800
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 2000
   },
   "signature_of": null,
@@ -2698,13 +2986,16 @@
   },
   "rarity": "B",
   "specialty": "Stun",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 12102,
    "value": 800
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 2000
   },
   "signature_of": null,
@@ -2726,13 +3017,16 @@
   },
   "rarity": "B",
   "specialty": "Stun",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 12202,
    "value": 480
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 1200
   },
   "signature_of": null,
@@ -2754,13 +3048,16 @@
   },
   "rarity": "B",
   "specialty": "Stun",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 30502,
    "value": 1600
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 4000
   },
   "signature_of": null,
@@ -2782,13 +3079,16 @@
   },
   "rarity": "B",
   "specialty": "Anomaly",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 12102,
    "value": 800
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 2000
   },
   "signature_of": null,
@@ -2810,13 +3110,16 @@
   },
   "rarity": "B",
   "specialty": "Anomaly",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 31203,
    "value": 24
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 60
   },
   "signature_of": null,
@@ -2838,13 +3141,16 @@
   },
   "rarity": "B",
   "specialty": "Anomaly",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 23103,
    "value": 640
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 1600
   },
   "signature_of": null,
@@ -2866,13 +3172,16 @@
   },
   "rarity": "B",
   "specialty": "Defense",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 13102,
    "value": 1280
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 3200
   },
   "signature_of": null,
@@ -2894,13 +3203,16 @@
   },
   "rarity": "B",
   "specialty": "Defense",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 13102,
    "value": 1280
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 3200
   },
   "signature_of": null,
@@ -2922,13 +3234,16 @@
   },
   "rarity": "B",
   "specialty": "Rupture",
-  "base_atk": 32,
+  "base": {
+   "property": 12101,
+   "value": 32
+  },
   "secondary": {
    "property": 11102,
    "value": 800
   },
   "lv60": {
-   "base_atk": 475,
+   "base": 475,
    "secondary": 2000
   },
   "signature_of": null,
@@ -2950,13 +3265,16 @@
   },
   "rarity": "B",
   "specialty": "Armorer",
-  "base_atk": 19,
+  "base": {
+   "property": 13101,
+   "value": 19
+  },
   "secondary": {
    "property": 13102,
    "value": 1280
   },
   "lv60": {
-   "base_atk": 282,
+   "base": 282,
    "secondary": 3200
   },
   "signature_of": null,

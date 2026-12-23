@@ -159,3 +159,16 @@ Who wrote what, who checked it, and how much was checked.
 - The five declines of 2026-12-21 and 2026-12-22 in `seen.json` were compared with each video's title, description, tags and comments (the videos were not watched): the reasons hold. The report of 2026-12-21 named `BV1fM1zzuEDw` as an earlier decline of the same kind; it was declined as a note on one Drive Disc main stat, and its record is right.
 - `scripts/to-zh-cn.py` turned the 怎么 of Simplified source titles into 怎幺; corrected, 17 lines on six `zh-cn` pages, all source titles.
 - Prose reader (Claude Sonnet via `claude -p`): 34 new units, 0 flagged. Japanese and Korean were read by the two models only.
+
+## 2026-12-23: the base stat of Armorer W-Engines
+
+- The W-Engine page gave the base stat of the six Armorer W-Engines as Base ATK: `build_entities.py` read `MainStat.PropertyValue` and not `MainStat.PropertyId`. Fixed by Claude Opus: the record keeps the property id, the table header and the caveat follow it, and both scripts stop at a base stat other than Base ATK or Base DEF, `build_pages.py` also at a specialty whose W-Engines differ (tried with changed copies of the data: both stop).
+- In the store at the pin, 13101 (Base DEF) is the base stat of 14160, 14161, 13017, 13021, 13022 and 12016, 12101 (Base ATK) that of the other 100. The Approximate formula of `api.md` names no property.
+- Lv. 60 values of Armorer W-Engines in players' videos (frames; nothing else taken from them):
+  - Dragonfire Mirage: 基础防御力 446, 防御力 48%, in-game panel at 60/60 (`BV13xkCzYEDM` 06:00, `BV1H41kz9Ep2` 00:08). Same as the page.
+  - Crimson Thirst: 431 and 48% (`BV1q3Ys6mEYi` 07:38 to 07:46, the creator's caption, which also says that the main stat of Armorer W-Engines is always 基础防御力). Same.
+  - Candlelit Scheme and Bloodmarrow Coffer: 356 (`BV1mi1rzZEKk`, the creator's cards about 08:05 to 08:20). Same.
+  - Catty Luck: the creator's card in `BV1mi1rzZEKk` (08:05) reads 446 and 48%, the values of the Dragonfire Mirage card in the same video; the page keeps 356 and 40% from the store. No in-game panel of it was found.
+  - [Lunar] Semiluna: 282, no video found.
+  - For comparison, Iridescent Starsong (Defense): 基础攻击力 713 on the in-game panel (`BV1H41kz9Ep2` 00:24). Same.
+- Checked by a second Claude Opus that wrote none of it, with its own script: all 106 W-Engines of `weapons.json` against the records, and all 530 rows of the page in five languages (header, Lv. 1 and Lv. 60 of both stats): 0 differences. In `records/w-engines.json` only the base stat's fields changed. No other page, `llms.txt` text or agent-eval question gives these values or calls them ATK, and no agent page adds a W-Engine's stats.
