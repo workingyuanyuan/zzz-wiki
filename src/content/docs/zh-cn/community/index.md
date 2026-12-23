@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《绝区零》玩家攻略：Bilibili 上 71 份攻略的强度榜与对 64 名代理人的建议。"
+description: "《绝区零》玩家攻略：Bilibili 上 72 份攻略的强度榜与对 64 名代理人的建议。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "ZZZ guides"
   - "絕區零攻略"
   - "绝区零攻略"
-appliesTo: "1.0–3.4 版，国服；灵泉laiy、晓杰425、毕加丶、请叫我952七、粥粥的终极理解、梦轩dada、打游戏的老二、猫冬MT、老袜不是老袜、龙四爷攻略组、景风枫、京京不是好吃嘴、吾名润泽、绝不是dd的 71 份攻略（Bilibili，2024-07-05 至 2026-12-11 发布，2026-12-08、2026-12-09、2026-12-16、2026-12-17 读取）"
-lastVerified: 2026-12-17
+appliesTo: "1.0–3.4 版，国服；灵泉laiy、晓杰425、毕加丶、请叫我952七、粥粥的终极理解、梦轩dada、打游戏的老二、猫冬MT、老袜不是老袜、龙四爷攻略组、景风枫、京京不是好吃嘴、吾名润泽、绝不是dd的 72 份攻略（Bilibili，2024-07-05 至 2026-12-19 发布，2026-12-08、2026-12-09、2026-12-16、2026-12-17、2026-12-22 读取）"
+lastVerified: 2026-12-22
 caveat: "每项评价与建议都是具名创作者对其所玩版本与服务器的看法，不是游戏资料。"
 sources:
   - title: "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南（Bilibili，灵泉laiy，2026-11-20）"
@@ -62,11 +62,11 @@ sources:
     url: https://www.bilibili.com/video/BV13atwz7EDH/
   - title: "【绝区零】玩法全面更新？星见雅复刻攻略！配队&手法全面分析角色教学！配装 驱动盘 引擎 武器 养成材料  影画建议 2.1毕业攻略（Bilibili，梦轩dada，2025-07-16）"
     url: https://www.bilibili.com/video/BV1Uou4zhEnZ/
-  - title: "【绝区零】悠真喂饭级攻略！加强之后怎幺玩？（Bilibili，粥粥的终极理解，2026-02-17）"
+  - title: "【绝区零】悠真喂饭级攻略！加强之后怎么玩？（Bilibili，粥粥的终极理解，2026-02-17）"
     url: https://www.bilibili.com/video/BV1ziZwBUE7Q/
   - title: "【绝区零】巨量增伤！最强辅助？耀嘉音保姆级攻略！配队&养成全面分析角色教学！配装 驱动盘 音擎 武器 养成材料 1.5版本卡池（Bilibili，梦轩dada，2025-01-22）"
     url: https://www.bilibili.com/video/BV11LwveqERp/
-  - title: "【绝区零】伊芙琳最终版角色总结！究竟是弱还是强！驱动盘音擎到底该怎幺带？那些配队比较强势？（Bilibili，老袜不是老袜，2025-03-06）"
+  - title: "【绝区零】伊芙琳最终版角色总结！究竟是弱还是强！驱动盘音擎到底该怎么带？那些配队比较强势？（Bilibili，老袜不是老袜，2025-03-06）"
     url: https://www.bilibili.com/video/BV1VERFYAEi9/
   - title: "【绝区零】风评两极分化！强度究竟如何？扳机保姆级攻略!配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料1.6版本卡池（Bilibili，梦轩dada，2025-04-02）"
     url: https://www.bilibili.com/video/BV1SxZ8YSEKP/
@@ -80,7 +80,7 @@ sources:
     url: https://www.bilibili.com/video/BV1gN5dztEnC/
   - title: "【绝区零】仪玄复刻攻略！手法/配队/养成/影画/补金顺序（Bilibili，粥粥的终极理解，2026-01-31）"
     url: https://www.bilibili.com/video/BV1wkzfBTEfg/
-  - title: "【橘福福潜能激发】游龙！如黄仁勋般闪电归来！累充来选史上最强虎破王！挽昼队怎幺玩？（Bilibili，毕加丶，2026-12-02）"
+  - title: "【橘福福潜能激发】游龙！如黄仁勋般闪电归来！累充来选史上最强虎破王！挽昼队怎么玩？（Bilibili，毕加丶，2026-12-02）"
     url: https://www.bilibili.com/video/BV11B1rz4EV3/
   - title: "【绝区零】贯穿力辅助，潘引壶详细攻略（Bilibili，打游戏的老二，2025-06-09）"
     url: https://www.bilibili.com/video/BV1maTazKE4J/
@@ -146,10 +146,12 @@ sources:
     url: https://www.bilibili.com/video/BV13xkCzYEDM/
   - title: "【绝区零】你的挽昼没伤害？我猜你一定是没抽知更鸟专武吧！（Bilibili，请叫我952七，2026-12-10）"
     url: https://www.bilibili.com/video/BV1jjC7zqEM2/
-  - title: "【绝区零】首个锋御专拐？知更鸟值不值得抽？怎幺补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池（Bilibili，梦轩dada，2026-12-02）"
+  - title: "【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池（Bilibili，梦轩dada，2026-12-02）"
     url: https://www.bilibili.com/video/BV1xZ16zREh1/
   - title: "【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！（Bilibili，粥粥的终极理解，2026-12-02）"
     url: https://www.bilibili.com/video/BV1tZ1YzrEZE/
+  - title: "【知更鸟怎么抽？】知更鸟该如何抽取？00-01-11-21-61-65！超详细知更鸟五类抽取分析！（Bilibili，京京不是好吃嘴，2026-12-19）"
+    url: https://www.bilibili.com/video/BV1WBUqzQEfu/
   - title: "绝区零3.4版本强度榜，挽昼强势来袭，联动角色知更鸟上线！（Bilibili，绝不是dd，2026-12-02）"
     url: https://www.bilibili.com/video/BV1Bu1zzzEm2/
   - title: "【绝区零】挽昼版本-最新全角色强度榜！（Bilibili，老袜不是老袜，2026-12-06）"
@@ -256,16 +258,16 @@ sources:
 | 梦轩dada | [【绝区零】强力冰火专拐？莱特保姆级攻略！配队&手法全面分析角色教学！配装 驱动盘 引擎 武器 养成材料 1.3版本卡池](https://www.bilibili.com/video/BV1ZgBQYrEuU/) | 2024-11-27 | 国服 | 1.3 版 | [莱特](/zh-cn/agents/lighter/) |
 | 粥粥的终极理解 | [【绝区零】月城柳喂饭级攻略！2.1版本最新解析！配队／实战论／养成／影画一网打尽](https://www.bilibili.com/video/BV13atwz7EDH/) | 2025-08-06 | 国服 | 2.1 版 | [柳](/zh-cn/agents/yanagi/) |
 | 梦轩dada | [【绝区零】玩法全面更新？星见雅复刻攻略！配队&手法全面分析角色教学！配装 驱动盘 引擎 武器 养成材料  影画建议 2.1毕业攻略](https://www.bilibili.com/video/BV1Uou4zhEnZ/) | 2025-07-16 | 国服 | 2.1 版 | [雅](/zh-cn/agents/miyabi/) |
-| 粥粥的终极理解 | [【绝区零】悠真喂饭级攻略！加强之后怎幺玩？](https://www.bilibili.com/video/BV1ziZwBUE7Q/) | 2026-02-17 | 国服 | 2.6 版 | [悠真](/zh-cn/agents/harumasa/) |
+| 粥粥的终极理解 | [【绝区零】悠真喂饭级攻略！加强之后怎么玩？](https://www.bilibili.com/video/BV1ziZwBUE7Q/) | 2026-02-17 | 国服 | 2.6 版 | [悠真](/zh-cn/agents/harumasa/) |
 | 梦轩dada | [【绝区零】巨量增伤！最强辅助？耀嘉音保姆级攻略！配队&养成全面分析角色教学！配装 驱动盘 音擎 武器 养成材料 1.5版本卡池](https://www.bilibili.com/video/BV11LwveqERp/) | 2025-01-22 | 国服 | 1.5 版 | [耀嘉音](/zh-cn/agents/astra-yao/) |
-| 老袜不是老袜 | [【绝区零】伊芙琳最终版角色总结！究竟是弱还是强！驱动盘音擎到底该怎幺带？那些配队比较强势？](https://www.bilibili.com/video/BV1VERFYAEi9/) | 2025-03-06 | 国服 | 1.5 版 | [伊芙琳](/zh-cn/agents/evelyn/) |
+| 老袜不是老袜 | [【绝区零】伊芙琳最终版角色总结！究竟是弱还是强！驱动盘音擎到底该怎么带？那些配队比较强势？](https://www.bilibili.com/video/BV1VERFYAEi9/) | 2025-03-06 | 国服 | 1.5 版 | [伊芙琳](/zh-cn/agents/evelyn/) |
 | 梦轩dada | [【绝区零】风评两极分化！强度究竟如何？扳机保姆级攻略!配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料1.6版本卡池](https://www.bilibili.com/video/BV1SxZ8YSEKP/) | 2025-04-02 | 国服 | 1.6 版 | [「扳机」](/zh-cn/agents/trigger/) |
 | 梦轩dada | [【绝区零】刮痧师傅or电系人权？全新追击！零号·安比保姆级攻略!配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料1.6版本卡池 sp 安比](https://www.bilibili.com/video/BV1HJQGYgEzt/) | 2025-03-12 | 国服 | 1.6 版 | [零号·安比](/zh-cn/agents/soldier-0-anby/) |
 | 龙四爷攻略组 | [零号·安比和波可娜全面测评](https://www.bilibili.com/video/BV1otQcYPERM/) | 2025-03-13 | 国服 | 1.6 版 | [波可娜](/zh-cn/agents/pulchra/) |
 | 梦轩dada | [【绝区零】冰队最后拼图？2.0之前要抽吗？雨果保姆级攻略！配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料1.7版本卡池](https://www.bilibili.com/video/BV1RJEBzZENd/) | 2025-05-15 | 国服 | 1.7 版 | [雨果](/zh-cn/agents/hugo/) |
 | 梦轩dada | [【绝区零】人权or陷阱？后台异常新神？薇薇安保姆级攻略!配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料1.7版本卡池](https://www.bilibili.com/video/BV1gN5dztEnC/) | 2025-04-23 | 国服 | 1.7 版 | [薇薇安](/zh-cn/agents/vivian/) |
 | 粥粥的终极理解 | [【绝区零】仪玄复刻攻略！手法/配队/养成/影画/补金顺序](https://www.bilibili.com/video/BV1wkzfBTEfg/) | 2026-01-31 | 国服 | 2.5 版 | [仪玄](/zh-cn/agents/yixuan/) |
-| 毕加丶 | [【橘福福潜能激发】游龙！如黄仁勋般闪电归来！累充来选史上最强虎破王！挽昼队怎幺玩？](https://www.bilibili.com/video/BV11B1rz4EV3/) | 2026-12-02 | 国服 | 3.4 版 | [橘福福](/zh-cn/agents/ju-fufu/) |
+| 毕加丶 | [【橘福福潜能激发】游龙！如黄仁勋般闪电归来！累充来选史上最强虎破王！挽昼队怎么玩？](https://www.bilibili.com/video/BV11B1rz4EV3/) | 2026-12-02 | 国服 | 3.4 版 | [橘福福](/zh-cn/agents/ju-fufu/) |
 | 打游戏的老二 | [【绝区零】贯穿力辅助，潘引壶详细攻略](https://www.bilibili.com/video/BV1maTazKE4J/) | 2025-06-09 | 国服 | 2.0 版 | [潘引壶](/zh-cn/agents/pan-yinhu/) |
 | 梦轩dada | [【绝区零】3蓄大能or过渡角色？爱丽丝保姆级攻略！双2影强度超过虚狩？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 2.1 版本卡池](https://www.bilibili.com/video/BV1wStnzmEJy/) | 2025-08-06 | 国服 | 2.1 版 | [爱丽丝](/zh-cn/agents/alice/) |
 | 梦轩dada | [【绝区零】陷阱卡or异常人权辅？浮波柚叶值不值得抽？保姆级攻略：配队/养成/手法全解析！配装 驱动盘 音擎 2.1版本抽取必看](https://www.bilibili.com/video/BV1D3u4zAE7n/) | 2025-07-16 | 国服 | 2.1 版 | [柚叶](/zh-cn/agents/yuzuha/) |
@@ -298,7 +300,8 @@ sources:
 | 京京不是好吃嘴 | [【挽昼01-65测评-正式服】正式服挽昼01-65测评！命座武器提升！毕业面板！技能加点！武器推荐！副词条提升！驱动2件套和5号位推荐！](https://www.bilibili.com/video/BV1H41kz9Ep2/) | 2026-12-02 | 国服 | 3.4 版 | [挽昼](/zh-cn/agents/sunbringer/) |
 | 吾名润泽 | [优先一命！挽昼加金优先级 武器队友选择 锋御机制全解！](https://www.bilibili.com/video/BV13xkCzYEDM/) | 2026-12-03 | 国服 | 3.4 版 | [挽昼](/zh-cn/agents/sunbringer/) |
 | 请叫我952七 | [【绝区零】你的挽昼没伤害？我猜你一定是没抽知更鸟专武吧！](https://www.bilibili.com/video/BV1jjC7zqEM2/) | 2026-12-10 | 国服 | 3.4 版 | [挽昼](/zh-cn/agents/sunbringer/) |
-| 梦轩dada | [【绝区零】首个锋御专拐？知更鸟值不值得抽？怎幺补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池](https://www.bilibili.com/video/BV1xZ16zREh1/) | 2026-12-02 | 国服 | 3.4 版 | [知更鸟](/zh-cn/agents/robin/) |
+| 梦轩dada | [【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池](https://www.bilibili.com/video/BV1xZ16zREh1/) | 2026-12-02 | 国服 | 3.4 版 | [知更鸟](/zh-cn/agents/robin/) |
 | 粥粥的终极理解 | [【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！](https://www.bilibili.com/video/BV1tZ1YzrEZE/) | 2026-12-02 | 国服 | 3.4 版 | [知更鸟](/zh-cn/agents/robin/) |
+| 京京不是好吃嘴 | [【知更鸟怎么抽？】知更鸟该如何抽取？00-01-11-21-61-65！超详细知更鸟五类抽取分析！](https://www.bilibili.com/video/BV1WBUqzQEfu/) | 2026-12-19 | 国服 | 3.4 版 | [知更鸟](/zh-cn/agents/robin/) |
 | 绝不是dd | [绝区零3.4版本强度榜，挽昼强势来袭，联动角色知更鸟上线！](https://www.bilibili.com/video/BV1Bu1zzzEm2/) | 2026-12-02 | 国服 | 3.4 版 | [强度榜](/zh-cn/community/tier-list/) |
 | 老袜不是老袜 | [【绝区零】挽昼版本-最新全角色强度榜！](https://www.bilibili.com/video/BV1BECMz5EPE/) | 2026-12-06 | 国服 | 3.4 版 | [强度榜](/zh-cn/community/tier-list/) |

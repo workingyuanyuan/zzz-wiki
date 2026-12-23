@@ -9,7 +9,7 @@ appliesTo: "1.5 版，国服；老袜不是老袜的 1 份攻略（Bilibili，20
 lastVerified: 2026-12-09
 caveat: "每项数字都是创作者在该列条件下、于其所玩版本与服务器的估算。"
 sources:
-  - title: "【绝区零】伊芙琳最终版角色总结！究竟是弱还是强！驱动盘音擎到底该怎幺带？那些配队比较强势？（Bilibili，老袜不是老袜，2025-03-06）"
+  - title: "【绝区零】伊芙琳最终版角色总结！究竟是弱还是强！驱动盘音擎到底该怎么带？那些配队比较强势？（Bilibili，老袜不是老袜，2025-03-06）"
     url: https://www.bilibili.com/video/BV1VERFYAEi9/
 ---
 
