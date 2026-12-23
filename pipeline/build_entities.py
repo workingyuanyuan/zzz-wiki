@@ -8,8 +8,9 @@ Only released entries are written (AGENTS.md). Base stats follow Enka's formula
 bonus + core skill bonus, each part floored. Level 60 means promotion 6 and core skill F (6).
 An agent's `by_promotion` holds Base HP, ATK and DEF at the first and last level of each
 promotion without core skill enhancements, and `core` what each of the six enhancements adds
-(the store's values are cumulative). A W-Engine's `lv60` is its base ATK and advanced stat at
-level 60 after the fifth modification, by the Approximate W-Engine formula of the same document,
+(the store's values are cumulative). A W-Engine's `base` is its base stat with the property id the store
+gives (Base ATK, or Base DEF on Armorer W-Engines; the script stops at any other), and `lv60` its base stat
+and advanced stat at level 60 after the fifth modification, by the Approximate W-Engine formula of the same document,
 floored; the script stops when cache/enka/<commit>/api.md no longer gives these formulas.
 """
 
@@ -69,10 +70,12 @@ W_EXAMPLE = (14102, 684, 2400)
 # Promotion steps: (level, promotion). Promotion n holds levels 10(n-1) to 10n; promotion 1 adds nothing.
 PROMOTION_ROWS = [(1, 1), (10, 1), (10, 2), (20, 2), (20, 3), (30, 3), (30, 4), (40, 4), (40, 5), (50, 5), (50, 6), (60, 6)]
 BASE_STATS = {"hp": "11101", "atk": "12101", "def": "13101"}
+# The base stats (MainStat.PropertyId) a W-Engine is known to have: Base ATK and Base DEF.
+W_BASE = (12101, 13101)
 
 
 def w_engine_lv60(w: dict, level: int = 60, modification: int = 5) -> tuple[int, int]:
-    """Base ATK and advanced stat by the Approximate formula, floored (decimal arithmetic, so that
+    """Base stat and advanced stat by the Approximate formula, floored (decimal arithmetic, so that
     a product that is a whole number is not floored one below by binary rounding)."""
     main = Decimal(w["MainStat"]["PropertyValue"]) * (1 + Decimal("0.1568166666666667") * level + Decimal("0.8922") * modification)
     sec = Decimal(w["SecondaryStat"]["PropertyValue"]) * (1 + Decimal("0.3") * modification)
@@ -246,14 +249,17 @@ def main() -> int:
         r = rel.get(("w-engine", k))
         if not r:
             continue
+        base = w["MainStat"]["PropertyId"]
+        if base not in W_BASE:
+            sys.exit(f"W-Engine {k}: base stat property {base} is not one of {W_BASE}; read what it is in the game before adding it")
         wengines.append({
             "id": int(k),
             "name": loc(w["ItemName"]),
             "rarity": {4: "S", 3: "A", 2: "B"}[w["Rarity"]],
             "specialty": w["ProfessionType"],
-            "base_atk": w["MainStat"]["PropertyValue"],
+            "base": {"property": base, "value": w["MainStat"]["PropertyValue"]},
             "secondary": {"property": w["SecondaryStat"]["PropertyId"], "value": w["SecondaryStat"]["PropertyValue"]},
-            "lv60": dict(zip(("base_atk", "secondary"), w_engine_lv60(w))),
+            "lv60": dict(zip(("base", "secondary"), w_engine_lv60(w))),
             "signature_of": sig.get(int(k)),
             "release": {k2: r[k2] for k2 in ("version", "date", "clock", "notice")},
         })

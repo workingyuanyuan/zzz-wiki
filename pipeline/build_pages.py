@@ -171,7 +171,7 @@ L = {
     'names': {EN: 'Names', ZH: '各語言名稱', JA: '各言語の名前', KO: '언어별 이름'},
     'language': {EN: 'Language', ZH: '語言', JA: '言語', KO: '언어'},
     'name': {EN: 'Name', ZH: '名稱', JA: '名前', KO: '이름'},
-    'base_atk': {EN: 'Base ATK (Lv. 1 / 60)', ZH: '基礎攻擊力（1 / 60 級）', JA: '基礎攻撃力（Lv.1 / 60）', KO: '기본 공격력(Lv.1 / 60)'},
+    'base_stat': {EN: '{} (Lv. 1 / 60)', ZH: '{}（1 / 60 級）', JA: '{}（Lv.1 / 60）', KO: '{}(Lv.1 / 60)'},
     'secondary': {EN: 'Advanced stat (Lv. 1 / 60)', ZH: '高級屬性（1 / 60 級）', JA: '上級ステータス（Lv.1 / 60）', KO: '고급 스탯(Lv.1 / 60)'},
     'signature_of': {EN: 'Signature of', ZH: '專屬代理人', JA: 'モチーフ', KO: '전용 에이전트'},
     'bonus2': {EN: '2-piece bonus', ZH: '2 件套效果', JA: '2セット効果', KO: '2세트 효과'},
@@ -687,6 +687,17 @@ def agents_index(lang):
 SPEC_ORDER = ['Attack', 'Stun', 'Anomaly', 'Support', 'Defense', 'Rupture', 'Armorer']
 
 
+def w_base_stats():
+    """The base stat of each specialty's W-Engines (its property id): one column header per table."""
+    out = {}
+    for w in WENG:
+        out.setdefault(w['specialty'], set()).add(w['base']['property'])
+    for sp, props in out.items():
+        if sp not in SPEC_ORDER or len(props) != 1 or not props <= {12101, 13101}:
+            sys.exit(f'W-Engines of {sp}: base stats {sorted(props)}; the W-Engine page has one column of Base ATK or Base DEF per known specialty')
+    return {sp: props.pop() for sp, props in out.items()}
+
+
 def w_engines(lang):
     counts = {r: sum(w['rarity'] == r for w in WENG) for r in 'SAB'}
     d = {EN: f'The {len(WENG)} released W-Engines: {counts["S"]} S-Rank, {counts["A"]} A-Rank and {counts["B"]} B-Rank.',
@@ -694,10 +705,13 @@ def w_engines(lang):
          JA: f'実装済みの音動機{len(WENG)}個。S級{counts["S"]}個、A級{counts["A"]}個、B級{counts["B"]}個。',
          KO: f'추가된 W-엔진 {len(WENG)}개. S급 {counts["S"]}개, A급 {counts["A"]}개, B급 {counts["B"]}개.'}[lang]
     check_desc('w-engines', lang, d)
-    caveat = {EN: "Lv. 60 values (after the fifth modification) follow an approximate formula: Base ATK is the Lv. 1 value × 14.87, the advanced stat the Lv. 1 value × 2.5.",
-              ZH: '60 級數值（第五次改造後）依近似公式：基礎攻擊力為 1 級值 × 14.87，高級屬性為 1 級值 × 2.5。',
-              JA: 'Lv.60の値（5回目の改造後）は近似式による：基礎攻撃力はLv.1の値×14.87、上級ステータスはLv.1の値×2.5。',
-              KO: 'Lv.60 수치(5번째 개조 후)는 근사 공식을 따른다: 기본 공격력은 Lv.1 값×14.87, 고급 스탯은 Lv.1 값×2.5.'}[lang]
+    base = w_base_stats()
+    atk, def_ = prop_name(12101, lang), prop_name(13101, lang)
+    on_def = SEP[lang].join(term('specialty', sp, lang) for sp in SPEC_ORDER if base.get(sp) == 13101)
+    caveat = {EN: f'The base stat is {def_} on {on_def} W-Engines and {atk} on all others; Lv. 60 values (after the fifth modification) follow an approximate formula: the base stat is the Lv. 1 value × 14.87, the advanced stat the Lv. 1 value × 2.5.',
+              ZH: f'{on_def}音擎的基礎屬性是{def_}，其他音擎是{atk}；60 級數值（第五次改造後）依近似公式：基礎屬性為 1 級值 × 14.87，高級屬性為 1 級值 × 2.5。',
+              JA: f'{on_def}の音動機の基礎ステータスは{def_}、それ以外は{atk}。Lv.60の値（5回目の改造後）は近似式による：基礎ステータスはLv.1の値×14.87、上級ステータスはLv.1の値×2.5。',
+              KO: f'{on_def} W-엔진의 기본 스탯은 {def_}, 그 외 W-엔진은 {atk}이다. Lv.60 수치(5번째 개조 후)는 근사 공식을 따른다: 기본 스탯은 Lv.1 값×14.87, 고급 스탯은 Lv.1 값×2.5.'}[lang]
     body = []
     for sp in SPEC_ORDER:
         ws = sorted([w for w in WENG if w['specialty'] == sp], key=lambda w: ('SAB'.index(w['rarity']), w['id']))
@@ -707,12 +721,12 @@ def w_engines(lang):
         for w in ws:
             sig = AGENT_BY_ID.get(w['signature_of']) if w.get('signature_of') else None
             sec = w['secondary']
-            rows.append((w['name'][lang], w['rarity'], f"{w['base_atk']} / {w['lv60']['base_atk']}",
+            rows.append((w['name'][lang], w['rarity'], f"{w['base']['value']} / {w['lv60']['base']}",
                          f"{prop_name(sec['property'], lang)} {prop_value(sec['property'], sec['value'])} / {prop_value(sec['property'], w['lv60']['secondary'])}",
                          link(lang, sig['name'][lang], f"agents/{sig['slug']}") if sig else '—',
                          w['release']['version'] or '—'))
         body += [f"## {term('specialty', sp, lang)}", '',
-                 table([L['name'][lang], L['rank'][lang], L['base_atk'][lang], L['secondary'][lang], L['signature_of'][lang], L['version'][lang]], rows), '']
+                 table([L['name'][lang], L['rank'][lang], L['base_stat'][lang].format(prop_name(base[sp], lang)), L['secondary'][lang], L['signature_of'][lang], L['version'][lang]], rows), '']
     # The Battle Pass's W-Engine choice, as the version notice that lists it names the pass and the reward.
     passes = [v for v in VERSIONS if v.get('pass_w_engines')]
     for v in passes:

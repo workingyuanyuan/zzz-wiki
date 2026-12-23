@@ -2,7 +2,7 @@
 title: "W-Engine list"
 description: "The 106 released W-Engines: 52 S-Rank, 38 A-Rank and 16 B-Rank."
 appliesTo: "Zenless Zone Zero, global servers, version 3.4"
-caveat: "Lv. 60 values (after the fifth modification) follow an approximate formula: Base ATK is the Lv. 1 value × 14.87, the advanced stat the Lv. 1 value × 2.5."
+caveat: "The base stat is Base DEF on Armorer W-Engines and Base ATK on all others; Lv. 60 values (after the fifth modification) follow an approximate formula: the base stat is the Lv. 1 value × 14.87, the advanced stat the Lv. 1 value × 2.5."
 lastVerified: 2026-12-08
 aliases:
   - "音擎列表"
@@ -151,7 +151,7 @@ sources:
 
 ## Armorer
 
-| Name | Rank | Base ATK (Lv. 1 / 60) | Advanced stat (Lv. 1 / 60) | Signature of | Version |
+| Name | Rank | Base DEF (Lv. 1 / 60) | Advanced stat (Lv. 1 / 60) | Signature of | Version |
 | --- | --- | --- | --- | --- | --- |
 | Dragonfire Mirage | S | 30 / 446 | DEF 19.2% / 48% | [Sunbringer](/agents/sunbringer/) | 3.4 |
 | Crimson Thirst | S | 29 / 431 | DEF 19.2% / 48% | [Claret](/agents/claret/) | 3.2 |
