@@ -251,6 +251,56 @@
    "answer": "Cindernight Respite, 2026-09-30 12:00 to 2026-10-20 14:59 server time, with Corin and Billy as featured A-Ranks.",
    "qualifier": "Both are server time, read on each server's own clock; only starts at a version update are one UTC+8 moment.",
    "page": "banners"
+  },
+  {
+   "id": "q26",
+   "question": "On PC, which keys are the Special Attack, the Ultimate and switching agents in Zenless Zone Zero?",
+   "variants": [
+    "絕區零 PC 版特殊技、終結技和切換代理人是哪個鍵？"
+   ],
+   "answer": "E is the Special Attack (and the EX Special Attack with enough Energy), Q the Ultimate, Space the next agent, C the previous agent.",
+   "qualifier": "These are the defaults; players can change them.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q27",
+   "question": "An enemy flashes red instead of gold. What does it mean and what should I press on PC?",
+   "variants": [
+    "敵人閃紅光而不是金光，代表什麼？PC 要按什麼？"
+   ],
+   "answer": "Red means a Defensive Assist cannot answer the attack: dodge with Left Shift or right click. Gold means it can: Space.",
+   "qualifier": "The colors have these meanings since version 3.2; pressing Space at a red flash gives a Perfect Dodge instead of a Perfect Assist.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q28",
+   "question": "How do I pick the left or the right agent in a Chain Attack on PC, and how do I cancel?",
+   "variants": [
+    "連攜技在 PC 上怎麼選左邊或右邊的代理人？怎麼取消？"
+   ],
+   "answer": "Left: Q or left click. Right: E or right click. Cancel: middle click.",
+   "qualifier": "A cancelled choice still uses one of the enemy's Chain Attack points.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q29",
+   "question": "A Zenless Zone Zero guide says 双连携. Which keys do I press?",
+   "variants": [
+    "攻略寫「雙連攜」是什麼意思？要按哪些鍵？"
+   ],
+   "answer": "Two Chain Attacks by the same agent in one Stun: choose the agent (Q or left click, E or right click), cancel the next choice with middle click, open another choice with a teammate's E, choose the agent again.",
+   "qualifier": "PC keys; the enemy must be Stunned and have Chain Attack points left.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q30",
+   "question": "Which key opens Quick Travel on PC in Zenless Zone Zero, M or N?",
+   "variants": [
+    "絕區零 PC 版的快捷導航是 M 還是 N？"
+   ],
+   "answer": "N, since version 2.0; it was M before.",
+   "qualifier": "",
+   "page": "systems/controls"
   }
  ]
 }

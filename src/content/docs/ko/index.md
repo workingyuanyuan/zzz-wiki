@@ -58,6 +58,7 @@ sources:
 | [용어집](/ko/glossary/) | 51개, 5개 언어 |
 | [변조](/ko/systems/signal-search/) |  |
 | [서버와 시간](/ko/systems/servers-and-time/) |  |
+| [조작법](/ko/systems/controls/) |  |
 | [전투 메커니즘](/ko/systems/combat/) |  |
 | [디스크 속성](/ko/systems/drive-disc-stats/) |  |
 | [커뮤니티 공략](/ko/community/) |  |

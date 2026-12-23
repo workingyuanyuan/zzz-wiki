@@ -11,7 +11,35 @@ caveat: "每项数字都是创作者在该列条件下、于其所玩版本与�
 sources:
   - title: "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南（Bilibili，灵泉laiy，2026-11-20）"
     url: https://www.bilibili.com/video/BV1uisp65EJG/
+  - title: "Prima Games 的 PC 与手柄操作表（英文，2024-07-10）"
+    url: https://primagames.com/tips/zenless-zone-zero-complete-controls-for-pc-controller
+  - title: "GameWith 的 PC 按键表（英文）"
+    url: https://gamewith.net/zenless-zone-zero/45972
+  - title: "GameWith 的极限支援攻略（英文）"
+    url: https://gamewith.net/zenless-zone-zero/46150
+  - title: "GameWith 的连携技攻略（英文）"
+    url: https://gamewith.net/zenless-zone-zero/46189
+  - title: "GameSkinny 的战斗基础与操作（英文）"
+    url: https://www.gameskinny.com/tips/zenless-zone-zero-combat-basics-and-controls/
+  - title: "3.2版本「她与她的隐秘往事」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "【绝区零】防御主C真有说法？克拉蕾值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料克拉蕾卡池攻略（Bilibili，梦轩dada，2026-09-09）"
+    url: https://www.bilibili.com/video/BV1q3Ys6mEYi/
 ---
+
+## 默认按键
+
+| 装置 | 普通攻击 | 特殊技、强化特殊技 | 终结技 | 闪避 | 下一位、上一位代理人 | 连携技：左、右 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 鼠标左键 | E | Q | 左 Shift 或鼠标右键 | 空格键、C | Q 或鼠标左键、E 或鼠标右键 |
+| PlayStation | □ | △ | R2 | ✕ | R1、L1 | L1、R1 |
+| Xbox | X | Y | RT | A | RB、LB | LB、RB |
+
+- 切换到某位代理人，是按空格键（下一位）或 C（上一位），直到该代理人上场。
+- 能量足够时按 E 是强化特殊技；喧响值达到 3,000 时可以按 Q。
+- 敌人出现金色闪光时，按空格键让下一位代理人以极限支援入场；极限支援或极限闪避成功后，按鼠标左键反击。红色闪光要闪避（[操作方法](/zh-cn/systems/controls/)）。
+- 鼠标中键取消连携技的选择。
+- A2、A3 是普通攻击的第二、第三段；EEE 是按三次 E。
 
 ## 音擎与驱动盘
 
@@ -49,6 +77,6 @@ sources:
 | 技巧 | 拥有 40 点及以上的呼噜能量、且敌人闪黄光或红光准备攻击时，先点按闪避触发极限闪避，再点按闪避闪到敌人身后，点按普通攻击打出一段大范围的爪痕攻击「绒爪穿刺」，消耗 40 点能量；这套操作要连贯，中间不能停留。 |
 | 技巧 | 创作者表示「绒爪穿刺」的伤害倍率很高，基本上仅次于猫又的终结技。 |
 | 技巧 | 实战中即使不闪避，只要呼噜能量达到 40 点，长按普通攻击也可以打出「绒爪穿刺」。 |
-| 技巧 | 想让猫又的输出收益最大化，就要尽可能打出闪避反击，或在队友放出强化特殊技后点按空白键切换到猫又，让其快速支援入场，从而叠上自身的被动。 |
+| 技巧 | 想让猫又的输出收益最大化，就要尽可能打出闪避反击，或在队友放出强化特殊技后点按空格键切换到猫又，让其快速支援入场，从而叠上自身的被动。 |
 | 理由 | 敌人失衡期间不要刻意使用「赤色之刃」（普通攻击第三段后长按、连续穿过敌人三次），打出正常的五段普通攻击就行。创作者的理由：三次加起来的倍率远低于普通攻击第四、五段的合计。 |
 | 技巧 | 技能加点：核心技需要点满；普通攻击、闪避、终结技在资源充足的情况下尽量都升满；支援技、特殊技需要升到 10 级以上。 |

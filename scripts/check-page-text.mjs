@@ -101,13 +101,27 @@ export function checkOpening(doc, id, fail) {
  * URLs; a link counts when it starts with one of them, so a timestamp may follow); its name is the
  * link text without a closing parenthesis. A table row that links another page of the section
  * (the index's list of topics) passes, and so does a list item that is nothing but such a link: the
- * judgments are on that page.
+ * judgments are on that page. A table or paragraph right under the heading of the default keys holds
+ * game facts of `systems/controls`, not a judgment: the section that links that page passes.
  */
 export function checkCommunity(doc, id, fail, sources) {
 	const content = doc.querySelector('main .sl-markdown-content');
 	if (!content) return;
+	// A name placeholder of claims.json ({char:X}) that reached the page was never resolved.
+	const left = content.textContent.match(/\{(?:char|arc|cart|op):[^}]*\}/);
+	if (left) fail(id, `community page: an unresolved placeholder: ${left[0]}`);
 	const own = (el) => [...el.querySelectorAll('a[href]')].filter((a) => sources.some((s) => a.getAttribute('href').startsWith(s)));
 	const section = /^\/(?:[^/]+\/)*community\/[^/]+\/$/;
+	const facts = /^\/(?:[^/]+\/)*systems\/controls\/$/;
+	// Whether the h2 section that starts here links the controls page.
+	const keys = (h2) => {
+		let el = h2.closest('.sl-heading-wrapper') || h2;
+		while ((el = el.nextElementSibling) && !el.matches('h2') && !el.querySelector('h2')) {
+			if ([...el.querySelectorAll('a[href]')].some((a) => facts.test(a.getAttribute('href')))) return true;
+		}
+		return false;
+	};
+	let inKeys = false;
 	// The names of the sources linked so far in the current h2 section.
 	let linked = [];
 	const names = (el) => {
@@ -118,8 +132,10 @@ export function checkCommunity(doc, id, fail, sources) {
 	for (const el of content.querySelectorAll('h2, table, li, p')) {
 		if (el.matches('h2')) {
 			linked = [];
+			inKeys = keys(el);
 			continue;
 		}
+		if (inKeys) continue;
 		if (el.closest('.facts, .answer, .agent-note') || el.matches('.answer, .agent-note')) continue;
 		if (el.matches('table')) {
 			const head = el.querySelector('thead tr');

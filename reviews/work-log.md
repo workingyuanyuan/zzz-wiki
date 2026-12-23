@@ -172,3 +172,10 @@ Who wrote what, who checked it, and how much was checked.
   - [Lunar] Semiluna: 282, no video found.
   - For comparison, Iridescent Starsong (Defense): 基础攻击力 713 on the in-game panel (`BV1H41kz9Ep2` 00:24). Same.
 - Checked by a second Claude Opus that wrote none of it, with its own script: all 106 W-Engines of `weapons.json` against the records, and all 530 rows of the page in five languages (header, Lv. 1 and Lv. 60 of both stats): 0 differences. In `records/w-engines.json` only the base stat's fields changed. No other page, `llms.txt` text or agent-eval question gives these values or calls them ATK, and no agent page adds a W-Engine's stats.
+
+## 2026-12-23: controls page and the default keys on the guide pages
+
+- Written by Claude Opus 5.6 (one session, no delegate): `systems/controls` in four languages (`zh-cn` by script), the default-key section at the top of the 64 agent guide pages (`KEYS` in `build_community.py`; no claim changed), the row on the home page, the note in `llms.txt`, five questions (q26 to q30). `check-page-text.mjs` is the copy of `nte-wiki`, which takes the default-key section as game facts. `to-zh-cn.py` writes mouse, controller, menu and icon in the mainland words, which also changed nine lines of older community pages (滑鼠 to 鼠标, 图示 to 图标).
+- Checked by the writer alone: the cells of the combat, movement and menu key tables against the lists and the 2.0 notice a second time, through a fetch tool (`SOURCES.md`, Controls). The combat keys rest on at least two guide sites that agree; the disagreements are on the page. The PC menu keys C, Q, B and F1 to F5, and Left Ctrl, rest on Prima Games of July 2024 alone; N, J, L, Tab, T and the controller's menu buttons on the 2.0 notice. No second reader has checked the page, and no settings screen of the game was seen.
+- Prose reader (Claude Opus 5.6, the writer, by the rubric): 444 new units, 9 flagged and rewritten, none accepted over a flag. Japanese and Korean were read by this model only.
+- Agent test: not run for the new questions.

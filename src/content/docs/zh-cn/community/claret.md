@@ -11,7 +11,33 @@ caveat: "每项数字都是创作者在该列条件下、于其所玩版本与�
 sources:
   - title: "【绝区零】防御主C真有说法？克拉蕾值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料克拉蕾卡池攻略（Bilibili，梦轩dada，2026-09-09）"
     url: https://www.bilibili.com/video/BV1q3Ys6mEYi/
+  - title: "Prima Games 的 PC 与手柄操作表（英文，2024-07-10）"
+    url: https://primagames.com/tips/zenless-zone-zero-complete-controls-for-pc-controller
+  - title: "GameWith 的 PC 按键表（英文）"
+    url: https://gamewith.net/zenless-zone-zero/45972
+  - title: "GameWith 的极限支援攻略（英文）"
+    url: https://gamewith.net/zenless-zone-zero/46150
+  - title: "GameWith 的连携技攻略（英文）"
+    url: https://gamewith.net/zenless-zone-zero/46189
+  - title: "GameSkinny 的战斗基础与操作（英文）"
+    url: https://www.gameskinny.com/tips/zenless-zone-zero-combat-basics-and-controls/
+  - title: "3.2版本「她与她的隐秘往事」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/166000
 ---
+
+## 默认按键
+
+| 装置 | 普通攻击 | 特殊技、强化特殊技 | 终结技 | 闪避 | 下一位、上一位代理人 | 连携技：左、右 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 鼠标左键 | E | Q | 左 Shift 或鼠标右键 | 空格键、C | Q 或鼠标左键、E 或鼠标右键 |
+| PlayStation | □ | △ | R2 | ✕ | R1、L1 | L1、R1 |
+| Xbox | X | Y | RT | A | RB、LB | LB、RB |
+
+- 切换到某位代理人，是按空格键（下一位）或 C（上一位），直到该代理人上场。
+- 能量足够时按 E 是强化特殊技；喧响值达到 3,000 时可以按 Q。
+- 敌人出现金色闪光时，按空格键让下一位代理人以极限支援入场；极限支援或极限闪避成功后，按鼠标左键反击。红色闪光要闪避（[操作方法](/zh-cn/systems/controls/)）。
+- 鼠标中键取消连携技的选择。
+- A2、A3 是普通攻击的第二、第三段；EEE 是按三次 E。
 
 ## 抽取与意象影画
 
@@ -56,7 +82,7 @@ sources:
 | 成员 | [克拉蕾](/zh-cn/agents/claret/) + [珂蕾妲](/zh-cn/agents/koleda/)或[诺姆](/zh-cn/agents/norma/)或[琉音](/zh-cn/agents/dialyn/)或[莱卡恩](/zh-cn/agents/lycaon/) + [丽娜](/zh-cn/agents/rina/) |
 | 备注 | 洛克茜上线前的最佳配队；没有珂蕾妲可换 0+1 的诺姆或琉音，优先诺姆；两位都没有就让莱卡恩顶上 |
 | 出招顺序 | 危局：开局丽娜 A 一下空气，切克拉蕾放强化特殊技进入状态，普通攻击至第三段后用 A3 技巧站场输出；打完第一轮后再按 E 进入强化状态，之后切珂蕾妲普通攻击，在 A2 和 A4 时接强化特殊技，最大化失衡效率，一直站场到敌人失衡。 |
-| 出招顺序 | 珂蕾妲打开连携窗口后选克拉蕾，按滑鼠中键取消，再切丽娜放强化特殊技打开连携窗口，再连携克拉蕾；克拉蕾放终结技，长按特殊技不松手打出两段强化特殊技，再长按普通攻击接 A3 把残痕消耗光，剩下的失衡时间持续普通攻击，有残痕就按特殊技消耗；之后切丽娜补 buff，回到开头的循环。 |
+| 出招顺序 | 珂蕾妲打开连携窗口后选克拉蕾，按鼠标中键取消，再切丽娜放强化特殊技打开连携窗口，再连携克拉蕾；克拉蕾放终结技，长按特殊技不松手打出两段强化特殊技，再长按普通攻击接 A3 把残痕消耗光，剩下的失衡时间持续普通攻击，有残痕就按特殊技消耗；之后切丽娜补 buff，回到开头的循环。 |
 | 出招顺序 | 防卫战开局有小怪：丽娜 A 完空气、克拉蕾强化特殊技进入状态后，切珂蕾妲普通攻击 A2＋强化特殊技让小怪失衡，再接克拉蕾连携；较脆的小怪一套就清掉，较肉的就让克拉蕾站场反复打 A3。大怪出来后流程和危局一样，只是防卫战抢时间，克拉蕾有终结技就放，不用特意攒到失衡期。 |
 | 技巧 | 要是没有丽娜，两个位置换成珂蕾妲和琉音／诺姆二选一，组成双击破队伍；但说实话尽量还是给丽娜。 |
 

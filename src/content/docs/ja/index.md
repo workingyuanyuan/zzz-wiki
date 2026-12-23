@@ -58,6 +58,7 @@ sources:
 | [用語集](/ja/glossary/) | 51語、5言語 |
 | [変調](/ja/systems/signal-search/) |  |
 | [サーバーと時間](/ja/systems/servers-and-time/) |  |
+| [操作方法](/ja/systems/controls/) |  |
 | [戦闘メカニクス](/ja/systems/combat/) |  |
 | [ドライバディスクのステータス](/ja/systems/drive-disc-stats/) |  |
 | [コミュニティ攻略](/ja/community/) |  |
