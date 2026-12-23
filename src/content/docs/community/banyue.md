@@ -11,7 +11,35 @@ caveat: "Every figure is the creator's own estimate under the conditions in its 
 sources:
   - title: "【绝区零】机制超复杂！但强度堪忧？值不值得抽？般岳保姆级攻略！配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 2.4 版本卡池 (Bilibili, 梦轩dada, 2025-12-17)"
     url: https://www.bilibili.com/video/BV1FTqGBoE2A/
+  - title: "Prima Games, controls for PC and controller, 2024-07-10"
+    url: https://primagames.com/tips/zenless-zone-zero-complete-controls-for-pc-controller
+  - title: "GameWith, PC key list"
+    url: https://gamewith.net/zenless-zone-zero/45972
+  - title: "GameWith, Perfect Assist guide"
+    url: https://gamewith.net/zenless-zone-zero/46150
+  - title: "GameWith, Chain Attack guide"
+    url: https://gamewith.net/zenless-zone-zero/46189
+  - title: "GameSkinny, combat basics and controls"
+    url: https://www.gameskinny.com/tips/zenless-zone-zero-combat-basics-and-controls/
+  - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
+    url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "【绝区零】防御主C真有说法？克拉蕾值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料克拉蕾卡池攻略 (Bilibili, 梦轩dada, 2026-09-09)"
+    url: https://www.bilibili.com/video/BV1q3Ys6mEYi/
 ---
+
+## Default keys
+
+| Device | Basic Attack | Special Attack, EX Special Attack | Ultimate | Dodge | Next, previous agent | Chain Attack: left, right |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Left click | E | Q | Left Shift or right click | Space, C | Q or left click, E or right click |
+| PlayStation | □ | △ | R2 | ✕ | R1, L1 | L1, R1 |
+| Xbox | X | Y | RT | A | RB, LB | LB, RB |
+
+- To switch to an agent, press Space (next) or C (previous) until that agent is on the field.
+- E gives the EX Special Attack when the agent has enough Energy (Adrenaline for Rupture agents), and Q works at 3,000 Decibels.
+- When the enemy flashes gold, Space brings in the next agent with a Perfect Assist; after it or a Perfect Dodge, left click counters. A Defensive Assist cannot answer a red flash: dodge ([Controls](/systems/controls/)).
+- Middle click cancels the choice of a Chain Attack.
+- A2 and A3 are the second and third hit of the Basic Attack combo, and EEE is E three times.
 
 ## Pulls and Mindscape Cinema
 

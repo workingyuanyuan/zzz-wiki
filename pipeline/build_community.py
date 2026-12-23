@@ -314,6 +314,66 @@ def table(head, rows):
     return '\n'.join(out) + '\n'
 
 
+# The default keys that open every guide page, so that one page is enough to go from an order of
+# skills to the keys. The facts are those of systems/controls.md, where every key and its sources
+# are; a change there is made here too.
+KEY_SOURCES = [  # their titles in each language are read from the controls page's source list
+    'https://primagames.com/tips/zenless-zone-zero-complete-controls-for-pc-controller', 'https://gamewith.net/zenless-zone-zero/45972',
+    'https://gamewith.net/zenless-zone-zero/46150', 'https://gamewith.net/zenless-zone-zero/46189',
+    'https://www.gameskinny.com/tips/zenless-zone-zero-combat-basics-and-controls/', 'https://zenless.hoyoverse.com/en-us/news/166000',
+    'https://www.bilibili.com/video/BV1q3Ys6mEYi/']
+KEYS = {
+    'en': dict(title='Default keys', head=['Device', 'Basic Attack', 'Special Attack, EX Special Attack', 'Ultimate', 'Dodge', 'Next, previous agent', 'Chain Attack: left, right'],
+               tap='Left click', dodge='Left Shift or right click', swap='Space, C', chain='Q or left click, E or right click', sep=', ',
+               notes=[
+                   'To switch to an agent, press Space (next) or C (previous) until that agent is on the field.',
+                   'E gives the EX Special Attack when the agent has enough Energy (Adrenaline for Rupture agents), and Q works at 3,000 Decibels.',
+                   'When the enemy flashes gold, Space brings in the next agent with a Perfect Assist; after it or a Perfect Dodge, left click counters. A Defensive Assist cannot answer a red flash: dodge ([Controls](/systems/controls/)).',
+                   'Middle click cancels the choice of a Chain Attack.',
+                   'A2 and A3 are the second and third hit of the Basic Attack combo, and EEE is E three times.']),
+    'zh-tw': dict(title='預設按鍵', head=['裝置', '普通攻擊', '特殊技、強化特殊技', '終結技', '閃避', '下一位、上一位代理人', '連攜技：左、右'],
+                  tap='滑鼠左鍵', dodge='左 Shift 或滑鼠右鍵', swap='空白鍵、C', chain='Q 或滑鼠左鍵、E 或滑鼠右鍵', sep='、',
+                  notes=[
+                      '切換到某位代理人，是按空白鍵（下一位）或 C（上一位），直到該代理人上場。',
+                      '能量（命破代理人是閃能）足夠時按 E 是強化特殊技；喧響值達到 3,000 時可以按 Q。',
+                      '敵人出現金色閃光時，按空白鍵讓下一位代理人以極限支援入場；極限支援或極限閃避成功後，按滑鼠左鍵反擊。紅色閃光無法用招架支援應對，要閃避（[操作方法](/zh-tw/systems/controls/)）。',
+                      '滑鼠中鍵取消連攜技的選擇。',
+                      'A2、A3 是普通攻擊的第二、第三段；EEE 是按三次 E。']),
+    'ja': dict(title='初期設定のキー', head=['機器', '通常攻撃', '特殊スキル、強化特殊スキル', '終結スキル', '回避', '次、前のエージェント', '連携スキル：左、右'],
+               tap='左クリック', dodge='左Shiftまたは右クリック', swap='スペース、C', chain='Qまたは左クリック、Eまたは右クリック', sep='、',
+               notes=[
+                   'あるエージェントに交代するには、そのエージェントが場に出るまでスペース（次）かC（前）を押す。',
+                   'エネルギー（命破のエージェントはアドレナリン）が足りていればEは強化特殊スキルになり、Qはデシベル値3,000で使える。',
+                   '敵に金色の閃光が出たら、スペースで次のエージェントが極限支援で登場する。極限支援か極限回避に成功した後は左クリックで反撃する。赤色の閃光はパリィ支援で対応できないので回避する（[操作方法](/ja/systems/controls/)）。',
+                   'マウス中ボタンで連携スキルの選択を取り消す。',
+                   'A2、A3は通常攻撃の2段目、3段目、EEEはEを3回押すこと。']),
+    'ko': dict(title='기본 조작키', head=['기기', '일반 공격', '특수 스킬, 강화 특수 스킬', '궁극기', '회피', '다음, 이전 에이전트', '콤보 스킬: 왼쪽, 오른쪽'],
+               tap='좌클릭', dodge='왼쪽 Shift 또는 우클릭', swap='스페이스 바, C', chain='Q 또는 좌클릭, E 또는 우클릭', sep=', ',
+               notes=[
+                   '어떤 에이전트로 교체하려면 그 에이전트가 필드에 나올 때까지 스페이스 바(다음)나 C(이전)를 누른다.',
+                   '에너지(명파 에이전트는 기운)가 충분하면 E는 강화 특수 스킬이 되고, Q는 데시벨 3,000에서 쓸 수 있다.',
+                   '적에게 금빛 알림이 뜨면 스페이스 바로 다음 에이전트가 극한 지원으로 등장한다. 극한 지원이나 극한 회피에 성공한 뒤에는 좌클릭으로 반격한다. 붉은빛 알림은 패링 지원으로 대응할 수 없으므로 회피한다([조작법](/ko/systems/controls/)).',
+                   '마우스 가운데 버튼은 콤보 스킬의 선택을 취소한다.',
+                   'A2, A3는 일반 공격의 2단계, 3단계이고, EEE는 E를 세 번 누르는 것이다.']),
+}
+
+
+def key_section(lang):
+    """The default keys of the actions a guide names: one row per device."""
+    k = KEYS[lang]
+    rows = [['PC', k['tap'], 'E', 'Q', k['dodge'], k['swap'], k['chain']],
+            ['PlayStation', '□', '△', 'R2', '✕', k['sep'].join(('R1', 'L1')), k['sep'].join(('L1', 'R1'))],
+            ['Xbox', 'X', 'Y', 'RT', 'A', k['sep'].join(('RB', 'LB')), k['sep'].join(('LB', 'RB'))]]
+    return [f"## {k['title']}", '', table(k['head'], rows), *[f'- {x}' for x in k['notes']], '']
+
+
+def key_sources(lang):
+    """[(title, url)] of KEY_SOURCES as the controls page of that language lists them."""
+    text = open(os.path.join(DOCS, PREFIX[lang] + 'systems/controls.md'), encoding='utf-8').read()
+    found = {u: json.loads(t) for t, u in re.findall(r'^  - title: (".+")\n    url: (\S+)$', text, re.M)}
+    return [(found[u], u) for u in KEY_SOURCES]
+
+
 def main():
     sources = {s['id']: s for s in load('community/sources.json')['sources']}
     path = os.path.join(REC, 'community', 'claims.json')
@@ -419,12 +479,15 @@ def main():
                 dates=(one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1])),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
 
-        def front(title, desc, appl, caveat, srcs, aliases):
+        def front(title, desc, appl, caveat, srcs, aliases, keys=False):
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}', 'aliases:']
             fm += [f'  - {yaml_str(a)}' for a in aliases if a != title]
             fm += [f'appliesTo: {yaml_str(appl)}', f"lastVerified: {max(s['read'] for s in srcs)}", f'caveat: {yaml_str(caveat)}', 'sources:']
             for s in srcs:
                 fm += [f"  - title: {yaml_str(t['src_title'].format(title=s['title'], platform=s['platform'], creator=who(s), date=s['published']))}", f"    url: {s['url']}"]
+            for title_, url in key_sources(lang) if keys else []:
+                if url not in {s['url'] for s in srcs}:
+                    fm += [f'  - title: {yaml_str(title_)}', f'    url: {url}']
             return fm + ['---', '']
 
         def write(rel, fm, body):
@@ -531,8 +594,8 @@ def main():
             desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC[k][lang] for k in shown))
             if len(desc) > DESC_MAX[lang]:  # a long name: the topics' short words (root AGENTS.md, description)
                 desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC_SHORT[k][lang] for k in shown))
-            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
-            write(f'{subj}.md', fm, '\n'.join(body))
+            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)), keys=True)
+            write(f'{subj}.md', fm, '\n'.join(key_section(lang) + body))
             for s in srcs:
                 shown_srcs[s['id']] = s
             if subj not in guide_pages:

@@ -58,6 +58,7 @@ sources:
 | [Glossary](/glossary/) | 51 terms in five languages |
 | [Signal Search](/systems/signal-search/) |  |
 | [Servers and time](/systems/servers-and-time/) |  |
+| [Controls](/systems/controls/) |  |
 | [Combat mechanics](/systems/combat/) |  |
 | [Drive Disc stats](/systems/drive-disc-stats/) |  |
 | [Community guides](/community/) |  |

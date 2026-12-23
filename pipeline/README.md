@@ -19,6 +19,8 @@ Scripts that read the sources into `cache/` (not committed), write the records i
 | 6b | `python3 -I pipeline/build_community.py` | `community/` in four languages from `records/community/`, `src/community-guides.json` (`--check <claims.json>` validates claims, writes nothing) |
 | 7 | `uv run -q --with opencc-python-reimplemented scripts/to-zh-cn.py` | every `zh-cn` page |
 
+Every guide page of an agent opens with the default keys (`KEYS`, `key_section` in `build_community.py`), so that one page is enough to go from an order of skills to the keys. They repeat `systems/controls`, which is hand-written and holds the sources: change both together. `checkCommunity` takes that section as game facts because it links the controls page.
+
 The launch sets come from `records/launch-discs.json` (read once in a browser, see `SOURCES.md`). Recheck a stage against both named sets, including the pairs on the Japanese entries. The page generator checks set names against ids and refuses duplicate releases. For the enemy version column, step 5d also needs the version notices in all four editions. It matches whole names only on lines that add enemies. Check 18 compares both launch tables and the enemy rows with the records.
 
 An aggregate card must open a single entry during the click. Delayed opens cannot be attributed to a card. Check the number and names of entries in each edition against the previous reading before importing, including when only refreshing enemies. The enemy page uses the earliest of the five enemy reading dates (the file's start date for older readings), independently of the agent pages.

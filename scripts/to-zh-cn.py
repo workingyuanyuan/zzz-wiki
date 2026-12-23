@@ -134,6 +134,11 @@ VOC = [
     ('驅動光碟', '驱动盘'), ('機率', '概率'), ('伺服器', '服务器'), ('透過', '通过'), ('介面', '界面'),
     ('資訊', '信息'), ('網路', '网络'), ('預設', '默认'), ('帳號', '账号'), ('登入', '登录'), ('自訂', '自定义'),
     ('晶片', '芯片'),  # HoYoWiki's zh-cn edition: 基础物理芯片 for 基礎物理晶片
+    # Devices and key names (systems/controls and the default keys of the guide pages)
+    ('滑鼠游標', '鼠标光标'), ('滑鼠巨集', '鼠标宏'), ('滑鼠', '鼠标'), ('空白鍵', '空格键'), ('觸碰板', '触摸板'), ('的圖示為', '的图示为'), ('圖示', '图标'), ('私訊', '私信'),
+    ('快速手冊', '快捷手册'),  # the zh-cn edition of notice 126739
+    (' 裝置 ', ' 设备 '), ('自身的量表', '自身的资源条'), ('依序打出', '依次打出'), ('依序按下', '依次按下'),
+    ('設定選單', '设置菜单'), ('選單', '菜单'), ('按鍵設定', '按键设置'), ('「設定」', '「设置」'), ('內有設定', '内有设置'),
 ]
 
 
@@ -176,6 +181,7 @@ FIXES = {
 def conv(s, rel=''):
     for a, b in VOC + (GAME_TERMS_COMMUNITY if rel.startswith('community/') else GAME_TERMS):
         s = s.replace(a, b)
+    s = re.sub('(?<![先伸脫破])手把', '手柄', s)  # a controller, not 手 + 把 (伸手把…, 先手把…)
     # A Simplified source title keeps its 么: read as a Traditional character, OpenCC turns it into 幺.
     return re.sub('(?<=[怎什那这多要])幺', '么', cc.convert(s))
 

@@ -58,6 +58,7 @@ sources:
 | [用语对照](/zh-cn/glossary/) | 51 个用语，五种语言 |
 | [调频](/zh-cn/systems/signal-search/) |  |
 | [服务器与时间](/zh-cn/systems/servers-and-time/) |  |
+| [操作方法](/zh-cn/systems/controls/) |  |
 | [战斗机制](/zh-cn/systems/combat/) |  |
 | [驱动盘属性](/zh-cn/systems/drive-disc-stats/) |  |
 | [社群攻略](/zh-cn/community/) |  |

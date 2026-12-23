@@ -12,7 +12,35 @@ caveat: "どの数値も、投稿者がその行の条件で、プレイした�
 sources:
   - title: "【绝区零】卢西娅复刻攻略！仪玄，伊德海莉，般岳的最佳队友！（Bilibili、粥粥的终极理解、2026-05-06）"
     url: https://www.bilibili.com/video/BV1v7RvBFEyP/
+  - title: "Prima GamesのPCとコントローラーの操作表（英語、2024-07-10）"
+    url: https://primagames.com/tips/zenless-zone-zero-complete-controls-for-pc-controller
+  - title: "GameWithのPCキー一覧（英語）"
+    url: https://gamewith.net/zenless-zone-zero/45972
+  - title: "GameWithの極限支援攻略（英語）"
+    url: https://gamewith.net/zenless-zone-zero/46150
+  - title: "GameWithの連携スキル攻略（英語）"
+    url: https://gamewith.net/zenless-zone-zero/46189
+  - title: "GameSkinnyの戦闘の基本と操作（英語）"
+    url: https://www.gameskinny.com/tips/zenless-zone-zero-combat-basics-and-controls/
+  - title: "Ver.3.2「秘密と、過去と、彼女たちと」アップデート詳細"
+    url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "【绝区零】防御主C真有说法？克拉蕾值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料克拉蕾卡池攻略（Bilibili、梦轩dada、2026-09-09）"
+    url: https://www.bilibili.com/video/BV1q3Ys6mEYi/
 ---
+
+## 初期設定のキー
+
+| 機器 | 通常攻撃 | 特殊スキル、強化特殊スキル | 終結スキル | 回避 | 次、前のエージェント | 連携スキル：左、右 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 左クリック | E | Q | 左Shiftまたは右クリック | スペース、C | Qまたは左クリック、Eまたは右クリック |
+| PlayStation | □ | △ | R2 | ✕ | R1、L1 | L1、R1 |
+| Xbox | X | Y | RT | A | RB、LB | LB、RB |
+
+- あるエージェントに交代するには、そのエージェントが場に出るまでスペース（次）かC（前）を押す。
+- エネルギー（命破のエージェントはアドレナリン）が足りていればEは強化特殊スキルになり、Qはデシベル値3,000で使える。
+- 敵に金色の閃光が出たら、スペースで次のエージェントが極限支援で登場する。極限支援か極限回避に成功した後は左クリックで反撃する。赤色の閃光はパリィ支援で対応できないので回避する（[操作方法](/ja/systems/controls/)）。
+- マウス中ボタンで連携スキルの選択を取り消す。
+- A2、A3は通常攻撃の2段目、3段目、EEEはEを3回押すこと。
 
 ## 入手と心象映画
 

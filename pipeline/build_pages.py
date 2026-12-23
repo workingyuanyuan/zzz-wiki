@@ -1759,6 +1759,7 @@ def home(lang):
 EXTRA_HOME = [
     ('systems/signal-search', {EN: 'Signal Search', ZH: '調頻', JA: '変調', KO: '변조'}),
     ('systems/servers-and-time', {EN: 'Servers and time', ZH: '伺服器與時間', JA: 'サーバーと時間', KO: '서버와 시간'}),
+    ('systems/controls', None),
     ('systems/combat', None),
     ('systems/drive-disc-stats', None),
     ('community', {EN: 'Community guides', ZH: '社群攻略', JA: 'コミュニティ攻略', KO: '커뮤니티 공략'}),

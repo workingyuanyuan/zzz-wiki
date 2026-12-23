@@ -11,7 +11,35 @@ caveat: "每项数字都是创作者在该列条件下、于其所玩版本与�
 sources:
   - title: "【绝区零】月城柳喂饭级攻略！2.1版本最新解析！配队|实战论|养成|影画一网打尽（Bilibili，粥粥的终极理解，2025-08-06）"
     url: https://www.bilibili.com/video/BV13atwz7EDH/
+  - title: "Prima Games 的 PC 与手柄操作表（英文，2024-07-10）"
+    url: https://primagames.com/tips/zenless-zone-zero-complete-controls-for-pc-controller
+  - title: "GameWith 的 PC 按键表（英文）"
+    url: https://gamewith.net/zenless-zone-zero/45972
+  - title: "GameWith 的极限支援攻略（英文）"
+    url: https://gamewith.net/zenless-zone-zero/46150
+  - title: "GameWith 的连携技攻略（英文）"
+    url: https://gamewith.net/zenless-zone-zero/46189
+  - title: "GameSkinny 的战斗基础与操作（英文）"
+    url: https://www.gameskinny.com/tips/zenless-zone-zero-combat-basics-and-controls/
+  - title: "3.2版本「她与她的隐秘往事」更新公告"
+    url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "【绝区零】防御主C真有说法？克拉蕾值不值得抽？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料克拉蕾卡池攻略（Bilibili，梦轩dada，2026-09-09）"
+    url: https://www.bilibili.com/video/BV1q3Ys6mEYi/
 ---
+
+## 默认按键
+
+| 设备 | 普通攻击 | 特殊技、强化特殊技 | 终结技 | 闪避 | 下一位、上一位代理人 | 连携技：左、右 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 鼠标左键 | E | Q | 左 Shift 或鼠标右键 | 空格键、C | Q 或鼠标左键、E 或鼠标右键 |
+| PlayStation | □ | △ | R2 | ✕ | R1、L1 | L1、R1 |
+| Xbox | X | Y | RT | A | RB、LB | LB、RB |
+
+- 切换到某位代理人，是按空格键（下一位）或 C（上一位），直到该代理人上场。
+- 能量（命破代理人是闪能）足够时按 E 是强化特殊技；喧响值达到 3,000 时可以按 Q。
+- 敌人出现金色闪光时，按空格键让下一位代理人以极限支援入场；极限支援或极限闪避成功后，按鼠标左键反击。红色闪光无法用招架支援应对，要闪避（[操作方法](/zh-cn/systems/controls/)）。
+- 鼠标中键取消连携技的选择。
+- A2、A3 是普通攻击的第二、第三段；EEE 是按三次 E。
 
 ## 抽取与意象影画
 
@@ -107,7 +135,7 @@ sources:
 
 |  | [粥粥的终极理解](https://www.bilibili.com/video/BV13atwz7EDH/) |
 | --- | --- |
-| 技巧 | 强化特殊技释放后会给全队和自己 15 秒的 buff，剩余时间显示在柳头像下方的图示上，所以感觉差不多到 15 秒了，就长按一次强化特殊技。 |
+| 技巧 | 强化特殊技释放后会给全队和自己 15 秒的 buff，剩余时间显示在柳头像下方的图标上，所以感觉差不多到 15 秒了，就长按一次强化特殊技。 |
 | 技巧 | 一般情况下都是在敌人电异常条快打满或已经打满后，立即释放柳的强化特殊技；创作者的理由：结算得越早，打出的极性紊乱伤害越高。可能有个特例：如果敌人有另一位异常的弱点，并且另一个异常面板足够好，那么用强化特殊技结算另一个异常的伤害可能会更高，但这不绝对；也要注意触发另一个异常后，柳要尽早释放强化特殊技。 |
 | 技巧 | 柳有两套普通攻击模组，需要每 8 秒内切换一次（长按强化特殊技或短按特殊技）才能续上左上角两个红蓝菱形的 buff；战斗开始前看柳只有一个 buff，就可以提前在场外释放一次特殊技，战斗中则要在强化特殊技之间适当穿插特殊技。 |
 | 技巧 | 特殊技的最佳释放时机是在一整套普通攻击完整打完后：第一套普通攻击模组看到穿过敌人、打出下砸动作时，说明一套普通攻击打完；另一套是穿过敌人后回身横着挥砍；建议到训练场练一下，主要是认清两种模组的最后一段普通攻击。 |
