@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "2.8 버전 「뉴: 에리두의 일몰」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "생일 축하해, 프로미아 | 뭐니 뭐니 해도"
+    url: https://zenless.hoyoverse.com/en-us/news/168466
   - title: "프로미아 캐릭터 플레이 「치명적인 경매품」 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/163837
   - title: "에이전트 파일 | 프로미아"
@@ -59,6 +61,7 @@ sources:
 | 속성 | 얼음 |
 | 특성 | 이상 |
 | 진영 | 크람푸스의 검은 가지 |
+| 생일 | 12월 23일 |
 | 전용 W-엔진 | [삭월에 끊어지는 서리](/ko/w-engines/) |
 | 추가 버전 | [2.8 버전](/ko/versions/2-8/) |
 | 획득 방법 | 독점 채널(한정) |

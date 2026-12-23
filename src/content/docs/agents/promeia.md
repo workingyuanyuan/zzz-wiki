@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Version 2.8 \"New: Eridan Sunset\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "Happy Birthday, Promeia | A Present for Who Else but Me"
+    url: https://zenless.hoyoverse.com/en-us/news/168466
   - title: "Promeia Character Demo - \"Fatal Auction\" | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/163837
   - title: "Agent Record | Promeia"
@@ -59,6 +61,7 @@ sources:
 | Attribute | Ice |
 | Specialty | Anomaly |
 | Faction | Krampus Compliance Authority |
+| Birthday | December 23 |
 | Signature W-Engine | [Frostfall Sickle](/w-engines/) |
 | Added in | [Version 2.8](/versions/2-8/) |
 | Obtained | Exclusive Channels (limited) |

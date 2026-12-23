@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Ver.2.8「新・エリー都の落日」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "ハッピーバースデー、プロメイア丨唯一無二のお似合い"
+    url: https://zenless.hoyoverse.com/en-us/news/168466
   - title: "プロメイア エキシビション「処刑人に値をつける者は」 | ゼンレスゾーンゼロ"
     url: https://zenless.hoyoverse.com/en-us/news/163837
   - title: "【キャラクター紹介】エージェントファイル丨プロメイア"
@@ -59,6 +61,7 @@ sources:
 | 属性 | 氷 |
 | 特性 | 異常 |
 | 陣営 | クランプスの黒枝 |
+| 誕生日 | 12月23日 |
 | モチーフ音動機 | [フロスト・クレセント](/ja/w-engines/) |
 | 実装バージョン | [Ver.2.8](/ja/versions/2-8/) |
 | 入手方法 | 独占チャンネル（限定） |

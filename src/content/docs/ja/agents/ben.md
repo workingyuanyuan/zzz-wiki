@@ -42,6 +42,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127527
   - title: "ハッピーバースデー、ベン｜これで勝ち確だな！"
     url: https://zenless.hoyoverse.com/en-us/news/161613
+  - title: "ハッピーバースデー、ベン丨良き日の決算"
+    url: https://zenless.hoyoverse.com/en-us/news/168465
   - title: "HoYoWiki：ベン（英語版）"
     url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=en-us
   - title: "HoYoWiki：ベン（繁体字中国語版）"

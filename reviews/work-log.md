@@ -198,3 +198,9 @@ Who wrote what, who checked it, and how much was checked.
 - Prose reader (Claude, the writer, by the rubric): 215 new units, 0 flagged in the final reading; one sentence that pointed at the table below it was rewritten before. `pnpm verify` passed. Agent test: not run for the new questions.
 - Checked by a second Claude session (2026-12-23), every source opened again except the Bilibili comment and the NGA threads, every worked number recomputed by a separate script. The DEF formula holds: any one of the 14 Tyrfing numbers gives a base DEF of 36 and predicts the other 13, and the same 36 fits the source's 14 Fire numbers with one multiplier. Corrected in five languages: how the 36 is obtained, DMG taken (the guides disagree), the ATK evidence, decimals (two tests), the separate factor of some attacks; added the ATK of Soldier 11 and the CRIT rule of Sharp DMG (three sources agree). No measured Sheer DMG number was found.
 - Prose reader (the same second session, by the rubric): one sentence that pointed below was rewritten, then 0 flagged. `pnpm verify` passed. Agent test: not run for the new questions.
+
+## 2026-12-24: birthday posts of 2026-12-23
+
+- Unattended upstream run (Claude Opus 5.6), by the pipeline, no text written by hand: Promeia's birthday (December 23, post 168466) and the third birthday post of Ben (168465, the same day as the earlier two) in `records/agents.json` and the two agent pages, five languages. No other generated page changed.
+- Checked by a script apart from the pipeline: both posts read again from the content API in five editions, title and date against the record, the post's address on each page: 10 of 10 agree. No second model read the change.
+- Prose reader: 0 new units.
