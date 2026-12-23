@@ -70,7 +70,7 @@ Move `commit`, `commit_full`, `date` and `game_version` in `records/pins.json` t
 
 1. Set `lastVerified` of each page that was read again.
 2. `pnpm upstream --write`, then `pnpm upstream` until no line is left, then `pnpm verify`.
-3. What goes live by itself is named in `../WATCH.md`: a diff that touches only `upstream/manifest.json`, or that only replaces a cited notice URL that is gone with one on the same host. Everything else waits for the owner's Merge.
+3. What goes live by itself is named in `../WATCH.md`: a diff that touches only `upstream/manifest.json`, or that only replaces a cited notice URL that is gone with one on the same host. `../WATCH.md` also says which other pull requests the scheduled review merges and which wait for the owner's Merge.
 
 `--write` records every notice read as known and every cited notice as it is now: run it after the pages agree with them. It cannot hide a passed caveat date or new game data: those are read from the pages and the pin.
 
@@ -80,4 +80,4 @@ Move `commit`, `commit_full`, `date` and `game_version` in `records/pins.json` t
 
 ## Unattended runs and schedule
 
-`../site-watch.sh` runs this command every day and, when it reports a line, has an agent follow this file on a pull request (`../WATCH.md`); `upstream/unattended.json` names the automatic and version lines. `.github/workflows/upstream.yml` also runs it every day and by hand (`gh workflow run upstream.yml`): a difference on the default branch opens one issue labelled `upstream`, later runs update it and close it when no difference is left. GitHub stops scheduled workflows in a public repository after 60 days without activity; `gh workflow enable upstream.yml` starts them again.
+`../site-watch.sh` runs this command every day and, when it reports a line, has an agent follow this file on a pull request (`../WATCH.md`); `upstream/unattended.json` names the automatic and version lines. `.github/workflows/upstream.yml` makes the same check on GitHub, with an issue labelled `upstream`. It is disabled while the daily watch runs this site's upstream stage, which tracks the check in an issue of its own (`../WATCH.md`, The runner); leave it disabled as long as that stage exists.
