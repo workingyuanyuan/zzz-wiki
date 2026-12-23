@@ -88,6 +88,7 @@ export const LLMS_NOTES = {
 		notes: [
 			"A Signal Search channel or event that starts \"after the update\" opens when the update maintenance ends; the maintenance starts at 06:00 UTC+8 on every server at once and takes about five hours. End times written as server time are counted on each server's own clock, so they fall at different moments by region. The Japanese and Korean notices write them as the Asia server's clock in JST or KST (14:59 server time becomes 15:59 JST). Pages give the dates and never say what is open now.",
 			"What to press is on /systems/controls/: the default keys (PC: left click Basic Attack, E Special Attack, Q Ultimate, Left Shift or right click Dodge, Space next agent, C previous agent), what a gold or a red flash means, and the abbreviations of guides (A3, EEE, 双连携). The keys are read from guide sites and the official update notices, not from game data.",
+			"The damage formula of a hit, enemy DEF and worked examples are on /systems/combat/. It rests on players' tests and guides, not on game data. A Lv. 60 attacker keeps about 46% of the damage against common boss DEF; Sheer DMG ignores enemy DEF.",
 			"Facts are those of the global service (zenless.hoyoverse.com). The mainland China service is not covered; Simplified Chinese names come from the game data.",
 			"An agent or W-Engine is listed only once an official notice or the official Signal Search details show it obtainable. Agents shown in trailers, livestreams or test servers are not on any page, even when a notice already names them.",
 			"One agent has five spellings: English (Ellen), Traditional Chinese (艾蓮), Simplified Chinese (艾莲), Japanese (エレン) and Korean (엘렌), plus a full name (Ellen Joe). Notices sometimes use the full name (星見雅 for Miyabi). Page addresses use the lower-case English name. An official notice has one id in every language: /en-us/news/<id>, /zh-tw/news/<id>, /ja-jp/news/<id>, /ko-kr/news/<id>.",
@@ -108,6 +109,7 @@ export const LLMS_NOTES = {
 		notes: [
 			"寫著「版本更新後」開始的調頻頻道與活動，在更新維護結束時開放；維護在各伺服器同時於 06:00（UTC+8）開始，約需 5 小時。寫成伺服器時間的結束時間依各伺服器自己的時鐘計算，不同地區的實際時刻不同。日文與韓文公告把它們寫成 Asia 伺服器的時間並換成 JST 或 KST（伺服器時間 14:59 寫成 15:59 JST）。頁面只給日期，不說現在開放什麼。",
 			"要按哪個鍵看 /zh-tw/systems/controls/：預設按鍵（PC：滑鼠左鍵普通攻擊、E 特殊技、Q 終結技、左 Shift 或滑鼠右鍵閃避、空白鍵下一位代理人、C 上一位代理人）、金色與紅色閃光的意思，以及攻略縮寫（A3、EEE、雙連攜）。按鍵讀自攻略網站與官方更新說明，不是遊戲資料。",
+			"一次命中的傷害公式、敵人防禦力與計算實例在 /zh-tw/systems/combat/，依據是玩家實測與攻略，不是遊戲資料。60 級攻擊方打常見首領的防禦力，傷害約剩 46%；貫穿傷害無視敵人防禦力。",
 			"內容以國際服 (zenless.hoyoverse.com) 為準，不含中國大陸服；簡體中文名稱取自遊戲資料。",
 			"代理人與音擎要等官方公告或官方調頻詳情顯示可以取得才列入。預告、直播或測試服出現的代理人不在任何頁面上，即使公告已提到名字。",
 			"一名代理人有五種寫法：英文 (Ellen)、繁體中文 (艾蓮)、簡體中文 (艾莲)、日文 (エレン)、韓文 (엘렌)，另有全名 (艾蓮·喬)。公告有時用全名（雅寫成星見雅）。頁面網址使用小寫英文名稱。同一則官方公告在各語言用同一個 id：/en-us/news/<id>、/zh-tw/news/<id>、/ja-jp/news/<id>、/ko-kr/news/<id>。",
@@ -128,6 +130,7 @@ export const LLMS_NOTES = {
 		notes: [
 			"写着「版本更新后」开始的调频频道与活动，在更新维护结束时开放；维护在各服务器同时于 06:00（UTC+8）开始，约需 5 小时。写成服务器时间的结束时间依各服务器自己的时钟计算，不同地区的实际时刻不同。日文与韩文公告把它们写成 Asia 服务器的时间并换成 JST 或 KST（服务器时间 14:59 写成 15:59 JST）。页面只给日期，不说现在开放什么。",
 			"要按哪个键看 /zh-cn/systems/controls/：默认按键（PC：鼠标左键普通攻击、E 特殊技、Q 终结技、左 Shift 或鼠标右键闪避、空格键下一位代理人、C 上一位代理人）、金色与红色闪光的意思，以及攻略缩写（A3、EEE、双连携）。按键读自攻略网站与官方更新说明，不是游戏资料。",
+			"一次命中的伤害公式、敌人防御力与计算实例在 /zh-cn/systems/combat/，依据是玩家实测与攻略，不是游戏资料。60 级攻击方打常见首领的防御力，伤害约剩 46%；贯穿伤害无视敌人防御力。",
 			"内容以国际服 (zenless.hoyoverse.com) 为准，不含中国大陆服；简体中文名称取自游戏资料。",
 			"代理人与音擎要等官方公告或官方调频详情显示可以取得才列入。预告、直播或测试服出现的代理人不在任何页面上，即使公告已提到名字。",
 			"一名代理人有五种写法：英文 (Ellen)、繁体中文 (艾莲)、简体中文 (艾莲)、日文 (エレン)、韩文 (엘렌)，另有全名 (艾莲·乔)。公告有时用全名（雅写成星见雅）。页面网址使用小写英文名称。同一则官方公告在各语言用同一个 id：/en-us/news/<id>、/zh-tw/news/<id>、/ja-jp/news/<id>、/ko-kr/news/<id>。",
@@ -148,6 +151,7 @@ export const LLMS_NOTES = {
 		notes: [
 			"「アップデート後」に始まる変調チャンネルやイベントは、アップデートのメンテナンス終了時に開始します。メンテナンスは全サーバー同時に06:00（UTC+8）に始まり、約5時間かかります。サーバー時間で書かれた終了時刻は各サーバーの時計で数えるため、地域によって実際の時刻が異なります。日本語版のお知らせはこれを Asia サーバーの時刻として JST で書きます（サーバー時間14:59は15:59 JST）。ページは日付だけを載せ、いま何が開催中かは書きません。",
 			"どのキーを押すかは /ja/systems/controls/ にあります：初期設定のキー（PC：左クリック 通常攻撃、E 特殊スキル、Q 終結スキル、左Shiftか右クリック 回避、スペース 次のエージェント、C 前のエージェント）、金色と赤色の閃光の意味、攻略の略語（A3、EEE、双连携）。キーは攻略サイトと公式のアップデート詳細から読み取ったもので、ゲームデータではありません。",
+			"1ヒットのダメージ計算式、敵の防御力、計算例は /ja/systems/combat/ にあります。根拠はプレイヤーの検証と攻略で、ゲームデータではありません。レベル60の攻撃側がよくあるボスの防御力を相手にすると、ダメージは約46%になります。透徹ダメージは敵の防御力を無視します。",
 			"内容はグローバル版 (zenless.hoyoverse.com) のものです。中国本土版は扱いません。簡体字の名前はゲームデータによります。",
 			"エージェントと音動機は、公式のお知らせか公式の変調詳細で入手できると確認できてから載せます。予告、生放送、テストサーバーに出たエージェントは、お知らせに名前があってもどのページにも載せません。",
 			"エージェントの名前は5通りあります：英語 (Ellen)、繁体字 (艾蓮)、簡体字 (艾莲)、日本語 (エレン)、韓国語 (엘렌)。ほかにフルネーム (エレン・ジョー) があります。お知らせはフルネームを使うことがあります（雅は星見雅）。ページのアドレスは小文字の英語名です。公式のお知らせは全言語で同じ id です：/en-us/news/<id>、/zh-tw/news/<id>、/ja-jp/news/<id>、/ko-kr/news/<id>。",
@@ -168,6 +172,7 @@ export const LLMS_NOTES = {
 		notes: [
 			"「업데이트 후」 시작하는 변조 채널과 이벤트는 업데이트 점검이 끝날 때 열립니다. 점검은 모든 서버에서 06:00(UTC+8)에 동시에 시작해 약 5시간 걸립니다. 서버 시간으로 적힌 종료 시각은 각 서버의 시계로 계산하므로 지역마다 실제 시각이 다릅니다.한국어판 공지는 이를 Asia 서버 시각으로 보고 KST로 씁니다(서버 시간 14:59는 15:59 KST). 페이지는 날짜만 싣고 지금 무엇이 열려 있는지는 쓰지 않습니다.",
 			"어떤 키를 누르는지는 /ko/systems/controls/ 에 있습니다: 기본 조작키(PC: 좌클릭 일반 공격, E 특수 스킬, Q 궁극기, 왼쪽 Shift나 우클릭 회피, 스페이스 바 다음 에이전트, C 이전 에이전트), 금빛과 붉은빛 알림의 뜻, 공략 약어(A3, EEE, 双连携). 키는 공략 사이트와 공식 업데이트 안내에서 읽은 것이며 게임 데이터가 아닙니다.",
+			"한 번 명중의 피해 공식, 적의 방어력, 계산 예는 /ko/systems/combat/ 에 있습니다. 근거는 플레이어의 실측과 공략이며 게임 데이터가 아닙니다. 60레벨 공격자가 흔한 보스의 방어력을 상대하면 피해는 약 46%가 됩니다. 관입 피해는 적의 방어력을 무시합니다.",
 			"내용은 글로벌 서비스(zenless.hoyoverse.com) 기준이며 중국 본토 서비스는 다루지 않습니다. 중국어 간체 이름은 게임 데이터에서 가져왔습니다.",
 			"에이전트와 W-엔진은 공식 공지나 공식 변조 상세에서 획득할 수 있다고 확인된 뒤에 싣습니다. 예고, 생방송, 테스트 서버에 나온 에이전트는 공지에 이름이 있어도 어느 페이지에도 없습니다.",
 			"에이전트 이름은 다섯 가지로 씁니다: 영어(Ellen), 중국어 번체(艾蓮), 중국어 간체(艾莲), 일본어(エレン), 한국어(엘렌). 그 밖에 전체 이름(엘렌 조)이 있습니다. 공지는 전체 이름을 쓰기도 합니다(미야비는 호시미 미야비). 페이지 주소는 소문자 영어 이름입니다. 공식 공지는 모든 언어에서 같은 id입니다: /en-us/news/<id>, /zh-tw/news/<id>, /ja-jp/news/<id>, /ko-kr/news/<id>.",
