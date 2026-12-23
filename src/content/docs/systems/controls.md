@@ -99,10 +99,10 @@ sources:
 
 | Skill | Condition | On screen | PC key |
 | --- | --- | --- | --- |
-| EX Special Attack | The agent's Energy covers the cost, which differs by agent: 60 for [Anby](/agents/anby/), 80 for [Soldier 11](/agents/soldier-11/) | The icon turns purple[^1] | E; with less Energy, E is the normal Special Attack |
+| EX Special Attack | The agent's Energy covers the cost, which differs by agent: 60 for [Anby](/agents/anby/), 80 for [Soldier 11](/agents/soldier-11/). Rupture agents spend Adrenaline instead | The icon turns purple[^1] | E; with less Energy, E is the normal Special Attack |
 | Ultimate | The agent has 3,000 Decibels; from version 1.4 each agent has a separate count | The icon lights up[^2] | Q |
 | Chain Attack | A heavy hit lands on a Stunned enemy, and at least two agents can fight | Time slows, and two icons appear, left and right | Q or left click; E or right click |
-| Quick Assist | The agent on the field is knocked away, or a teammate's skill calls for it | | Space or C |
+| Quick Assist | The agent on the field is knocked away, or a teammate's skill calls for it | | Space |
 
 ### Choosing in a Chain Attack
 
@@ -118,14 +118,14 @@ sources:
 | The enemy flashes gold: a Defensive Assist can answer the attack | Space | At the flash | Perfect Assist: the teammate enters with a Defensive or an Evasive Assist |
 | The enemy flashes gold | Left Shift or right click | As the attack is about to land | Perfect Dodge, and time slows for a moment |
 | The enemy flashes red: a Defensive Assist cannot answer the attack | Left Shift or right click | As the attack is about to land | Perfect Dodge |
-| The enemy flashes red | Space | As the attack is about to land | The teammate enters with a Perfect Dodge |
+| The enemy flashes red | Space | As the attack is about to land | The teammate enters with a Perfect Dodge[^13] |
 | A Perfect Dodge has just succeeded | Left click | At once | Dodge Counter |
 | A Perfect Assist has just succeeded | Left click | At once | Assist Follow-Up |
 | A triangle at the edge of the screen turns red[^6] | Left Shift or right click | At once | Dodges an enemy outside the view |
 
 - The two colors have had these meanings since version 3.2, which also lets a Defensive Assist answer the first hit of some Control Skills.
 - A Perfect Assist uses Assist Points. A squad holds up to 6; the cost of a Defensive Assist depends on the attack, and a Chain Attack restores 1.[^7] From version 1.4 an Ultimate restores 1.
-- One gold flash can be answered twice: Perfect Dodge, left click for the Dodge Counter, then Space almost at the same moment for the Perfect Assist.
+- One gold flash can be answered twice: Perfect Dodge, left click for the Dodge Counter, then Space right after it for the Perfect Assist. Press the keys one after another: pressed together, they do not work.[^5]
 
 ### Which teammate to switch to
 
@@ -133,6 +133,8 @@ sources:
 | --- | --- | --- |
 | Evasive Assist | Avoids it and slows the enemy; adds no Daze | [Billy](/agents/billy/), [Zhu Yuan](/agents/zhu-yuan/), [Grace](/agents/grace/), [Rina](/agents/rina/), [Astra Yao](/agents/astra-yao/), [Pulchra](/agents/pulchra/) |
 | Defensive Assist | Parries it and builds the enemy's Daze | Most other agents |
+
+- When the next agent cannot give a Perfect Assist and the third agent can, the third agent comes in.[^7]
 
 ## Tap and hold
 
@@ -223,3 +225,4 @@ Version 2.0 made N, J, L and held Tab the PC defaults, in place of M, E, R and h
 [^10]: [Prima Games, controls for PC and controller, 2024-07-10](https://primagames.com/tips/zenless-zone-zero-complete-controls-for-pc-controller)
 [^11]: [Sportskeeda, controller support](https://www.sportskeeda.com/esports/does-zenless-zone-zero-controller-support)
 [^12]: [【绝区零】仪玄复刻攻略！手法/配队/养成/影画/补金顺序 (Bilibili, 粥粥的终极理解, 2026-01-31)](https://www.bilibili.com/video/BV1wkzfBTEfg/)
+[^13]: [Famitsu, combat system, July 2024 (Japanese)](https://www.famitsu.com/article/202407/9603)

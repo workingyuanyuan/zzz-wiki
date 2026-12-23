@@ -41,8 +41,8 @@ sources:
 | Xbox | X | Y | RT | A | RB, LB | LB, RB |
 
 - To switch to an agent, press Space (next) or C (previous) until that agent is on the field.
-- E gives the EX Special Attack when the agent has enough Energy, and Q works at 3,000 Decibels.
-- When the enemy flashes gold, Space brings in the next agent with a Perfect Assist; after it or a Perfect Dodge, left click counters. A red flash calls for a dodge ([Controls](/systems/controls/)).
+- E gives the EX Special Attack when the agent has enough Energy (Adrenaline for Rupture agents), and Q works at 3,000 Decibels.
+- When the enemy flashes gold, Space brings in the next agent with a Perfect Assist; after it or a Perfect Dodge, left click counters. A Defensive Assist cannot answer a red flash: dodge ([Controls](/systems/controls/)).
 - Middle click cancels the choice of a Chain Attack.
 - A2 and A3 are the second and third hit of the Basic Attack combo, and EEE is E three times.
 
