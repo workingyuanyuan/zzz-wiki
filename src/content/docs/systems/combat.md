@@ -69,17 +69,17 @@ sources:
 
 Damage = skill multiplier × ATK × DMG Bonus × CRIT × DEF × RES × DMG taken × Stun.[^8][^9]
 
-Bonuses inside one zone add up; different zones multiply. The number on screen drops the decimals.[^8]
+Bonuses inside one zone add up; different zones multiply. The number on screen drops the decimals.[^8][^10] Some attacks have one more factor of their own, such as bullets that weaken over distance.[^9]
 
 | Zone | Value | Evidence |
 | --- | --- | --- |
 | Skill multiplier | The DMG Multiplier of the move at its skill level | Game text |
-| ATK | (Base ATK of agent and W-Engine × (1 + ATK%) + flat ATK) × (1 + in-combat ATK%) + in-combat flat ATK | Players' guides[^9][^10] |
+| ATK | (Base ATK of agent and W-Engine × (1 + ATK%) + flat ATK) × (1 + in-combat ATK%) + in-combat flat ATK | Players' guides: before combat[^8][^9], in combat[^9] |
 | DMG Bonus | 1 + all DMG bonuses that apply to the hit | Players' tests[^10] |
 | CRIT | 1 + CRIT DMG on a critical hit, otherwise 1; on average 1 + CRIT Rate × CRIT DMG | Players' guides[^8][^9] |
 | DEF | Attacker's level value ÷ (attacker's level value + enemy's effective DEF) | Players' tests[^8][^10] |
 | RES | 1 − RES + RES reduction + RES ignored: 1.2 against a weakness, 1 with neither, 0.8 against a resistance | 1.2 and 1: players' tests[^8][^10]; 0.8: players' guides[^11] |
-| DMG taken | 1 + increases − reductions of the DMG the enemy takes | Players' guides[^8] |
+| DMG taken | 1 + increases − reductions of the DMG the enemy takes; one guide knows of no such increase since the beta test[^9] | Players' guides, which disagree[^8][^9] |
 | Stun | The Stun DMG Multiplier while the enemy is Stunned, otherwise 1; the base is 150%, and buffs add to it | 1.5: players' tests[^13]; adding buffs: players' guides[^12] |
 
 ### Enemy DEF
@@ -114,13 +114,15 @@ DEF multiplier of a Lv. 60 attacker:
 - Sheer Force = 0.3 × ATK + 0.1 × Max HP for [Yixuan](/agents/yixuan/)[^15][^17] and [Manato](/agents/manato/)[^16][^18]. Manato with 18,996 HP and 1,920 ATK: 1,899.6 + 576 = 2,475.6; the stat screen shows 2,475.[^18]
 - Sheer DMG bonuses are a zone of their own, multiplied with the DMG Bonus zone.[^15]
 - [Claret](/agents/claret/)'s skills deal Sharp DMG, which uses her DEF in place of ATK.[^19] With 2,031, 2,275 and 2,298 DEF, the same critical hit dealt 80.22 damage per point of DEF each time.[^13]
+- On a critical hit, Sharp DMG takes the Laceration DMG bonus in place of CRIT DMG. CRIT Rate above 100% is the chance of a second Laceration check on the same hit.[^13][^19] That second check raised one hit of Claret from 73,003 to 182,508, 2.5 times as much.[^13]
 
 ### Worked examples
 
-[Soldier 11](/agents/soldier-11/) at Lv. 50 with 1,509 ATK hits a Lv. 50 Tyrfing with the first hit of her Basic Attack.[^8] Tyrfing is weak to Ice and Ether only, and 36 is the one whole base DEF that gives all 14 damage numbers.
+[Soldier 11](/agents/soldier-11/) at Lv. 50 with 1,509 ATK hits a Lv. 50 Tyrfing with the first hit of her Basic Attack.[^8] Tyrfing is weak to Ice and Ether only. Its base DEF of 36 is worked out from the 14 damage numbers shown in the game: each fits 36 and no other whole number, so any one of them predicts the other 13.
 
 | Step | Calculation | Result |
 | --- | --- | --- |
+| ATK | (691 agent + 50 core skill + 496 W-Engine) × (1 + 22%) | 1,509.14 |
 | Skill multiplier × ATK | 53.6% × 1,509 | 808.82 |
 | Enemy DEF | 36 × 592 ÷ 50 | 426.24 |
 | DEF zone | 592 ÷ (592 + 426.24) | 0.5814 |
