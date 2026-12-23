@@ -22,14 +22,14 @@ sources:
 
 | Advice ([京京不是好吃嘴](https://www.bilibili.com/video/BV1WBUqzQEfu/)) |
 | --- |
-| The creator's chart of Robin's gain for Sunbringer: 0+0 60.96%, 0+1 90.23%, 1+0 90.69%, 1+1 125.36%, 2+1 151.38%, 3+1 156.88%, 5+1 161.30%, 6+1 192.91%, 6+5 222.38%; step by step, 0+1 adds 18.76% over 0+0, 1+0 18.47% over 0+0, 1+1 18.47% over 0+1, 2+1 11.54% over 1+1, and 6+5 10.06% over 6+1. |
-| 0+0 Robin is for players with the monthly pass, no other spending, or too few pulls, with Sunbringer anywhere from 0+0 to 2+1: put Sunbringer first, and aim only at the Polychrome rewards, not at 30,000 points in Deadly Assault's top difficulty. |
-| With Sunbringer at 0+0 or 0+1 and Robin at 0+0, the rewards of Shiyu Defense and Deadly Assault come with ease, as long as you do not chase 30,000 points in Deadly Assault's top difficulty; the creator speaks of ordinary play. |
-| The creator recommends Robin's signature W-Engine (0+1) only once Sunbringer is at 2+1 or 6+1; its aim is 30,000 points in Deadly Assault's top difficulty in every period of Sunbringer's version, provided the third member is not too weak. |
-| 1+1 Robin is a spender's choice, for Sunbringer at 2+1 to 6+5: the creator calls 1+1 the most important step of Robin's gain for Sunbringer, and its aim is high scores, even grinding for 65,000 points in Deadly Assault's top difficulty, and a longer useful life for Sunbringer. |
-| 2+1 Robin aims at 65,000 points in Deadly Assault's top difficulty every period; the creator's chart pairs it with Sunbringer at 6+1 to 6+5, and calls a 6 Mindscape Cinema Void Hunter with two supports at 2+1 the standard for 65,000. |
-| How far to pull Robin depends on your goal, your pulls and your Sunbringer. |
-| 6+1 to 6+5 is for big spenders; the creator notes that Robin's Mindscape Cinema 3, Mindscape Cinema 5 and Mindscape Cinema 6 give a fairly large gain, rare for a support, since many supports gain nothing from Mindscape Cinema 6. |
+| The creator's chart of Robin's gain for Sunbringer: 0+0 60.96%, 0+1 90.23%, 1+0 90.69%, 1+1 125.36%, 2+1 151.38%, 3+1 156.88%, 5+1 161.30%, 6+1 192.91%, 6+5 222.38%; step by step, 1+0 adds 18.47% over 0+0, 1+1 18.47% over 0+1, 2+1 11.54% over 1+1, and 6+5 10.06% over 6+1. |
+| The creator sees 0+0 Robin as the choice of players who buy only the monthly pass, spend nothing or lack pulls, with Sunbringer at 0+0 to 2+1: Sunbringer comes first, and the goal is only the Polychrome rewards, not 30,000 points in Deadly Assault's top difficulty. |
+| With Sunbringer at 0+0 or 0+1 and Robin at 0+0, the creator says the rewards of Shiyu Defense and Deadly Assault come with ease, as long as 30,000 points in Deadly Assault's top difficulty are not the goal; this assumes ordinary play. |
+| The creator recommends Robin's signature W-Engine (0+1) only once Sunbringer is at 2+1 or 6+1, and the creator's chart lists that step for light spenders; its aim is to all but guarantee 30,000 points in Deadly Assault's top difficulty in every period of Sunbringer's version, provided the third member is not too weak. |
+| 1+1 Robin is a big spender's choice, for Sunbringer at 2+1 to 6+5: the creator calls 1+1 the most important step of Robin's gain for Sunbringer, and its aim is high scores, even grinding for 65,000 points in Deadly Assault's top difficulty, and a longer useful life for Sunbringer. |
+| 2+1 Robin, which the creator's chart lists for high spenders, aims at 65,000 points in Deadly Assault's top difficulty every period. The creator says Sunbringer at 2+1 to 6+5 will do, while the chart reads "2+1 Sunbringer + (6+1 to 6+5)"; the creator also calls a Void Hunter at Mindscape Cinema 6 with two supports at 2+1 the standard for 65,000. |
+| The creator says how far to pull Robin depends entirely on the player's goal, the pulls at hand and the state of the player's Sunbringer. |
+| 6+1 to 6+5 is for the very biggest spenders; the creator notes that Robin's Mindscape Cinema 3, Mindscape Cinema 5 and Mindscape Cinema 6 all bring a gain, and counts it as a large one, which is rare: many earlier supports gained nothing from Mindscape Cinema 6, and many Anomaly agents gain little from Mindscape Cinema 3 to Mindscape Cinema 6. |
 
 | Advice ([梦轩dada](https://www.bilibili.com/video/BV1xZ16zREh1/)) |
 | --- |
@@ -101,7 +101,7 @@ sources:
 
 |  | [京京不是好吃嘴](https://www.bilibili.com/video/BV1WBUqzQEfu/) |
 | --- | --- |
-| Reason | The creator calls Robin the strongest and best-suited teammate for Sunbringer, with no second. |
+| Reason | The creator calls Robin the strongest and best-suited teammate for Sunbringer, without equal. |
 | Reason | The creator's test: one hit of Sunbringer at 6+5 does 3,641,868 with Roxy at 6+5 and 4,648,460 with Robin at 6+5, so Robin's buff is the stronger of the two. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1xZ16zREh1/) |

@@ -8,7 +8,7 @@ appliesTo: "3.4 版，国服；毕加丶的 1 份攻略（Bilibili，2026-12-02 
 lastVerified: 2026-12-09
 caveat: "每项数字都是创作者在该列条件下、于其所玩版本与服务器的估算。"
 sources:
-  - title: "【橘福福潜能激发】游龙！如黄仁勋般闪电归来！累充来选史上最强虎破王！挽昼队怎幺玩？（Bilibili，毕加丶，2026-12-02）"
+  - title: "【橘福福潜能激发】游龙！如黄仁勋般闪电归来！累充来选史上最强虎破王！挽昼队怎么玩？（Bilibili，毕加丶，2026-12-02）"
     url: https://www.bilibili.com/video/BV11B1rz4EV3/
 ---
 

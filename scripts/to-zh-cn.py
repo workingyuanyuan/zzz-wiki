@@ -176,7 +176,8 @@ FIXES = {
 def conv(s, rel=''):
     for a, b in VOC + (GAME_TERMS_COMMUNITY if rel.startswith('community/') else GAME_TERMS):
         s = s.replace(a, b)
-    return cc.convert(s)
+    # A Simplified source title keeps its 么: read as a Traditional character, OpenCC turns it into 幺.
+    return re.sub('(?<=[怎什那这多要])幺', '么', cc.convert(s))
 
 
 def page(src, rel):

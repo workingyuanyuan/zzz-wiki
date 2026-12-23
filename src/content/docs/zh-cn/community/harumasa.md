@@ -9,7 +9,7 @@ appliesTo: "2.6 版，国服；粥粥的终极理解的 1 份攻略（Bilibili�
 lastVerified: 2026-12-08
 caveat: "每项数字都是创作者在该列条件下、于其所玩版本与服务器的估算。"
 sources:
-  - title: "【绝区零】悠真喂饭级攻略！加强之后怎幺玩？（Bilibili，粥粥的终极理解，2026-02-17）"
+  - title: "【绝区零】悠真喂饭级攻略！加强之后怎么玩？（Bilibili，粥粥的终极理解，2026-02-17）"
     url: https://www.bilibili.com/video/BV1ziZwBUE7Q/
 ---
 
