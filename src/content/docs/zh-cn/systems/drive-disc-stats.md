@@ -27,7 +27,7 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/164775
   - title: "虔诚的殉道者，驱动盘属性问题（15 级 S 级 3 号位驱动盘截图），NGA 空洞漫游指南，2024-07-16 发表，2026-12-08 读取"
     url: https://bbs.nga.cn/read.php?tid=40899987
-  - title: "稲荷团子，雅这两个盘子该怎幺选 攻击力在2800（两片 15 级 S 级 2 号位驱动盘截图），NGA 空洞漫游指南，2025-02-04 发表，2026-12-08 读取"
+  - title: "稲荷团子，雅这两个盘子该怎么选 攻击力在2800（两片 15 级 S 级 2 号位驱动盘截图），NGA 空洞漫游指南，2025-02-04 发表，2026-12-08 读取"
     url: https://bbs.nga.cn/read.php?tid=43191978
   - title: "DunkeyDun，换了9000张驱动盘，NGA 空洞漫游指南，2026-01-06 发表，2026-12-08 读取"
     url: https://bbs.nga.cn/read.php?tid=45937922
@@ -95,6 +95,6 @@ sources:
 [^1]: [Sanmay Chakrabarti, Zenless Zone Zero: How to Get and Upgrade Drive Discs, Beebom](https://beebom.com/zenless-zone-zero-how-get-upgrade-drive-discs/)
 [^2]: [3.0版本「某个梦游者的自白」更新公告](https://zenless.hoyoverse.com/en-us/news/164775)
 [^3]: [虔诚的殉道者，驱动盘属性问题，NGA 空洞漫游指南](https://bbs.nga.cn/read.php?tid=40899987)
-[^4]: [稲荷团子，雅这两个盘子该怎幺选 攻击力在2800，NGA 空洞漫游指南](https://bbs.nga.cn/read.php?tid=43191978)
+[^4]: [稲荷团子，雅这两个盘子该怎么选 攻击力在2800，NGA 空洞漫游指南](https://bbs.nga.cn/read.php?tid=43191978)
 [^5]: [DunkeyDun，换了9000张驱动盘，NGA 空洞漫游指南](https://bbs.nga.cn/read.php?tid=45937922)
 [^6]: [DunkeyDun，今天我强化了1000张驱动盘，NGA 空洞漫游指南](https://bbs.nga.cn/read.php?tid=46165518)

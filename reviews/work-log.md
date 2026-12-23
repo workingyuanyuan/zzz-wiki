@@ -140,3 +140,22 @@ Who wrote what, who checked it, and how much was checked.
 - Claude Fable independently checked the 12 set ids, the pairs, the mode rename and all 46 enemy additions against the local source facts. It flagged a possible character choice in the Traditional Chinese stage names. Codex checked all 12 Traditional Chinese titles and names in the browser. None displayed the stage. The conversion from Simplified Chinese is documented in `SOURCES.md` and `records/launch-discs.json`.
 - Codex reproduced a delayed open being assigned to the next card and restricted entry capture to opens during the click. The delayed-open test and the empty agent list retry test passed. The English list with this guard matched all 193 prior entries. Fresh readings of all five enemy lists matched every previous id, name and attribute after excluding overflow badges (193 English, 228 each Traditional Chinese, Simplified Chinese and Japanese, 113 Korean). The enemy verification date now comes from the earliest of those five readings.
 - Codex read both proposed table headers. On re-review, Claude Fable recommended retaining the original headers and keeping the conversion details in the source records. Codex restored the original headers. All 15 page lint checks passed.
+
+## 2026-12-22: community watch, a 知更鸟 pull guide
+
+- Written by Claude Opus (unattended run, main session): `jingjing-robin` (京京不是好吃嘴, how far to pull 知更鸟 by Mindscape Cinema and W-Engine, a livestream clip on the live server, 10 claims), from the creator's on-screen chart read on frames, with the speech (Qwen3-ASR) as a guide to times. Declined: 2 (`seen.json`: an account-buying video and a paid-pack video); the 3 held 卡芙卡 guides stay held.
+- Checked by agy (Gemini), a second model: all 10 claims against one-minute clips. 9 supported, 1 partly (the 1+1 row: the recognition's 「可考的选择」 is 「氪佬的选择」, as the chart writes, and the creator calls 1+1, not Mindscape Cinema 1 alone, the key step); rewritten from the chart and checked again by agy: supported.
+- Prose reader (Claude Sonnet via `claude -p`): 41 new units, 0 flagged. `pnpm verify` passes (860 pages); its unreleased-name, introduction and birthday checks ran against the records only, as the run's clone has no Enka or official-site cache.
+
+## 2026-12-23: review of the 知更鸟 pull guide before its merge (pull request 10)
+
+- Claude Opus (an attended session that wrote none of the 2026-12-22 claims) read all 10 claims of `jingjing-robin` in the five languages against the video's frames and speech, and rewrote the text of 9; the 6+5 test (01:08) stands as it was.
+  - 00:40: the chart's 18.76% for 01 over 00 does not follow from its own totals (18.18%); that step is left out, the totals and the four steps that agree with them stay (`SOURCES.md`).
+  - 04:35: 「氪佬」 is a big spender in English, Japanese and Korean, as in the other guides. 03:45 and 05:05 name the spending level the chart gives (微氪, 高氪); 06:07 separates 「養服大哥」 from both.
+  - 05:58, 02:35, 03:23: no sentence speaks to the reader; the creator's conditions are reported.
+  - 05:05: the creator's speech (挽昼 at 21 to 65) and the chart (「21挽昼+（61-65）」) differ, and the claim gives both; the 「标配」 is the creator's word, not the chart's.
+  - 03:45: "basically guarantees", as the creator says. 06:07: "many earlier supports", and the creator's comparison with Anomaly agents. 02:35 in Korean: Polychrome is 폴리크롬.
+- Checked by a second Claude Opus that wrote none of the first rewrite: all 10 claims in five languages against frames and two speech recognitions, then the changed ones again. It asked for changes to 05:05 and 06:07, both made; the wording of 06:07 is its own, so agy (Gemini) checked that sentence in five languages against the clip (05:56 to 06:41): supported. The new Japanese and Korean wording of the light-spender clause of 03:45 is a grammar change that this reader proposed.
+- The five declines of 2026-12-21 and 2026-12-22 in `seen.json` were compared with each video's title, description, tags and comments (the videos were not watched): the reasons hold. The report of 2026-12-21 named `BV1fM1zzuEDw` as an earlier decline of the same kind; it was declined as a note on one Drive Disc main stat, and its record is right.
+- `scripts/to-zh-cn.py` turned the 怎么 of Simplified source titles into 怎幺; corrected, 17 lines on six `zh-cn` pages, all source titles.
+- Prose reader (Claude Sonnet via `claude -p`): 34 new units, 0 flagged. Japanese and Korean were read by the two models only.
