@@ -301,6 +301,36 @@
    "answer": "N, since version 2.0; it was M before.",
    "qualifier": "",
    "page": "systems/controls"
+  },
+  {
+   "id": "q31",
+   "question": "What is the damage formula of a normal hit in Zenless Zone Zero?",
+   "variants": [
+    "絕區零一般攻擊的傷害公式是什麼？"
+   ],
+   "answer": "Skill multiplier × ATK × DMG Bonus × CRIT × DEF × RES × DMG taken × Stun; the DEF multiplier is the attacker's level value ÷ (that value + the enemy's effective DEF), 794 at Lv. 60.",
+   "qualifier": "It rests on players' tests and guides; Sheer DMG uses Sheer Force instead of ATK and has no DEF multiplier.",
+   "page": "systems/combat"
+  },
+  {
+   "id": "q32",
+   "question": "How much damage gets through a boss with 952.8 DEF at Lv. 60, and with 24% PEN Ratio?",
+   "variants": [
+    "60 級打防禦力 952.8 的首領，防禦區是多少？帶 24% 穿透率呢？"
+   ],
+   "answer": "45.5% without PEN, 52.3% with 24% PEN Ratio.",
+   "qualifier": "The DEF of most enemies stops rising at Lv. 60, but a version 2.3 enemy has 1,590.",
+   "page": "systems/combat"
+  },
+  {
+   "id": "q33",
+   "question": "How is Yixuan's Sheer Force calculated?",
+   "variants": [
+    "儀玄的貫穿力怎麼算？"
+   ],
+   "answer": "0.3 × ATK + 0.1 × Max HP.",
+   "qualifier": "Sheer DMG ignores enemy DEF, so PEN Ratio and DEF reduction do nothing, but enemy RES still applies.",
+   "page": "systems/combat"
   }
  ]
 }

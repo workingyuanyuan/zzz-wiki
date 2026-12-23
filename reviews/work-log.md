@@ -183,3 +183,18 @@ Who wrote what, who checked it, and how much was checked.
   - Corrected in five languages: the Quick Assist key is Space (no source gives C); in 双反 the keys go down one after another, not together (wikiwiki.jp); Rupture agents spend Adrenaline, not Energy (HoYoWiki's cost rows, the 仪玄 guide); the third agent comes in when the next one cannot give a Perfect Assist (GameWith `46150`, wikiwiki.jp); the red flash with Space has a footnote. On the guide pages a red flash is one that a Defensive Assist cannot answer, since two guides there parry it with an agent's own skill. `zh-cn`: 快捷手册 as in the Simplified edition of notice 126739, 设备, 依次.
   - Still open: no source later than version 3.2 says what Space does at a red flash, and none gives the PC key of a Quick Assist that brings in the previous agent.
   - Prose reader (the same second session, by the rubric): 32 new units, 0 flagged. `pnpm verify` passed.
+
+## 2026-12-23: the damage formula of a hit
+
+- Written by Claude (one session, no delegate): the section on the damage of a hit in `systems/combat` in four languages (`zh-cn` by script), a note in `llms.txt`, three questions (q31 to q33), the rows and notes in `SOURCES.md`. The Anomaly, Disorder, Daze, Chain Attack and Decibel sections are unchanged. NGA showed "guests cannot enter", so their sources were not read again and `lastVerified` stays at 2026-12-08.
+- Checked by computing against numbers players read off the screen:
+  - GAME WALKER, Soldier 11 on Tyrfing at seven levels: 14 of 14 come out with the decimals dropped. The base DEF of 36 is solved from these same numbers; one whole number fits all of them.
+  - マル江, Zhao on a Lv. 60 Dullahan: 2 of 2, with every input from a source (28% also from HoYoWiki, base DEF 58 from wikiwiki.jp).
+  - Arche-Lightning, Claret: damage per point of DEF equal in three builds; Stunned over not Stunned 1.5000, 1.5000 and 1.4975.
+  - 猫冬MT, Manato's stat screen: Sheer Force 2,475 of a computed 2,475.6.
+- Resting on guides without a measurement: the ATK formula, CRIT, DMG taken, 0.8 against a resistance, how DEF reduction, PEN Ratio and PEN combine, that Stun buffs add, and that Sheer DMG bonuses are their own zone. The DMG Bonus zone rests on a test whose figures its author does not print.
+- Not found: a measured Sheer DMG number, the CRIT rules of Sharp DMG in a form two sources share, and base DEF values beyond those on the page.
+- The sources were read through a fetch tool, not from the raw HTML. No second reader has checked the page; Japanese and Korean were read by this model only.
+- Prose reader (Claude, the writer, by the rubric): 215 new units, 0 flagged in the final reading; one sentence that pointed at the table below it was rewritten before. `pnpm verify` passed. Agent test: not run for the new questions.
+- Checked by a second Claude session (2026-12-23), every source opened again except the Bilibili comment and the NGA threads, every worked number recomputed by a separate script. The DEF formula holds: any one of the 14 Tyrfing numbers gives a base DEF of 36 and predicts the other 13, and the same 36 fits the source's 14 Fire numbers with one multiplier. Corrected in five languages: how the 36 is obtained, DMG taken (the guides disagree), the ATK evidence, decimals (two tests), the separate factor of some attacks; added the ATK of Soldier 11 and the CRIT rule of Sharp DMG (three sources agree). No measured Sheer DMG number was found.
+- Prose reader (the same second session, by the rubric): one sentence that pointed below was rewritten, then 0 flagged. `pnpm verify` passed. Agent test: not run for the new questions.
