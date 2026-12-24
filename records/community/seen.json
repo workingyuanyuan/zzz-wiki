@@ -1195,6 +1195,14 @@
    "reason": "a 崩坏：星穹铁道 banner and event video, not a guide to this game"
   },
   {
+   "id": "BV1YZCszQEG1",
+   "published": "2026-12-11",
+   "decided": "2026-12-24 07:57",
+   "creator": "桃花浪子羊加酱",
+   "title": "【绝区零】12月11日 式舆防卫战 平民满星攻略 特佩什丨阿瓦鲁斯 白胖子丨空域戒戌者 BOSS打法 配队推荐 全解析",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
+  },
+  {
    "id": "BV1bwCWz3E3r",
    "published": "2026-12-11",
    "decided": "2026-12-18 08:05",
@@ -1257,6 +1265,14 @@
    "creator": "京京不是好吃嘴",
    "title": "【绝区零买号入坑】6000预算极致性价比账号！3最新虚狩满命+队友完整！绝区零3.4挽昼版本买号入坑原则-市场行情-帮挑帮买！",
    "reason": "not a guide: advice on buying a game account"
+  },
+  {
+   "id": "BV1StSFzoEe6",
+   "published": "2026-12-21",
+   "decided": "2026-12-24 07:57",
+   "creator": "影Z分身",
+   "title": "【影Z】塞西莉亚v3不废话极速省流版各个队伍抽取建议，叶顺光没明显优势，督察梦实现，略强于马娘，佩罗伊斯略弱马娘，最终还是从通辅变为专辅",
+   "reason": "pull advice on 塞西莉亚, who is not in records/released.json, judged on what the video calls version v3 of the character (V3版本 in the speech): made before release"
   }
  ]
 }
