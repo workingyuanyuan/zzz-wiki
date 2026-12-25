@@ -39,11 +39,9 @@ REC = os.path.join(ROOT, 'records')
 LANGS = ('en', 'zh-tw', 'ja', 'ko')
 TEXT_LANGS = set(LANGS)
 PREFIX = {'en': '', 'zh-tw': 'zh-tw/', 'ja': 'ja/', 'ko': 'ko/'}
-CJK = ('zh-tw', 'ja')  # written without spaces around joiners and brackets
 GUIDE_KINDS = ('pull', 'gain', 'rotation', 'reason', 'tip')
 KINDS = GUIDE_KINDS + ('team', 'build', 'tier')
 TOPICS = ('gear', 'teams', 'play')  # and 'team:<key>'; pull claims have none
-VIDEO = ('Bilibili', 'YouTube')
 TOPIC_PAGES = ('tier-list',)  # subjects of a source that are not an agent
 
 # The columns of a tier chart (the creator's grouping of agents, not the game's specialties).
