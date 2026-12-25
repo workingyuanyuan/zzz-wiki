@@ -1050,7 +1050,6 @@ async function main() {
 	// 18. HoYoWiki facts: the enemy list and the promotion and skill material pages exist exactly when
 	//     records/hoyowiki.json does; their tables ran with the page checks.
 	{
-		json('records/terms.json');
 		for (const [bare, what] of [
 			['enemies', ['an enemy list with no records/hoyowiki.json', 'no enemy list, though records/hoyowiki.json has enemies']],
 			['materials', ['a promotion material page with no records/hoyowiki.json', 'no promotion material page, though records/hoyowiki.json has promotion materials']],
