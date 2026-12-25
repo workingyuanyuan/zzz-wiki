@@ -152,7 +152,6 @@ DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{
 # Simplified Chinese title, and these.
 INDEX_ALIASES = ['社群攻略', 'ZZZ guides', '絕區零攻略', '绝区零攻略']
 TIER_ALIASES = ['强度榜', '节奏榜', '角色強度榜', 'ZZZ tier list', '絕區零強度榜', '绝区零强度榜']
-TITLE_CN = {'section': '社群攻略', 'tier_title': '强度榜'}
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '梦轩dada': {'zh-tw': '夢軒dada'},
     '老袜不是老袜': {'zh-tw': '老襪不是老襪'},
@@ -623,7 +622,7 @@ def main():
             scales = t['sep'].join(t['tier_scale'].format(who=who(s), k=len(s['scale']), a=s['scale'][0], b=s['scale'][-1]) for s in tier_srcs)
             # One list: its own caveat (what its tiers weigh); several: each keeps its scale.
             caveat = tier_srcs[0]['caveat'][lang] if len(tier_srcs) == 1 else t['tier_caveat'].format(scales=scales)
-            titles = [T[x]['tier_title'] for x in LANGS] + [TITLE_CN['tier_title']] + TIER_ALIASES
+            titles = [T[x]['tier_title'] for x in LANGS] + TIER_ALIASES
             fm = front(t['tier_title'], desc, applies(tier_srcs), caveat, tier_srcs, list(dict.fromkeys(titles)))
             write('tier-list.md', fm, '\n'.join(body))
             for s in tier_srcs:
