@@ -1599,6 +1599,17 @@
       "ja": "ハッピーバースデー、ベン｜これで勝ち確だな！",
       "ko": "생일 축하해, 벤 | 효과 좋은 홍보법"
      }
+    },
+    {
+     "id": 168465,
+     "date": "2026-12-23",
+     "title": {
+      "en": "Happy Birthday, Ben | Tallied Up",
+      "zh-tw": "生日快樂本｜計時已到",
+      "zh-cn": "生日快乐本丨计时已到",
+      "ja": "ハッピーバースデー、ベン丨良き日の決算",
+      "ko": "생일 축하해, 벤 | 결산하기 좋은 날"
+     }
     }
    ],
    "alias_post": null
@@ -17289,7 +17300,24 @@
     "html": "<p style=\"white-space: pre-wrap;\">「不行不行，绝对不行！那可是座不能接近的冰山，再不赶紧逃走就要出事了…喂！停，我的小命可是很宝贵的！」</p><p style=\"white-space: pre-wrap;\">——希希芙</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「一个秘密，也许她并没有你想象中的那样…呀，差点说漏嘴了，这可不是免费情报。」</p><p style=\"white-space: pre-wrap;\">——照</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「女士，您打算点一杯茶奶吗？…啊？抱、抱歉，我没注意到您、您的手手手…」</p><p style=\"white-space: pre-wrap;\">——例行宣传招牌饮品的可可手忙脚乱地解释</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「解开它吧！向所有人露出你的獠牙，你的本性…我的，『老朋友』。」</p><p style=\"white-space: pre-wrap;\">——空洞里，铁面下的利齿发出狂妄的冷笑</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
   },
-  "birthday": null,
+  "birthday": {
+   "month": 12,
+   "day": 23,
+   "posts": [
+    {
+     "id": 168466,
+     "date": "2026-12-23",
+     "title": {
+      "en": "Happy Birthday, Promeia | A Present for Who Else but Me",
+      "zh-tw": "生日快樂普羅米婭｜非你莫屬",
+      "zh-cn": "生日快乐普罗米娅丨非你莫属",
+      "ja": "ハッピーバースデー、プロメイア丨唯一無二のお似合い",
+      "ko": "생일 축하해, 프로미아 | 뭐니 뭐니 해도"
+     }
+    }
+   ],
+   "alias_post": null
+  },
   "videos": [
    {
     "id": 163837,

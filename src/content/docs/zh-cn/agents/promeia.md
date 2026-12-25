@@ -27,6 +27,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "2.8版本「新·艾利都日落时」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/163836
+  - title: "生日快乐普罗米娅｜非你莫属"
+    url: https://zenless.hoyoverse.com/en-us/news/168466
   - title: "《绝区零》普罗米娅角色展示｜致命拍品"
     url: https://zenless.hoyoverse.com/en-us/news/163837
   - title: "代理人档案｜普罗米娅"
@@ -59,6 +61,7 @@ sources:
 | 属性 | 冰 |
 | 特性 | 异常 |
 | 阵营 | 坎卜斯黑枝 |
+| 生日 | 12 月 23 日 |
 | 专属音擎 | [朔月裁霜](/zh-cn/w-engines/) |
 | 加入版本 | [2.8 版](/zh-cn/versions/2-8/) |
 | 取得方式 | 独家频段（限定） |

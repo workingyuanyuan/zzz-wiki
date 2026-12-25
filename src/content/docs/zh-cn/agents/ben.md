@@ -42,6 +42,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127527
   - title: "生日快乐本｜沉淀一套打法"
     url: https://zenless.hoyoverse.com/en-us/news/161613
+  - title: "生日快乐本｜计时已到"
+    url: https://zenless.hoyoverse.com/en-us/news/168465
   - title: "HoYoWiki：本（英文版）"
     url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=en-us
   - title: "HoYoWiki：本（繁体中文版）"

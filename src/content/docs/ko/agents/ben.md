@@ -42,6 +42,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127527
   - title: "생일 축하해, 벤 | 효과 좋은 홍보법"
     url: https://zenless.hoyoverse.com/en-us/news/161613
+  - title: "생일 축하해, 벤 | 결산하기 좋은 날"
+    url: https://zenless.hoyoverse.com/en-us/news/168465
   - title: "HoYoWiki: 벤 (영어판)"
     url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=en-us
   - title: "HoYoWiki: 벤 (번체 중국어판)"

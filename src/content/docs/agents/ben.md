@@ -42,6 +42,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127527
   - title: "Happy Birthday Ben | Refining a Style"
     url: https://zenless.hoyoverse.com/en-us/news/161613
+  - title: "Happy Birthday, Ben | Tallied Up"
+    url: https://zenless.hoyoverse.com/en-us/news/168465
   - title: "HoYoWiki, Ben (English edition)"
     url: https://wiki.hoyolab.com/pc/zzz/entry/25?lang=en-us
   - title: "HoYoWiki, Ben (Traditional Chinese edition)"
