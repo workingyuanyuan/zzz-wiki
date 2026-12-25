@@ -102,9 +102,7 @@ STABLE = {(s['kind'], s['id']): dict(s, version=r['version'], notice=r['notice']
 
 
 def _enka(name):
-    import glob
-    path = glob.glob(os.path.join(ROOT, 'cache', 'enka', ENKA['commit'], name))[0]
-    with open(path, encoding='utf8') as f:
+    with open(os.path.join(ROOT, 'cache', 'enka', ENKA['commit'], name), encoding='utf8') as f:
         return json.load(f)
 
 
