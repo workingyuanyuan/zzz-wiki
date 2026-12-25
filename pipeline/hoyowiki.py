@@ -829,7 +829,7 @@ def skill_sections(rec, items, key, lab, level_text):
             rows.append((level_text(st["level"]) if isinstance(st["level"], int) else st["level"],
                          f"{denny[0]:,}" if denny else "", ITEM_SEP[l].join(other)))
         sub += [f"### {lab_of(SKILL_LABELS[head], lab)}", ""] + _table(
-            [lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab), lab_of(SKILL_LABELS["items"], lab)], rows) + [""]
+            [lab_of(LABELS["level"], lab), lab_of(DENNY, lab), lab_of(SKILL_LABELS["items"], lab)], rows) + [""]
     if sub and not out:
         out = [f"## {lab_of(LABELS['skills'], lab)}", ""]
     return out + sub
@@ -856,11 +856,7 @@ def materials_section(rec, promotion, key, lab, level_text):
         item = s["item"].get(key) or s["item"]["en"]
         rows.append((i + 1, level_text(s["level"]), f"{s['denny']:,}", f"{esc(item)} ×{s['count']}"))
     return [f"## {lab_of(LABELS['materials'], lab)}", ""] + _table(
-        [lab_of(LABELS["promotion"], lab), lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab), lab_of(LABELS["material"], lab)], rows) + [""]
-
-
-DENNY_LABEL = {"en": "Denny", "zh-tw": "丁尼", "ja": "ディニー", "ko": "데니"}
-LEVEL_SEP = {"en": ", ", "zh-tw": "、", "ja": "、", "ko": ", "}
+        [lab_of(LABELS["promotion"], lab), lab_of(LABELS["level"], lab), lab_of(DENNY, lab), lab_of(LABELS["material"], lab)], rows) + [""]
 
 
 def seal_columns(promotion):
@@ -878,7 +874,7 @@ def seal_columns(promotion):
 
 
 def seal_head(levels, lab, level_text):
-    return LEVEL_SEP["zh-tw" if lab == "zh-cn" else lab].join(level_text(x) for x in levels)
+    return ITEM_SEP["zh-tw" if lab == "zh-cn" else lab].join(level_text(x) for x in levels)
 
 
 def materials_by_specialty(promotion, order, key, lab, spec_name, level_text):
@@ -1086,7 +1082,7 @@ def skill_materials_body(facts, items, agents, key, lab, attr_name, agent_cell, 
 
     steps = facts["skill"]
     shared = list(dict.fromkeys(e for st in steps for e, _ in st[3]))
-    head = [lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab)] + [_slab("chip", lab).format(span(r)) for r in runs] + [name(e) for e in shared]
+    head = [lab_of(LABELS["level"], lab), lab_of(DENNY, lab)] + [_slab("chip", lab).format(span(r)) for r in runs] + [name(e) for e in shared]
     rows = []
     for lvl, denny, n, sh in steps:
         sh = dict(sh)
@@ -1099,7 +1095,7 @@ def skill_materials_body(facts, items, agents, key, lab, attr_name, agent_cell, 
     out += [f"## {_slab('skill', lab)}", ""] + _table(head, rows) + [""]
 
     core = facts["core"]
-    head = [lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab), _slab("data", lab), _slab("other", lab)]
+    head = [lab_of(LABELS["level"], lab), lab_of(DENNY, lab), _slab("data", lab), _slab("other", lab)]
     rows = [[lvl, f"{d:,}", str(n1) if n1 else "", str(n2) if n2 else ""] for lvl, d, n1, n2 in core]
     rows.append([_slab("total", lab), f"{sum(s[1] for s in core):,}", str(sum(s[2] for s in core)), str(sum(s[3] for s in core))])
     out += [f"## {_slab('core', lab)}", ""] + _table(head, rows) + [""]
