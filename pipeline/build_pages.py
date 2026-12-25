@@ -1713,8 +1713,7 @@ def home(lang):
          {EN: f'{len(GLOSSARY)} terms in five languages', ZH: f'{len(GLOSSARY)} 個用語，五種語言', JA: f'{len(GLOSSARY)}語、5言語', KO: f'{len(GLOSSARY)}개, 5개 언어'}[lang]),
     ]
     for page, label in EXTRA_HOME:
-        if os.path.exists(os.path.join(DOCS, page + '.md')) or os.path.exists(os.path.join(DOCS, page, 'index.md')):
-            sections.append((link(lang, label[lang] if label else page_title(page, lang), page), ''))
+        sections.append((link(lang, label[lang] if label else page_title(page, lang), page), ''))
     alt = {EN: 'Zenless Zone Zero key visual', ZH: '《絕區零》主視覺', JA: '『ゼンレスゾーンゼロ』キービジュアル', KO: '《젠레스 존 제로》 키 비주얼'}[lang]
     fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': TODAY,
           'aliases': [x for x in HOME_ALIASES if x != title],
@@ -1732,7 +1731,7 @@ def home(lang):
     write(lang, 'index', frontmatter(fm) + '\n' + '\n'.join(body))
 
 
-# Hand-written pages the home page links when they exist (English path); a label of None is the
+# Hand-written pages the home page links (English path); a label of None is the
 # page's own title in that language.
 EXTRA_HOME = [
     ('systems/signal-search', {EN: 'Signal Search', ZH: '調頻', JA: '変調', KO: '변조'}),
@@ -1773,10 +1772,9 @@ def main():
         banners_page(lang)
         modes_page(lang)
         glossary_page(lang)
-        if HW:
-            enemies_page(lang)
-            materials_page(lang)
-            skill_materials_page(lang)
+        enemies_page(lang)
+        materials_page(lang)
+        skill_materials_page(lang)
         home(lang)
     order = [a['slug'] for a in AGENTS]  # release order
     with open(os.path.join(ROOT, 'src', 'agent-order.json'), 'w', encoding='utf8') as f:
