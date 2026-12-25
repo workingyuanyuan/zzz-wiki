@@ -1,7 +1,6 @@
 """Write the records from the cached sources (pipeline/fetch.py).
 
-  python3 -I pipeline/build_records.py          # records/released.json, agents.json, w-engines.json,
-                                                 # drive-discs.json, versions.json, banners.json
+  python3 -I pipeline/build_records.py          # records/released.json, versions.json, banners.json
   python3 -I pipeline/build_records.py --check  # rebuild in memory and fail on any difference
 
 Release is read from the official notices only: an entry is released when a banner notice whose
@@ -16,7 +15,6 @@ here is filtered by records/released.json (AGENTS.md: unreleased content stays o
 """
 
 import json
-import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -30,25 +28,10 @@ CACHE = ROOT / "cache"
 PINS = json.loads((REC / "pins.json").read_text(encoding="utf-8"))
 ENKA = CACHE / "enka" / PINS["enka"]["commit"]
 EDITIONS = {"en": "en-us", "zh-tw": "zh-tw", "ja": "ja-jp", "ko": "ko-kr"}
-LANGS = ["en", "zh-tw", "zh-cn", "ja", "ko"]
-ENKA_LANG = {"en": "en", "zh-tw": "zh-tw", "zh-cn": "zh-cn", "ja": "ja", "ko": "ko"}
 
 
 def load(p: Path):
     return json.loads(p.read_text(encoding="utf-8"))
-
-
-def slugify(name: str) -> str:
-    s = re.sub(r"[^a-z0-9]+", "-", name.lower().replace("&", " and ")).strip("-")
-    return s
-
-
-# Official site name (chara-name-en, upper case for some) -> Enka English short name, where the
-# first word does not match.
-OFFICIAL_EN = {"NEKO": "Nekomata", "ELEVEN": "Soldier 11", "Nekomiya Mana": "Nekomata"}
-
-# Attribute codes in Enka's ElementTypes; the first of two is the special form of the second.
-ATTRIBUTES = ["Physics", "Fire", "Ice", "Elec", "Ether", "Wind", "Lumen"]
 
 
 def today_utc8(arg: str | None) -> str:
@@ -63,11 +46,7 @@ def main(argv: list[str]) -> int:
     locs = load(ENKA / "locs.json")
     avatars = load(ENKA / "avatars.json")
     weapons = load(ENKA / "weapons.json")
-    equips = load(ENKA / "equipments.json")
     notices = load(REC / "notices.json")
-
-    def loc(key: str) -> dict:
-        return {l: locs[ENKA_LANG[l]].get(key, "") for l in LANGS}
 
     # Name (zh-tw, as notices write it) -> Enka id, for agents and W-Engines.
     agent_by_tw = {locs["zh-tw"][v["Name"]]: k for k, v in avatars.items()}
@@ -77,8 +56,6 @@ def main(argv: list[str]) -> int:
         return s.replace("·", "-").replace("‧", "-").replace("・", "-").replace(" ", "")
 
     weapon_by_norm = {norm(k): v for k, v in weapon_by_tw.items()}
-
-    # Spellings in a notice that differ from the game's (zh-tw notice -> Enka zh-tw string).
 
     def agent_id(name: str) -> str | None:
         name = nt.NOTICE_SPELLING.get(name, name)
@@ -181,7 +158,6 @@ def main(argv: list[str]) -> int:
             mark("agent" if b["kind"] == "agent" else "w-engine", ident, version_at(at), at, st.get("clock"), b["notice"], "banner")
 
     # Entries a version notice adds that are obtained otherwise (events, gifts), once the update has happened.
-    added_later = set()
     for v in versions:
         at = v["update"]["at"]
         for kind, key in (("agent", "agents"), ("w-engine", "w_engines")):
@@ -190,8 +166,6 @@ def main(argv: list[str]) -> int:
                 if ident is None:
                     unresolved.append((v["notice"], e["name"]))
                     continue
-                if v["version"] != "1.0":
-                    added_later.add(f"{kind}:{ident}")
                 ob = e.get("obtain") or []
                 # Obtained other than by a banner (an event, a login gift): released at the update.
                 if any("頻道" not in o for o in ob) and at and at <= today:
@@ -224,7 +198,7 @@ def main(argv: list[str]) -> int:
             ids.append(ident)
         for l, ed in EDITIONS.items():
             listed = nt.pass_w_engines(v["notice"], ed)
-            want = [locs[ENKA_LANG[l]][weapons[k]["ItemName"]] for k in ids]
+            want = [locs[l][weapons[k]["ItemName"]] for k in ids]
             if listed != want:
                 sys.exit(f"notice {v['notice']} ({ed}): Battle Pass W-Engines {listed}, Enka's names of the zh-tw list {want}")
         pass_ids[v["version"]] = ids
