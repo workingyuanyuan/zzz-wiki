@@ -1670,7 +1670,6 @@ def home(lang):
               JA: 'バージョンアップデートは全サーバー同時に06:00（UTC+8）開始だが、変調の終了時刻は各サーバーの時計で数える。',
               KO: '버전 업데이트는 모든 서버에서 06:00(UTC+8)에 동시에 시작하지만, 변조 종료 시각은 각 서버의 시계로 계산한다.'}[lang]
     s = sum(a['rarity'] == 'S' for a in AGENTS)
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     new = [a for a in AGENTS if a['release']['version'] == LATEST]
     facts = [
         ({EN: 'Publisher', ZH: '發行', JA: '運営', KO: '배급'}[lang], 'HoYoverse'),
