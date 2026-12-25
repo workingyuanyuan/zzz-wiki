@@ -28,7 +28,7 @@
 	--zz-bezel: #000000;
 	--zz-dots: rgb(255 255 255 / 0.045);
 	--zz-stripe: rgb(255 255 255 / 0.022);
-	/* Lexend (SIL OFL 1.1) for Latin headings and labels; system fonts for Chinese. */
+	/* Barlow Condensed (SIL OFL 1.1) for Latin headings and labels; system fonts for Chinese. */
 	--zz-display: 'Barlow Condensed', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
 	/* System fonts for Japanese and Korean; used below on pages and lines in those languages. */
 	--zz-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif;
@@ -429,7 +429,7 @@ site-search button[data-open-modal] {
 theme-buttons button {
 	border-radius: 999px;
 }
-/* Starlight sizes the language menu for its own font; in Lexend with this spacing the
+/* Starlight sizes the language menu for its own font; in this font with this spacing the
    names were cut ("Engli…"), so it takes the width of its longest name. */
 starlight-lang-select select {
 	width: auto;
@@ -678,7 +678,6 @@ theme-buttons button[aria-pressed='true'] {
 	content: none;
 }
 
-/* Page notes after the body: a grey panel under a heavy rule. */
 /* The page notes: the Proxy's case file. Cream paper in a black bezel, a stitched border
    inside, and the spiral binding along the start edge. Its own dark ink in both themes. */
 .sl-markdown-content .facts.facts {
