@@ -20,7 +20,6 @@ const { chromium } = require(process.env.PWCORE);
 
 const OUT = process.argv[2];
 const WHAT = process.argv[3] || 'all';
-const LIMIT = Number(process.argv[4] || 0);
 const EDITIONS = (process.env.EDITIONS || 'en-us,zh-tw,zh-cn,ja-jp,ko-kr').split(',');
 const PAUSE = Number(process.env.PAUSE || 8000);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -206,12 +205,10 @@ try {
       console.log('agents listed', data.agentIds.length);
       await sleep(PAUSE);
     }
-    let done = 0;
     for (const { id, name } of data.agentIds) {
       if (!id) continue;
       if (process.env.IDS && !process.env.IDS.split(',').includes(id)) continue;
       if (process.env.SKIP && process.env.SKIP.split(',').includes(id)) continue;
-      if (LIMIT && done >= LIMIT) break;
       data.agents[id] = data.agents[id] || {};
       for (const ed of EDITIONS) {
         if (data.agents[id][ed]) continue;
@@ -228,7 +225,6 @@ try {
         console.log(id, name, ed, r.skills ? r.skills.length : 'no skills', r.mindscapes ? r.mindscapes.length : '-', r.promotion ? r.promotion.length : '-', r.tables ? r.tables.map((t) => t.length).join('/') : 'no tables');
         await sleep(PAUSE + Math.random() * 4000);
       }
-      done++;
     }
   }
   if (WHAT === 'items' || WHAT === 'all') {
