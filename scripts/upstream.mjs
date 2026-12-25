@@ -155,9 +155,7 @@ async function main() {
 	const failures = [];
 
 	// 5. Caveat dates. First, because it needs no network.
-	// UPSTREAM_NOW (an ISO date and time) stands in for the present, to test this check.
-	const now = process.env.UPSTREAM_NOW ? Date.parse(process.env.UPSTREAM_NOW) : Date.now();
-	if (Number.isNaN(now)) throw new Error('UPSTREAM_NOW is not a date');
+	const now = Date.now();
 	for (const { id, data } of pages) {
 		const verified = day(data.lastVerified);
 		for (const moment of caveatMoments(data.caveat)) {
