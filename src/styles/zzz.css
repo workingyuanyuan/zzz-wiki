@@ -530,20 +530,9 @@ theme-buttons button[aria-pressed='true'] {
 	background-size: 100% 100%;
 	color: var(--zz-ink);
 }
-:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)) {
-	color: var(--zz-lime);
-	background-size: 0% 100%;
-	text-decoration: underline;
-	text-underline-offset: 0.2em;
-	text-decoration-thickness: 1px;
-}
-:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)):hover {
-	background-size: 100% 100%;
-	color: var(--zz-ink);
-	text-decoration: none;
-}
 /* A link in a table's dark header row (a community guide's creator) is lime in both themes:
    ink on the header's black would not be read. */
+:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)),
 .sl-markdown-content th a:not(:where(.not-content *)) {
 	color: var(--zz-lime);
 	background-size: 0% 100%;
@@ -551,6 +540,7 @@ theme-buttons button[aria-pressed='true'] {
 	text-underline-offset: 0.2em;
 	text-decoration-thickness: 1px;
 }
+:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)):hover,
 .sl-markdown-content th a:not(:where(.not-content *)):hover {
 	background-size: 100% 100%;
 	color: var(--zz-ink);
