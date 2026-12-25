@@ -1046,8 +1046,6 @@ def prereq_text(r, lang):
     if 'mode' in r:
         return MODE_BY[r['mode']]['names'][lang]
     p = PREREQ[r['prerequisite']]
-    if p['kind'] in ('chapter', 'interlude'):
-        return f"{season_chapter(p, lang)}{gap}{quoted(p['title'][lang], lang)}"
     return quoted(p['title'][lang], lang)
 
 
