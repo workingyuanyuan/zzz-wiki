@@ -62,9 +62,6 @@ ALLOW = {
 }
 
 
-ALL_PAGES = False
-
-
 def body_of(text):
     m = re.match(r'---\n.*?\n---\n', text, flags=re.S)
     return text[m.end():] if m else text
@@ -138,7 +135,6 @@ def check(path):
 
 if __name__ == '__main__':
     bad = False
-    ALL_PAGES = not sys.argv[1:]
     paths = sys.argv[1:] or sorted(str(f) for f in pathlib.Path('src/content/docs').rglob('*.md') if 'zh-cn' not in f.parts)
     for path in paths:
         hits = check(path)
