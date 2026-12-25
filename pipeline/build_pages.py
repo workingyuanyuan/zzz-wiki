@@ -8,7 +8,6 @@
 #
 # Only released entries reach a page: records/agents.json and records/w-engines.json hold
 # nothing else (pipeline/build_entities.py), and a version notice's list is filtered by them.
-# The systems pages and the community section are written by hand.
 
 import json
 import os
