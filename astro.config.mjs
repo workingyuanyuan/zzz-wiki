@@ -40,9 +40,6 @@ export default defineConfig({
 				root: { label: 'English', lang: 'en' },
 				'zh-tw': { label: '繁體中文', lang: 'zh-TW' },
 				'zh-cn': { label: '简体中文', lang: 'zh-CN' },
-				// Partial for now: records/pending.json lists the pages they lack. Starlight builds an
-				// English fallback at those addresses; src/routeData.ts marks it noindex and keeps it
-				// out of the sidebar and the hreflang links.
 				ja: { label: '日本語', lang: 'ja' },
 				ko: { label: '한국어', lang: 'ko' },
 			},
