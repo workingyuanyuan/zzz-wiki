@@ -323,7 +323,6 @@ def main(argv: list[str]) -> int:
     chan_by = {l: {norm(b["names"][l]): b for b in channel_bangboo} for l in LANGS}
 
     out_versions = []
-    bangboo_added: dict = {}  # channel id or notice name -> version facts
     outfit_index: dict = {}
     chapter_by_zh: dict[str, dict] = {}
     mode_by_zh: dict[str, dict] = {}
