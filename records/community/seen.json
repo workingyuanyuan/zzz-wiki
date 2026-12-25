@@ -2,14 +2,6 @@
  "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
  "seen": [
   {
-   "id": "BV1U9ag6ZECA",
-   "published": "2026-09-25",
-   "decided": "2026-12-08 20:25",
-   "creator": "老袜不是老袜",
-   "title": "【绝区零】洛克茜角色攻略！技能机制|配队|驱动盘|音擎|毕业面板|影画抽取推荐",
-   "reason": "published before 洛克茜 was released (channel from 2026-09-30 12:00 server time): played before release"
-  },
-  {
    "id": "BV1Ssa86JExr",
    "published": "2026-09-30",
    "decided": "2026-12-08 23:00",
@@ -1195,6 +1187,14 @@
    "reason": "a 崩坏：星穹铁道 banner and event video, not a guide to this game"
   },
   {
+   "id": "BV1YZCszQEG1",
+   "published": "2026-12-11",
+   "decided": "2026-12-24 07:57",
+   "creator": "桃花浪子羊加酱",
+   "title": "【绝区零】12月11日 式舆防卫战 平民满星攻略 特佩什丨阿瓦鲁斯 白胖子丨空域戒戌者 BOSS打法 配队推荐 全解析",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
+  },
+  {
    "id": "BV1bwCWz3E3r",
    "published": "2026-12-11",
    "decided": "2026-12-18 08:05",
@@ -1257,6 +1257,54 @@
    "creator": "京京不是好吃嘴",
    "title": "【绝区零买号入坑】6000预算极致性价比账号！3最新虚狩满命+队友完整！绝区零3.4挽昼版本买号入坑原则-市场行情-帮挑帮买！",
    "reason": "not a guide: advice on buying a game account"
+  },
+  {
+   "id": "BV1StSFzoEe6",
+   "published": "2026-12-21",
+   "decided": "2026-12-24 07:57",
+   "creator": "影Z分身",
+   "title": "【影Z】塞西莉亚v3不废话极速省流版各个队伍抽取建议，叶顺光没明显优势，督察梦实现，略强于马娘，佩罗伊斯略弱马娘，最终还是从通辅变为专辅",
+   "reason": "pull advice on 塞西莉亚, who is not in records/released.json, judged on what the video calls version v3 of the character (V3版本 in the speech): made before release"
+  },
+  {
+   "id": "BV11iSFzHEZB",
+   "published": "2026-12-22",
+   "decided": "2026-12-25 09:56",
+   "creator": "黑阎菌O_o",
+   "title": "【赤石科研】连携流蕾米",
+   "reason": "one team run through one rotation of Deadly Assault, a kind of guide the section has no page for; a novelty team with a Mindscape 6 蕾米埃尔 that the creator's replies call a joke"
+  },
+  {
+   "id": "BV1NrUUzJETs",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 09:57",
+   "creator": "梦轩dada",
+   "title": "【崩坏星穹铁道】良心or敷衍？联动艾莲值得抽吗？抽到几魂才算毕业？配队 光锥 遗器 配速 材料 专武 技能 数据 保姆级攻略",
+   "reason": "a guide to 艾莲 as a character of another game (Honkai: Star Rail: Light Cones, Relics), not to Zenless Zone Zero"
+  },
+  {
+   "id": "BV1cmUUzLEZn",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 09:57",
+   "creator": "梦轩dada",
+   "title": "【崩坏星穹铁道】耀嘉音攻略！免费五星值得练吗？专武值不值得抽？拐力对比＋艾莲配队命座！配队 光锥 遗器 配速 材料 专武 技能 数据 保姆级攻略",
+   "reason": "a guide to 耀嘉音 as a character of another game (Honkai: Star Rail: Light Cones, Relics), not to Zenless Zone Zero"
+  },
+  {
+   "id": "BV1oXU2zAEXK",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 09:56",
+   "creator": "绝不是dd",
+   "title": "【星穹铁道4.8】版本强度榜，直伤大c艾莲登场，耀嘉音直接免费送！",
+   "reason": "a tier list of another game (Honkai: Star Rail 4.8, its crossover with Zenless Zone Zero), not of Zenless Zone Zero"
+  },
+  {
+   "id": "BV1wSUDzQEA5",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 09:56",
+   "creator": "晓杰425",
+   "title": "【崩坏：星穹铁道】4.8纯新手开荒指南！24天速通绝区零联动，速出满命艾莲",
+   "reason": "a guide to another game (Honkai: Star Rail 4.8, its crossover with Zenless Zone Zero), not to Zenless Zone Zero"
   }
  ]
 }
