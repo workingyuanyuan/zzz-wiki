@@ -1075,9 +1075,7 @@ def opens_text(av, version, lang):
 
 
 def bangboo_channel_name(lang):
-    b = next(b for b in BANNERS if b['notice'] == LAUNCH_BANGBOO_NOTICE) if any(b['notice'] == LAUNCH_BANGBOO_NOTICE for b in BANNERS) else None
-    names = b['names'] if b else {EN: 'An Outstanding Partner', ZH: '卓越搭檔', JA: '優秀なパートナー', KO: '뛰어난 파트너'}
-    return names[lang]
+    return next(b for b in BANNERS if b['notice'] == LAUNCH_BANGBOO_NOTICE)['names'][lang]
 
 
 def bangboo_obtain(b, lang, version=None):
