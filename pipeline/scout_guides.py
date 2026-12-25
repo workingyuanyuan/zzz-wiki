@@ -126,15 +126,8 @@ def day(ts):
     return datetime.fromtimestamp(ts, CST).strftime('%Y-%m-%d')
 
 
-def known_videos():
-    f = ROOT / 'records' / 'community' / 'sources.json'
-    if not f.exists():
-        return set()
-    return {m.group(0) for s in json.loads(f.read_text(encoding='utf-8'))['sources'] for m in [re.search(r'BV\w{10}', s['url'])] if m}
-
-
 def search(words, since=None, pages=1):
-    known = known_videos()
+    known = {i for s in load('sources.json', 'sources') for i in ids_in(s['url'])}
     seen = set()
     for word in words:
         print(f'# {word}')
