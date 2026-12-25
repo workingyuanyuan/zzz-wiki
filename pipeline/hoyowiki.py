@@ -38,7 +38,6 @@ editions or the agents agree, and is left out ("unknown") where they do not:
   when its version is out; a name that holds an unreleased agent's name is left out.
 
   uv run -q --with opencc-python-reimplemented python3 -I pipeline/hoyowiki.py <reading.json>
-  uv run -q --with opencc-python-reimplemented python3 -I pipeline/hoyowiki.py --birthdays <reading.json>
 """
 
 import collections
@@ -519,33 +518,6 @@ def date_enemies(enemies):
                 hits[0]["version"] = v["version"]
 
 
-def birthdays(reading):
-    """Compare HoYoWiki's Birthday field (English entries) with the birthdays of records/agents.json.
-    Prints only; HoYoWiki is a second witness here, not a source of a page."""
-    agents = json.loads((REC / "agents.json").read_text(encoding="utf-8"))
-    months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
-    by_name = {x["id"]: x["name"] for x in reading["agentIds"] if x["id"]}
-    agree, differ, extra = [], [], []
-    for eid, text in (reading.get("birthdays") or {}).items():
-        a = news.match(by_name[eid], agents) or next((b for b in agents if b["slug"] == NAMES.get(by_name[eid].lower(), ("",))[0]), None)
-        if a is None:
-            hits = [b for b in agents if (b["full_name"].get("en") or "").lower().split(" ")[0] == by_name[eid].lower().split(" ")[0]]
-            a = hits[0] if len(hits) == 1 else None
-        if a is None:
-            continue
-        m = re.match(r"([A-Za-z]{3})\w*\.?\s+(\d{1,2})$", text or "")
-        hw = (months.index(m.group(1).lower()) + 1, int(m.group(2))) if m else None
-        b = a.get("birthday")
-        if not b:
-            extra.append((a["slug"], text))
-        elif hw == (b["month"], b["day"]):
-            agree.append(a["slug"])
-        else:
-            differ.append((a["slug"], f"{b['month']}-{b['day']}", text))
-    print(f"birthdays: {len(agree)} agree, {len(differ)} differ: {differ}")
-    print(f"HoYoWiki gives a birthday that no official post dates (not used): {extra}")
-
-
 def tidy(x):
     """A name as one line: a line break between letters of a script without spaces is dropped, others become a space."""
     if isinstance(x, str):
@@ -559,8 +531,6 @@ def tidy(x):
 
 
 def main():
-    if sys.argv[1] == "--birthdays":
-        return birthdays(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")))
     reading = tidy(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")))
     agents = json.loads((REC / "agents.json").read_text(encoding="utf-8"))
     chars = json.loads((CACHE / "official" / "characters-en-us.json").read_text(encoding="utf-8"))
