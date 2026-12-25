@@ -18,7 +18,6 @@ const HW_FILE = new URL('../records/hoyowiki.json', import.meta.url);
 const HW = existsSync(HW_FILE) ? JSON.parse(readFileSync(HW_FILE, 'utf8')) : null;
 // Every name HoYoWiki gives for one agent, or for the enemy list, in one edition.
 const hwNames = (slug, k) => {
-	if (!HW) return [];
 	if (!slug) return HW.enemies.map((e) => e.name[k]).filter(Boolean);
 	const r = Object.values(HW.agents).find((a) => a.slug === slug);
 	if (!r) return [];

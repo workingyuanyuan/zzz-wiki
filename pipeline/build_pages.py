@@ -8,7 +8,6 @@
 #
 # Only released entries reach a page: records/agents.json and records/w-engines.json hold
 # nothing else (pipeline/build_entities.py), and a version notice's list is filtered by them.
-# The systems pages and the community section are written by hand.
 
 import json
 import os
@@ -103,9 +102,7 @@ STABLE = {(s['kind'], s['id']): dict(s, version=r['version'], notice=r['notice']
 
 
 def _enka(name):
-    import glob
-    path = glob.glob(os.path.join(ROOT, 'cache', 'enka', ENKA['commit'], name))[0]
-    with open(path, encoding='utf8') as f:
+    with open(os.path.join(ROOT, 'cache', 'enka', ENKA['commit'], name), encoding='utf8') as f:
         return json.load(f)
 
 
@@ -118,7 +115,6 @@ with open(os.path.join(GACHA_DIR, '1001-en-us.json'), encoding='utf8') as f:
     _std = json.load(f)
     _std = _std.get('data', _std)
 STANDARD_S = {i['origin_item_id'] for i in _std['items_avatar_star_5']}
-STANDARD_S_WENG = {i['origin_item_id'] for i in _std['items_light_cone_star_5']}
 GACHA_URL = 'https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json'  # Star-Studded Cast, the stable channel
 STANDARD_A = {i['origin_item_id'] for i in _std['items_avatar_star_4']}
 BANGBOO_GACHA = 'https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65'  # An Outstanding Partner
@@ -810,7 +806,6 @@ def version_page(v, lang):
         ags = [a for a in AGENTS if a['release']['version'] == '1.0']
         ws = [w for w in WENG if w['release']['version'] == '1.0']
     s_names = [a['name'][lang] for a in ags if a['rarity'] == 'S']
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     if ver == '1.0':
         d = {EN: f'Version 1.0 is the worldwide launch version, released on {date}.',
              ZH: f'1.0 版是 {date} 全球上線的版本。',
@@ -823,8 +818,8 @@ def version_page(v, lang):
              JA: f'Ver.{ver}{nm}は{date}に配信',
              KO: f'{ver} 버전{ko_topic(nm) if nm else "은"} {date}에 업데이트되었다'}[lang]
         if s_names:
-            d += {EN: f' and added {" and ".join(s_names)}.', ZH: f'，新增{sep.join(s_names)}。',
-                  JA: f'され、{sep.join(s_names)}が実装された。', KO: f'. 신규: {sep.join(s_names)}.'}[lang]
+            d += {EN: f' and added {" and ".join(s_names)}.', ZH: f'，新增{SEP[lang].join(s_names)}。',
+                  JA: f'され、{SEP[lang].join(s_names)}が実装された。', KO: f'. 신규: {SEP[lang].join(s_names)}.'}[lang]
         else:
             d += {EN: '.', ZH: '。', JA: 'された。', KO: '.'}[lang]
         if len(d) > MAX_DESC[lang]:
@@ -874,7 +869,7 @@ def version_page(v, lang):
                     feats.append(link(lang, a['name'][lang], f"agents/{a['slug']}"))
                 elif w:
                     feats.append(w['name'][lang])
-            brows.append((b['names'][lang], sep.join(feats) or '—', fmt_time(b['start'], lang, ver), fmt_time(b['end'], lang, ver)))
+            brows.append((b['names'][lang], SEP[lang].join(feats) or '—', fmt_time(b['start'], lang, ver), fmt_time(b['end'], lang, ver)))
         body += [f"## {L['channels'][lang]}", '', table([L['channel'][lang], L['featured'][lang], L['start'][lang], L['end'][lang]], brows), '']
     write(lang, f'versions/{vslug(ver)}', frontmatter(fm) + '\n' + '\n'.join(body))
 
@@ -889,14 +884,13 @@ def versions_index(lang):
               ZH: '日期為更新維護開始當天（UTC+8）；更新約需 5 小時。',
               JA: '日付はアップデートのメンテナンス開始日（UTC+8）で、アップデートには約5時間かかる。',
               KO: '날짜는 업데이트 점검 시작일(UTC+8)이며, 업데이트에는 약 5시간이 걸린다.'}[lang]
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     rows = []
     for v in reversed(VERSIONS):
         ags, _ = version_agents(v)
         if v['version'] == '1.0':
             ags = []
         rows.append((vlink(lang, v['version']), version_name(v, lang) or '—', v['update']['at'][:10],
-                     sep.join(a['name'][lang] for a in ags if a['rarity'] == 'S') or '—'))
+                     SEP[lang].join(a['name'][lang] for a in ags if a['rarity'] == 'S') or '—'))
     title, aliases = names_of({EN: 'Version list', ZH: '版本列表', JA: 'バージョン一覧', KO: '버전 목록'}, lang)
     fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': TODAY,
           'aliases': aliases, 'sources': [src_notice(v['notice'], lang) for v in VERSIONS]}
@@ -923,11 +917,10 @@ def factions_page(lang):
               ZH: '此處的陣營是官方代理人列表歸類的陣營；劇情中代理人可能也與其他陣營有關。',
               JA: 'ここでの陣営は公式サイトのエージェント一覧での分類で、ストーリー上は他の陣営と関わることもある。',
               KO: '여기서 진영은 공식 사이트 에이전트 목록의 분류이며, 스토리에서는 다른 진영과 관련될 수도 있다.'}[lang]
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     rows = []
     for k in order:
         ags = sorted(groups[k], key=lambda a: a['id'])
-        rows.append((ags[0]['faction'][lang], len(ags), sep.join(link(lang, a['name'][lang], f"agents/{a['slug']}") for a in ags)))
+        rows.append((ags[0]['faction'][lang], len(ags), SEP[lang].join(link(lang, a['name'][lang], f"agents/{a['slug']}") for a in ags)))
     title, aliases = names_of({EN: 'Factions', ZH: '陣營', JA: '陣営', KO: '진영'}, lang)
     fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': TODAY,
           'aliases': aliases,
@@ -946,7 +939,6 @@ def attributes_page(lang):
               ZH: '特殊型態計為其基礎屬性：烈霜為冰、玄墨為以太、凜刃為物理、燎源為火。',
               JA: '特殊な属性は基礎の属性として扱われる。霜烈は氷、玄墨はエーテル、凛刃は物理、燎源は炎。',
               KO: '특수 속성은 기본 속성으로 취급된다. 서리는 얼음, 현묵은 에테르, 서슬은 물리, 요원은 불이다.'}[lang]
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     arows = []
     for key, names in TERMS['attribute'].items():
         ags = [a for a in AGENTS if a['attribute'] == key]
@@ -978,7 +970,6 @@ def attributes_page(lang):
 # --- Bangboo, story, outfits and the other things a version notice adds ------------------
 
 SEP = {EN: ', ', ZH: '、', JA: '、', KO: ', '}
-LIST_SEP = {EN: '; ', ZH: '；', JA: '；', KO: '; '}
 CN_NUM = '〇一二三四五六七八九十'
 W = {
     'bangboo_h': {EN: 'New Bangboo', ZH: '新邦布', JA: '新ボンプ', KO: '신규 Bangboo'},
@@ -1055,8 +1046,6 @@ def prereq_text(r, lang):
     if 'mode' in r:
         return MODE_BY[r['mode']]['names'][lang]
     p = PREREQ[r['prerequisite']]
-    if p['kind'] in ('chapter', 'interlude'):
-        return f"{season_chapter(p, lang)}{gap}{quoted(p['title'][lang], lang)}"
     return quoted(p['title'][lang], lang)
 
 
@@ -1086,9 +1075,7 @@ def opens_text(av, version, lang):
 
 
 def bangboo_channel_name(lang):
-    b = next(b for b in BANNERS if b['notice'] == LAUNCH_BANGBOO_NOTICE) if any(b['notice'] == LAUNCH_BANGBOO_NOTICE for b in BANNERS) else None
-    names = b['names'] if b else {EN: 'An Outstanding Partner', ZH: '卓越搭檔', JA: '優秀なパートナー', KO: '뛰어난 파트너'}
-    return names[lang]
+    return next(b for b in BANNERS if b['notice'] == LAUNCH_BANGBOO_NOTICE)['names'][lang]
 
 
 def bangboo_obtain(b, lang, version=None):
@@ -1630,14 +1617,6 @@ GLOSSARY_GROUPS = [
 ]
 
 
-def src_gacha_detail(gtype, gid, name, edition, lang):
-    t = {EN: f'Official Signal Search details, {name[EN]} (read {TODAY})', ZH: f'官方調頻詳情 {name[ZH]}（{TODAY} 讀取）',
-         JA: f'公式変調詳細「{name[JA]}」（{TODAY} 取得）', KO: f'공식 변조 상세 「{name[KO]}」 ({TODAY} 확인)'}[lang]
-    if edition == 'zh-cn':
-        t += {EN: ', Simplified Chinese edition', ZH: '，簡體中文版', JA: '、簡体字中国語版', KO: ', 중국어 간체판'}[lang]
-    return {'title': t, 'url': f'https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/{gid}/{edition}.json'}
-
-
 def glossary_page(lang):
     n = len(GLOSSARY)
     d = {EN: f'The game\'s {n} basic terms, such as currencies and stats, have a different name in each language edition.',
@@ -1691,7 +1670,6 @@ def home(lang):
               JA: 'バージョンアップデートは全サーバー同時に06:00（UTC+8）開始だが、変調の終了時刻は各サーバーの時計で数える。',
               KO: '버전 업데이트는 모든 서버에서 06:00(UTC+8)에 동시에 시작하지만, 변조 종료 시각은 각 서버의 시계로 계산한다.'}[lang]
     s = sum(a['rarity'] == 'S' for a in AGENTS)
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     new = [a for a in AGENTS if a['release']['version'] == LATEST]
     facts = [
         ({EN: 'Publisher', ZH: '發行', JA: '運営', KO: '배급'}[lang], 'HoYoverse'),
@@ -1735,8 +1713,7 @@ def home(lang):
          {EN: f'{len(GLOSSARY)} terms in five languages', ZH: f'{len(GLOSSARY)} 個用語，五種語言', JA: f'{len(GLOSSARY)}語、5言語', KO: f'{len(GLOSSARY)}개, 5개 언어'}[lang]),
     ]
     for page, label in EXTRA_HOME:
-        if os.path.exists(os.path.join(DOCS, page + '.md')) or os.path.exists(os.path.join(DOCS, page, 'index.md')):
-            sections.append((link(lang, label[lang] if label else page_title(page, lang), page), ''))
+        sections.append((link(lang, label[lang] if label else page_title(page, lang), page), ''))
     alt = {EN: 'Zenless Zone Zero key visual', ZH: '《絕區零》主視覺', JA: '『ゼンレスゾーンゼロ』キービジュアル', KO: '《젠레스 존 제로》 키 비주얼'}[lang]
     fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': TODAY,
           'aliases': [x for x in HOME_ALIASES if x != title],
@@ -1754,7 +1731,7 @@ def home(lang):
     write(lang, 'index', frontmatter(fm) + '\n' + '\n'.join(body))
 
 
-# Hand-written pages the home page links when they exist (English path); a label of None is the
+# Hand-written pages the home page links (English path); a label of None is the
 # page's own title in that language.
 EXTRA_HOME = [
     ('systems/signal-search', {EN: 'Signal Search', ZH: '調頻', JA: '変調', KO: '변조'}),
@@ -1795,10 +1772,9 @@ def main():
         banners_page(lang)
         modes_page(lang)
         glossary_page(lang)
-        if HW:
-            enemies_page(lang)
-            materials_page(lang)
-            skill_materials_page(lang)
+        enemies_page(lang)
+        materials_page(lang)
+        skill_materials_page(lang)
         home(lang)
     order = [a['slug'] for a in AGENTS]  # release order
     with open(os.path.join(ROOT, 'src', 'agent-order.json'), 'w', encoding='utf8') as f:

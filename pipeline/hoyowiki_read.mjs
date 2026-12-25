@@ -8,7 +8,7 @@
 // pipeline/hoyowiki.py turns the reading into records/hoyowiki.json.
 //
 //   PWCORE=<path to playwright-core> CHROME=<chrome or chrome-headless-shell> \
-//     node pipeline/hoyowiki_read.mjs cache/hoyowiki/<date>.json [agents|items|enemies|all|birthdays]
+//     node pipeline/hoyowiki_read.mjs cache/hoyowiki/<date>.json [agents|items|enemies|all]
 //
 // Env: PAUSE (ms between pages, default 8000, plus up to 4 s at random), SKIP (entry ids to pass over,
 // such as an unreleased agent), IDS (read only these entry ids), EDITIONS (read only these editions,
@@ -20,7 +20,6 @@ const { chromium } = require(process.env.PWCORE);
 
 const OUT = process.argv[2];
 const WHAT = process.argv[3] || 'all';
-const LIMIT = Number(process.argv[4] || 0);
 const EDITIONS = (process.env.EDITIONS || 'en-us,zh-tw,zh-cn,ja-jp,ko-kr').split(',');
 const PAUSE = Number(process.env.PAUSE || 8000);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -184,10 +183,9 @@ async function agentEntry(id, ed) {
         await wait(110);
         const lv = sl.getAttribute('aria-valuetext');
         const td = A.querySelector('td[rowspan]');
-        const items = td ? [...td.querySelectorAll('[class*="item"], li, a')].map((x) => x.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean) : [];
         const text = td ? td.innerText.replace(/\s+/g, ' ').trim() : '';
         if (text !== last) {
-          res.promotion.push({ level: lv, text, items });
+          res.promotion.push({ level: lv, text });
           last = text;
         }
       }
@@ -206,12 +204,10 @@ try {
       console.log('agents listed', data.agentIds.length);
       await sleep(PAUSE);
     }
-    let done = 0;
     for (const { id, name } of data.agentIds) {
       if (!id) continue;
       if (process.env.IDS && !process.env.IDS.split(',').includes(id)) continue;
       if (process.env.SKIP && process.env.SKIP.split(',').includes(id)) continue;
-      if (LIMIT && done >= LIMIT) break;
       data.agents[id] = data.agents[id] || {};
       for (const ed of EDITIONS) {
         if (data.agents[id][ed]) continue;
@@ -228,27 +224,6 @@ try {
         console.log(id, name, ed, r.skills ? r.skills.length : 'no skills', r.mindscapes ? r.mindscapes.length : '-', r.promotion ? r.promotion.length : '-', r.tables ? r.tables.map((t) => t.length).join('/') : 'no tables');
         await sleep(PAUSE + Math.random() * 4000);
       }
-      done++;
-    }
-  }
-  if (WHAT === 'birthdays') {
-    // A second witness for the birthdays (records/agents.json): the Birthday field of each agent's
-    // English entry, compared by pipeline/hoyowiki.py --birthdays; not written into any record.
-    data.birthdays = data.birthdays || {};
-    for (const { id, name } of data.agentIds) {
-      if (!id || data.birthdays[id] !== undefined) continue;
-      if (process.env.SKIP && process.env.SKIP.split(',').includes(id)) continue;
-      await open(`https://wiki.hoyolab.com/pc/zzz/entry/${id}?lang=en-us`);
-      await page.waitForSelector('#\\31 _baseInfo', { timeout: 15000 }).catch(() => {});
-      await sleep(2000);
-      data.birthdays[id] = await page.evaluate(() => {
-        const t = (document.getElementById('1_baseInfo') || document.body).innerText;
-        const m = t.match(/\nBirthday\s*\n+\s*([^\n]+)/);
-        return m ? m[1].trim() : null;
-      });
-      save();
-      console.log(id, name, data.birthdays[id]);
-      await sleep(PAUSE + Math.random() * 4000);
     }
   }
   if (WHAT === 'items' || WHAT === 'all') {

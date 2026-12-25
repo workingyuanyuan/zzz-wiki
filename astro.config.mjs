@@ -8,7 +8,7 @@ import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
 import { anchorLabel } from './src/lib/anchor-label.mjs';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 
 /** Page slugs in a folder of the English pages, without its index, in file-name order. */
 const slugsIn = (dir) =>
@@ -40,9 +40,6 @@ export default defineConfig({
 				root: { label: 'English', lang: 'en' },
 				'zh-tw': { label: '繁體中文', lang: 'zh-TW' },
 				'zh-cn': { label: '简体中文', lang: 'zh-CN' },
-				// Partial for now: records/pending.json lists the pages they lack. Starlight builds an
-				// English fallback at those addresses; src/routeData.ts marks it noindex and keeps it
-				// out of the sidebar and the hreflang links.
 				ja: { label: '日本語', lang: 'ja' },
 				ko: { label: '한국어', lang: 'ko' },
 			},
@@ -69,16 +66,11 @@ export default defineConfig({
 					translations: { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
 					items: [{ slug: 'systems/signal-search' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/controls' }, { slug: 'systems/combat' }, { slug: 'systems/drive-disc-stats' }, { slug: 'enemies' }, { slug: 'materials' }, { slug: 'skill-materials' }, { slug: 'systems/attributes' }, { slug: 'systems/factions' }, { slug: 'glossary' }],
 				},
-				// The community section joins the sidebar once its index page is written.
-				...(existsSync(new URL('./src/content/docs/community/index.md', import.meta.url))
-					? [
-							{
-								label: 'Community guides',
-								translations: { 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
-								items: [{ slug: 'community' }, ...guideSlugs.map((s) => ({ slug: `community/${s}` }))],
-							},
-						]
-					: []),
+				{
+					label: 'Community guides',
+					translations: { 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
+					items: [{ slug: 'community' }, ...guideSlugs.map((s) => ({ slug: `community/${s}` }))],
+				},
 			],
 			customCss: ['@fontsource/barlow-condensed/700-italic.css', '@fontsource/barlow-condensed/800-italic.css', './src/styles/zzz.css'],
 			components: {
@@ -90,14 +82,6 @@ export default defineConfig({
 			routeMiddleware: './src/routeData.ts',
 			credits: false,
 			pagination: false,
-			expressiveCode: {
-				themes: ['night-owl', 'github-light'],
-				// `patch` gets diff colours but keeps the literal +/- in the page text.
-				// The `diff` language is not used: Expressive Code draws its +/- with CSS,
-				// so an agent reading the HTML would not see which lines were added or removed.
-				shiki: { langAlias: { patch: 'diff' } },
-				styleOverrides: { borderRadius: '0', borderWidth: '1px', frames: { shadowColor: 'transparent' } },
-			},
 			plugins: [
 				starlightLinksValidator({
 					exclude: ['/**/*.md', '/*.md', '/llms.txt', '/**/llms.txt', '/index.json', '/**/index.json', '/**/art/**'],

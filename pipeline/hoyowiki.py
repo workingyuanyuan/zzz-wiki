@@ -38,7 +38,6 @@ editions or the agents agree, and is left out ("unknown") where they do not:
   when its version is out; a name that holds an unreleased agent's name is left out.
 
   uv run -q --with opencc-python-reimplemented python3 -I pipeline/hoyowiki.py <reading.json>
-  uv run -q --with opencc-python-reimplemented python3 -I pipeline/hoyowiki.py --birthdays <reading.json>
 """
 
 import collections
@@ -77,9 +76,7 @@ LATIN = re.compile(r"[A-Za-z]")
 def script_ok(text, key, en=None):
     """Whether a name is written in its edition's script. A name in Latin letters alone (Roxy's "R.I.P.")
     passes in any edition when it is the English edition's name, punctuation aside."""
-    def bare(x):
-        return re.sub(r"[\W_]+", "", x or "").lower()
-    if key != "en" and en and not (HAN.search(text) or KANA.search(text) or HANGUL.search(text)) and bare(text) == bare(en):
+    if key != "en" and en and not (HAN.search(text) or KANA.search(text) or HANGUL.search(text)) and _bare(text) == _bare(en):
         return True
     if key == "en":
         return bool(LATIN.search(text)) and not (HAN.search(text) or KANA.search(text) or HANGUL.search(text))
@@ -348,13 +345,10 @@ def tab_index(header, tabs):
     """The index of the skill tab a block's heading names: the same name, spaced or punctuated
     differently ("Thunder Bolt", "Thunderbolt"), else the one tab whose part after the type has the
     same name (a heading can give the wrong type), else None."""
-    def bare(x):
-        return re.sub(r"[\W_]+", "", x or "").lower()
-
     def tail(x):
-        return bare(re.split(r"[:：]", x or "", maxsplit=1)[-1])
+        return _bare(re.split(r"[:：]", x or "", maxsplit=1)[-1])
     tabs = tabs or []
-    same = [i for i, t in enumerate(tabs) if bare(t) == bare(header)]
+    same = [i for i, t in enumerate(tabs) if _bare(t) == _bare(header)]
     if len(same) == 1:
         return same[0]
     same = [i for i, t in enumerate(tabs) if tail(t) and tail(t) == tail(header)]
@@ -519,33 +513,6 @@ def date_enemies(enemies):
                 hits[0]["version"] = v["version"]
 
 
-def birthdays(reading):
-    """Compare HoYoWiki's Birthday field (English entries) with the birthdays of records/agents.json.
-    Prints only; HoYoWiki is a second witness here, not a source of a page."""
-    agents = json.loads((REC / "agents.json").read_text(encoding="utf-8"))
-    months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
-    by_name = {x["id"]: x["name"] for x in reading["agentIds"] if x["id"]}
-    agree, differ, extra = [], [], []
-    for eid, text in (reading.get("birthdays") or {}).items():
-        a = news.match(by_name[eid], agents) or next((b for b in agents if b["slug"] == NAMES.get(by_name[eid].lower(), ("",))[0]), None)
-        if a is None:
-            hits = [b for b in agents if (b["full_name"].get("en") or "").lower().split(" ")[0] == by_name[eid].lower().split(" ")[0]]
-            a = hits[0] if len(hits) == 1 else None
-        if a is None:
-            continue
-        m = re.match(r"([A-Za-z]{3})\w*\.?\s+(\d{1,2})$", text or "")
-        hw = (months.index(m.group(1).lower()) + 1, int(m.group(2))) if m else None
-        b = a.get("birthday")
-        if not b:
-            extra.append((a["slug"], text))
-        elif hw == (b["month"], b["day"]):
-            agree.append(a["slug"])
-        else:
-            differ.append((a["slug"], f"{b['month']}-{b['day']}", text))
-    print(f"birthdays: {len(agree)} agree, {len(differ)} differ: {differ}")
-    print(f"HoYoWiki gives a birthday that no official post dates (not used): {extra}")
-
-
 def tidy(x):
     """A name as one line: a line break between letters of a script without spaces is dropped, others become a space."""
     if isinstance(x, str):
@@ -559,8 +526,6 @@ def tidy(x):
 
 
 def main():
-    if sys.argv[1] == "--birthdays":
-        return birthdays(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")))
     reading = tidy(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")))
     agents = json.loads((REC / "agents.json").read_text(encoding="utf-8"))
     chars = json.loads((CACHE / "official" / "characters-en-us.json").read_text(encoding="utf-8"))
@@ -787,7 +752,6 @@ GROUP_LABELS = {
     "chain": {"en": "Chain Attack and Ultimate", "zh-tw": "連攜技與終結技", "ja": "連携スキル・終結スキル", "ko": "콤보 스킬·궁극기"},
     "core": {"en": "Core Skill", "zh-tw": "核心技", "ja": "コアスキル", "ko": "핵심 스킬"},
 }
-_ESC = re.compile(r"([\\`*_\[\]<>|~])")
 
 
 def lab_of(table, lab):
@@ -796,7 +760,7 @@ def lab_of(table, lab):
 
 
 def esc(text):
-    return _ESC.sub(r"\\\1", text)
+    return news._ESC.sub(r"\\\1", text)
 
 
 def _table(head, rows):
@@ -865,7 +829,7 @@ def skill_sections(rec, items, key, lab, level_text):
             rows.append((level_text(st["level"]) if isinstance(st["level"], int) else st["level"],
                          f"{denny[0]:,}" if denny else "", ITEM_SEP[l].join(other)))
         sub += [f"### {lab_of(SKILL_LABELS[head], lab)}", ""] + _table(
-            [lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab), lab_of(SKILL_LABELS["items"], lab)], rows) + [""]
+            [lab_of(LABELS["level"], lab), lab_of(DENNY, lab), lab_of(SKILL_LABELS["items"], lab)], rows) + [""]
     if sub and not out:
         out = [f"## {lab_of(LABELS['skills'], lab)}", ""]
     return out + sub
@@ -892,11 +856,7 @@ def materials_section(rec, promotion, key, lab, level_text):
         item = s["item"].get(key) or s["item"]["en"]
         rows.append((i + 1, level_text(s["level"]), f"{s['denny']:,}", f"{esc(item)} ×{s['count']}"))
     return [f"## {lab_of(LABELS['materials'], lab)}", ""] + _table(
-        [lab_of(LABELS["promotion"], lab), lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab), lab_of(LABELS["material"], lab)], rows) + [""]
-
-
-DENNY_LABEL = {"en": "Denny", "zh-tw": "丁尼", "ja": "ディニー", "ko": "데니"}
-LEVEL_SEP = {"en": ", ", "zh-tw": "、", "ja": "、", "ko": ", "}
+        [lab_of(LABELS["promotion"], lab), lab_of(LABELS["level"], lab), lab_of(DENNY, lab), lab_of(LABELS["material"], lab)], rows) + [""]
 
 
 def seal_columns(promotion):
@@ -914,7 +874,7 @@ def seal_columns(promotion):
 
 
 def seal_head(levels, lab, level_text):
-    return LEVEL_SEP["zh-tw" if lab == "zh-cn" else lab].join(level_text(x) for x in levels)
+    return ITEM_SEP["zh-tw" if lab == "zh-cn" else lab].join(level_text(x) for x in levels)
 
 
 def materials_by_specialty(promotion, order, key, lab, spec_name, level_text):
@@ -1122,7 +1082,7 @@ def skill_materials_body(facts, items, agents, key, lab, attr_name, agent_cell, 
 
     steps = facts["skill"]
     shared = list(dict.fromkeys(e for st in steps for e, _ in st[3]))
-    head = [lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab)] + [_slab("chip", lab).format(span(r)) for r in runs] + [name(e) for e in shared]
+    head = [lab_of(LABELS["level"], lab), lab_of(DENNY, lab)] + [_slab("chip", lab).format(span(r)) for r in runs] + [name(e) for e in shared]
     rows = []
     for lvl, denny, n, sh in steps:
         sh = dict(sh)
@@ -1135,7 +1095,7 @@ def skill_materials_body(facts, items, agents, key, lab, attr_name, agent_cell, 
     out += [f"## {_slab('skill', lab)}", ""] + _table(head, rows) + [""]
 
     core = facts["core"]
-    head = [lab_of(LABELS["level"], lab), lab_of(DENNY_LABEL, lab), _slab("data", lab), _slab("other", lab)]
+    head = [lab_of(LABELS["level"], lab), lab_of(DENNY, lab), _slab("data", lab), _slab("other", lab)]
     rows = [[lvl, f"{d:,}", str(n1) if n1 else "", str(n2) if n2 else ""] for lvl, d, n1, n2 in core]
     rows.append([_slab("total", lab), f"{sum(s[1] for s in core):,}", str(sum(s[2] for s in core)), str(sum(s[3] for s in core))])
     out += [f"## {_slab('core', lab)}", ""] + _table(head, rows) + [""]

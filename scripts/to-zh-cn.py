@@ -39,35 +39,28 @@ VIDEO_HEADING = '## 官方影片'
 VIDEOS = {a['slug']: a['videos'] for a in AGENTS if a.get('videos')}
 
 
-def intro_cn(rel, body):
-    """Split out an agent page's introduction section; return (body with a placeholder, zh-cn section)."""
+def section_cn(rel, body, by_slug, heading, what, mark, make):
+    """Split out a section of an agent page; return (body with a placeholder, the zh-cn edition's section).
+    make(entry, section) writes its lines from the agent's entry of `by_slug`."""
     m = re.fullmatch(r'agents/([a-z0-9-]+)\.md', rel)
-    if not m or m.group(1) not in INTROS:
-        if INTRO_HEADING in body:
-            sys.exit(f'{rel}: an introduction with no zh-cn edition in records/agents.json')
+    if not m or m.group(1) not in by_slug:
+        if heading in body:
+            sys.exit(f'{rel}: {what} with no zh-cn edition in records/agents.json')
         return body, None
-    sec = re.search(r'^' + INTRO_HEADING + r'\n.*?(?=^## )', body, re.S | re.M)
+    sec = re.search(r'^' + heading + r'\n.*?(?=^## )', body, re.S | re.M)
     if not sec:
-        sys.exit(f'{rel}: no "{INTRO_HEADING}" section')
-    src = INTROS[m.group(1)]
-    lines = [cc.convert(INTRO_HEADING), '']
-    if src['line']:
-        lines += intro.quote(src['line']) + ['']
-    lines += intro.quote(src['html']) + ['']
-    return body[:sec.start()] + '\0INTRO\0\n' + body[sec.end():], '\n'.join(lines) + '\n'
+        sys.exit(f'{rel}: no "{heading}" section')
+    lines = [cc.convert(heading), ''] + make(by_slug[m.group(1)], sec.group(0)) + ['']
+    return body[:sec.start()] + f'\0{mark}\0\n' + body[sec.end():], '\n'.join(lines) + '\n'
 
-def record_cn(rel, body):
-    """Split out an agent page's Agent Record; return (body with a placeholder, the zh-cn edition's text)."""
-    m = re.fullmatch(r'agents/([a-z0-9-]+)\.md', rel)
-    if not m or m.group(1) not in RECORDS_CN:
-        if RECORD_HEADING in body:
-            sys.exit(f'{rel}: an Agent Record with no zh-cn edition in records/agents.json')
-        return body, None
-    sec = re.search(r'^' + RECORD_HEADING + r'\n.*?(?=^## )', body, re.S | re.M)
-    if not sec:
-        sys.exit(f'{rel}: no "{RECORD_HEADING}" section')
-    lines = [cc.convert(RECORD_HEADING), ''] + intro.quote(RECORDS_CN[m.group(1)]) + ['']
-    return body[:sec.start()] + '\0RECORD\0\n' + body[sec.end():], '\n'.join(lines) + '\n'
+
+def intro_lines(src, _):
+    return (intro.quote(src['line']) + [''] if src['line'] else []) + intro.quote(src['html'])
+
+
+def video_lines(videos, section):
+    head = re.search(r'^\| (.+?) \| (.+?) \|$', section, re.M)
+    return news.video_table(videos, 'zh-cn', (cc.convert(head.group(1)), cc.convert(head.group(2))))
 
 
 HW_PATH = os.path.join(RECORDS, 'hoyowiki.json')
@@ -79,16 +72,13 @@ SPEC_ZH = json.load(open(os.path.join(RECORDS, 'terms.json'), encoding='utf-8'))
 
 def hoyowiki_cn(rel, body):
     """Replace the sections written from HoYoWiki with its zh-cn edition's names (labels converted)."""
-    if not HW:
-        return body
     if rel == 'enemies.md':
         # The whole body is the list.
         return '\n' + '\n'.join(hw.enemies_body(HW['enemies'], 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw'])))
     if rel == 'skill-materials.md':
         # The whole body is written from the record: item names from the zh-cn edition, or English where it has none.
-        agents = json.load(open(os.path.join(RECORDS, 'agents.json'), encoding='utf-8'))
-        facts = hw.skill_material_facts(HW_BY_SLUG, agents)
-        return '\n' + '\n'.join(hw.skill_materials_body(facts, HW['items'], agents, 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw']),
+        facts = hw.skill_material_facts(HW_BY_SLUG, AGENTS)
+        return '\n' + '\n'.join(hw.skill_materials_body(facts, HW['items'], AGENTS, 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw']),
                                                         lambda a: f"[{conv(a['name']['zh-tw'])}](/zh-cn/agents/{a['slug']}/)", lambda x: f'Lv.{x}'))
     if rel == 'materials.md':
         # The seal table: names from the zh-cn edition, or English where it has none.
@@ -112,21 +102,6 @@ def hoyowiki_cn(rel, body):
             continue
         body = body[:sec.start()] + '\n'.join(lines) + '\n' + body[sec.end():]
     return body
-
-
-def videos_cn(rel, body):
-    """Split out an agent page's official videos; return (body with a placeholder, the zh-cn edition's table)."""
-    m = re.fullmatch(r'agents/([a-z0-9-]+)\.md', rel)
-    if not m or m.group(1) not in VIDEOS:
-        if VIDEO_HEADING in body:
-            sys.exit(f'{rel}: official videos with no zh-cn edition in records/agents.json')
-        return body, None
-    sec = re.search(r'^' + VIDEO_HEADING + r'\n.*?(?=^## )', body, re.S | re.M)
-    if not sec:
-        sys.exit(f'{rel}: no "{VIDEO_HEADING}" section')
-    head = re.search(r'^\| (.+?) \| (.+?) \|$', sec.group(0), re.M)
-    lines = [cc.convert(VIDEO_HEADING), ''] + news.video_table(VIDEOS[m.group(1)], 'zh-cn', (cc.convert(head.group(1)), cc.convert(head.group(2)))) + ['']
-    return body[:sec.start()] + '\0VIDEOS\0\n' + body[sec.end():], '\n'.join(lines) + '\n'
 
 
 # Taiwan wording -> mainland wording. Applied in order, before the character conversion.
@@ -220,9 +195,9 @@ def page(src, rel):
             out.append(conv(l, rel))
     front = '\n'.join(out)
 
-    body, intro_section = intro_cn(rel, body)
-    body, record_section = record_cn(rel, body)
-    body, videos_section = videos_cn(rel, body)
+    body, intro_section = section_cn(rel, body, INTROS, INTRO_HEADING, 'an introduction', 'INTRO', intro_lines)
+    body, record_section = section_cn(rel, body, RECORDS_CN, RECORD_HEADING, 'an Agent Record', 'RECORD', lambda html, _: intro.quote(html))
+    body, videos_section = section_cn(rel, body, VIDEOS, VIDEO_HEADING, 'official videos', 'VIDEOS', video_lines)
     if '```' in body:
         sys.exit(f'{rel}: code blocks are not handled; keep them unconverted before using them')
     # A table whose header names both scripts holds names in each script: its rows stay

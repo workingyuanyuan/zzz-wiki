@@ -23,14 +23,12 @@
 	--zz-head-bg: #000000;
 	--zz-head-text: var(--zz-lime);
 	--zz-radius: 18px;
-	--zz-red: #f0362b;
-	--zz-blue: #2f5ce8;
 	--zz-cream: #ece6d4;
 	--zz-cream-ink: #24211b;
 	--zz-bezel: #000000;
 	--zz-dots: rgb(255 255 255 / 0.045);
 	--zz-stripe: rgb(255 255 255 / 0.022);
-	/* Lexend (SIL OFL 1.1) for Latin headings and labels; system fonts for Chinese. */
+	/* Barlow Condensed (SIL OFL 1.1) for Latin headings and labels; system fonts for Chinese. */
 	--zz-display: 'Barlow Condensed', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
 	/* System fonts for Japanese and Korean; used below on pages and lines in those languages. */
 	--zz-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif;
@@ -88,7 +86,6 @@
 	:is(
 		.unofficial,
 		.sidebar-content .large,
-		starlight-toc h2,
 		mobile-starlight-toc .toggle,
 		theme-buttons button,
 		site-search button[data-open-modal],
@@ -118,7 +115,6 @@ body :not(:root)[lang='ko'] {
 	--zz-head-text: #ffffff;
 	--zz-stripe: rgb(0 0 0 / 0.028);
 	--zz-dots: rgb(0 0 0 / 0.06);
-	--zz-panel: #ffffff;
 
 	/* Lime cannot carry text on white, so the accent for text is the ink itself;
 	   lime stays a ground colour (marks, highlights, the selected row). */
@@ -433,7 +429,7 @@ site-search button[data-open-modal] {
 theme-buttons button {
 	border-radius: 999px;
 }
-/* Starlight sizes the language menu for its own font; in Lexend with this spacing the
+/* Starlight sizes the language menu for its own font; in this font with this spacing the
    names were cut ("Engli…"), so it takes the width of its longest name. */
 starlight-lang-select select {
 	width: auto;
@@ -534,20 +530,9 @@ theme-buttons button[aria-pressed='true'] {
 	background-size: 100% 100%;
 	color: var(--zz-ink);
 }
-:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)) {
-	color: var(--zz-lime);
-	background-size: 0% 100%;
-	text-decoration: underline;
-	text-underline-offset: 0.2em;
-	text-decoration-thickness: 1px;
-}
-:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)):hover {
-	background-size: 100% 100%;
-	color: var(--zz-ink);
-	text-decoration: none;
-}
 /* A link in a table's dark header row (a community guide's creator) is lime in both themes:
    ink on the header's black would not be read. */
+:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)),
 .sl-markdown-content th a:not(:where(.not-content *)) {
 	color: var(--zz-lime);
 	background-size: 0% 100%;
@@ -555,6 +540,7 @@ theme-buttons button[aria-pressed='true'] {
 	text-underline-offset: 0.2em;
 	text-decoration-thickness: 1px;
 }
+:root:not([data-theme='light']) .sl-markdown-content a:not(:where(.not-content *)):hover,
 .sl-markdown-content th a:not(:where(.not-content *)):hover {
 	background-size: 100% 100%;
 	color: var(--zz-ink);
@@ -566,7 +552,6 @@ theme-buttons button[aria-pressed='true'] {
 .sl-markdown-content table:not(:where(.not-content *)) {
 	display: block;
 	overflow-x: auto;
-	width: 100%;
 	border-collapse: separate;
 	border-spacing: 0;
 	width: fit-content;
@@ -688,14 +673,11 @@ theme-buttons button[aria-pressed='true'] {
    (root AGENTS.md, Visible page); the drawn rule of the motion is left out with it. */
 .sl-markdown-content p:has(> img[src*='/art/agents/']) + .sl-heading-wrapper.level-h2 {
 	margin-top: 1.5rem;
-	padding-top: 0;
-	border-top: 0;
 }
 .sl-markdown-content p:has(> img[src*='/art/agents/']) + .sl-heading-wrapper.level-h2::before {
 	content: none;
 }
 
-/* Page notes after the body: a grey panel under a heavy rule. */
 /* The page notes: the Proxy's case file. Cream paper in a black bezel, a stitched border
    inside, and the spiral binding along the start edge. Its own dark ink in both themes. */
 .sl-markdown-content .facts.facts {
@@ -750,8 +732,7 @@ theme-buttons button[aria-pressed='true'] {
 		background: transparent;
 	}
 }
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--zz-display);
 	font-style: italic;
 	font-synthesis: none;
@@ -763,8 +744,6 @@ theme-buttons button[aria-pressed='true'] {
 }
 .sidebar-content a {
 	font-size: var(--sl-text-sm);
-}
-.sidebar-content a {
 	border-radius: 999px;
 }
 .sidebar-content a[aria-current='page'],
@@ -777,7 +756,6 @@ theme-buttons button[aria-pressed='true'] {
 }
 
 /* Table of contents. */
-starlight-toc h2,
 mobile-starlight-toc .toggle {
 	font-family: var(--zz-display);
 	font-size: 0.75rem;
@@ -954,7 +932,6 @@ starlight-toc a[aria-current='true'] {
 	.sidebar-content a,
 	starlight-toc a,
 	theme-buttons button,
-	nav.outputs a,
 	.sl-markdown-content :is(th, td) {
 		transition:
 			background-color 0.2s ease,

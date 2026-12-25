@@ -108,7 +108,6 @@ def fetch(url, referer='https://www.bilibili.com/', raw=False):
             print(f'scout: {url.split("?")[0]}: {d.get("code")} {d.get("message")}', file=sys.stderr)
             sys.exit(2)
         return d['data']
-    sys.exit(2)
 
 
 def signed(params):
@@ -127,15 +126,8 @@ def day(ts):
     return datetime.fromtimestamp(ts, CST).strftime('%Y-%m-%d')
 
 
-def known_videos():
-    f = ROOT / 'records' / 'community' / 'sources.json'
-    if not f.exists():
-        return set()
-    return {m.group(0) for s in json.loads(f.read_text(encoding='utf-8'))['sources'] for m in [re.search(r'BV\w{10}', s['url'])] if m}
-
-
 def search(words, since=None, pages=1):
-    known = known_videos()
+    known = {i for s in load('sources.json', 'sources') for i in ids_in(s['url'])}
     seen = set()
     for word in words:
         print(f'# {word}')
@@ -444,7 +436,7 @@ def one_id(arg, command):
     return ids.pop()
 
 
-def write_seen(data, rows):
+def write_seen(rows):
     data = {'_about': SEEN_ABOUT, 'seen': sorted(rows, key=lambda s: (s['published'], s['id']))}
     f = COMMUNITY / 'seen.json'
     tmp = f.with_name(f'.seen.{os.getpid()}.json')  # replaced whole, so a stopped write leaves the old file
@@ -457,26 +449,22 @@ def mark_seen(arg, opts, held=False):
     vid = one_id(arg, command)
     if not opts.get('published') or not opts.get('reason'):
         raise SystemExit(f'scout {command}: --published and --reason are needed')
-    f = COMMUNITY / 'seen.json'
-    data = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
     days = json.loads((COMMUNITY / 'watch.json').read_text(encoding='utf-8')).get('days', 45)
     keep = (datetime.now(CST) - timedelta(days=2 * days)).strftime('%Y-%m-%d')
     entry = {'id': vid, 'published': opts['published'], 'decided': datetime.now(CST).strftime('%Y-%m-%d %H:%M'),
              'creator': opts.get('creator', ''), 'title': opts.get('title', ''), 'reason': opts['reason']}
     if held:
         entry['held'] = True
-    write_seen(data, [s for s in data.get('seen', []) if (s['published'] >= keep or s.get('held')) and s['id'] != vid] + [entry])
+    write_seen([s for s in load('seen.json', 'seen') if (s['published'] >= keep or s.get('held')) and s['id'] != vid] + [entry])
     print(f"{command}: {vid}: {entry['reason']}")
 
 
 def release(arg):
     vid = one_id(arg, 'release')
-    f = COMMUNITY / 'seen.json'
-    data = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
-    rows = data.get('seen', [])
+    rows = load('seen.json', 'seen')
     if not any(s['id'] == vid for s in rows):
         raise SystemExit(f'scout release: {vid} is not in seen.json')
-    write_seen(data, [s for s in rows if s['id'] != vid])
+    write_seen([s for s in rows if s['id'] != vid])
     print(f'released: {vid}')
     days = json.loads((COMMUNITY / 'watch.json').read_text(encoding='utf-8')).get('days', 45)
     published = next(s['published'] for s in rows if s['id'] == vid)

@@ -145,13 +145,13 @@ def posts(news, agents, unreleased, official_names):
     return birthdays, videos, records, left_out
 
 
-_ESC = re.compile(r"([\\`*_\[\]<>~])")
+_ESC = re.compile(r"([\\`*_\[\]<>|~])")
 
 
 def video_table(videos, key, head):
     """Rows of the edition `key`: the title as that edition gives it, linked to its video, and the post's date."""
     out = [f"| {head[0]} | {head[1]} |", "| --- | --- |"]
     for v in videos:
-        title = _ESC.sub(r"\\\1", v["title"][key]).replace("|", "\\|")
+        title = _ESC.sub(r"\\\1", v["title"][key])
         out.append(f"| [{title}](https://www.youtube.com/watch?v={v['youtube'][key]}) | {v['date']} |")
     return out

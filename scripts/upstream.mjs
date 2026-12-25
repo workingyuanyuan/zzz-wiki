@@ -34,8 +34,8 @@
 //      the record (pipeline/news.py reads them).
 
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -72,7 +72,7 @@ const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; docs-site-upstream-che
 
 /** The key a line is held by: its kind and id, the first two fields. */
 const keyOf = (line) => line.split(': ').slice(0, 2).join(': ');
-const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex'), characters: text.length });
+const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex') });
 const day = (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : String(value ?? ''));
 const noticeUrl = (id) => `https://zenless.hoyoverse.com/en-us/news/${id}`;
 
@@ -155,9 +155,7 @@ async function main() {
 	const failures = [];
 
 	// 5. Caveat dates. First, because it needs no network.
-	// UPSTREAM_NOW (an ISO date and time) stands in for the present, to test this check.
-	const now = process.env.UPSTREAM_NOW ? Date.parse(process.env.UPSTREAM_NOW) : Date.now();
-	if (Number.isNaN(now)) throw new Error('UPSTREAM_NOW is not a date');
+	const now = Date.now();
 	for (const { id, data } of pages) {
 		const verified = day(data.lastVerified);
 		for (const moment of caveatMoments(data.caveat)) {
@@ -203,16 +201,13 @@ async function main() {
 			done = fresh.length === 0 || items.some((item) => item.published < floor);
 		}
 		if (!done) throw new Error(`the announcement list did not reach known notices in ${LIST_PAGES} pages`);
-		const community = existsSync(join(ROOT, 'records/community/sources.json'));
 		for (const item of seen) {
 			const line = `${item.id}: published ${item.published} (UTC+8), ${noticeUrl(item.id)}`;
 			if (VERSION_TITLE.test(item.title)) {
 				differences.push(`new version notice: ${line}`);
-				if (community) {
-					// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
-					const vs = [...new Set(readJson('records/community/sources.json').sources.map((s) => s.version))].sort();
-					differences.push(`community section may be old: ${item.id}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
-				}
+				// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
+				const vs = [...new Set(readJson('records/community/sources.json').sources.map((s) => s.version))].sort();
+				differences.push(`community section may be old: ${item.id}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
 			} else if (BANNER_TITLE.test(item.title)) differences.push(`new banner notice: ${line}`);
 			else notes.push(`note: new notice: ${line}`);
 		}
@@ -367,7 +362,6 @@ async function main() {
 		const notices = [...byId.values()].sort((a, b) => b.published.localeCompare(a.published) || b.id.localeCompare(a.id));
 		const channels = [...oldGacha.filter((g) => heldIds.has(g.id)), ...gacha.filter((g) => !heldIds.has(g.id))];
 		const manifest = { read: new Date().toISOString().slice(0, 10), notices, cited, gacha: channels };
-		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest updated.');
 		return 0;

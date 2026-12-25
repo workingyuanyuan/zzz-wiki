@@ -39,11 +39,9 @@ REC = os.path.join(ROOT, 'records')
 LANGS = ('en', 'zh-tw', 'ja', 'ko')
 TEXT_LANGS = set(LANGS)
 PREFIX = {'en': '', 'zh-tw': 'zh-tw/', 'ja': 'ja/', 'ko': 'ko/'}
-CJK = ('zh-tw', 'ja')  # written without spaces around joiners and brackets
 GUIDE_KINDS = ('pull', 'gain', 'rotation', 'reason', 'tip')
 KINDS = GUIDE_KINDS + ('team', 'build', 'tier')
 TOPICS = ('gear', 'teams', 'play')  # and 'team:<key>'; pull claims have none
-VIDEO = ('Bilibili', 'YouTube')
 TOPIC_PAGES = ('tier-list',)  # subjects of a source that are not an agent
 
 # The columns of a tier chart (the creator's grouping of agents, not the game's specialties).
@@ -75,8 +73,7 @@ T = {
         tier_caveat='A tier means something only within its own list: {scales}. Each creator states other conditions.',
         tier_scale='{who} uses {k} tiers ({a} to {b})',
         tiers='Tiers by agent', agent='Agent', column='Column ({who})', tier='Tier ({who})',
-        conditions='Conditions of each list', scale='Tiers (best first)',
-        tier_topic='Tier list', tier_about='{who}\'s tier list of version {v}, {n} agents'),
+        conditions='Conditions of each list', scale='Tiers (best first)'),
     'zh-tw': dict(
         section='社群攻略', agents='代理人', topics='主題', sources='來源',
         creator='創作者', video='攻略', published='發布日期', server='伺服器', version='遊戲版本', subject='對象',
@@ -95,8 +92,7 @@ T = {
         tier_caveat='梯度只在各自的榜內有意義：{scales}。各榜的評估條件也不同。',
         tier_scale='{who}分 {k} 級（{a} 到 {b}）',
         tiers='各代理人的梯度', agent='代理人', column='分欄（{who}）', tier='梯度（{who}）',
-        conditions='各榜的評估條件', scale='梯度（高到低）',
-        tier_topic='強度榜', tier_about='{who}的 {v} 版強度榜，{n} 名代理人'),
+        conditions='各榜的評估條件', scale='梯度（高到低）'),
     'ja': dict(
         section='コミュニティ攻略', agents='エージェント', topics='トピック', sources='出典',
         creator='投稿者', video='攻略（中国語）', published='投稿日', server='サーバー', version='ゲームバージョン', subject='対象',
@@ -115,8 +111,7 @@ T = {
         tier_caveat='段階はそれぞれの表の中でのみ意味を持つ：{scales}。表ごとに評価の条件も異なる。',
         tier_scale='{who}は {k} 段階（{a}〜{b}）',
         tiers='エージェントごとの段階', agent='エージェント', column='区分（{who}）', tier='段階（{who}）',
-        conditions='各表の評価条件', scale='段階（高い順）',
-        tier_topic='ティア表', tier_about='{who}のVer.{v}のティア表、エージェント {n} 人'),
+        conditions='各表の評価条件', scale='段階（高い順）'),
     'ko': dict(
         section='커뮤니티 공략', agents='에이전트', topics='주제', sources='출처',
         creator='제작자', video='공략(중국어)', published='게시일', server='서버', version='게임 버전', subject='대상',
@@ -135,8 +130,7 @@ T = {
         tier_caveat='등급은 각 표 안에서만 의미가 있다: {scales}. 표마다 평가 조건도 다르다.',
         tier_scale='{who}의 {k}단계({a}~{b})',
         tiers='에이전트별 등급', agent='에이전트', column='구분({who})', tier='등급({who})',
-        conditions='각 표의 평가 조건', scale='등급(높은 순)',
-        tier_topic='티어표', tier_about='{who}의 {v} 버전 티어표, 에이전트 {n}명'),
+        conditions='각 표의 평가 조건', scale='등급(높은 순)'),
 }
 # Words of a guide page's description, for the sections the page has.
 DESC_TOPIC = {
@@ -158,7 +152,6 @@ DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{
 # Simplified Chinese title, and these.
 INDEX_ALIASES = ['社群攻略', 'ZZZ guides', '絕區零攻略', '绝区零攻略']
 TIER_ALIASES = ['强度榜', '节奏榜', '角色強度榜', 'ZZZ tier list', '絕區零強度榜', '绝区零强度榜']
-TITLE_CN = {'section': '社群攻略', 'tier_title': '强度榜'}
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '梦轩dada': {'zh-tw': '夢軒dada'},
     '老袜不是老袜': {'zh-tw': '老襪不是老襪'},
@@ -629,7 +622,7 @@ def main():
             scales = t['sep'].join(t['tier_scale'].format(who=who(s), k=len(s['scale']), a=s['scale'][0], b=s['scale'][-1]) for s in tier_srcs)
             # One list: its own caveat (what its tiers weigh); several: each keeps its scale.
             caveat = tier_srcs[0]['caveat'][lang] if len(tier_srcs) == 1 else t['tier_caveat'].format(scales=scales)
-            titles = [T[x]['tier_title'] for x in LANGS] + [TITLE_CN['tier_title']] + TIER_ALIASES
+            titles = [T[x]['tier_title'] for x in LANGS] + TIER_ALIASES
             fm = front(t['tier_title'], desc, applies(tier_srcs), caveat, tier_srcs, list(dict.fromkeys(titles)))
             write('tier-list.md', fm, '\n'.join(body))
             for s in tier_srcs:

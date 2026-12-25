@@ -50,7 +50,6 @@ def get(url: str) -> bytes:
                 raise
             print(f"retry {url}: {e}", file=sys.stderr)
             time.sleep(5)
-    raise RuntimeError(url)
 
 
 def get_json(url: str):

@@ -326,9 +326,8 @@ async function main() {
 		// name: the reader is on that game's wiki (root AGENTS.md, Content contract).
 		{
 			const loc = localeOf(id);
-			const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
 			const home = byId.get(loc.dir || 'index')?.data;
-			if (home && /^(agents|versions)\/./.test(bare)) {
+			if (home && /^(agents|versions)\/./.test(bareId(id))) {
 				const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
 				const hit = names.find((n) => String(data.description).includes(n));
 				if (hit) failHere(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
@@ -637,7 +636,6 @@ async function main() {
 	// 18. HoYoWiki facts: the enemy list and the promotion and skill material pages exist exactly when
 	//     records/hoyowiki.json does; their tables ran with the page checks.
 	{
-		json('records/terms.json');
 		for (const [bare, what] of [
 			['enemies', ['an enemy list with no records/hoyowiki.json', 'no enemy list, though records/hoyowiki.json has enemies']],
 			['materials', ['a promotion material page with no records/hoyowiki.json', 'no promotion material page, though records/hoyowiki.json has promotion materials']],
