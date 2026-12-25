@@ -68,13 +68,11 @@ def body_of(text):
 
 
 HW_PATH = pathlib.Path(__file__).resolve().parent.parent / 'records' / 'hoyowiki.json'
-HW = json.loads(HW_PATH.read_text(encoding='utf8')) if HW_PATH.exists() else None
+HW = json.loads(HW_PATH.read_text(encoding='utf8'))
 
 
 def source_names(rel, key):
     """The names a page gives as HoYoWiki's edition writes them (longest first), or the English ones it falls back to."""
-    if not HW:
-        return []
     keys = [key, 'en']
     if rel == 'enemies.md':
         names = [e['name'].get(k) for e in HW['enemies'] for k in keys]
