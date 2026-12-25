@@ -1617,14 +1617,6 @@ GLOSSARY_GROUPS = [
 ]
 
 
-def src_gacha_detail(gtype, gid, name, edition, lang):
-    t = {EN: f'Official Signal Search details, {name[EN]} (read {TODAY})', ZH: f'官方調頻詳情 {name[ZH]}（{TODAY} 讀取）',
-         JA: f'公式変調詳細「{name[JA]}」（{TODAY} 取得）', KO: f'공식 변조 상세 「{name[KO]}」 ({TODAY} 확인)'}[lang]
-    if edition == 'zh-cn':
-        t += {EN: ', Simplified Chinese edition', ZH: '，簡體中文版', JA: '、簡体字中国語版', KO: ', 중국어 간체판'}[lang]
-    return {'title': t, 'url': f'https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/{gid}/{edition}.json'}
-
-
 def glossary_page(lang):
     n = len(GLOSSARY)
     d = {EN: f'The game\'s {n} basic terms, such as currencies and stats, have a different name in each language edition.',
