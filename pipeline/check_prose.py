@@ -98,6 +98,18 @@ def source_names(rel, key):
     return sorted({n for n in names if n}, key=len, reverse=True)
 
 
+def patterns_in(text, allowed, jako):
+    """The patterns of each kind that match anywhere in the text. No pattern crosses a line, so only
+    these can match one of its lines; one search of the page replaces a search of every line."""
+    out = {}
+    for kind, pats in PATTERNS.items():
+        if kind not in allowed:
+            found = [p for p in pats + (PATTERNS_JAKO[kind] if jako else []) if re.search(p, text, flags=re.I)]
+            if found:
+                out[kind] = found
+    return out
+
+
 def check(path):
     norm = path.replace(os.sep, '/')
     rel = re.sub(r'^.*?src/content/docs/(zh-tw/|ja/|ko/)?', '', norm)
@@ -106,15 +118,18 @@ def check(path):
     allowed = ALLOW.get(rel, set())
     jako = re.search(r'src/content/docs/(ja|ko)/', norm) is not None
     hits = []
+    rows = []
     for n, line in enumerate(body_of(open(path, encoding='utf8').read()).split('\n'), 1):
         if re.match(r'\[\^\w+\]:', line) or line.startswith('>'):
             continue
         for name in names:
             line = line.replace(name, ' ')
-        for kind, pats in PATTERNS.items():
-            if kind in allowed:
-                continue
-            for p in pats + (PATTERNS_JAKO[kind] if jako else []):
+        rows.append((n, line))
+    # '\0' between the lines: a pattern with \s must not look past the end of its line.
+    found = patterns_in('\n\0\n'.join(line for _, line in rows), allowed, jako)
+    for n, line in rows if found else ():
+        for kind, pats in found.items():
+            for p in pats:
                 m = re.search(p, line, flags=re.I)
                 if m:
                     hits.append(f'{kind:6} {path}:{n}: "{m.group(0)}" in: {line.strip()[:90]}')
