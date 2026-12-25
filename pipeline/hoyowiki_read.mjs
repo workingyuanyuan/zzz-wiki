@@ -183,10 +183,9 @@ async function agentEntry(id, ed) {
         await wait(110);
         const lv = sl.getAttribute('aria-valuetext');
         const td = A.querySelector('td[rowspan]');
-        const items = td ? [...td.querySelectorAll('[class*="item"], li, a')].map((x) => x.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean) : [];
         const text = td ? td.innerText.replace(/\s+/g, ' ').trim() : '';
         if (text !== last) {
-          res.promotion.push({ level: lv, text, items });
+          res.promotion.push({ level: lv, text });
           last = text;
         }
       }
