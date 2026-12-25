@@ -115,7 +115,6 @@ body :not(:root)[lang='ko'] {
 	--zz-head-text: #ffffff;
 	--zz-stripe: rgb(0 0 0 / 0.028);
 	--zz-dots: rgb(0 0 0 / 0.06);
-	--zz-panel: #ffffff;
 
 	/* Lime cannot carry text on white, so the accent for text is the ink itself;
 	   lime stays a ground colour (marks, highlights, the selected row). */
@@ -563,7 +562,6 @@ theme-buttons button[aria-pressed='true'] {
 .sl-markdown-content table:not(:where(.not-content *)) {
 	display: block;
 	overflow-x: auto;
-	width: 100%;
 	border-collapse: separate;
 	border-spacing: 0;
 	width: fit-content;
