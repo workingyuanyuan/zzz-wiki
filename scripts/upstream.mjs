@@ -34,8 +34,8 @@
 //      the record (pipeline/news.py reads them).
 
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -362,7 +362,6 @@ async function main() {
 		const notices = [...byId.values()].sort((a, b) => b.published.localeCompare(a.published) || b.id.localeCompare(a.id));
 		const channels = [...oldGacha.filter((g) => heldIds.has(g.id)), ...gacha.filter((g) => !heldIds.has(g.id))];
 		const manifest = { read: new Date().toISOString().slice(0, 10), notices, cited, gacha: channels };
-		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest updated.');
 		return 0;
