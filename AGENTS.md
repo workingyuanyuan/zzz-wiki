@@ -52,4 +52,4 @@ After a change to a record or a new pin, run the scripts in the order `pipeline/
 
 ## Skin rules
 
-- The skin is `src/styles/zzz.css`; its header and site name are in `src/components/SiteTitle.astro`. Text drawn with CSS `content` (marks, tails, clips) needs a pattern in the decoration check of `scripts/check-dist.mjs`.
+- The skin is `src/styles/zzz.css`; its header and site name are in `src/components/SiteTitle.astro`. Text drawn with CSS `content` (marks, tails, clips) needs a pattern in `DECORATION` in `scripts/check-page.mjs`.
