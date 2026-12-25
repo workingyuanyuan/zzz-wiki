@@ -673,8 +673,6 @@ theme-buttons button[aria-pressed='true'] {
    (root AGENTS.md, Visible page); the drawn rule of the motion is left out with it. */
 .sl-markdown-content p:has(> img[src*='/art/agents/']) + .sl-heading-wrapper.level-h2 {
 	margin-top: 1.5rem;
-	padding-top: 0;
-	border-top: 0;
 }
 .sl-markdown-content p:has(> img[src*='/art/agents/']) + .sl-heading-wrapper.level-h2::before {
 	content: none;
