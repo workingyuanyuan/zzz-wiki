@@ -27,11 +27,10 @@ export function headFacts(head) {
  * @param {string} DIST the built site
  * @param {{ id: string, data: Record<string, any> }[]} pages every page, as readPages() gives them
  * @param {(page: string, message: string) => void} fail records one problem
- * @param {{ mayShareDescription?: (page: { id: string, data: Record<string, any> }) => boolean, heads?: Map<string, ReturnType<typeof headFacts>> }} [options]
- *   mayShareDescription: pages whose description another page may repeat (their titles must still differ);
+ * @param {{ heads?: Map<string, ReturnType<typeof headFacts>> }} [options]
  *   heads: headFacts of every page, by page id
  */
-export function checkFound(DIST, pages, fail, { mayShareDescription = () => false, heads = new Map() } = {}) {
+export function checkFound(DIST, pages, fail, { heads = new Map() } = {}) {
 	const read = (path) => readFileSync(join(DIST, path), 'utf8');
 	const ids = new Set(pages.map((p) => p.id));
 	/** The languages in which a page exists, as `lang url`, sorted. */
@@ -52,7 +51,6 @@ export function checkFound(DIST, pages, fail, { mayShareDescription = () => fals
 				fail(id, `no ${name} in <head>`);
 				continue;
 			}
-			if (name === 'description' && mayShareDescription(page)) continue;
 			const key = `${localeOf(id).lang}\n${text}`;
 			if (seen[name].has(key)) fail(id, `same ${name} as ${seen[name].get(key)}: ${text}`);
 			else seen[name].set(key, id);
