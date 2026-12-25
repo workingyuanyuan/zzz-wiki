@@ -752,7 +752,6 @@ GROUP_LABELS = {
     "chain": {"en": "Chain Attack and Ultimate", "zh-tw": "連攜技與終結技", "ja": "連携スキル・終結スキル", "ko": "콤보 스킬·궁극기"},
     "core": {"en": "Core Skill", "zh-tw": "核心技", "ja": "コアスキル", "ko": "핵심 스킬"},
 }
-_ESC = re.compile(r"([\\`*_\[\]<>|~])")
 
 
 def lab_of(table, lab):
@@ -761,7 +760,7 @@ def lab_of(table, lab):
 
 
 def esc(text):
-    return _ESC.sub(r"\\\1", text)
+    return news._ESC.sub(r"\\\1", text)
 
 
 def _table(head, rows):
