@@ -108,7 +108,6 @@ def fetch(url, referer='https://www.bilibili.com/', raw=False):
             print(f'scout: {url.split("?")[0]}: {d.get("code")} {d.get("message")}', file=sys.stderr)
             sys.exit(2)
         return d['data']
-    sys.exit(2)
 
 
 def signed(params):
