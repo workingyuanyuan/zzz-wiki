@@ -76,9 +76,7 @@ LATIN = re.compile(r"[A-Za-z]")
 def script_ok(text, key, en=None):
     """Whether a name is written in its edition's script. A name in Latin letters alone (Roxy's "R.I.P.")
     passes in any edition when it is the English edition's name, punctuation aside."""
-    def bare(x):
-        return re.sub(r"[\W_]+", "", x or "").lower()
-    if key != "en" and en and not (HAN.search(text) or KANA.search(text) or HANGUL.search(text)) and bare(text) == bare(en):
+    if key != "en" and en and not (HAN.search(text) or KANA.search(text) or HANGUL.search(text)) and _bare(text) == _bare(en):
         return True
     if key == "en":
         return bool(LATIN.search(text)) and not (HAN.search(text) or KANA.search(text) or HANGUL.search(text))
@@ -347,13 +345,10 @@ def tab_index(header, tabs):
     """The index of the skill tab a block's heading names: the same name, spaced or punctuated
     differently ("Thunder Bolt", "Thunderbolt"), else the one tab whose part after the type has the
     same name (a heading can give the wrong type), else None."""
-    def bare(x):
-        return re.sub(r"[\W_]+", "", x or "").lower()
-
     def tail(x):
-        return bare(re.split(r"[:：]", x or "", maxsplit=1)[-1])
+        return _bare(re.split(r"[:：]", x or "", maxsplit=1)[-1])
     tabs = tabs or []
-    same = [i for i, t in enumerate(tabs) if bare(t) == bare(header)]
+    same = [i for i, t in enumerate(tabs) if _bare(t) == _bare(header)]
     if len(same) == 1:
         return same[0]
     same = [i for i, t in enumerate(tabs) if tail(t) and tail(t) == tail(header)]
