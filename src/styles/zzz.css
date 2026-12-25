@@ -86,7 +86,6 @@
 	:is(
 		.unofficial,
 		.sidebar-content .large,
-		starlight-toc h2,
 		mobile-starlight-toc .toggle,
 		theme-buttons button,
 		site-search button[data-open-modal],
@@ -775,7 +774,6 @@ theme-buttons button[aria-pressed='true'] {
 }
 
 /* Table of contents. */
-starlight-toc h2,
 mobile-starlight-toc .toggle {
 	font-family: var(--zz-display);
 	font-size: 0.75rem;
