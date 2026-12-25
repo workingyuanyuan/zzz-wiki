@@ -806,7 +806,6 @@ def version_page(v, lang):
         ags = [a for a in AGENTS if a['release']['version'] == '1.0']
         ws = [w for w in WENG if w['release']['version'] == '1.0']
     s_names = [a['name'][lang] for a in ags if a['rarity'] == 'S']
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     if ver == '1.0':
         d = {EN: f'Version 1.0 is the worldwide launch version, released on {date}.',
              ZH: f'1.0 版是 {date} 全球上線的版本。',
@@ -819,8 +818,8 @@ def version_page(v, lang):
              JA: f'Ver.{ver}{nm}は{date}に配信',
              KO: f'{ver} 버전{ko_topic(nm) if nm else "은"} {date}에 업데이트되었다'}[lang]
         if s_names:
-            d += {EN: f' and added {" and ".join(s_names)}.', ZH: f'，新增{sep.join(s_names)}。',
-                  JA: f'され、{sep.join(s_names)}が実装された。', KO: f'. 신규: {sep.join(s_names)}.'}[lang]
+            d += {EN: f' and added {" and ".join(s_names)}.', ZH: f'，新增{SEP[lang].join(s_names)}。',
+                  JA: f'され、{SEP[lang].join(s_names)}が実装された。', KO: f'. 신규: {SEP[lang].join(s_names)}.'}[lang]
         else:
             d += {EN: '.', ZH: '。', JA: 'された。', KO: '.'}[lang]
         if len(d) > MAX_DESC[lang]:
@@ -870,7 +869,7 @@ def version_page(v, lang):
                     feats.append(link(lang, a['name'][lang], f"agents/{a['slug']}"))
                 elif w:
                     feats.append(w['name'][lang])
-            brows.append((b['names'][lang], sep.join(feats) or '—', fmt_time(b['start'], lang, ver), fmt_time(b['end'], lang, ver)))
+            brows.append((b['names'][lang], SEP[lang].join(feats) or '—', fmt_time(b['start'], lang, ver), fmt_time(b['end'], lang, ver)))
         body += [f"## {L['channels'][lang]}", '', table([L['channel'][lang], L['featured'][lang], L['start'][lang], L['end'][lang]], brows), '']
     write(lang, f'versions/{vslug(ver)}', frontmatter(fm) + '\n' + '\n'.join(body))
 
@@ -885,14 +884,13 @@ def versions_index(lang):
               ZH: '日期為更新維護開始當天（UTC+8）；更新約需 5 小時。',
               JA: '日付はアップデートのメンテナンス開始日（UTC+8）で、アップデートには約5時間かかる。',
               KO: '날짜는 업데이트 점검 시작일(UTC+8)이며, 업데이트에는 약 5시간이 걸린다.'}[lang]
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     rows = []
     for v in reversed(VERSIONS):
         ags, _ = version_agents(v)
         if v['version'] == '1.0':
             ags = []
         rows.append((vlink(lang, v['version']), version_name(v, lang) or '—', v['update']['at'][:10],
-                     sep.join(a['name'][lang] for a in ags if a['rarity'] == 'S') or '—'))
+                     SEP[lang].join(a['name'][lang] for a in ags if a['rarity'] == 'S') or '—'))
     title, aliases = names_of({EN: 'Version list', ZH: '版本列表', JA: 'バージョン一覧', KO: '버전 목록'}, lang)
     fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': TODAY,
           'aliases': aliases, 'sources': [src_notice(v['notice'], lang) for v in VERSIONS]}
@@ -919,11 +917,10 @@ def factions_page(lang):
               ZH: '此處的陣營是官方代理人列表歸類的陣營；劇情中代理人可能也與其他陣營有關。',
               JA: 'ここでの陣営は公式サイトのエージェント一覧での分類で、ストーリー上は他の陣営と関わることもある。',
               KO: '여기서 진영은 공식 사이트 에이전트 목록의 분류이며, 스토리에서는 다른 진영과 관련될 수도 있다.'}[lang]
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     rows = []
     for k in order:
         ags = sorted(groups[k], key=lambda a: a['id'])
-        rows.append((ags[0]['faction'][lang], len(ags), sep.join(link(lang, a['name'][lang], f"agents/{a['slug']}") for a in ags)))
+        rows.append((ags[0]['faction'][lang], len(ags), SEP[lang].join(link(lang, a['name'][lang], f"agents/{a['slug']}") for a in ags)))
     title, aliases = names_of({EN: 'Factions', ZH: '陣營', JA: '陣営', KO: '진영'}, lang)
     fm = {'title': title, 'description': d, 'appliesTo': applies(lang), 'caveat': caveat, 'lastVerified': TODAY,
           'aliases': aliases,
