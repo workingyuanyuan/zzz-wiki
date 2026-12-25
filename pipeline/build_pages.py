@@ -115,7 +115,6 @@ with open(os.path.join(GACHA_DIR, '1001-en-us.json'), encoding='utf8') as f:
     _std = json.load(f)
     _std = _std.get('data', _std)
 STANDARD_S = {i['origin_item_id'] for i in _std['items_avatar_star_5']}
-STANDARD_S_WENG = {i['origin_item_id'] for i in _std['items_light_cone_star_5']}
 GACHA_URL = 'https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/40a0441f75c73deef8b958d37ce56679d91cef/en-us.json'  # Star-Studded Cast, the stable channel
 STANDARD_A = {i['origin_item_id'] for i in _std['items_avatar_star_4']}
 BANGBOO_GACHA = 'https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65'  # An Outstanding Partner
@@ -943,7 +942,6 @@ def attributes_page(lang):
               ZH: '特殊型態計為其基礎屬性：烈霜為冰、玄墨為以太、凜刃為物理、燎源為火。',
               JA: '特殊な属性は基礎の属性として扱われる。霜烈は氷、玄墨はエーテル、凛刃は物理、燎源は炎。',
               KO: '특수 속성은 기본 속성으로 취급된다. 서리는 얼음, 현묵은 에테르, 서슬은 물리, 요원은 불이다.'}[lang]
-    sep = {EN: ', ', ZH: '、', JA: '、', KO: ', '}[lang]
     arows = []
     for key, names in TERMS['attribute'].items():
         ags = [a for a in AGENTS if a['attribute'] == key]
@@ -975,7 +973,6 @@ def attributes_page(lang):
 # --- Bangboo, story, outfits and the other things a version notice adds ------------------
 
 SEP = {EN: ', ', ZH: '、', JA: '、', KO: ', '}
-LIST_SEP = {EN: '; ', ZH: '；', JA: '；', KO: '; '}
 CN_NUM = '〇一二三四五六七八九十'
 W = {
     'bangboo_h': {EN: 'New Bangboo', ZH: '新邦布', JA: '新ボンプ', KO: '신규 Bangboo'},
