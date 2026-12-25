@@ -744,8 +744,6 @@ theme-buttons button[aria-pressed='true'] {
 }
 .sidebar-content a {
 	font-size: var(--sl-text-sm);
-}
-.sidebar-content a {
 	border-radius: 999px;
 }
 .sidebar-content a[aria-current='page'],
