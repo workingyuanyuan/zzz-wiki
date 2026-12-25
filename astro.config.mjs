@@ -82,14 +82,6 @@ export default defineConfig({
 			routeMiddleware: './src/routeData.ts',
 			credits: false,
 			pagination: false,
-			expressiveCode: {
-				themes: ['night-owl', 'github-light'],
-				// `patch` gets diff colours but keeps the literal +/- in the page text.
-				// The `diff` language is not used: Expressive Code draws its +/- with CSS,
-				// so an agent reading the HTML would not see which lines were added or removed.
-				shiki: { langAlias: { patch: 'diff' } },
-				styleOverrides: { borderRadius: '0', borderWidth: '1px', frames: { shadowColor: 'transparent' } },
-			},
 			plugins: [
 				starlightLinksValidator({
 					exclude: ['/**/*.md', '/*.md', '/llms.txt', '/**/llms.txt', '/index.json', '/**/index.json', '/**/art/**'],
