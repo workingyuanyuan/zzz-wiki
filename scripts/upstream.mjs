@@ -72,7 +72,7 @@ const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; docs-site-upstream-che
 
 /** The key a line is held by: its kind and id, the first two fields. */
 const keyOf = (line) => line.split(': ').slice(0, 2).join(': ');
-const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex'), characters: text.length });
+const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex') });
 const day = (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : String(value ?? ''));
 const noticeUrl = (id) => `https://zenless.hoyoverse.com/en-us/news/${id}`;
 
