@@ -36,19 +36,18 @@ import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
+import { runPool, servePool, poolTask, PageCache, hash, codeHash } from './check-pool.mjs';
+import { pageParts, readParts } from './check-parts.mjs';
+import { rawUnits, unitMarker, squash } from './prose-units.mjs';
 import site from './prose-site.mjs';
+
+export { nameMasker, unitsOf } from './prose-units.mjs'; // site-review.sh in the root repository reads single pages with them
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DIST = join(ROOT, 'dist');
 const LEDGER = join(ROOT, 'reviews', 'prose-ledger.json');
 const RUBRIC = fileURLToPath(new URL('./prose-rubric.md', import.meta.url));
 const sha = (text) => createHash('sha256').update(text).digest('hex').slice(0, 16);
-const squash = (text) => text.replace(/\s+/g, ' ').trim();
-const CJK = /[぀-ヿ㐀-鿿가-힯]/;
-
-/** Words of a text: a CJK character counts as one, a run of Latin letters or digits as one. */
-const size = (text) => (text.match(/[぀-ヿ㐀-鿿가-힯]|[\p{L}\p{N}]+/gu) || []).length;
 
 /** The pages of the built site, from dist/index.json: path below the base, language and contract fields. */
 export function sitePages(dist = DIST) {
@@ -59,93 +58,6 @@ export function sitePages(dist = DIST) {
 }
 
 const derived = (path) => (site.derived || []).some((dir) => path === `${dir}/` || path.startsWith(`${dir}/`));
-
-/**
- * A masker for names: every title and alias in dist/index.json, in any language. Names are
- * looked up by their first two characters, so a site with thousands of pages stays fast.
- */
-export function nameMasker(pages) {
-	const buckets = new Map();
-	for (const p of pages) {
-		for (const name of [p.title, ...(p.aliases || [])]) {
-			if (!name || name.length < 2) continue;
-			const key = name.slice(0, 2);
-			if (!buckets.has(key)) buckets.set(key, new Set());
-			buckets.get(key).add(name);
-		}
-	}
-	const sorted = new Map([...buckets].map(([k, set]) => [k, [...set].sort((a, b) => b.length - a.length)]));
-	return (text) => {
-		let out = '';
-		for (let i = 0; i < text.length; ) {
-			const hit = (sorted.get(text.slice(i, i + 2)) || []).find((n) => text.startsWith(n, i));
-			if (hit) {
-				out += '⟨名⟩';
-				i += hit.length;
-			} else out += text[i++];
-		}
-		return out;
-	};
-}
-
-/** Masks what varies between pages written from one template, so the unit hashes the same. */
-export function mask(text, names = (t) => t) {
-	return names(squash(text))
-		.replace(/「[^」]*」|『[^』]*』|“[^”]*”|《[^》]*》|"[^"]*"/g, '⟨引⟩')
-		.replace(/\d[\d.,:/\-–]*/g, '#');
-}
-
-function sentences(text) {
-	return text
-		.split(/(?<=[。！？])\s*|(?<=[.!?])\s+(?=\S)/)
-		.map(squash)
-		.filter(Boolean);
-}
-
-/** The units of the site's own prose on one built page, in reading order. */
-export function unitsOf(doc, page, names = nameMasker([page])) {
-	const skip = (site.skip?.(page.path, page.lang) || []).map(squash).filter((s) => s.length > 1).sort((a, b) => b.length - a.length);
-	const out = [];
-	const push = (kind, raw, head) => {
-		let text = squash(raw || '');
-		for (const s of skip) if (text.includes(s)) text = squash(text.split(s).join(' '));
-		const masked = mask(text, names);
-		if (size(masked.replace(/⟨[名引]⟩/g, '')) < (kind === 'cell' ? 8 : 3)) return;
-		out.push(head ? { kind, text, key: sha(masked), head } : { kind, text, key: sha(masked) });
-	};
-	push('title', page.title);
-	push('answer', page.answer);
-	push('caveat', page.caveat);
-	const content = doc.querySelector('main .sl-markdown-content');
-	if (!content) return out;
-	const copy = content.cloneNode(true);
-	const drop = ['pre', 'script', 'style', 'blockquote', '.agent-note', '.answer', '.facts', '.not-found', '.sl-anchor-link', '.sr-only', ...(site.skipSelectors || [])];
-	for (const el of copy.querySelectorAll(drop.join(','))) el.remove();
-	// A link to one of the site's pages names that page; its text varies from page to page.
-	for (const a of copy.querySelectorAll('a[href]')) {
-		const href = a.getAttribute('href');
-		if (href.startsWith(page.base) || href.startsWith('/') || href.startsWith('#')) a.textContent = '⟨名⟩';
-	}
-	for (const el of copy.querySelectorAll('h2, h3, h4, h5, h6, thead tr, td, p, li, dt, dd, figcaption')) {
-		const tag = el.tagName.toLowerCase();
-		if (/^h\d$/.test(tag)) push('heading', el.textContent);
-		else if (tag === 'tr') push('table head', [...el.children].map((c) => squash(c.textContent)).join(' | '));
-		else if (tag === 'td') {
-			// a cell is read with its table's header row, which can name whose words the cells hold
-			const head = el.closest('table')?.querySelector('thead tr');
-			push('cell', el.textContent, head ? [...head.children].map((c) => squash(c.textContent)).join(' | ') : undefined);
-		}
-		else {
-			if (el.closest('li') && el.closest('li') !== el) continue;
-			const own = el.cloneNode(true);
-			for (const nested of own.querySelectorAll('ul, ol, table')) nested.remove();
-			let text = squash(own.textContent);
-			for (const s of skip) if (text.includes(s)) text = text.split(s).join(' ');
-			for (const s of sentences(text)) push('sentence', s);
-		}
-	}
-	return out;
-}
 
 // jsdom takes a quarter of a second to load; a run whose pages are all cached does without it.
 function jsdom(html) {
@@ -190,71 +102,99 @@ function saveLedger(rubric, add, live) {
 	}
 }
 
-/** One page's units: the page's file in dist/, read with the names of every page masked. */
-let unitContext;
-function unitsOfPage(dist, i) {
-	if (unitContext?.dist !== dist) {
-		const all = sitePages(dist);
-		unitContext = { dist, names: nameMasker(all), pages: all.filter((p) => !derived(p.path)) };
-	}
-	const page = unitContext.pages[i];
+/** What the units of every page are read with: the pages of dist/, and those the ledger covers. */
+function ledgerPages(dist) {
+	const all = sitePages(dist);
+	return { all, pages: all.filter((p) => !derived(p.path)) };
+}
+
+/** One page's units before names are masked, read from its file in dist/. */
+let served;
+function rawUnitsOfPage(dist, i) {
+	if (served?.dist !== dist) served = { dist, pages: ledgerPages(dist).pages };
+	const page = served.pages[i];
 	const dom = jsdom(readFileSync(join(dist, page.path, 'index.html'), 'utf8'));
-	const units = unitsOf(dom.window.document, page, unitContext.names);
+	const units = rawUnits(dom.window.document, page);
 	dom.window.close();
 	return units;
 }
 
 /**
- * Every page's units, with the page they first appear on. Pages are read in worker threads
- * (scripts/check-pool.mjs); a page's units are kept in a cache under a hash of its HTML, its
- * index.json entry, the text it shows as given, the names of every page and these scripts.
+ * The pages whose units are not kept from an earlier run, and a way to add the units of one. A page's
+ * units are kept under a hash of its HTML (pageParts: they are read inside <main>, so the sidebar
+ * does not count), its index.json entry, the text it shows as given and the code that reads them.
+ * They are kept before names are masked: a new page brings new names, which are masked on every page.
+ * `reading`: a readParts() under way that covers every page.
  */
-async function allUnits(dist = DIST) {
-	const all = sitePages(dist);
-	const pages = all.filter((p) => !derived(p.path));
+export async function openUnits(dist = DIST, reading = undefined) {
+	const { all, pages } = ledgerPages(dist);
 	const cache = new PageCache(ROOT, 'prose-units');
-	const common = hash(
-		codeHash(ROOT),
-		all.map((p) => [p.title, p.aliases || []])
-	);
+	const [code, markCode] = await Promise.all([['rawUnits'], ['unitMarker']].map((names) => codeHash(ROOT, 'scripts/prose-units.mjs', names)));
 	const lists = new Array(pages.length);
+	const keys = new Array(pages.length);
 	const skipHashes = new Map();
-	const todo = [];
+	const todo = new Map();
+	const fileOf = (page) => join(dist, page.path, 'index.html');
+	const present = pages.map((page) => existsSync(fileOf(page)));
+	await (reading ?? readParts(pages.filter((_, i) => present[i]).map(fileOf)));
 	pages.forEach((page, i) => {
-		const file = join(dist, page.path, 'index.html');
-		if (!existsSync(file)) return;
+		if (!present[i]) return;
 		// A site whose skip() is slow (it parses the page) names what skip() reads in skipKey() instead.
 		const skipped = site.skipKey ? site.skipKey(page.path, page.lang) : (site.skip?.(page.path, page.lang) ?? null);
 		// skip() often returns one large list for every page of a language: hash each list once.
 		if (skipped && typeof skipped === 'object' && !skipHashes.has(skipped)) skipHashes.set(skipped, hash(skipped));
-		const key = hash(common, page, skipHashes.get(skipped) ?? skipped, fileHash(file));
+		const key = hash(code, page, skipHashes.get(skipped) ?? skipped, pageParts(fileOf(page)).rest);
+		keys[i] = key;
 		if (cache.has(key)) lists[i] = cache.get(key);
-		else todo.push({ i, key });
+		else todo.set(page.path, { i, key, page });
 	});
-	const done = await runPool(new URL(import.meta.url), 'prose-units', todo.map(({ i }) => ({ dist, i })));
-	todo.forEach(({ i, key }, n) => {
-		lists[i] = done[n];
-		cache.set(key, done[n]);
-	});
-	cache.save();
+	const add = (path, list) => {
+		const { i, key } = todo.get(path);
+		lists[i] = list;
+		cache.set(key, list);
+		todo.delete(path);
+	};
+	// The marks of a page's units, kept as long as no name of any page changes.
+	const names = hash(markCode, all.map((p) => [p.title, p.aliases || []]));
+	const markKey = (i) => hash(names, keys[i]);
+	return { dist, all, pages, lists, cache, todo, add, markKey };
+}
+
+/**
+ * Every page's units, with the page they first appear on. Pages not kept from an earlier run, or
+ * already added to `open`, are read in worker threads (scripts/check-pool.mjs).
+ */
+async function allUnits(dist = DIST, open = undefined) {
+	const { all, pages, lists, cache, todo, add, markKey } = open ?? (await openUnits(dist));
+	const rest = [...todo];
+	const done = await runPool(new URL(import.meta.url), 'prose-units', rest.map(([, { i }]) => ({ dist, i })));
+	rest.forEach(([path], n) => add(path, done[n]));
+	const mark = unitMarker(all);
 	const units = new Map();
 	lists.forEach((list, i) => {
 		if (!list) return;
 		const page = pages[i];
+		const kept = markKey(i);
+		const keys = cache.has(kept) ? cache.get(kept) : list.map(mark);
+		if (!cache.has(kept)) cache.set(kept, keys);
 		let prev = '';
-		for (const u of list) {
+		list.forEach((raw, n) => {
+			const key = keys[n];
+			if (!key) return;
+			const u = { kind: raw.kind, text: raw.text, key, ...(raw.head ? { head: raw.head } : {}) };
 			if (!units.has(u.key)) units.set(u.key, { ...u, page: page.path || '/', title: page.title, answer: page.answer, prev, pages: 0 });
 			units.get(u.key).pages++;
 			prev = u.text;
-		}
+		});
 	});
+	cache.save();
 	return units;
 }
 
-/** For check-dist: fails for each page whose prose has units the ledger lacks. */
-export async function checkProse(fail, dist = DIST) {
+/** For check-dist: fails for each page whose prose has units the ledger lacks. `open`: openUnits(), with the units check-dist read along with its own checks. */
+export async function checkProse(fail, dist = DIST, open = undefined) {
 	const { known } = loadLedger();
-	const units = await allUnits(dist);
+	const units = await allUnits(dist, open);
 	const unread = [...units.values()].filter((u) => !known.has(u.key));
 	const byPage = new Map();
 	for (const u of unread) byPage.set(u.page, [...(byPage.get(u.page) || []), u]);
@@ -350,7 +290,7 @@ async function run(args) {
 }
 
 if (poolTask('prose-units')) {
-	await servePool(({ dist, i }) => unitsOfPage(dist, i));
+	await servePool(({ dist, i }) => rawUnitsOfPage(dist, i));
 } else if (process.argv[1] === fileURLToPath(import.meta.url)) {
 	const [cmd, ...args] = process.argv.slice(2);
 	if (cmd === 'status') {
