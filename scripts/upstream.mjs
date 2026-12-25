@@ -201,16 +201,13 @@ async function main() {
 			done = fresh.length === 0 || items.some((item) => item.published < floor);
 		}
 		if (!done) throw new Error(`the announcement list did not reach known notices in ${LIST_PAGES} pages`);
-		const community = existsSync(join(ROOT, 'records/community/sources.json'));
 		for (const item of seen) {
 			const line = `${item.id}: published ${item.published} (UTC+8), ${noticeUrl(item.id)}`;
 			if (VERSION_TITLE.test(item.title)) {
 				differences.push(`new version notice: ${line}`);
-				if (community) {
-					// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
-					const vs = [...new Set(readJson('records/community/sources.json').sources.map((s) => s.version))].sort();
-					differences.push(`community section may be old: ${item.id}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
-				}
+				// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
+				const vs = [...new Set(readJson('records/community/sources.json').sources.map((s) => s.version))].sort();
+				differences.push(`community section may be old: ${item.id}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
 			} else if (BANNER_TITLE.test(item.title)) differences.push(`new banner notice: ${line}`);
 			else notes.push(`note: new notice: ${line}`);
 		}
