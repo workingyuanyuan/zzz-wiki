@@ -79,16 +79,13 @@ SPEC_ZH = json.load(open(os.path.join(RECORDS, 'terms.json'), encoding='utf-8'))
 
 def hoyowiki_cn(rel, body):
     """Replace the sections written from HoYoWiki with its zh-cn edition's names (labels converted)."""
-    if not HW:
-        return body
     if rel == 'enemies.md':
         # The whole body is the list.
         return '\n' + '\n'.join(hw.enemies_body(HW['enemies'], 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw'])))
     if rel == 'skill-materials.md':
         # The whole body is written from the record: item names from the zh-cn edition, or English where it has none.
-        agents = json.load(open(os.path.join(RECORDS, 'agents.json'), encoding='utf-8'))
-        facts = hw.skill_material_facts(HW_BY_SLUG, agents)
-        return '\n' + '\n'.join(hw.skill_materials_body(facts, HW['items'], agents, 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw']),
+        facts = hw.skill_material_facts(HW_BY_SLUG, AGENTS)
+        return '\n' + '\n'.join(hw.skill_materials_body(facts, HW['items'], AGENTS, 'zh-cn', 'zh-cn', lambda x: cc.convert(ATTR_ZH[x]['zh-tw']),
                                                         lambda a: f"[{conv(a['name']['zh-tw'])}](/zh-cn/agents/{a['slug']}/)", lambda x: f'Lv.{x}'))
     if rel == 'materials.md':
         # The seal table: names from the zh-cn edition, or English where it has none.
