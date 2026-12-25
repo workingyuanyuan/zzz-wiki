@@ -25,6 +25,9 @@ from pathlib import Path
 
 import opencc
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from notice_text import iso  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "records"
 CACHE = ROOT / "cache"
@@ -156,11 +159,6 @@ def aligned_items(sec: dict[str, list[str]], what: str) -> list[dict[str, list[s
 
 
 DATETIME = re.compile(r"(\d{4})(?:/|年)(\d{1,2})(?:/|月)(\d{1,2})日?\s*(\d{1,2}):(\d{2})(?::(\d{2}))?")
-
-
-def iso(m: re.Match) -> str:
-    y, mo, d, h, mi, s = m.groups()
-    return f"{y}-{int(mo):02d}-{int(d):02d} {int(h):02d}:{mi}:{s or '00'}"
 
 
 def available(zh_lines: list[str], update: dict) -> dict:
