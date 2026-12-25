@@ -54,7 +54,7 @@
 // with cache/official run on every page every time.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
@@ -169,10 +169,6 @@ function recordChecks(doc, id, fail) {
 	const bare = bareId(id);
 	const k = KEY[localeOf(id).dir];
 	const hw = hoyowiki();
-	const ATTR = termsRecord().attribute;
-	const TW2CN = { 電: '电', 風: '风' };
-	const termOf = (a) => (k === 'zh-cn' ? [...ATTR[a]['zh-tw']].map((c) => TW2CN[c] ?? c).join('') : ATTR[a][k]);
-	const name = (e) => hw.items[e][k] ?? hw.items[e].en;
 	const agent = /^agents\/([^/]+)$/.exec(bare);
 	if (agent) {
 		for (const a of agentsRecord().filter((x) => x.slug === agent[1])) {
@@ -241,6 +237,7 @@ function recordChecks(doc, id, fail) {
 						if (JSON.stringify(got) !== JSON.stringify(want)) fail(id, 'the skill multipliers differ from records/hoyowiki.json');
 					}
 					const SEP = { en: ', ', 'zh-tw': '、', 'zh-cn': '、', ja: '、', ko: ', ' }[k];
+					const name = (e) => hw.items[e][k] ?? hw.items[e].en;
 					for (const what of ['skill', 'core']) {
 						const steps = r.materials?.[what];
 						const got = tableUnder(doc, what === 'skill' ? HW_HEADS.skillmat : HW_HEADS.coremat, 'H3');
@@ -285,6 +282,9 @@ function recordChecks(doc, id, fail) {
 		// zh-cn: the zh-tw term converted), then a table of its enemies with their weaknesses and resistances (blank
 		// where the record lacks them); the enemies with no weakness list under the last heading.
 		const ORDER = ['Physics', 'Fire', 'Ice', 'Elec', 'Ether', 'Wind'];
+		const ATTR = termsRecord().attribute;
+		const TW2CN = { 電: '电', 風: '风' };
+		const termOf = (a) => (k === 'zh-cn' ? [...ATTR[a]['zh-tw']].map((c) => TW2CN[c] ?? c).join('') : ATTR[a][k]);
 		const [fmt, wsep] = { en: ['Weak to ', ' and '], 'zh-tw': ['弱點：', '、'], 'zh-cn': ['弱点：', '、'], ja: ['弱点：', '・'], ko: ['약점: ', ', '] }[k];
 		const SEP = { en: ', ', 'zh-tw': '、', 'zh-cn': '、', ja: '・', ko: ', ' }[k];
 		const OTHER = { en: 'Other enemies', 'zh-tw': '其他敵人', 'zh-cn': '其他敌人', ja: 'その他のエネミー', ko: '기타 적' }[k];
@@ -318,6 +318,10 @@ function recordChecks(doc, id, fail) {
 	} else if (bare === 'skill-materials' && hw) {
 		// 18. The skill material page, against every agent's materials rows: each chip in its attribute's row and
 		// level column, each level's Denny and counts in the amount tables, each agent's core items in its row.
+		const ATTR = termsRecord().attribute;
+		const TW2CN = { 電: '电', 風: '风' };
+		const termOf = (a) => (k === 'zh-cn' ? [...ATTR[a]['zh-tw']].map((c) => TW2CN[c] ?? c).join('') : ATTR[a][k]);
+		const name = (e) => hw.items[e][k] ?? hw.items[e].en;
 		const DENNY = Object.keys(hw.items).find((e) => hw.items[e].en === 'Denny');
 		const tables = [...doc.querySelectorAll('main table')].map((t) => ({
 			head: [...t.querySelectorAll('thead th')].map((c) => c.textContent.trim()),
@@ -712,9 +716,17 @@ async function main() {
 	};
 
 	// Every HTML file in dist must belong to a known page (or be the 404 page).
-	const htmlFiles = readdirSync(DIST, { recursive: true })
-		.map((f) => f.replace(/\\/g, '/'))
-		.filter((f) => f.endsWith('.html') && !/(^|\/)(_[^/]*|pagefind)\//.test(f));
+	function htmlFiles(dir) {
+		return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+			e.isDirectory()
+				? e.name.startsWith('_') || e.name === 'pagefind'
+					? []
+					: htmlFiles(join(dir, e.name))
+				: e.name.endsWith('.html')
+					? [relative(DIST, join(dir, e.name)).replace(/\\/g, '/')]
+					: []
+		);
+	}
 	const expectedHtml = new Set(pages.map((p) => fileOf(p.id)));
 	/** Starlight's English fallbacks at the addresses of pending pages: file -> locale page id. */
 	const fallbackHtml = new Map(
@@ -722,7 +734,7 @@ async function main() {
 	);
 	/** Work for the threads: each item with the key of its cached result. */
 	const work = [];
-	for (const file of htmlFiles) {
+	for (const file of htmlFiles(DIST)) {
 		if (file === '404.html' || expectedHtml.has(file)) continue;
 		if (!fallbackHtml.has(file)) {
 			fail(file, 'HTML page without a content entry');

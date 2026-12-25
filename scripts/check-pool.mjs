@@ -17,6 +17,7 @@ import { availableParallelism, freemem } from 'node:os';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, renameSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 /** Hash of strings or JSON values, each part delimited. */
 export function hash(...parts) {
@@ -172,7 +173,9 @@ export class PageCache {
 		if (this.on && existsSync(this.file)) {
 			try {
 				this.old = new Map(Object.entries(JSON.parse(readFileSync(this.file, 'utf8'))));
-			} catch {} // a damaged cache starts empty
+			} catch {
+				this.old = new Map();
+			}
 		}
 	}
 	has(key) {
@@ -195,3 +198,6 @@ export class PageCache {
 		renameSync(tmp, this.file);
 	}
 }
+
+/** The site's root folder, from a module in its scripts/ folder. */
+export const siteRoot = (moduleUrl) => fileURLToPath(new URL('../', moduleUrl));
