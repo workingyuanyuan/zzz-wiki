@@ -133,12 +133,8 @@ def main(argv: list[str]) -> int:
     released: dict[str, dict] = {}
 
     def mark(kind: str, ident: str | None, version: str, at: str | None, clock: str | None, notice: int, how: str):
-        if not ident:
-            return
         key = f"{kind}:{ident}"
         if key in released:
-            return
-        if at and at > today:
             return
         released[key] = {"kind": kind, "id": int(ident), "version": version, "date": at[:10] if at else None,
                          "clock": clock, "notice": notice, "how": how}
