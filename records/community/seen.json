@@ -1305,6 +1305,15 @@
    "creator": "晓杰425",
    "title": "【崩坏：星穹铁道】4.8纯新手开荒指南！24天速通绝区零联动，速出满命艾莲",
    "reason": "a guide to another game (Honkai: Star Rail 4.8, its crossover with Zenless Zone Zero), not to Zenless Zone Zero"
+  },
+  {
+   "id": "BV14oSHz7ErG",
+   "published": "2026-12-24",
+   "decided": "2026-12-26 08:49",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】卡芙卡全方位角色攻略！技能机制|配队|驱动盘|音擎|毕业面板|影画抽取推荐！",
+   "reason": "卡芙卡 is in neither records/agents.json nor records/released.json, so no name resolves and pnpm verify fails her name; waits for the agent to be added to the fact records",
+   "held": true
   }
  ]
 }
