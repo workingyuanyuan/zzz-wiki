@@ -23,7 +23,8 @@ from pathlib import Path
 
 import opencc
 
-import news
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import news  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "records"
