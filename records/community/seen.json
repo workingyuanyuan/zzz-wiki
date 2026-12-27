@@ -1000,30 +1000,12 @@
    "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
-   "id": "BV1fu1zzBENb",
-   "published": "2026-12-02",
-   "decided": "2026-12-17 08:13",
-   "creator": "蒼空の夕雲",
-   "title": "【绝区零】3.4版本 卡芙卡＋南宫羽＋柚叶，是最佳配队吗？！",
-   "reason": "卡芙卡 is in neither records/agents.json nor records/released.json, so no name resolves and pnpm verify fails her name; waits for the agent to be added to the fact records",
-   "held": true
-  },
-  {
    "id": "BV1gv1ezjE6G",
    "published": "2026-12-02",
    "decided": "2026-12-16 22:34",
    "creator": "",
    "title": "",
    "reason": "a five-minute overview of 知更鸟 by a creator not watched; full 3.4 guides by 梦轩dada (BV1xZ16zREh1) and 粥粥的终极理解 (BV1tZ1YzrEZE) taken"
-  },
-  {
-   "id": "BV1iZ1rzCEKb",
-   "published": "2026-12-02",
-   "decided": "2026-12-17 08:13",
-   "creator": "晓杰425",
-   "title": "【绝区零】3.4新手开荒必练轮椅-卡芙卡全攻略教程",
-   "reason": "卡芙卡 is in neither records/agents.json nor records/released.json, so no name resolves and pnpm verify fails her name; waits for the agent to be added to the fact records",
-   "held": true
   },
   {
    "id": "BV1kz1qzgEYn",
@@ -1040,15 +1022,6 @@
    "creator": "",
    "title": "",
    "reason": "Choice of a reward, not a guide on one agent"
-  },
-  {
-   "id": "BV1z91rzjESU",
-   "published": "2026-12-02",
-   "decided": "2026-12-17 08:13",
-   "creator": "晓杰425",
-   "title": "【绝区零3.4】卡芙卡值得抽吗？联动角色配队好配，开荒有强度，建议抽",
-   "reason": "卡芙卡 is in neither records/agents.json nor records/released.json, so no name resolves and pnpm verify fails her name; waits for the agent to be added to the fact records",
-   "held": true
   },
   {
    "id": "BV19vk6zfEmz",
