@@ -33,6 +33,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127618
   - title: "ハッピバースデー、ライト｜チーズinチャンピオン"
     url: https://zenless.hoyoverse.com/en-us/news/161689
+  - title: "ハッピーバースデー、ライト｜真剣勝負に、乾杯！"
+    url: https://zenless.hoyoverse.com/en-us/news/168490
   - title: "エージェント戦闘情報：ライト | ゼンレスゾーンゼロ"
     url: https://zenless.hoyoverse.com/en-us/news/127003
   - title: "ライト エキシビション「テクニカルノックアウト」 | ゼンレスゾーンゼロ"

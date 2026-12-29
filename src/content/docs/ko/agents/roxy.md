@@ -31,6 +31,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "3.2 버전 「그녀들의 숨겨진 과거」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "생일 축하해, 록시 | 다 함께 퇴근"
+    url: https://zenless.hoyoverse.com/en-us/news/168515
   - title: "에이전트 파일 | 록시"
     url: https://zenless.hoyoverse.com/en-us/news/165574
   - title: "HoYoWiki: 록시 (영어판)"
@@ -62,6 +64,7 @@ sources:
 | 특성 | 격파 |
 | 진영 | 플린트 공방 |
 | 전체 이름 | 록시·이프리타·프라이스 |
+| 생일 | 12월 29일 |
 | 전용 W-엔진 | [진홍달의 은관](/ko/w-engines/) |
 | 추가 버전 | [3.2 버전](/ko/versions/3-2/) |
 | 획득 방법 | 독점 채널(한정) |

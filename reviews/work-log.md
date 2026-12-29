@@ -204,3 +204,9 @@ Who wrote what, who checked it, and how much was checked.
 - Unattended upstream run (Claude Opus 5.6), by the pipeline, no text written by hand: Promeia's birthday (December 23, post 168466) and the third birthday post of Ben (168465, the same day as the earlier two) in `records/agents.json` and the two agent pages, five languages. No other generated page changed.
 - Checked by a script apart from the pipeline: both posts read again from the content API in five editions, title and date against the record, the post's address on each page: 10 of 10 agree. No second model read the change.
 - Prose reader: 0 new units.
+
+## 2026-12-30: birthday posts of 2026-12-27 and 2026-12-29
+
+- Unattended upstream run (Claude Opus 5.6), by the pipeline, no text written by hand: Roxy's birthday (December 29, post 168515) and the third birthday post of Lighter (168490, the same day as the earlier two) in `records/agents.json` and the two agent pages, five languages. No other generated page changed.
+- Checked by a script apart from the pipeline: both posts read again from the content API in five editions, title and date against the record, the post's address and the birthday row on each page: 10 of 10 agree. No second model read the change.
+- Prose reader: 0 new units.

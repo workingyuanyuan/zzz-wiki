@@ -33,6 +33,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127618
   - title: "生日快乐莱特｜芝心冠军"
     url: https://zenless.hoyoverse.com/en-us/news/161689
+  - title: "生日快乐莱特｜比力，干杯！"
+    url: https://zenless.hoyoverse.com/en-us/news/168490
   - title: "《绝区零》代理人战斗情报：莱特"
     url: https://zenless.hoyoverse.com/en-us/news/127003
   - title: "《绝区零》莱特角色展示｜TKO"

@@ -33,6 +33,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127618
   - title: "Happy Birthday Lighter | Cheesetopia Champ"
     url: https://zenless.hoyoverse.com/en-us/news/161689
+  - title: "Happy Birthday Lighter | Arms Down, Bottoms Up!"
+    url: https://zenless.hoyoverse.com/en-us/news/168490
   - title: "Agent Combat Intel: Lighter | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/127003
   - title: "Lighter Character Demo - \"TKO\" | Zenless Zone Zero"
