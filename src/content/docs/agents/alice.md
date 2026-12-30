@@ -34,6 +34,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "Version 2.5 Exclusive Rescreening & W-Engine Reverberation"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "V3.4 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/168538
   - title: "Happy Birthday Alice | Continuation of Summer"
     url: https://zenless.hoyoverse.com/en-us/news/159068
   - title: "Happy Birthday Alice | Bunny on the Waves"
@@ -499,6 +501,7 @@ Each of the six enhancements adds to one stat; the total is the bonus after that
 | --- | --- | --- | --- | --- |
 | Sworn to Noble Courage | [Version 2.1](/versions/2-1/) | S-Rank | 2025-08-06 12:00 server time | 2025-09-03 14:59 server time |
 | Exclusive Rescreening | [Version 2.5](/versions/2-5/) | S-Rank | 2026-01-21 12:00 server time | 2026-02-05 14:59 server time |
+| Sworn to Noble Courage | [Version 3.4](/versions/3-4/) | S-Rank | 2027-01-01 12:00 server time | 2027-01-12 14:59 server time |
 
 ## Names
 

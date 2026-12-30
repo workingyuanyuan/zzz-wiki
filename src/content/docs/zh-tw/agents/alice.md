@@ -34,6 +34,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "2.5版本獨家重映&音擎迴響"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "3.4版本限時頻道（下期）"
+    url: https://zenless.hoyoverse.com/en-us/news/168538
   - title: "生日快樂愛麗絲｜夏日待續"
     url: https://zenless.hoyoverse.com/en-us/news/159068
   - title: "生日快樂愛麗絲｜浪與兔"
@@ -499,6 +501,7 @@ sources:
 | --- | --- | --- | --- | --- |
 | 馥草芳誓 | [2.1 版](/zh-tw/versions/2-1/) | S 級 | 2025-08-06 12:00（伺服器時間） | 2025-09-03 14:59（伺服器時間） |
 | 獨家重映 | [2.5 版](/zh-tw/versions/2-5/) | S 級 | 2026-01-21 12:00（伺服器時間） | 2026-02-05 14:59（伺服器時間） |
+| 馥草芳誓 | [3.4 版](/zh-tw/versions/3-4/) | S 級 | 2027-01-01 12:00（伺服器時間） | 2027-01-12 14:59（伺服器時間） |
 
 ## 各語言名稱
 

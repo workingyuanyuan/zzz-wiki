@@ -1,6 +1,6 @@
 ---
 title: "Banner history"
-description: "The 147 limited Signal Search channels of versions 1.0 to 3.4: 73 for agents and 74 for W-Engines."
+description: "The 150 limited Signal Search channels of versions 1.0 to 3.4: 74 for agents and 76 for W-Engines."
 appliesTo: "Zenless Zone Zero, global servers, version 3.4"
 caveat: "A start at a version update is one moment on every server (UTC+8); every other start and end is server time, read on each server's own clock."
 lastVerified: 2026-12-08
@@ -144,6 +144,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "V3.4 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/167503
+  - title: "V3.4 Limited-Time Channels (Phase II)"
+    url: https://zenless.hoyoverse.com/en-us/news/168538
 ---
 
 ## Runs by agent
@@ -169,7 +171,7 @@ sources:
 | [Yixuan](/agents/yixuan/) | 2 | 2025-06-06 (2.0), 2026-02-06 (2.6) |
 | [Ju Fufu](/agents/ju-fufu/) | 2 | 2025-06-25 (2.0), 2025-11-05 (2.3) |
 | [Yuzuha](/agents/yuzuha/) | 3 | 2025-07-16 (2.1), 2026-03-04 (2.6), 2026-08-19 (3.1) |
-| [Alice](/agents/alice/) | 2 | 2025-08-06 (2.1), 2026-01-21 (2.5) |
+| [Alice](/agents/alice/) | 3 | 2025-08-06 (2.1), 2026-01-21 (2.5), 2027-01-01 (3.4) |
 | [Seed](/agents/seed/) | 2 | 2025-09-04 (2.2), 2026-04-15 (2.7) |
 | [Orphie & Magus](/agents/orphie-and-magus/) | 2 | 2025-09-24 (2.2), 2026-05-27 (2.8) |
 | [Lucia](/agents/lucia/) | 1 | 2025-10-15 (2.3) |
@@ -451,3 +453,6 @@ sources:
 | Dragonfire Mirage | [Dragonfire Mirage](/w-engines/) | Player's choice | After the 3.4 update (2026-12-02) | 2027-01-12 14:59 server time |
 | Radiant Timbre | [Robin](/agents/robin/) | Player's choice | After the 3.4 update (2026-12-02) | 2027-01-12 14:59 server time |
 | Iridescent Starsong | [Iridescent Starsong](/w-engines/) | Player's choice | After the 3.4 update (2026-12-02) | 2027-01-12 14:59 server time |
+| Requiem Araneae | [Requiem Araneae](/w-engines/) | Player's choice | 2027-01-01 12:00 server time | 2027-01-21 14:59 server time |
+| Sworn to Noble Courage | [Alice](/agents/alice/) | Player's choice | 2027-01-01 12:00 server time | 2027-01-12 14:59 server time |
+| Practiced Perfection | [Practiced Perfection](/w-engines/) | Player's choice | 2027-01-01 12:00 server time | 2027-01-12 14:59 server time |

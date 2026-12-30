@@ -47,7 +47,7 @@ sources:
 | [Bangboo 목록](/ko/bangboo/) | 42종 |
 | [코스튬 목록](/ko/outfits/) | 35벌 |
 | [메인 스토리](/ko/story/) | 30편 |
-| [변조 기록](/ko/banners/) | 한정 채널 147개 |
+| [변조 기록](/ko/banners/) | 한정 채널 150개 |
 | [상시 콘텐츠](/ko/modes/) | 10종 |
 | [버전 목록](/ko/versions/) | 22개, 1.0~3.4 |
 | [속성과 특성](/ko/systems/attributes/) | 7개 속성, 7개 특성 |

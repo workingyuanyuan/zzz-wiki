@@ -210,3 +210,11 @@ Who wrote what, who checked it, and how much was checked.
 - Unattended upstream run (Claude Opus 5.6), by the pipeline, no text written by hand: Roxy's birthday (December 29, post 168515) and the third birthday post of Lighter (168490, the same day as the earlier two) in `records/agents.json` and the two agent pages, five languages. No other generated page changed.
 - Checked by a script apart from the pipeline: both posts read again from the content API in five editions, title and date against the record, the post's address and the birthday row on each page: 10 of 10 agree. No second model read the change.
 - Prose reader: 0 new units.
+
+## 2026-12-31: channels of version 3.4's second half
+
+- Unattended upstream run (Claude Opus 5.6), by the pipeline, no text written by hand: three of the four channels of banner notice 168538 (published 2026-12-30) in `records/banners.json`, the banner history, version 3.4, Alice's page and the count on the home page, five languages. They open on 2027-01-01 at 12:00 server time and feature entries released before.
+- Pending: the fourth channel features an agent not released before that time, so the channel and the agent are left out. After it opens, run the whole pipeline from step 1 (README, "New banners"), and read `systems/signal-search` against the new channels' details. `upstream/manifest.json` does not hold the ids of channel types 2002, 2012, 3002 and 3012, so that `pnpm upstream` reports them as `new channel details`; do not record them before the agent is added.
+- `gacha/list.json` can name channels that open later (read at about 04:00 it did, at about 04:15 not). `build_records.py` takes every item of the cached details as released, so with those four channels in the cache it recorded the agent a day early. This run gave it the details of the open channels only; the script is unchanged and needs a check of `begin_time`.
+- Checked by a script apart from the pipeline: the notice read again from the content API in four editions, the names, starts and ends of the three channels on the three pages of each language (Japanese and Korean times converted from JST and KST), and no name of the agent or the fourth channel on any page: 0 mismatches. The `zh-cn` pages, written by script, were read in the diff. No second model read the change.
+- Prose reader: 0 new units.

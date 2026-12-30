@@ -47,7 +47,7 @@ sources:
 | [邦布列表](/zh-cn/bangboo/) | 42 只 |
 | [时装列表](/zh-cn/outfits/) | 35 套 |
 | [主线剧情](/zh-cn/story/) | 30 个章节与幕间 |
-| [调频历史](/zh-cn/banners/) | 147 个限定频段 |
+| [调频历史](/zh-cn/banners/) | 150 个限定频段 |
 | [常驻玩法](/zh-cn/modes/) | 10 个 |
 | [版本列表](/zh-cn/versions/) | 22 个，1.0 至 3.4 |
 | [属性与特性](/zh-cn/systems/attributes/) | 7 种属性、7 种特性 |

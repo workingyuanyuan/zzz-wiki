@@ -47,7 +47,7 @@ sources:
 | [Bangboo list](/bangboo/) | 42 Bangboo |
 | [Outfit list](/outfits/) | 35 outfits |
 | [Main story](/story/) | 30 chapters, intermissions and episodes |
-| [Banner history](/banners/) | 147 limited channels |
+| [Banner history](/banners/) | 150 limited channels |
 | [Game modes](/modes/) | 10 permanent modes |
 | [Version list](/versions/) | 22 versions, 1.0 to 3.4 |
 | [Attributes and specialties](/systems/attributes/) | 7 attributes, 7 specialties |
