@@ -2,22 +2,6 @@
  "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
  "seen": [
   {
-   "id": "BV1Ssa86JExr",
-   "published": "2026-09-30",
-   "decided": "2026-12-08 23:00",
-   "creator": "灵泉laiy",
-   "title": "【绝区零/完全解析】普罗米娅复刻抽取建议 超详细攻略指南",
-   "reason": "rerun guide by a small channel (about 7,700 followers); 梦轩dada's full guide BV1k1RWB3Em2 kept as the guide ordinary players use"
-  },
-  {
-   "id": "BV1iLaX6REsK",
-   "published": "2026-09-30",
-   "decided": "2026-12-08 20:25",
-   "creator": "老袜不是老袜",
-   "title": "【绝区零】洛克茜0-6画毕业面板！暴击到底需要多少？驱动盘配装？技能加点？",
-   "reason": "published 2026-09-30 10:00 UTC+8, before 洛克茜's channel opened (12:00 server time): played before release"
-  },
-  {
    "id": "BV18jp366Efn",
    "published": "2026-10-11",
    "decided": "2026-12-08 23:00",
@@ -1000,12 +984,28 @@
    "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
   },
   {
+   "id": "BV1fu1zzBENb",
+   "published": "2026-12-02",
+   "decided": "2026-12-30 10:38",
+   "creator": "蒼空の夕雲",
+   "title": "【绝区零】3.4版本 卡芙卡＋南宫羽＋柚叶，是最佳配队吗？！",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; played on a private server (its on-screen server line, UID 666)"
+  },
+  {
    "id": "BV1gv1ezjE6G",
    "published": "2026-12-02",
    "decided": "2026-12-16 22:34",
    "creator": "",
    "title": "",
    "reason": "a five-minute overview of 知更鸟 by a creator not watched; full 3.4 guides by 梦轩dada (BV1xZ16zREh1) and 粥粥的终极理解 (BV1tZ1YzrEZE) taken"
+  },
+  {
+   "id": "BV1iZ1rzCEKb",
+   "published": "2026-12-02",
+   "decided": "2026-12-30 10:38",
+   "creator": "晓杰425",
+   "title": "【绝区零】3.4新手开荒必练轮椅-卡芙卡全攻略教程",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; advice of 2026-12-02 that shows no play of her"
   },
   {
    "id": "BV1kz1qzgEYn",
@@ -1022,6 +1022,14 @@
    "creator": "",
    "title": "",
    "reason": "Choice of a reward, not a guide on one agent"
+  },
+  {
+   "id": "BV1z91rzjESU",
+   "published": "2026-12-02",
+   "decided": "2026-12-30 10:38",
+   "creator": "晓杰425",
+   "title": "【绝区零3.4】卡芙卡值得抽吗？联动角色配队好配，开荒有强度，建议抽",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; pull advice of 2026-12-02 that shows no play of her"
   },
   {
    "id": "BV19vk6zfEmz",
@@ -1102,6 +1110,14 @@
    "creator": "",
    "title": "",
    "reason": "a pull session, not a guide"
+  },
+  {
+   "id": "BV1z8k9z6EJr",
+   "published": "2026-12-07",
+   "decided": "2026-12-30 10:38",
+   "creator": "AYA阿阳啊",
+   "title": "绝区零贝果课堂4.0 黑水基地 从配队到跑图教你如何爽吃 #绝区零搜打撤",
+   "reason": "a guide to loadout and routes on one map (黑水基地) of the extraction mode, a kind of guide the section has no page for"
   },
   {
    "id": "BV1nhC8z1EGx",
@@ -1200,6 +1216,14 @@
    "reason": "advice on buying an account, not a guide"
   },
   {
+   "id": "BV1RDmmz8E1k",
+   "published": "2026-12-16",
+   "decided": "2026-12-30 10:38",
+   "creator": "水月千代纸",
+   "title": "【真实测评】免费赠送的普攻拐,4.8绝区零联动耀嘉音强度如何？技能/光锥/遗器/配队全解析",
+   "reason": "a guide to 耀嘉音 as a character of another game (Honkai: Star Rail 4.8, its crossover with Zenless Zone Zero), not of Zenless Zone Zero"
+  },
+  {
    "id": "BV1vbmUzeE8K",
    "published": "2026-12-16",
    "decided": "2026-12-18 08:05",
@@ -1248,6 +1272,14 @@
    "reason": "one team run through one rotation of Deadly Assault, a kind of guide the section has no page for; a novelty team with a Mindscape 6 蕾米埃尔 that the creator's replies call a joke"
   },
   {
+   "id": "BV1u7UkzrERE",
+   "published": "2026-12-22",
+   "decided": "2026-12-30 10:38",
+   "creator": "t0级卡芙卡lover",
+   "title": "我说这是绝区零最佳配队有谁懂的",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; a run on a private server (its on-screen server line, UID 666), not a guide"
+  },
+  {
    "id": "BV1NrUUzJETs",
    "published": "2026-12-23",
    "decided": "2026-12-25 09:57",
@@ -1272,12 +1304,100 @@
    "reason": "a tier list of another game (Honkai: Star Rail 4.8, its crossover with Zenless Zone Zero), not of Zenless Zone Zero"
   },
   {
+   "id": "BV1vzUSzzERB",
+   "published": "2026-12-23",
+   "decided": "2026-12-30 10:38",
+   "creator": "凉夏喵",
+   "title": "【星穹铁道】艾莲&耀嘉音角色攻略 强普输出大C和普攻增益辅助角色 技能机制 光锥 遗器 配队 星魂！",
+   "reason": "a guide to 艾莲 and 耀嘉音 as characters of another game (Honkai: Star Rail 4.8, its crossover with Zenless Zone Zero), not of Zenless Zone Zero"
+  },
+  {
    "id": "BV1wSUDzQEA5",
    "published": "2026-12-23",
    "decided": "2026-12-25 09:56",
    "creator": "晓杰425",
    "title": "【崩坏：星穹铁道】4.8纯新手开荒指南！24天速通绝区零联动，速出满命艾莲",
    "reason": "a guide to another game (Honkai: Star Rail 4.8, its crossover with Zenless Zone Zero), not to Zenless Zone Zero"
+  },
+  {
+   "id": "BV14oSHz7ErG",
+   "published": "2026-12-24",
+   "decided": "2026-12-30 10:38",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】卡芙卡全方位角色攻略！技能机制|配队|驱动盘|音擎|毕业面板|影画抽取推荐！",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; played with the preview agent of a training mode on the live server, and the creator says she is not out yet"
+  },
+  {
+   "id": "BV14NSbzKEmu",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 10:38",
+   "creator": "请叫我952七",
+   "title": "【绝区零】卡芙卡：听我说，所有异常体系都能进，这个就叫做万金油！",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; made on the test server (its description: 本视频由创体服制作而成) and recorded on the test build (game footage carries 当前版本为测试版本，不代表游戏最终品质)"
+  },
+  {
+   "id": "BV1DWSazSEWP",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 10:38",
+   "creator": "京京不是好吃嘴",
+   "title": "【绝区零-防卫战】12月25日防卫战刷新！蕾米被针对？正常水温-5虚狩乱杀！5虚狩最佳分配打法攻略！5虚狩150000实战讲解！",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
+  },
+  {
+   "id": "BV1JbSYzKEto",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 10:38",
+   "creator": "卡特亚",
+   "title": "【绝区零】联动角色卡芙卡综合测评：妈妈！武器对比+技能解读+驱动盘选择+影画提升！",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; made on the test server (its on-screen note: 视频由创作体验服制作而成)"
+  },
+  {
+   "id": "BV1LvShzWE5U",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 10:38",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】12月25日防卫战刷新！依旧血牛！挽昼丽娜知更鸟实战演示！--袜师傅攻略",
+   "reason": "a strategy for one rotation of a timed mode (Shiyu Defense / Deadly Assault), a kind of guide the section has no page for"
+  },
+  {
+   "id": "BV1cASazNESH",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 10:38",
+   "creator": "一丁尼摸摸夏老板",
+   "title": "【卡芙卡怎么抽】月城柳+叶瞬光的优点集合，搜打撤体验堪比蕾米一刀流！【绝区零创作体验服】",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; made on the test server (创作体验服, says the title)"
+  },
+  {
+   "id": "BV1jNStz7ETy",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 10:38",
+   "creator": "毕加丶",
+   "title": "拒绝营销！卡芙卡+薇薇安双份攻略！全00表现如何？养成配装-机制玩法-抽取规划-全解析~",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; recorded on the test build (game footage carries 当前版本为测试版本，不代表游戏最终品质); its short part on 薇薇安 after the 潜能激发 is played on the same build, in a team built around 卡芙卡"
+  },
+  {
+   "id": "BV1s2UXzaEZC",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 10:38",
+   "creator": "老沐ocean",
+   "title": "绝区零创作服:我心目中最强联动！卡芙卡全方位鉴赏！她真的太好看！",
+   "reason": "an appreciation of 卡芙卡's looks and animations, not a guide; made on the test server (its description: 当前版本为创作体验版本), before her release"
+  },
+  {
+   "id": "BV1vhSbzEEic",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 10:38",
+   "creator": "小琨爱小蛊",
+   "title": "【绝区零】卡芙卡 0~6命保姆级攻略：新生代异常C，可否搭配蕾米？实战操作手法细节/音擎/驱动盘/配队 详解。",
+   "reason": "a guide on 卡芙卡 made before her release: the official banner card gives her channel from 2027-01-01, and she is not in records/released.json; recorded on the test build (game footage carries 当前版本为测试版本，不代表游戏最终品质)"
+  },
+  {
+   "id": "BV1UaS3z9E5m",
+   "published": "2026-12-26",
+   "decided": "2026-12-30 10:38",
+   "creator": "小黄鸭星穹铁道",
+   "title": "盘点星铁4.8全输出角色强度乐子榜。各主c使用率，哪些角色逆袭，哪些主c依旧能打",
+   "reason": "a ranking of damage dealers of another game (Honkai: Star Rail 4.8, its crossover with Zenless Zone Zero), not of Zenless Zone Zero"
   }
  ]
 }
