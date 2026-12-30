@@ -31,6 +31,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Ver.3.2「秘密と、過去と、彼女たちと」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "ハッピーバースデー、ロクシー｜一緒に退勤しましょう"
+    url: https://zenless.hoyoverse.com/en-us/news/168515
   - title: "エージェントファイル｜ロクシー"
     url: https://zenless.hoyoverse.com/en-us/news/165574
   - title: "HoYoWiki：ロクシー（英語版）"
@@ -62,6 +64,7 @@ sources:
 | 特性 | 撃破 |
 | 陣営 | フリンツ工房 |
 | フルネーム | ロクシー・イフリータ・プライス |
+| 誕生日 | 12月29日 |
 | モチーフ音動機 | [緋月の銀棺](/ja/w-engines/) |
 | 実装バージョン | [Ver.3.2](/ja/versions/3-2/) |
 | 入手方法 | 独占チャンネル（限定） |

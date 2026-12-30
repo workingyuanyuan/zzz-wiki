@@ -33,6 +33,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127618
   - title: "생일 축하해, 라이터 | 치즈 챔피언"
     url: https://zenless.hoyoverse.com/en-us/news/161689
+  - title: "생일 축하해, 라이터 | 언빌리버블, 건배!"
+    url: https://zenless.hoyoverse.com/en-us/news/168490
   - title: "에이전트 전투 정보: 라이터 | 젠레스 존 제로"
     url: https://zenless.hoyoverse.com/en-us/news/127003
   - title: "라이터 캐릭터 플레이 「TKO」 | 젠레스 존 제로"

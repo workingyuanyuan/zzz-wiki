@@ -31,6 +31,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "Version 3.2 \"Their Secret Histories\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "Happy Birthday Roxy | Clocking Out"
+    url: https://zenless.hoyoverse.com/en-us/news/168515
   - title: "Agent Record | Roxy"
     url: https://zenless.hoyoverse.com/en-us/news/165574
   - title: "HoYoWiki, Roxy (English edition)"
@@ -62,6 +64,7 @@ sources:
 | Specialty | Stun |
 | Faction | Flint Workshop |
 | Full name | Roxy Ifrita Pryce |
+| Birthday | December 29 |
 | Signature W-Engine | [Crimson Moon Casket](/w-engines/) |
 | Added in | [Version 3.2](/versions/3-2/) |
 | Obtained | Exclusive Channels (limited) |

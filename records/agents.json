@@ -7920,6 +7920,17 @@
       "ja": "ハッピバースデー、ライト｜チーズinチャンピオン",
       "ko": "생일 축하해, 라이터 | 치즈 챔피언"
      }
+    },
+    {
+     "id": 168490,
+     "date": "2026-12-27",
+     "title": {
+      "en": "Happy Birthday Lighter | Arms Down, Bottoms Up!",
+      "zh-tw": "生日快樂萊特｜比力，乾杯！",
+      "zh-cn": "生日快乐莱特丨比力，干杯！",
+      "ja": "ハッピーバースデー、ライト｜真剣勝負に、乾杯！",
+      "ko": "생일 축하해, 라이터 | 언빌리버블, 건배!"
+     }
     }
    ],
    "alias_post": null
@@ -19718,7 +19729,24 @@
     "html": "<p style=\"white-space: pre-wrap;\">「什么叫『我的另外九个助手去哪了？』…洛克茜一个人就能顶十个！」</p><p style=\"white-space: pre-wrap;\">——克拉蕾·弗林特</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「『最后一次』——第 17 次;『就一点点』——预算的 3.2 倍;『我自有分寸』——存疑。」</p><p style=\"white-space: pre-wrap;\">——洛克茜正在记录克拉蕾的会议发言并备注</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「从左往右，按出版年份排列，同一年按作者姓氏首字母，同一作者按系列编号…请不要自作主张，遇到困难请大喊洛克茜。」</p><p style=\"white-space: pre-wrap;\">——弗林特工坊的书架总是俨然</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「如果你不慎闯入维尔乌姆的深夜，听见了铿然的锤声…莫要东张西望、莫要窃窃私语…」</p><p style=\"white-space: pre-wrap;\">——跛脚乌鸦侦探社特别节目《维尔乌姆奇谭》</p>"
    }
   },
-  "birthday": null,
+  "birthday": {
+   "month": 12,
+   "day": 29,
+   "posts": [
+    {
+     "id": 168515,
+     "date": "2026-12-29",
+     "title": {
+      "en": "Happy Birthday Roxy | Clocking Out",
+      "zh-tw": "生日快樂洛克茜｜偶們下班",
+      "zh-cn": "生日快乐洛克茜丨偶们下班",
+      "ja": "ハッピーバースデー、ロクシー｜一緒に退勤しましょう",
+      "ko": "생일 축하해, 록시 | 다 함께 퇴근"
+     }
+    }
+   ],
+   "alias_post": null
+  },
   "videos": [],
   "record": {
    "id": 165574,

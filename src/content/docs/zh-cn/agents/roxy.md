@@ -31,6 +31,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/166475
   - title: "3.2版本「她与她的隐秘往事」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166000
+  - title: "生日快乐洛克茜｜偶们下班"
+    url: https://zenless.hoyoverse.com/en-us/news/168515
   - title: "代理人档案｜洛克茜"
     url: https://zenless.hoyoverse.com/en-us/news/165574
   - title: "HoYoWiki：洛克茜（英文版）"
@@ -62,6 +64,7 @@ sources:
 | 特性 | 击破 |
 | 阵营 | 弗林特工坊 |
 | 全名 | 洛克茜·伊芙莉塔·普莱斯 |
+| 生日 | 12 月 29 日 |
 | 专属音擎 | [绯月银棺](/zh-cn/w-engines/) |
 | 加入版本 | [3.2 版](/zh-cn/versions/3-2/) |
 | 取得方式 | 独家频段（限定） |
