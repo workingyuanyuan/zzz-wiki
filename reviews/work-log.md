@@ -218,3 +218,10 @@ Who wrote what, who checked it, and how much was checked.
 - `gacha/list.json` can name channels that open later (read at about 04:00 it did, at about 04:15 not). `build_records.py` takes every item of the cached details as released, so with those four channels in the cache it recorded the agent a day early. This run gave it the details of the open channels only; the script is unchanged and needs a check of `begin_time`.
 - Checked by a script apart from the pipeline: the notice read again from the content API in four editions, the names, starts and ends of the three channels on the three pages of each language (Japanese and Korean times converted from JST and KST), and no name of the agent or the fourth channel on any page: 0 mismatches. The `zh-cn` pages, written by script, were read in the diff. No second model read the change.
 - Prose reader: 0 new units.
+
+## 2027-01-01: birthday post of 2026-12-31
+
+- Unattended upstream run (Claude Opus 5.6), by the pipeline, no text written by hand: Severian's birthday (December 31, post 168567) in `records/agents.json` and the agent page, five languages. No other generated page changed.
+- Pending: the channels of types 2002, 2012, 3002 and 3012, which open on 2027-01-01 at 12:00 server time; the run was at about 06:00 UTC+8, before any server. The details of type 2002 still hold one id that `records/released.json` lacks. After they open, do what the entry of 2026-12-31 says. `pnpm upstream --write` was not run and the lines are not in `upstream/held.json`, so that the next run reports them again.
+- Checked by a script apart from the pipeline: the post read again from the content API in five editions, title and date against the record, the post's address and the birthday row on each page: 5 of 5 agree. No second model read the change.
+- Prose reader: 0 new units.

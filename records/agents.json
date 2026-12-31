@@ -20351,7 +20351,24 @@
     "html": "<p style=\"white-space: pre-wrap;\">「你们说大魔…呃，洛威尔长官？等、等等…他不在附近吧？你们确定？…好，那我就直说了！我从没见过他笑！他是真正的、真正的、真正的恶魔！」</p><p style=\"white-space: pre-wrap;\">——谨慎观察周围后，说话声越来越小、又陡然大叫起来的希希芙</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「大家都说，『赛维里安·洛威尔长官是所有治安官的榜样』。但我…好吧，虽然听起来有点可笑，但他不是我的榜样。如果『他能按照自己说好的时间回家』？那也不是！」</p><p style=\"white-space: pre-wrap;\">——赛斯</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「黑枝的档案里有他的资料。呃，这会不会有点夸张…我知道要『避免与之发生冲突』，但也不用最大字号、红色字体，加粗标注三次吧？」</p><p style=\"white-space: pre-wrap;\">——菲欧妮</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「长官他…好像会在大家出外勤的时候，给我的番茄和青衣前辈的绿植浇水？虽然我没有证据。我暂时还无法想象和他讨论任何工作以外的问题…」</p><p style=\"white-space: pre-wrap;\">——朱鸢</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
   },
-  "birthday": null,
+  "birthday": {
+   "month": 12,
+   "day": 31,
+   "posts": [
+    {
+     "id": 168567,
+     "date": "2026-12-31",
+     "title": {
+      "en": "Happy Birthday Severian | Nothing More to Wish For",
+      "zh-tw": "生日快樂賽維里安｜毫無願言",
+      "zh-cn": "生日快乐赛维里安丨毫无愿言",
+      "ja": "ハッピーバースデー、セヴェリアン｜願うべくもなく",
+      "ko": "생일 축하해, 세베리안 | 더 바랄 것 없는"
+     }
+    }
+   ],
+   "alias_post": null
+  },
   "videos": [],
   "record": {
    "id": 166054,

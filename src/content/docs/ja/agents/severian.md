@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "Ver.3.3「もう一度、空へと飛び立って」アップデート詳細"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "ハッピーバースデー、セヴェリアン｜願うべくもなく"
+    url: https://zenless.hoyoverse.com/en-us/news/168567
   - title: "【キャラクター紹介】 エージェントファイル｜セヴェリアン"
     url: https://zenless.hoyoverse.com/en-us/news/166054
   - title: "HoYoWiki：セヴェリアン（英語版）"
@@ -63,6 +65,7 @@ sources:
 | 特性 | 強攻 |
 | 陣営 | 都市秩序部 |
 | フルネーム | セヴェリアン・ローウェル |
+| 誕生日 | 12月31日 |
 | モチーフ音動機 | [罪捕らえる牢獄](/ja/w-engines/) |
 | 実装バージョン | [Ver.3.3](/ja/versions/3-3/) |
 | 入手方法 | 独占チャンネル（限定） |

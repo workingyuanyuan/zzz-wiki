@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "Version 3.3 \"Journey to the Sky\" Update Announcement"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "Happy Birthday Severian | Nothing More to Wish For"
+    url: https://zenless.hoyoverse.com/en-us/news/168567
   - title: "Agent Record | Severian"
     url: https://zenless.hoyoverse.com/en-us/news/166054
   - title: "HoYoWiki, Severian (English edition)"
@@ -63,6 +65,7 @@ sources:
 | Specialty | Attack |
 | Faction | Metropolitan Order Division |
 | Full name | Severian Lowell |
+| Birthday | December 31 |
 | Signature W-Engine | [Incarcerating Grip](/w-engines/) |
 | Added in | [Version 3.3](/versions/3-3/) |
 | Obtained | Exclusive Channels (limited) |
