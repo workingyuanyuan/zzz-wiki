@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "3.3版本「重返天空的旅程」更新公告"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "生日快樂賽維里安｜毫無願言"
+    url: https://zenless.hoyoverse.com/en-us/news/168567
   - title: "代理人檔案｜賽維里安"
     url: https://zenless.hoyoverse.com/en-us/news/166054
   - title: "HoYoWiki：賽維里安（英文版）"
@@ -63,6 +65,7 @@ sources:
 | 特性 | 強攻 |
 | 陣營 | 都市秩序部 |
 | 全名 | 賽維里安·洛威爾 |
+| 生日 | 12 月 31 日 |
 | 專屬音擎 | [禁罪囚籠](/zh-tw/w-engines/) |
 | 加入版本 | [3.3 版](/zh-tw/versions/3-3/) |
 | 取得方式 | 獨家頻道（限定） |

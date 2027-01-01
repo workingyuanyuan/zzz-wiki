@@ -32,6 +32,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/167269
   - title: "3.3 버전 「다시 하늘을 향해」 업데이트 공지"
     url: https://zenless.hoyoverse.com/en-us/news/166963
+  - title: "생일 축하해, 세베리안 | 더 바랄 것 없는"
+    url: https://zenless.hoyoverse.com/en-us/news/168567
   - title: "에이전트 파일 | 세베리안"
     url: https://zenless.hoyoverse.com/en-us/news/166054
   - title: "HoYoWiki: 세베리안 (영어판)"
@@ -63,6 +65,7 @@ sources:
 | 특성 | 강공 |
 | 진영 | 도시 관리부 |
 | 전체 이름 | 세베리안 로웰 |
+| 생일 | 12월 31일 |
 | 전용 W-엔진 | [금단의 감옥](/ko/w-engines/) |
 | 추가 버전 | [3.3 버전](/ko/versions/3-3/) |
 | 획득 방법 | 독점 채널(한정) |

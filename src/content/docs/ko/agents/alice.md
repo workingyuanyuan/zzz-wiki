@@ -34,6 +34,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "2.5 버전 독점 재개봉 & W-엔진의 메아리"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "3.4 버전 기간 한정 채널(하반기)"
+    url: https://zenless.hoyoverse.com/en-us/news/168538
   - title: "생일 축하해, 앨리스 | 여름의 끝자락"
     url: https://zenless.hoyoverse.com/en-us/news/159068
   - title: "생일 축하해, 앨리스 | 파도와 토끼"
@@ -499,6 +501,7 @@ Lv.60 수치는 돌파 5회, 핵심 스킬 강화 6회 후 기준이며 W-엔진
 | --- | --- | --- | --- | --- |
 | 고결한 백리향의 맹세 | [2.1 버전](/ko/versions/2-1/) | S급 | 2025-08-06 12:00(서버 시간) | 2025-09-03 14:59(서버 시간) |
 | 독점 재개봉 | [2.5 버전](/ko/versions/2-5/) | S급 | 2026-01-21 12:00(서버 시간) | 2026-02-05 14:59(서버 시간) |
+| 고결한 백리향의 맹세 | [3.4 버전](/ko/versions/3-4/) | S급 | 2027-01-01 12:00(서버 시간) | 2027-01-12 14:59(서버 시간) |
 
 ## 언어별 이름
 

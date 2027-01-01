@@ -57,7 +57,7 @@ sources:
 
 | Version | Title | Date | New S-Rank agents |
 | --- | --- | --- | --- |
-| [Version 3.4](/versions/3-4/) | The Finality of the Day | 2026-12-02 | Sunbringer, Robin |
+| [Version 3.4](/versions/3-4/) | The Finality of the Day | 2026-12-02 | Sunbringer, Robin, Kafka |
 | [Version 3.3](/versions/3-3/) | Journey to the Sky | 2026-10-21 | Phoenix, Severian |
 | [Version 3.2](/versions/3-2/) | Their Secret Histories | 2026-09-09 | Claret, Roxy |
 | [Version 3.1](/versions/3-1/) | The Long Goodbye | 2026-07-29 | Remielle, Sigrid |

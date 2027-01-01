@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方網站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方網站 代理人，繁體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方網站 代理人，簡體中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方網站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方網站 代理人，韓文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.4版本限時頻道"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4版本「長日終盡」更新公告"
@@ -57,6 +65,22 @@ sources:
 | 日語配音 | 名塚佳織 / 歌：Chevy |
 | 中文配音 | 錢琛 / 歌：Chevy |
 | 韓語配音 | 신온유/ 노래: Chevy |
+
+## 代理人介紹
+
+> 「別害怕舞台，試著感受它。先數數自己的呼吸，一、二、三……有沒有好一點？」
+
+> 「能和聞名宇宙的銀河歌者一同『度假』，真是令人深感榮幸。」\
+> ——卡芙卡
+>
+> 「知更鳥小姐的片酬簡直是個謎！我們劇組曾經開價……什麼？你說她最近那部戲沒要多少丁尼？是我們提供的角色太單薄、滿足不了她對自己的期待？！毀謗……這完全是毀謗啊！！」\
+> ——聲音越來越急促的「敗犬」製片人
+>
+> 「比起專業造詣和敬業精神，知更鳥小姐身上更令人印象深刻的，是她彷彿能讓整個劇組一同『入戲』的奇妙能力。」\
+> ——深受其益、不願透露姓名的神秘導演
+>
+> 「戲份相當的雙女主片場起爭執——知更鳥即興發揮、卡芙卡不以為然！兩難處境下，失權的導演又將何去何從？」\
+> ——批註為「還是不夠煽動」的《城市快報》廢棄頭條修改又修改版
 
 ## 代理人檔案
 

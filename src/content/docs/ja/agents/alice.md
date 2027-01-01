@@ -34,6 +34,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/157696
   - title: "Ver.2.5独占再上映＆音動機再奏"
     url: https://zenless.hoyoverse.com/en-us/news/162207
+  - title: "Ver.3.4期間限定チャンネル（後半）"
+    url: https://zenless.hoyoverse.com/en-us/news/168538
   - title: "ハッピーバースデー、アリス｜夏の続き"
     url: https://zenless.hoyoverse.com/en-us/news/159068
   - title: "ハッピーバースデー、アリス｜波と兎"
@@ -503,6 +505,7 @@ Lv.60の値は突破5回・コアスキル強化6回の後のもので、音動�
 | --- | --- | --- | --- | --- |
 | 芳しきタイムの誓い | [Ver.2.1](/ja/versions/2-1/) | S級 | 2025-08-06 12:00（サーバー時間） | 2025-09-03 14:59（サーバー時間） |
 | 独占再上映 | [Ver.2.5](/ja/versions/2-5/) | S級 | 2026-01-21 12:00（サーバー時間） | 2026-02-05 14:59（サーバー時間） |
+| 芳しきタイムの誓い | [Ver.3.4](/ja/versions/3-4/) | S級 | 2027-01-01 12:00（サーバー時間） | 2027-01-12 14:59（サーバー時間） |
 
 ## 各言語の名前
 

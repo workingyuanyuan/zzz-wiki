@@ -1,6 +1,6 @@
 ---
 title: "代理人列表"
-description: "《绝区零》已上线的 64 名代理人：S 级 51 名、A 级 13 名，1.0 至 3.4 版。"
+description: "《绝区零》已上线的 65 名代理人：S 级 52 名、A 级 13 名，1.0 至 3.4 版。"
 appliesTo: "《绝区零》国际服，3.4 版"
 caveat: "调频在版本下半期的代理人，在该调频开启时上线，而不是在版本更新当天。"
 lastVerified: 2026-12-08
@@ -92,4 +92,5 @@ sources:
 | [赛维里安](/zh-cn/agents/severian/) | S | 风 | 强攻 | 3.3 | 限定 |
 | [菲欧妮](/zh-cn/agents/phoenix/) | S | 火 | 异常 | 3.3 | 限定 |
 | [挽昼](/zh-cn/agents/sunbringer/) | S | 燎源 | 锋御 | 3.4 | 限定 |
+| [卡芙卡](/zh-cn/agents/kafka/) | S | 电 | 异常 | 3.4 | 限定 |
 | [知更鸟](/zh-cn/agents/robin/) | S | 以太 | 防护 | 3.4 | 限定、免费 |

@@ -32,9 +32,9 @@ sources:
 | Metropolitan Order Division | 2 | [Cissia](/agents/cissia/), [Severian](/agents/severian/) |
 | External Strategy Department | 2 | [Velina](/agents/velina/), [Norma](/agents/norma/) |
 | Flint Workshop | 2 | [Claret](/agents/claret/), [Roxy](/agents/roxy/) |
+| Unknown Realm | 2 | [Kafka](/agents/kafka/), [Robin](/agents/robin/) |
 | Defense Force - Silver Squad | 1 | [Soldier 0 - Anby](/agents/soldier-0-anby/) |
 | Phaethon | 1 | [Pyrois](/agents/pyrois/) |
 | Covenant of Dayat | 1 | [Remielle](/agents/remielle/) |
 | Airspace Patrol Department | 1 | [Sigrid](/agents/sigrid/) |
 | Roscaelifer | 1 | [Sunbringer](/agents/sunbringer/) |
-| Unknown Realm | 1 | [Robin](/agents/robin/) |

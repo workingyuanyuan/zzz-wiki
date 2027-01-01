@@ -15,6 +15,14 @@ art:
 sources:
   - title: "공식 사이트 에이전트 (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "공식 사이트 에이전트, 중국어 번체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "공식 사이트 에이전트, 중국어 간체판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "공식 사이트 에이전트, 일본어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "공식 사이트 에이전트, 한국어판 (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.4 버전 기간 한정 채널"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4 버전 「긴 나날의 끝자락」 업데이트 공지"
@@ -57,6 +65,22 @@ sources:
 | 일본어 성우 | 名塚佳織 / 歌：Chevy |
 | 중국어 성우 | 钱琛 / 歌：Chevy |
 | 한국어 성우 | 신온유/ 노래: Chevy |
+
+## 에이전트 소개
+
+> 「무대를 두려워하지 말고, 느껴봐요. 일단 호흡부터 가다듬고, 하나, 둘, 셋… 좀 나아졌나요?」
+
+> 「우주에 이름을 떨친 은하 가수와 함께 『휴가』를 보내다니, 정말 영광이야」\
+> ——카프카
+>
+> 「로빈 씨의 출연료는 정말 수수께끼라니까! 우리가 그때 제시한 금액이… 뭐라고? 최근 출연작은 얼마 안 받고 찍었다고? 설마 캐릭터가 너무 단조로워서 기대에 못 미쳤다는 거야??! 비방… 이건 비방이라고!!」\
+> ——목소리가 점점 다급해지는 한 「찌질이」 프로듀서
+>
+> 「전문적인 실력이나 프로 의식보다 로빈 씨에게서 더 인상 깊었던 건, 현장 스태프 모두를 작품에 『몰입』하게 만드는 신비한 힘이었어요」\
+> ——큰 도움을 받았지만, 익명을 원하는 수수께끼의 감독
+>
+> 「두 여배우, 공동 주연 촬영장서 『팽팽한 신경전』——로빈의 즉흥 연기에도 꿈쩍 않는 카프카?! 진퇴양난에 빠져 주도권을 잃은 감독… 과연 그의 운명은?」\
+> ——「아직 자극적이지 않다」는 지적을 받은 〈시티 속보〉의 폐기된 헤드라인 수정안의 재수정본
 
 ## 에이전트 파일
 

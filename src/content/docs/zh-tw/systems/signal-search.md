@@ -3,7 +3,7 @@ title: "調頻"
 description: "調頻是抽卡系統：最多 90 次調頻必得 S 級，音擎頻道為 80 次。"
 appliesTo: "《絕區零》國際服，2026-12-02（3.4 版）起開放之頻道的調頻說明"
 caveat: "保底次數只在同類頻道之間累計：所有獨家頻道共用一組，所有音擎頻道共用另一組，常駐頻道與邦布頻道各自獨立。"
-lastVerified: 2026-12-08
+lastVerified: 2027-01-02
 aliases:
   - "Signal Search"
   - "调频"
@@ -24,6 +24,14 @@ sources:
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/en-us.json
   - title: "調頻說明：音擎頻道「蜃炎夢火」（遊戲內機率頁的資料）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/en-us.json
+  - title: "調頻說明：獨家頻道「向終幕的夜曲」（遊戲內機率頁的資料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/3196d9f1d7088f30cfe2e7629563556861830c49/en-us.json
+  - title: "調頻說明：獨家頻道「馥草芳誓」（遊戲內機率頁的資料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/26d33532fd57c41e637796e014a57a56efe30837/en-us.json
+  - title: "調頻說明：音擎頻道「蛛蛻遺歌」（遊戲內機率頁的資料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/fe0bd787c79fc239ed025d94443f601288feeb90/en-us.json
+  - title: "調頻說明：音擎頻道「十方鍛星」（遊戲內機率頁的資料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/ee413373b291fe233acade24932b37bc650e3a4e/en-us.json
   - title: "調頻說明：邦布頻道「卓越搭檔」（遊戲內機率頁的資料）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/en-us.json
   - title: "調頻說明：常駐頻道「熱門卡司」，簡體中文版（遊戲內機率頁的資料）"
@@ -72,7 +80,7 @@ sources:
 
 ## 訂製調頻
 
-訂製調頻可自訂獨家頻道或音擎頻道中非機率提升的 S 級，以及機率提升的 A 級。2026-12-02 開放的頻道可選的非機率提升 S 級如下：
+訂製調頻可自訂獨家頻道或音擎頻道中非機率提升的 S 級，以及機率提升的 A 級。2026-12-02 與 2027-01-01 開放的頻道可選的非機率提升 S 級如下：
 
 | 頻道 | 可選的非機率提升 S 級 |
 | --- | --- |

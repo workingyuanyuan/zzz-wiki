@@ -3,7 +3,7 @@ title: "変調"
 description: "変調はガチャで、S級は最大90回で確定、音動機チャンネルは80回で確定する。"
 appliesTo: "『ゼンレスゾーンゼロ』グローバル版、2026-12-02（Ver.3.4）から開放のチャンネルの変調詳細"
 caveat: "確定排出までの回数は同じ種類のチャンネル間でのみ引き継がれる。独占チャンネル同士、音動機チャンネル同士で共通、常設チャンネルとボンプチャンネルはそれぞれ独立。"
-lastVerified: 2026-12-08
+lastVerified: 2027-01-02
 aliases:
   - "Signal Search"
   - "調頻"
@@ -24,6 +24,14 @@ sources:
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/en-us.json
   - title: "変調詳細：音動機チャンネル「夢幻の黒炎」（ゲーム内確率ページのデータ）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/en-us.json
+  - title: "変調詳細：独占チャンネル「終幕へ続く夜想曲」（ゲーム内確率ページのデータ）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/3196d9f1d7088f30cfe2e7629563556861830c49/en-us.json
+  - title: "変調詳細：独占チャンネル「芳しきタイムの誓い」（ゲーム内確率ページのデータ）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/26d33532fd57c41e637796e014a57a56efe30837/en-us.json
+  - title: "変調詳細：音動機チャンネル「蜘蛛の遺せる楽章」（ゲーム内確率ページのデータ）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/fe0bd787c79fc239ed025d94443f601288feeb90/en-us.json
+  - title: "変調詳細：音動機チャンネル「十面百錬の星」（ゲーム内確率ページのデータ）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/ee413373b291fe233acade24932b37bc650e3a4e/en-us.json
   - title: "変調詳細：ボンプチャンネル「優秀なパートナー」（ゲーム内確率ページのデータ）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/en-us.json
   - title: "変調詳細：常設チャンネル「話題のキャスト」、簡体字中国語版（ゲーム内確率ページのデータ）"
@@ -72,7 +80,7 @@ sources:
 
 ## カスタム変調
 
-カスタム変調では、独占チャンネルと音動機チャンネルの確率アップ対象外のS級と、確率アップ対象のA級を変更できる。2026-12-02に開放したチャンネルで選べた確率アップ対象外のS級：
+カスタム変調では、独占チャンネルと音動機チャンネルの確率アップ対象外のS級と、確率アップ対象のA級を変更できる。2026-12-02と2027-01-01に開放したチャンネルで選べた確率アップ対象外のS級：
 
 | チャンネル | 選べる確率アップ対象外のS級 |
 | --- | --- |

@@ -5793,6 +5793,17 @@
       "ja": "ハッピーバースデー、青衣丨釣りの趣",
       "ko": "생일 축하해, 청의 | 우아하게 드리운 낚싯줄"
      }
+    },
+    {
+     "id": 168585,
+     "date": "2027-01-01",
+     "title": {
+      "en": "Happy Birthday Qingyi | All Dolled Up",
+      "zh-tw": "生日快樂青衣｜青鬢朱顏",
+      "zh-cn": "生日快乐青衣丨青鬓朱颜",
+      "ja": "ハッピーバースデー、青衣丨朱に添うてなお青し",
+      "ko": "생일 축하해, 청의 | 오늘만큼은 화려하게"
+     }
     }
    ],
    "alias_post": null
@@ -20351,7 +20362,24 @@
     "html": "<p style=\"white-space: pre-wrap;\">「你们说大魔…呃，洛威尔长官？等、等等…他不在附近吧？你们确定？…好，那我就直说了！我从没见过他笑！他是真正的、真正的、真正的恶魔！」</p><p style=\"white-space: pre-wrap;\">——谨慎观察周围后，说话声越来越小、又陡然大叫起来的希希芙</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「大家都说，『赛维里安·洛威尔长官是所有治安官的榜样』。但我…好吧，虽然听起来有点可笑，但他不是我的榜样。如果『他能按照自己说好的时间回家』？那也不是！」</p><p style=\"white-space: pre-wrap;\">——赛斯</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「黑枝的档案里有他的资料。呃，这会不会有点夸张…我知道要『避免与之发生冲突』，但也不用最大字号、红色字体，加粗标注三次吧？」</p><p style=\"white-space: pre-wrap;\">——菲欧妮</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「长官他…好像会在大家出外勤的时候，给我的番茄和青衣前辈的绿植浇水？虽然我没有证据。我暂时还无法想象和他讨论任何工作以外的问题…」</p><p style=\"white-space: pre-wrap;\">——朱鸢</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
    }
   },
-  "birthday": null,
+  "birthday": {
+   "month": 12,
+   "day": 31,
+   "posts": [
+    {
+     "id": 168567,
+     "date": "2026-12-31",
+     "title": {
+      "en": "Happy Birthday Severian | Nothing More to Wish For",
+      "zh-tw": "生日快樂賽維里安｜毫無願言",
+      "zh-cn": "生日快乐赛维里安丨毫无愿言",
+      "ja": "ハッピーバースデー、セヴェリアン｜願うべくもなく",
+      "ko": "생일 축하해, 세베리안 | 더 바랄 것 없는"
+     }
+    }
+   ],
+   "alias_post": null
+  },
   "videos": [],
   "record": {
    "id": 166054,
@@ -20905,7 +20933,28 @@
    "url": "https://fastcdn.hoyoverse.com/content-v2/nap/166651/01c50fc6948b875b7852ad27612e8e03_8282951897168988080.png",
    "official_id": 166651
   },
-  "intro": null,
+  "intro": {
+   "en": {
+    "line": "\"Don't be afraid of the stage — try to feel it instead. Start by counting your breaths. One, two, three... Feeling any better?\"",
+    "html": "<p style=\"white-space: pre-wrap;\">\"To travel alongside the cosmic songstress who's renowned across the universe... What an absolute honor.\"</p><p style=\"white-space: pre-wrap;\">— Kafka</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">\"Miss Robin's remuneration is an absolute enigma! Our crew once offered her... What? You're saying she barely charged any Dennies for her latest film? And it's because the character we offered her was too shallow and failed to meet her expectations?! All lies! I'll... I'll sue you for slander!!\"</p><p style=\"white-space: pre-wrap;\">— An underdog producer, whose voice grows ever more frantic</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">\"More impressive than her professional skills and dedication, what truly sets Miss Robin apart is her uncanny ability to draw an entire crew into the performance alongside her.\"</p><p style=\"white-space: pre-wrap;\">— A mysterious director who has greatly benefited from Robin's participation and wishes to remain anonymous</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">\"Co-Stars Clash On Set — Robin Goes Off-Script With Improvisations, Yet Kafka Refuses to Play Along! Caught in a Dilemma, What's Next for the Powerless Director?\"</p><p style=\"white-space: pre-wrap;\">— A scrapped Urban Times headline after going through countless revisions, annotated as \"still not provocative enough\"</p>"
+   },
+   "zh-tw": {
+    "line": "「別害怕舞台，試著感受它。先數數自己的呼吸，一、二、三……有沒有好一點？」",
+    "html": "<p style=\"white-space: pre-wrap;\">「能和聞名宇宙的銀河歌者一同『度假』，真是令人深感榮幸。」</p><p style=\"white-space: pre-wrap;\">——卡芙卡</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「知更鳥小姐的片酬簡直是個謎！我們劇組曾經開價……什麼？你說她最近那部戲沒要多少丁尼？是我們提供的角色太單薄、滿足不了她對自己的期待？！毀謗……這完全是毀謗啊！！」</p><p style=\"white-space: pre-wrap;\">——聲音越來越急促的「敗犬」製片人</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「比起專業造詣和敬業精神，知更鳥小姐身上更令人印象深刻的，是她彷彿能讓整個劇組一同『入戲』的奇妙能力。」</p><p style=\"white-space: pre-wrap;\">——深受其益、不願透露姓名的神秘導演</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「戲份相當的雙女主片場起爭執——知更鳥即興發揮、卡芙卡不以為然！兩難處境下，失權的導演又將何去何從？」</p><p style=\"white-space: pre-wrap;\">——批註為「還是不夠煽動」的《城市快報》廢棄頭條修改又修改版</p>"
+   },
+   "ja": {
+    "line": "「ステージを怖がらないで。まずは感じてみましょう…ほら、自分の呼吸を数えて…いち、にい、さん…楽になった気がしない？」",
+    "html": "<p style=\"white-space: pre-wrap;\">「宇宙に知られた、銀河の歌姫――その『バカンス』にご一緒できるだなんて、光栄ね」</p><p style=\"white-space: pre-wrap;\">——カフカ</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「彼女のギャラは謎だらけだ…！こっちも莫大な額をオファーしたってのに、</p><p style=\"white-space: pre-wrap;\">直近の出演作は気持ち程度のディニーで請け負ってただと…？はあ？</p><p style=\"white-space: pre-wrap;\">うちのとこじゃ『役不足』だったんじゃ？って、おま…それは誹謗中傷だぞ！？」</p><p style=\"white-space: pre-wrap;\">——声がどんどん切羽詰まっていく「負け犬」プロデューサー</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「彼女のプロ意識や、仕事への誠実さ以上に目を見張るものがあるとすれば…</p><p style=\"white-space: pre-wrap;\">それは、まるで現場全体を作品世界へ『没入』させてしまうような、</p><p style=\"white-space: pre-wrap;\">あの不思議な力でしょう。」</p><p style=\"white-space: pre-wrap;\">——その恩恵を大いに受けた、匿名希望かつ謎の映画監督</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「話題のダブル主演映画に暗雲、撮影現場は険悪ムード！？</p><p style=\"white-space: pre-wrap;\">ロビンさんのアドリブにカフカさんが『待った』？</p><p style=\"white-space: pre-wrap;\">板挟みとなった、主導権なき監督の運命やいかに！？」</p><p style=\"white-space: pre-wrap;\">——「もっと煽れるよ」と赤字の入った『シティ速報』のボツ見出し。修正版の修正版</p>"
+   },
+   "ko": {
+    "line": "「무대를 두려워하지 말고, 느껴봐요. 일단 호흡부터 가다듬고, 하나, 둘, 셋… 좀 나아졌나요?」",
+    "html": "<p style=\"white-space: pre-wrap;\">「우주에 이름을 떨친 은하 가수와 함께 『휴가』를 보내다니, 정말 영광이야」</p><p style=\"white-space: pre-wrap;\">——카프카</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「로빈 씨의 출연료는 정말 수수께끼라니까! 우리가 그때 제시한 금액이… 뭐라고? 최근 출연작은 얼마 안 받고 찍었다고? 설마 캐릭터가 너무 단조로워서 기대에 못 미쳤다는 거야??! 비방… 이건 비방이라고!!」</p><p style=\"white-space: pre-wrap;\">——목소리가 점점 다급해지는 한 「찌질이」 프로듀서</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「전문적인 실력이나 프로 의식보다 로빈 씨에게서 더 인상 깊었던 건, 현장 스태프 모두를 작품에 『몰입』하게 만드는 신비한 힘이었어요」</p><p style=\"white-space: pre-wrap;\">——큰 도움을 받았지만, 익명을 원하는 수수께끼의 감독</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「두 여배우, 공동 주연 촬영장서 『팽팽한 신경전』——로빈의 즉흥 연기에도 꿈쩍 않는 카프카?! 진퇴양난에 빠져 주도권을 잃은 감독… 과연 그의 운명은?」</p><p style=\"white-space: pre-wrap;\">——「아직 자극적이지 않다」는 지적을 받은 〈시티 속보〉의 폐기된 헤드라인 수정안의 재수정본</p>"
+   },
+   "zh-cn": {
+    "line": "「别害怕舞台，试着感受它。先数数自己的呼吸，一、二、三…有没有好一点？」",
+    "html": "<p style=\"white-space: pre-wrap;\">「能和闻名宇宙的银河歌者一同『度假』，真是令人深感荣幸。」</p><p style=\"white-space: pre-wrap;\">——卡芙卡</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「知更鸟小姐的片酬简直是个谜！我们剧组曾经开价…什么？你说她最近那部戏没要多少丁尼？是我们提供的角色太单薄、满足不了她对自己的期待？！毁谤…这完全是毁谤啊！！」</p><p style=\"white-space: pre-wrap;\">——声音越来越急促的「败犬」制片人</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「比起专业水平和敬业精神，知更鸟小姐身上更令人印象深刻的，是她仿佛能让整个剧组一同『入戏』的奇妙能力。」</p><p style=\"white-space: pre-wrap;\">——深受其益、不愿透露姓名的神秘导演</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「平番女一号片场起争执——知更鸟即兴发挥、卡芙卡不予认同！两难处境下，失权的导演又将何去何从？」</p><p style=\"white-space: pre-wrap;\">——批注为「还是不够煽动」的《都市快报》废弃头条修改之修改版</p>"
+   }
+  },
   "birthday": null,
   "videos": [],
   "record": {
@@ -20924,6 +20973,300 @@
     "zh-cn": "<p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「别害怕舞台，试着感受它。先数数自己的呼吸，一、二、三…有没有好一点？」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">知更鸟</p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「如果在片场有什么需要『前辈』帮忙的，请不要客气！随时都可以找我~」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「我相信…精彩的演出从来都不是一个人的独奏，而是大家共同的乐章。」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「期待与诸位的共演。」 </p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"><img src=\"https://fastcdn.hoyoverse.com/content-v2/nap/166646/115c7e620fe7c7a1bfa58ecee67ff90a_1470946842387044675.jpg\" href=\"\" data-origin-width=\"\" style=\"vertical-align:middle;\"></p>",
     "ja": "<p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「ステージを怖がらないで。まずは感じてみましょう…ほら、自分の呼吸を数えて…いち、にい、さん…楽になった気がしない？」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">ロビン</p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「もし、現場で『先輩』の力が必要になった時は…遠慮なく言ってほしいわ。いつでも私を頼って？」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「最高のステージは、一人の力で成し遂げられるものではなくて、みんなで奏でる…そう、シンフォニーなんだって、私は信じているの」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「皆さんとの共演が楽しみだわ」 </p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"><img src=\"https://fastcdn.hoyoverse.com/content-v2/nap/166646/3494b0f8c7f1e45afe079dbcb1157942_7963739012126248042.jpg\" href=\"\" data-origin-width=\"\" style=\"vertical-align:middle;\"></p>",
     "ko": "<p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「무대를 두려워하지 말고, 느껴봐요. 일단 호흡부터 가다듬고, 하나, 둘, 셋… 좀 나아졌나요?」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">로빈</p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「촬영장에서 『선배』의 도움이 필요한 일이 있으면, 부담 갖지 말고 언제든 저를 찾아오세요!」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「전 믿어요… 멋진 공연은 결코 한 사람의 독주가 아니라, 모두가 함께 만들어 가는 악장이라는 것을요」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「여러분과 함께하는 공연을 기대할게요」 </p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"><img src=\"https://fastcdn.hoyoverse.com/content-v2/nap/166646/074cf134c33e7553a7940472a54912b3_6299623309256438191.png\" href=\"\" data-origin-width=\"\" style=\"vertical-align:middle;\"></p>"
+   }
+  }
+ },
+ {
+  "id": 1651,
+  "slug": "kafka",
+  "rarity": "S",
+  "specialty": "Anomaly",
+  "attribute": "Elec",
+  "attribute_form": null,
+  "name": {
+   "en": "Kafka",
+   "zh-tw": "卡芙卡",
+   "zh-cn": "卡芙卡",
+   "ja": "カフカ",
+   "ko": "카프카"
+  },
+  "full_name": {
+   "en": "Kafka",
+   "zh-tw": "卡芙卡",
+   "ja": "カフカ",
+   "ko": "카프카",
+   "zh-cn": "卡芙卡"
+  },
+  "faction": {
+   "en": "Unknown Realm",
+   "zh-tw": "未明界域",
+   "ja": "未知なる境域",
+   "ko": "미지의 영역"
+  },
+  "faction_channel": "1376",
+  "voice": {
+   "en": [
+    {
+     "lang": "EN",
+     "name": "Cheryl Texiera"
+    },
+    {
+     "lang": "JP",
+     "name": "Itou Shizuka"
+    }
+   ],
+   "zh-tw": [
+    {
+     "lang": "中",
+     "name": "徐慧"
+    },
+    {
+     "lang": "日",
+     "name": "伊藤静"
+    }
+   ],
+   "ja": [
+    {
+     "lang": "日",
+     "name": "伊藤静"
+    }
+   ],
+   "ko": [
+    {
+     "lang": "한국",
+     "name": "사문영"
+    }
+   ]
+  },
+  "signature_w_engine": 14165,
+  "stats": {
+   "lv1": {
+    "hp": 626,
+    "atk": 126,
+    "def": 49,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 112,
+    "anomaly_proficiency": 114,
+    "energy_regen": 120
+   },
+   "lv60": {
+    "hp": 7788,
+    "atk": 872,
+    "def": 612,
+    "impact": 86,
+    "crit_rate": 500,
+    "crit_dmg": 5000,
+    "anomaly_mastery": 112,
+    "anomaly_proficiency": 168,
+    "energy_regen": 120
+   }
+  },
+  "by_promotion": [
+   {
+    "level": 1,
+    "promotion": 1,
+    "hp": 626,
+    "atk": 126,
+    "def": 49
+   },
+   {
+    "level": 10,
+    "promotion": 1,
+    "hp": 1390,
+    "atk": 194,
+    "def": 109
+   },
+   {
+    "level": 10,
+    "promotion": 2,
+    "hp": 1820,
+    "atk": 239,
+    "def": 143
+   },
+   {
+    "level": 20,
+    "promotion": 2,
+    "hp": 2670,
+    "atk": 315,
+    "def": 210
+   },
+   {
+    "level": 20,
+    "promotion": 3,
+    "hp": 3099,
+    "atk": 360,
+    "def": 244
+   },
+   {
+    "level": 30,
+    "promotion": 3,
+    "hp": 3949,
+    "atk": 435,
+    "def": 310
+   },
+   {
+    "level": 30,
+    "promotion": 4,
+    "hp": 4379,
+    "atk": 479,
+    "def": 343
+   },
+   {
+    "level": 40,
+    "promotion": 4,
+    "hp": 5229,
+    "atk": 555,
+    "def": 410
+   },
+   {
+    "level": 40,
+    "promotion": 5,
+    "hp": 5659,
+    "atk": 600,
+    "def": 444
+   },
+   {
+    "level": 50,
+    "promotion": 5,
+    "hp": 6508,
+    "atk": 676,
+    "def": 511
+   },
+   {
+    "level": 50,
+    "promotion": 6,
+    "hp": 6938,
+    "atk": 721,
+    "def": 545
+   },
+   {
+    "level": 60,
+    "promotion": 6,
+    "hp": 7788,
+    "atk": 797,
+    "def": 612
+   }
+  ],
+  "core": [
+   {
+    "step": 1,
+    "adds": {
+     "31201": 18,
+     "12101": 0
+    },
+    "total": {
+     "31201": 18,
+     "12101": 0
+    }
+   },
+   {
+    "step": 2,
+    "adds": {
+     "31201": 0,
+     "12101": 25
+    },
+    "total": {
+     "31201": 18,
+     "12101": 25
+    }
+   },
+   {
+    "step": 3,
+    "adds": {
+     "31201": 18,
+     "12101": 0
+    },
+    "total": {
+     "31201": 36,
+     "12101": 25
+    }
+   },
+   {
+    "step": 4,
+    "adds": {
+     "31201": 0,
+     "12101": 25
+    },
+    "total": {
+     "31201": 36,
+     "12101": 50
+    }
+   },
+   {
+    "step": 5,
+    "adds": {
+     "31201": 18,
+     "12101": 0
+    },
+    "total": {
+     "31201": 54,
+     "12101": 50
+    }
+   },
+   {
+    "step": 6,
+    "adds": {
+     "31201": 0,
+     "12101": 25
+    },
+    "total": {
+     "31201": 54,
+     "12101": 75
+    }
+   }
+  ],
+  "release": {
+   "version": "3.4",
+   "date": "2027-01-01",
+   "clock": "server",
+   "notice": 168538
+  },
+  "art": {
+   "url": "https://fastcdn.hoyoverse.com/content-v2/nap/166635/835fc08cfcc9dc7080876463666ff5e8_4662545590446264780.png",
+   "official_id": 166635
+  },
+  "intro": {
+   "en": {
+    "line": "\"The past and the future, this world and the beyond, are all so alike. Just as the 'script' foretold.\"",
+    "html": "<p style=\"white-space: pre-wrap;\">\"Kafka always exudes confidence, as if everything is going exactly according to her plan... and more often than not, that is precisely the case.\"</p><p style=\"white-space: pre-wrap;\">— Robin, who suddenly recalls her vacation partner while reading the villain's lines in the script</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">\"Sh—Sh—She's looking this way! That's weird, I'm suddenly getting a little nervous...! Sh—She probably doesn't know the lab just blew up, right? And she wouldn't tell Veli, right...?\"</p><p style=\"white-space: pre-wrap;\">— Norma, who's just standing nearby for a moment</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">\"With you starring in it, this film's gonna be a hit for sure! So, um... Ms. Kafka, would you be willing to grace us with your presence in our next film as well? I've already drafted the contract! Would you like to take a look?\"</p><p style=\"white-space: pre-wrap;\">— A certain eager director, who wishes to remain anonymous</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">\"Ehn nu, eh na-na...! Eh ne, neh nah nu-ehn na?! (I love it so much, but it seems really dangerous...! So dangerous, but I really love it... Ahh, whatever, I'm going for it! Ms. Kafka, could you please pet me?!)\"</p><p style=\"white-space: pre-wrap;\">— A Bangboo spotted lurking around on set late at night</p>"
+   },
+   "zh-tw": {
+    "line": "「過去與未來、此地與異界，都如此相似——正如『劇本』所言。」",
+    "html": "<p style=\"white-space: pre-wrap;\">「卡芙卡總是很有把握，似乎所有事情都在她的計畫之中……絕大多數情況下，事實也的確如此。」</p><p style=\"white-space: pre-wrap;\">——閱讀對手戲劇本時，忽然想起「度假搭檔」的知更鳥</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「她她她看過來了！奇怪，諾姆忽然有點緊張……！她、她應該不知道實驗室剛剛爆炸了，也不會告訴小維吧？」</p><p style=\"white-space: pre-wrap;\">——只是在不遠處站了一會兒的諾姆</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「有您出演，這部電影一定會爆紅的！那個，嗯……卡芙卡小姐，您是否還願意賞光出演我們的下一部影片呢——我已經準備好合約了！您想過目一下嗎？」</p><p style=\"white-space: pre-wrap;\">——某位殷勤且不願透露姓名的導演</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「嗯，嗯呢……！呢，呢嗯～嗯呢呢！（好喜歡，可是好像很危險……！好危險，可是真的很喜歡——不管了！卡芙卡女士，您可以摸摸我嗎？！）」</p><p style=\"white-space: pre-wrap;\">——在片場周圍徘徊到深夜的邦布</p>"
+   },
+   "ja": {
+    "line": "「どんな時代だろうと、どんな世界だろうと、限りなく似ているわ——まさに『脚本』の通りね」",
+    "html": "<p style=\"white-space: pre-wrap;\">「カフカさんはいつも自信に満ちていて…物事のすべてが</p><p style=\"white-space: pre-wrap;\">彼女の計画に沿って動いているのではと思える時があるわ。</p><p style=\"white-space: pre-wrap;\">実際、ほとんどはその通りなのだけれど」</p><p style=\"white-space: pre-wrap;\">——共演者の脚本をチェック中、ふと「バカンスのパートナー」を思い出したロビン</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「ああああの女こっちを見たのだ！なんなのだ、この体中が総毛だつ感覚…</p><p style=\"white-space: pre-wrap;\">まさか、ノルムーがさっきラボを爆発させたこともお見通しなのだ…！？</p><p style=\"white-space: pre-wrap;\">やべーのだ、ヴェリナにチクられるのだっ！」</p><p style=\"white-space: pre-wrap;\">——少し離れたところで立ちすくむノルムー</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「カフカさんにご出演いただいたのですから、この映画は大ヒット間違いなしです！</p><p style=\"white-space: pre-wrap;\">それで折り入ってお願いがありまして…ぜひ、私の次回作にもご出演</p><p style=\"white-space: pre-wrap;\">いただけないでしょうか！？契約書ならもうこちらに！」</p><p style=\"white-space: pre-wrap;\">——腰の低い、匿名希望のとある映画監督</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「ン、ンナ…！ナ、ナン～ンナナ！（素敵！素敵だけど、なんだか危険な香りもする…！</p><p style=\"white-space: pre-wrap;\">——ええい、もうどうにでもなれ！カフカ様！あなたのその手で、なでなでしてぇ！）」</p><p style=\"white-space: pre-wrap;\">——深夜まで撮影現場の周りを徘徊するボンプ</p>"
+   },
+   "ko": {
+    "line": "「과거와 미래, 이 세계와 이계, 어쩜 이렇게 닮았을까——정말 『각본』 그대로네」",
+    "html": "<p style=\"white-space: pre-wrap;\">「카프카 씨는 늘 자신감이 넘치고, 모든 일이 그녀의 계획대로 흘러가는 것만 같아요… 대부분의 경우, 실제로도 그랬죠」</p><p style=\"white-space: pre-wrap;\">——상대역의 각본을 읽다가 문득 「휴가 파트너」가 떠오른 로빈</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「그그그그녀가 이쪽을 보고 있어! 이상하네, 갑자기 좀 긴장되는데…! 바, 방금 내가 실험실을 폭발시킨 걸 들키진 않았겠지? 설마 벨리한테까지 말하진 않겠지?」</p><p style=\"white-space: pre-wrap;\">——조금 떨어진 곳에서 꼼짝 못 하고 서 있는 노르마</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「카프카 씨가 출연해 주신다면 이 영화는 무조건 대박 날 겁니다! 저기, 음… 혹시 저희 다음 영화에도 출연해 주실 의향이 있으신가요?——이미 계약서까지 준비해 두었습니다! 한번 보시겠어요?」</p><p style=\"white-space: pre-wrap;\">——익명을 요구한 어느 겸손한 감독</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「웅, 웅나…! 나, 나웅~ 웅나나!(너무 좋아요! 근데 왠지 위험한 느낌도 들어요…! 너무 위험해요! 근데 너어무 좋아요——아아, 모르겠어요! 카프카 씨, 저 좀 쓰다듬어 주실 수 있나요!!)」</p><p style=\"white-space: pre-wrap;\">——늦은 밤까지 촬영장 주변을 배회하는 「Bangboo」</p>"
+   },
+   "zh-cn": {
+    "line": "「过去与未来、此地与异界，都如此相似——正如『剧本』所言。」",
+    "html": "<p style=\"white-space: pre-wrap;\">「卡芙卡总是很有把握，似乎所有事情都在她计划之中…绝大多数情况下，事实也的确如此。」</p><p style=\"white-space: pre-wrap;\">——阅读对手戏剧本时，忽然想起「度假搭档」的知更鸟</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「她她她看过来了！奇怪，诺姆忽然有点紧张…！她、她应该不知道实验室刚刚爆炸了，也不会告诉小维吧？」</p><p style=\"white-space: pre-wrap;\">——只是在不远处站了一会儿的诺姆</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「有您出演，这部电影一定大爆！那个，嗯…卡芙卡小姐，您是否还愿意赏光出演咱们的下一部影片呢——我已经准备好合同了！您想过目一下吗？」</p><p style=\"white-space: pre-wrap;\">——某位殷勤且不愿透露姓名的导演</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p><p style=\"white-space: pre-wrap;\">「嗯，嗯呢…！呢，呢嗯~嗯呢呢！（好喜欢，可是好像很危险…！好危险，可是真的很喜欢——不管了！卡芙卡女士，您可以摸摸我吗！！）」</p><p style=\"white-space: pre-wrap;\">——在片场周围徘徊到深夜的邦布</p><p style=\"white-space: pre-wrap; min-height: 1.5em;\"></p>"
+   }
+  },
+  "birthday": null,
+  "videos": [],
+  "record": {
+   "id": 166645,
+   "date": "2026-10-24",
+   "title": {
+    "en": "Agent Record | Kafka",
+    "zh-tw": "代理人檔案｜卡芙卡",
+    "zh-cn": "代理人档案丨卡芙卡",
+    "ja": "【キャラクター紹介】 エージェントファイル｜カフカ",
+    "ko": "에이전트 파일 | 카프카"
+   },
+   "html": {
+    "en": "<p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">\"The past and the future, this world and the beyond, are all so alike. Just as the 'script' foretold.\"</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">Kafka</p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">\"You mean... take advantage of this vacation to play a movie star for once?\"</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">\"Sounds great! After all, following the rhythm of a prophesied script and delivering a flawless performance is what I do best.\"</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">\"As for how this all ends... That's up to the choices that you make.\" </p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"><img src=\"https://fastcdn.hoyoverse.com/content-v2/nap/166645/c8faf4cbdf7da097f4459a4c0f8b1305_4095170202719060101.jpg\" href=\"\" data-origin-width=\"\" style=\"vertical-align:middle;\"></p>",
+    "zh-tw": "<p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「過去與未來、此地與異界，都如此相似——正如『劇本』所言。」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">卡芙卡</p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「你是說……趁著度假，來當一次『電影明星』？」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「好啊！畢竟，遵循預言的步調，以及貫徹劇本的演出，我都很擅長。」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「至於結局如何……就看各位的『選擇』了。」 </p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"><img src=\"https://fastcdn.hoyoverse.com/content-v2/nap/166645/0ee33b5516ac3121300c75ddf05d0f85_7596767954936142097.jpg\" href=\"\" data-origin-width=\"\" style=\"vertical-align:middle;\"></p>",
+    "zh-cn": "<p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「过去与未来、此地与异界，都如此相似——正如『剧本』所言。」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">卡芙卡</p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「你是说…趁着度假，来当一次『电影明星』？」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「好啊！毕竟，遵循预言的步调，以及贯彻剧本的演出，我都很擅长。」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「至于结局如何…就看各位的『选择』了。」 </p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"><img src=\"https://fastcdn.hoyoverse.com/content-v2/nap/166645/7e170c088207b4cbfe767e873a5710e0_1895335130956157509.jpg\" href=\"\" data-origin-width=\"\" style=\"vertical-align:middle;\"></p>",
+    "ja": "<p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「どんな時代だろうと、どんな世界だろうと、限りなく似ているわ——まさに『脚本』の通りね」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">カフカ</p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「つまり…バカンスのついでに、『映画スター』の気分を味わってみないか…ということかしら？」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「いいわ。『脚本』どおりに演じるのは、得意中の得意だもの」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「どんなフィナーレを迎えるかは…みんなの『選択』次第、だけど」 </p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"><img src=\"https://fastcdn.hoyoverse.com/content-v2/nap/166645/30a6aea25f7dbfedfcdd1dde71581fe3_8311612589772734041.jpg\" href=\"\" data-origin-width=\"\" style=\"vertical-align:middle;\"></p>",
+    "ko": "<p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「과거와 미래, 이 세계와 이계, 어쩜 이렇게 닮았을까——정말 『각본』 그대로네」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">카프카</p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「그러니까… 휴가를 틈타 『영화배우』가 되어보지 않겠냐고?」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「좋아! 예언의 흐름을 따르든, 각본대로 연기하든 난 다 잘하니까」</p><p style=\"white-space: pre-wrap; text-align: center; line-height: 2;\">「어떤 결말을 맞이할지는… 너희의 『선택』에 달렸지만」 </p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"></p><p style=\"white-space: pre-wrap; min-height: 1.5em; text-align: center; line-height: 2;\"><img src=\"https://fastcdn.hoyoverse.com/content-v2/nap/166645/de8d29b7257f662f8a2b32cc2174ffe7_8798745899677724728.jpg\" href=\"\" data-origin-width=\"\" style=\"vertical-align:middle;\"></p>"
    }
   }
  }

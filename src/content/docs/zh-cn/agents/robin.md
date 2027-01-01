@@ -15,6 +15,14 @@ art:
 sources:
   - title: "官方网站 代理人（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "官方网站 代理人，繁体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "官方网站 代理人，简体中文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "官方网站 代理人，日文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "官方网站 代理人，韩文版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "3.4版本限时频段"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "3.4版本「长日终尽」更新公告"
@@ -57,6 +65,22 @@ sources:
 | 日语配音 | 名冢佳织 / 歌：Chevy |
 | 中文配音 | 钱琛 / 歌：Chevy |
 | 韩语配音 | 신온유/ 노래: Chevy |
+
+## 代理人介绍
+
+> 「别害怕舞台，试着感受它。先数数自己的呼吸，一、二、三…有没有好一点？」
+
+> 「能和闻名宇宙的银河歌者一同『度假』，真是令人深感荣幸。」\
+> ——卡芙卡
+>
+> 「知更鸟小姐的片酬简直是个谜！我们剧组曾经开价…什么？你说她最近那部戏没要多少丁尼？是我们提供的角色太单薄、满足不了她对自己的期待？！毁谤…这完全是毁谤啊！！」\
+> ——声音越来越急促的「败犬」制片人
+>
+> 「比起专业水平和敬业精神，知更鸟小姐身上更令人印象深刻的，是她仿佛能让整个剧组一同『入戏』的奇妙能力。」\
+> ——深受其益、不愿透露姓名的神秘导演
+>
+> 「平番女一号片场起争执——知更鸟即兴发挥、卡芙卡不予认同！两难处境下，失权的导演又将何去何从？」\
+> ——批注为「还是不够煽动」的《都市快报》废弃头条修改之修改版
 
 ## 代理人档案
 

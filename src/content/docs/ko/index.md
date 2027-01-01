@@ -41,13 +41,13 @@ sources:
 
 | 분류 | 수 |
 | --- | --- |
-| [에이전트 목록](/ko/agents/) | 출시 64명(S급 51명) |
+| [에이전트 목록](/ko/agents/) | 출시 65명(S급 52명) |
 | [W-엔진 목록](/ko/w-engines/) | 106개 |
 | [디스크 목록](/ko/drive-discs/) | 32세트 |
 | [Bangboo 목록](/ko/bangboo/) | 42종 |
 | [코스튬 목록](/ko/outfits/) | 35벌 |
 | [메인 스토리](/ko/story/) | 30편 |
-| [변조 기록](/ko/banners/) | 한정 채널 147개 |
+| [변조 기록](/ko/banners/) | 한정 채널 151개 |
 | [상시 콘텐츠](/ko/modes/) | 10종 |
 | [버전 목록](/ko/versions/) | 22개, 1.0~3.4 |
 | [속성과 특성](/ko/systems/attributes/) | 7개 속성, 7개 특성 |
@@ -69,3 +69,4 @@ sources:
 | --- | --- | --- | --- |
 | [태양을 가져온 자](/ko/agents/sunbringer/) | S | 요원 | 단조 |
 | [로빈](/ko/agents/robin/) | S | 에테르 | 방어 |
+| [카프카](/ko/agents/kafka/) | S | 전기 | 이상 |
