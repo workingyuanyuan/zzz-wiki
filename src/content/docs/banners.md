@@ -1,6 +1,6 @@
 ---
 title: "Banner history"
-description: "The 150 limited Signal Search channels of versions 1.0 to 3.4: 74 for agents and 76 for W-Engines."
+description: "The 151 limited Signal Search channels of versions 1.0 to 3.4: 75 for agents and 76 for W-Engines."
 appliesTo: "Zenless Zone Zero, global servers, version 3.4"
 caveat: "A start at a version update is one moment on every server (UTC+8); every other start and end is server time, read on each server's own clock."
 lastVerified: 2026-12-08
@@ -196,6 +196,7 @@ sources:
 | [Severian](/agents/severian/) | 1 | 2026-11-11 (3.3) |
 | [Sunbringer](/agents/sunbringer/) | 1 | 2026-12-02 (3.4) |
 | [Robin](/agents/robin/) | 1 | 2026-12-02 (3.4) |
+| [Kafka](/agents/kafka/) | 1 | 2027-01-01 (3.4) |
 
 ## Version 1.0
 
@@ -453,6 +454,7 @@ sources:
 | Dragonfire Mirage | [Dragonfire Mirage](/w-engines/) | Player's choice | After the 3.4 update (2026-12-02) | 2027-01-12 14:59 server time |
 | Radiant Timbre | [Robin](/agents/robin/) | Player's choice | After the 3.4 update (2026-12-02) | 2027-01-12 14:59 server time |
 | Iridescent Starsong | [Iridescent Starsong](/w-engines/) | Player's choice | After the 3.4 update (2026-12-02) | 2027-01-12 14:59 server time |
+| Final Act's Nocturne | [Kafka](/agents/kafka/) | Player's choice | 2027-01-01 12:00 server time | 2027-01-21 14:59 server time |
 | Requiem Araneae | [Requiem Araneae](/w-engines/) | Player's choice | 2027-01-01 12:00 server time | 2027-01-21 14:59 server time |
 | Sworn to Noble Courage | [Alice](/agents/alice/) | Player's choice | 2027-01-01 12:00 server time | 2027-01-12 14:59 server time |
 | Practiced Perfection | [Practiced Perfection](/w-engines/) | Player's choice | 2027-01-01 12:00 server time | 2027-01-12 14:59 server time |

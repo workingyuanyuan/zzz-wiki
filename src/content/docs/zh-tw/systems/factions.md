@@ -32,9 +32,9 @@ sources:
 | 都市秩序部 | 2 | [希希芙](/zh-tw/agents/cissia/)、[賽維里安](/zh-tw/agents/severian/) |
 | 外務籌策局 | 2 | [維琳娜](/zh-tw/agents/velina/)、[諾姆](/zh-tw/agents/norma/) |
 | 弗林特工坊 | 2 | [克拉蕾](/zh-tw/agents/claret/)、[洛克茜](/zh-tw/agents/roxy/) |
+| 未明界域 | 2 | [卡芙卡](/zh-tw/agents/kafka/)、[知更鳥](/zh-tw/agents/robin/) |
 | 防衛軍·白銀小隊 | 1 | [零號·安比](/zh-tw/agents/soldier-0-anby/) |
 | 法厄同 | 1 | [佩洛伊斯](/zh-tw/agents/pyrois/) |
 | 達識結社 | 1 | [蕾米埃爾](/zh-tw/agents/remielle/) |
 | 空域巡戍局 | 1 | [希格莉德](/zh-tw/agents/sigrid/) |
 | 羅斯凱利法 | 1 | [挽晝](/zh-tw/agents/sunbringer/) |
-| 未明界域 | 1 | [知更鳥](/zh-tw/agents/robin/) |

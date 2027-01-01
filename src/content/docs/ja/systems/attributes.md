@@ -23,7 +23,7 @@ sources:
 | 物理 | 14 | Physical / 物理 / 물리 |
 | 炎 | 14 | Fire / 火 / 불 |
 | 氷 | 9 | Ice / 冰 / 얼음 |
-| 電気 | 13 | Electric / 電 / 전기 |
+| 電気 | 14 | Electric / 電 / 전기 |
 | エーテル | 10 | Ether / 以太 / 에테르 |
 | 風 | 3 | Wind / 風 / 바람 |
 | 流明 | 1 | Lumiflux / 流明 / 루멘 |
@@ -43,7 +43,7 @@ sources:
 | --- | --- | --- |
 | 強攻 | 18 | Attack / 強攻 / 강공 |
 | 撃破 | 12 | Stun / 擊破 / 격파 |
-| 異常 | 13 | Anomaly / 異常 / 이상 |
+| 異常 | 14 | Anomaly / 異常 / 이상 |
 | 支援 | 8 | Support / 支援 / 지원 |
 | 防護 | 6 | Defense / 防護 / 방어 |
 | 命破 | 5 | Rupture / 命破 / 명파 |

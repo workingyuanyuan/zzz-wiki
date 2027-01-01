@@ -15,6 +15,14 @@ art:
 sources:
   - title: "Official site, Agents (HoYoverse)"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "Official site, Agents, Traditional Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "Official site, Agents, Simplified Chinese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "Official site, Agents, Japanese edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "Official site, Agents, Korean edition (HoYoverse)"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "V3.4 Limited-Time Channels"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "Version 3.4 \"The Finality of the Day\" Update Announcement"
@@ -57,6 +65,22 @@ sources:
 | Japanese voice | Nazuka Kaori / Song vocals: Chevy |
 | Chinese voice | 钱琛 / 歌：Chevy |
 | Korean voice | 신온유/ 노래: Chevy |
+
+## Introduction
+
+> "Don't be afraid of the stage — try to feel it instead. Start by counting your breaths. One, two, three... Feeling any better?"
+
+> "To travel alongside the cosmic songstress who's renowned across the universe... What an absolute honor."\
+> — Kafka
+>
+> "Miss Robin's remuneration is an absolute enigma! Our crew once offered her... What? You're saying she barely charged any Dennies for her latest film? And it's because the character we offered her was too shallow and failed to meet her expectations?! All lies! I'll... I'll sue you for slander!!"\
+> — An underdog producer, whose voice grows ever more frantic
+>
+> "More impressive than her professional skills and dedication, what truly sets Miss Robin apart is her uncanny ability to draw an entire crew into the performance alongside her."\
+> — A mysterious director who has greatly benefited from Robin's participation and wishes to remain anonymous
+>
+> "Co-Stars Clash On Set — Robin Goes Off-Script With Improvisations, Yet Kafka Refuses to Play Along! Caught in a Dilemma, What's Next for the Powerless Director?"\
+> — A scrapped Urban Times headline after going through countless revisions, annotated as "still not provocative enough"
 
 ## Agent Record
 

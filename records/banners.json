@@ -4834,6 +4834,33 @@
  },
  {
   "notice": 168538,
+  "channel": "向終幕的夜曲",
+  "names": {
+   "en": "Final Act's Nocturne",
+   "zh-tw": "向終幕的夜曲",
+   "ja": "終幕へ続く夜想曲",
+   "ko": "종막을 향한 야상곡"
+  },
+  "kind": "agent",
+  "start": {
+   "at": "2027-01-01 12:00:00",
+   "clock": "server"
+  },
+  "end": {
+   "at": "2027-01-21 14:59:00",
+   "clock": "server"
+  },
+  "s": [
+   "卡芙卡"
+  ],
+  "a": [],
+  "s_ids": [
+   1651
+  ],
+  "a_ids": []
+ },
+ {
+  "notice": 168538,
   "channel": "蛛蛻遺歌",
   "names": {
    "en": "Requiem Araneae",

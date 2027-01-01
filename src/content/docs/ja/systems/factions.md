@@ -32,9 +32,9 @@ sources:
 | 都市秩序部 | 2 | [シーシィア](/ja/agents/cissia/)、[セヴェリアン](/ja/agents/severian/) |
 | 外務計策局 | 2 | [ヴェリナ](/ja/agents/velina/)、[ノルムー](/ja/agents/norma/) |
 | フリンツ工房 | 2 | [クラレッタ](/ja/agents/claret/)、[ロクシー](/ja/agents/roxy/) |
+| 未知なる境域 | 2 | [カフカ](/ja/agents/kafka/)、[ロビン](/ja/agents/robin/) |
 | 防衛軍・シルバー小隊 | 1 | [0号・アンビー](/ja/agents/soldier-0-anby/) |
 | パエトーン | 1 | [ピュロイス](/ja/agents/pyrois/) |
 | ダアト結社 | 1 | [レミエール](/ja/agents/remielle/) |
 | 空域巡警局 | 1 | [シグリッド](/ja/agents/sigrid/) |
 | ロスカリファ | 1 | [サンブリンガー](/ja/agents/sunbringer/) |
-| 未知なる境域 | 1 | [ロビン](/ja/agents/robin/) |

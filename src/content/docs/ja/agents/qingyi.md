@@ -31,6 +31,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127769
   - title: "ハッピーバースデー、青衣丨釣りの趣"
     url: https://zenless.hoyoverse.com/en-us/news/161809
+  - title: "ハッピーバースデー、青衣丨朱に添うてなお青し"
+    url: https://zenless.hoyoverse.com/en-us/news/168585
   - title: "エージェント戦闘情報：青衣 | 『ゼンレスゾーンゼロ』"
     url: https://zenless.hoyoverse.com/en-us/news/125137
   - title: "青衣実戦紹介「青童と白老」 | 『ゼンレスゾーンゼロ』"

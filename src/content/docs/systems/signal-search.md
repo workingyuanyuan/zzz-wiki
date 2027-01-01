@@ -3,7 +3,7 @@ title: "Signal Search"
 description: "Signal Search is the gacha: an S-Rank is guaranteed within 90 searches, or 80 on W-Engine Channels."
 appliesTo: "Zenless Zone Zero, global servers, the Signal Search details of the channels open from 2026-12-02 (version 3.4)"
 caveat: "The guarantee count carries over only between channels of one type: all Exclusive Channels share one count, all W-Engine Channels another, and the Stable and Bangboo Channels each keep their own."
-lastVerified: 2026-12-08
+lastVerified: 2027-01-02
 aliases:
   - "調頻"
   - "调频"
@@ -24,6 +24,14 @@ sources:
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/en-us.json
   - title: "Signal Search details, W-Engine Channel Dragonfire Mirage (data of the in-game page)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/en-us.json
+  - title: "Signal Search details, Exclusive Channel Final Act's Nocturne (data of the in-game page)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/3196d9f1d7088f30cfe2e7629563556861830c49/en-us.json
+  - title: "Signal Search details, Exclusive Channel Sworn to Noble Courage (data of the in-game page)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/26d33532fd57c41e637796e014a57a56efe30837/en-us.json
+  - title: "Signal Search details, W-Engine Channel Requiem Araneae (data of the in-game page)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/fe0bd787c79fc239ed025d94443f601288feeb90/en-us.json
+  - title: "Signal Search details, W-Engine Channel Practiced Perfection (data of the in-game page)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/ee413373b291fe233acade24932b37bc650e3a4e/en-us.json
   - title: "Signal Search details, Bangboo Channel An Outstanding Partner (data of the in-game page)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/en-us.json
   - title: "Signal Search details, Stable Channel Star-Studded Cast, Simplified Chinese edition (data of the in-game page)"
@@ -72,7 +80,7 @@ A limited S-Rank Agent or W-Engine never joins Star-Studded Cast, even when Cust
 
 ## Custom Search
 
-Custom Search changes the non-featured S-Rank items and the featured A-Rank items of an Exclusive or W-Engine Channel. The channels opened on 2026-12-02 offered these non-featured S-Rank candidates:
+Custom Search changes the non-featured S-Rank items and the featured A-Rank items of an Exclusive or W-Engine Channel. The channels opened on 2026-12-02 and 2027-01-01 offered these non-featured S-Rank candidates:
 
 | Channel | Non-featured S-Rank candidates |
 | --- | --- |

@@ -3,7 +3,7 @@ title: "변조"
 description: "변조는 가챠로, S급은 최대 90회 안에 반드시 획득하고 W-엔진 채널은 80회다."
 appliesTo: "젠레스 존 제로 글로벌 서버, 2026-12-02(3.4 버전)부터 열린 채널의 변조 설명"
 caveat: "천장 횟수는 같은 종류의 채널끼리만 이어진다. 모든 독점 채널이 하나를, 모든 W-엔진 채널이 또 하나를 공유하며, 일반 채널과 Bangboo 채널은 각각 따로 계산된다."
-lastVerified: 2026-12-08
+lastVerified: 2027-01-02
 aliases:
   - "Signal Search"
   - "調頻"
@@ -24,6 +24,14 @@ sources:
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/en-us.json
   - title: "변조 설명: W-엔진 채널 「몽환의 흑염」(게임 내 확률 페이지 데이터)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/en-us.json
+  - title: "변조 설명: 독점 채널 「종막을 향한 야상곡」(게임 내 확률 페이지 데이터)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/3196d9f1d7088f30cfe2e7629563556861830c49/en-us.json
+  - title: "변조 설명: 독점 채널 「고결한 백리향의 맹세」(게임 내 확률 페이지 데이터)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/26d33532fd57c41e637796e014a57a56efe30837/en-us.json
+  - title: "변조 설명: W-엔진 채널 「거미가 남긴 악장」(게임 내 확률 페이지 데이터)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/fe0bd787c79fc239ed025d94443f601288feeb90/en-us.json
+  - title: "변조 설명: W-엔진 채널 「완벽하게 단조된 별」(게임 내 확률 페이지 데이터)"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/ee413373b291fe233acade24932b37bc650e3a4e/en-us.json
   - title: "변조 설명: Bangboo 채널 「뛰어난 파트너」(게임 내 확률 페이지 데이터)"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/en-us.json
   - title: "변조 설명: 일반 채널 「인기 출연진」, 간체 중국어판(게임 내 확률 페이지 데이터)"
@@ -72,7 +80,7 @@ sources:
 
 ## 커스텀 변조
 
-커스텀 변조로 독점 채널과 W-엔진 채널의 확률 UP 대상이 아닌 S급과 확률 UP A급을 바꿀 수 있다. 2026-12-02에 열린 채널에서 고를 수 있었던 확률 UP 대상이 아닌 S급:
+커스텀 변조로 독점 채널과 W-엔진 채널의 확률 UP 대상이 아닌 S급과 확률 UP A급을 바꿀 수 있다. 2026-12-02와 2027-01-01에 열린 채널에서 고를 수 있었던 확률 UP 대상이 아닌 S급:
 
 | 채널 | 고를 수 있는 확률 UP 대상이 아닌 S급 |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: "Agent list"
-description: "The 64 released agents of Zenless Zone Zero: 51 S-Rank and 13 A-Rank, versions 1.0 to 3.4."
+description: "The 65 released agents of Zenless Zone Zero: 52 S-Rank and 13 A-Rank, versions 1.0 to 3.4."
 appliesTo: "Zenless Zone Zero, global servers, version 3.4"
 caveat: "An agent whose banner is in a version's second half is released when that banner opens, not on the version's update day."
 lastVerified: 2026-12-08
@@ -92,4 +92,5 @@ sources:
 | [Severian](/agents/severian/) | S | Wind | Attack | 3.3 | Limited |
 | [Phoenix](/agents/phoenix/) | S | Fire | Anomaly | 3.3 | Limited |
 | [Sunbringer](/agents/sunbringer/) | S | Genesis Flare | Armorer | 3.4 | Limited |
+| [Kafka](/agents/kafka/) | S | Electric | Anomaly | 3.4 | Limited |
 | [Robin](/agents/robin/) | S | Ether | Defense | 3.4 | Limited, Free |

@@ -31,6 +31,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127769
   - title: "生日快乐青衣｜垂纶雅集"
     url: https://zenless.hoyoverse.com/en-us/news/161809
+  - title: "生日快乐青衣｜青鬓朱颜"
+    url: https://zenless.hoyoverse.com/en-us/news/168585
   - title: "《绝区零》代理人战斗情报：青衣"
     url: https://zenless.hoyoverse.com/en-us/news/125137
   - title: "《绝区零》青衣角色展示 | 青童与白叟"

@@ -31,6 +31,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127769
   - title: "Happy Birthday Qingyi | Gathering of Anglers"
     url: https://zenless.hoyoverse.com/en-us/news/161809
+  - title: "Happy Birthday Qingyi | All Dolled Up"
+    url: https://zenless.hoyoverse.com/en-us/news/168585
   - title: "Agent Combat Intel: Qingyi | Zenless Zone Zero"
     url: https://zenless.hoyoverse.com/en-us/news/125137
   - title: "Qingyi Character Demo - \"Youthful Appearance, Old Soul\" | Zenless Zone Zero"

@@ -90,7 +90,7 @@ sources:
 | Joyau Dore | S | 48 / 713 | Energy Regen 24% / 60% | [Velina](/agents/velina/) | 3.0 |
 | Ode of Resurrected Wings | S | 50 / 743 | ATK 14.4% / 36% | [Remielle](/agents/remielle/) | 3.1 |
 | Plume of Rebirth | S | 48 / 713 | Anomaly Mastery 12% / 30% | [Phoenix](/agents/phoenix/) | 3.3 |
-| Requiem Araneae | S | 48 / 713 | Energy Regen 24% / 60% | — | 3.4 |
+| Requiem Araneae | S | 48 / 713 | Energy Regen 24% / 60% | [Kafka](/agents/kafka/) | 3.4 |
 | Rainforest Gourmet | A | 40 / 594 | Anomaly Proficiency 30 / 75 | — | 1.0 |
 | Weeping Gemini | A | 40 / 594 | ATK 10% / 25% | — | 1.0 |
 | Electro-Lip Gloss | A | 40 / 594 | Anomaly Proficiency 30 / 75 | — | — |

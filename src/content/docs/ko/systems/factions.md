@@ -32,9 +32,9 @@ sources:
 | 도시 관리부 | 2 | [시시아](/ko/agents/cissia/), [세베리안](/ko/agents/severian/) |
 | 외무전략국 | 2 | [벨리나](/ko/agents/velina/), [노르마](/ko/agents/norma/) |
 | 플린트 공방 | 2 | [클라렛](/ko/agents/claret/), [록시](/ko/agents/roxy/) |
+| 미지의 영역 | 2 | [카프카](/ko/agents/kafka/), [로빈](/ko/agents/robin/) |
 | 방위군·실버 소대 | 1 | [0호·엔비](/ko/agents/soldier-0-anby/) |
 | 파에톤 | 1 | [피로이스](/ko/agents/pyrois/) |
 | 다야트 결사단 | 1 | [레미엘](/ko/agents/remielle/) |
 | 공역순찰국 | 1 | [시그리드](/ko/agents/sigrid/) |
 | 로스캘리퍼 | 1 | [태양을 가져온 자](/ko/agents/sunbringer/) |
-| 미지의 영역 | 1 | [로빈](/ko/agents/robin/) |

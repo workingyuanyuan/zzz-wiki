@@ -41,13 +41,13 @@ sources:
 
 | 分类 | 数量 |
 | --- | --- |
-| [代理人列表](/zh-cn/agents/) | 已推出 64 名（S 级 51 名） |
+| [代理人列表](/zh-cn/agents/) | 已推出 65 名（S 级 52 名） |
 | [音擎列表](/zh-cn/w-engines/) | 106 把 |
 | [驱动盘列表](/zh-cn/drive-discs/) | 32 套 |
 | [邦布列表](/zh-cn/bangboo/) | 42 只 |
 | [时装列表](/zh-cn/outfits/) | 35 套 |
 | [主线剧情](/zh-cn/story/) | 30 个章节与幕间 |
-| [调频历史](/zh-cn/banners/) | 150 个限定频段 |
+| [调频历史](/zh-cn/banners/) | 151 个限定频段 |
 | [常驻玩法](/zh-cn/modes/) | 10 个 |
 | [版本列表](/zh-cn/versions/) | 22 个，1.0 至 3.4 |
 | [属性与特性](/zh-cn/systems/attributes/) | 7 种属性、7 种特性 |
@@ -69,3 +69,4 @@ sources:
 | --- | --- | --- | --- |
 | [挽昼](/zh-cn/agents/sunbringer/) | S | 燎源 | 锋御 |
 | [知更鸟](/zh-cn/agents/robin/) | S | 以太 | 防护 |
+| [卡芙卡](/zh-cn/agents/kafka/) | S | 电 | 异常 |

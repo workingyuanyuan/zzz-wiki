@@ -15,6 +15,14 @@ art:
 sources:
   - title: "公式サイト エージェント（HoYoverse）"
     url: https://zenless.hoyoverse.com/en-us/main/character
+  - title: "公式サイト エージェント、繁体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-tw/main/character
+  - title: "公式サイト エージェント、簡体字中国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/zh-cn/main/character
+  - title: "公式サイト エージェント、日本語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ja-jp/main/character
+  - title: "公式サイト エージェント、韓国語版（HoYoverse）"
+    url: https://zenless.hoyoverse.com/ko-kr/main/character
   - title: "Ver.3.4期間限定チャンネル"
     url: https://zenless.hoyoverse.com/en-us/news/167503
   - title: "Ver.3.4「ついには長き、日の終わり」アップデート詳細"
@@ -57,6 +65,28 @@ sources:
 | 日本語ボイス | 名塚佳織 / 歌：Chevy |
 | 中国語ボイス | 钱琛 / 歌：Chevy |
 | 韓国語ボイス | 신온유/ 노래: Chevy |
+
+## エージェント紹介
+
+> 「ステージを怖がらないで。まずは感じてみましょう…ほら、自分の呼吸を数えて…いち、にい、さん…楽になった気がしない？」
+
+> 「宇宙に知られた、銀河の歌姫――その『バカンス』にご一緒できるだなんて、光栄ね」\
+> ——カフカ
+>
+> 「彼女のギャラは謎だらけだ…！こっちも莫大な額をオファーしたってのに、\
+> 直近の出演作は気持ち程度のディニーで請け負ってただと…？はあ？\
+> うちのとこじゃ『役不足』だったんじゃ？って、おま…それは誹謗中傷だぞ！？」\
+> ——声がどんどん切羽詰まっていく「負け犬」プロデューサー
+>
+> 「彼女のプロ意識や、仕事への誠実さ以上に目を見張るものがあるとすれば…\
+> それは、まるで現場全体を作品世界へ『没入』させてしまうような、\
+> あの不思議な力でしょう。」\
+> ——その恩恵を大いに受けた、匿名希望かつ謎の映画監督
+>
+> 「話題のダブル主演映画に暗雲、撮影現場は険悪ムード！？\
+> ロビンさんのアドリブにカフカさんが『待った』？\
+> 板挟みとなった、主導権なき監督の運命やいかに！？」\
+> ——「もっと煽れるよ」と赤字の入った『シティ速報』のボツ見出し。修正版の修正版
 
 ## エージェントファイル
 

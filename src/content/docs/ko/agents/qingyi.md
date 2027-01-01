@@ -31,6 +31,8 @@ sources:
     url: https://zenless.hoyoverse.com/en-us/news/127769
   - title: "생일 축하해, 청의 | 우아하게 드리운 낚싯줄"
     url: https://zenless.hoyoverse.com/en-us/news/161809
+  - title: "생일 축하해, 청의 | 오늘만큼은 화려하게"
+    url: https://zenless.hoyoverse.com/en-us/news/168585
   - title: "에이전트 전투 정보: 청의 〈젠레스 존 제로〉"
     url: https://zenless.hoyoverse.com/en-us/news/125137
   - title: "청의 캐릭터 플레이 「푸릇한 자태와 성숙한 영혼」 | 〈젠레스 존 제로〉"

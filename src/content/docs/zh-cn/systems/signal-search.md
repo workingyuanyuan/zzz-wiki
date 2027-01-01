@@ -3,7 +3,7 @@ title: "调频"
 description: "调频是抽卡系统：最多 90 次调频必得 S 级，音擎频段为 80 次。"
 appliesTo: "《绝区零》国际服，2026-12-02（3.4 版）起开放之频段的调频说明"
 caveat: "保底次数只在同类频段之间累计：所有独家频段共用一组，所有音擎频段共用另一组，常驻频段与邦布频段各自独立。"
-lastVerified: 2026-12-08
+lastVerified: 2027-01-02
 aliases:
   - "Signal Search"
   - "調頻"
@@ -24,6 +24,14 @@ sources:
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/en-us.json
   - title: "调频说明：音擎频段「蜃炎梦火」（游戏内概率页的资料）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/7791108cc914c731f514e3474a04a279e2d1c148/en-us.json
+  - title: "调频说明：独家频段「向终幕的夜曲」（游戏内概率页的资料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/3196d9f1d7088f30cfe2e7629563556861830c49/en-us.json
+  - title: "调频说明：独家频段「馥草芳誓」（游戏内概率页的资料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/26d33532fd57c41e637796e014a57a56efe30837/en-us.json
+  - title: "调频说明：音擎频段「蛛蜕遗歌」（游戏内概率页的资料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/fe0bd787c79fc239ed025d94443f601288feeb90/en-us.json
+  - title: "调频说明：音擎频段「十方锻星」（游戏内概率页的资料）"
+    url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/ee413373b291fe233acade24932b37bc650e3a4e/en-us.json
   - title: "调频说明：邦布频段「卓越搭档」（游戏内概率页的资料）"
     url: https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp/76efce75a40e18ad673844c3d8a171e80cbe65/en-us.json
   - title: "调频说明：常驻频段「热门卡司」，简体中文版（游戏内概率页的资料）"
@@ -72,7 +80,7 @@ sources:
 
 ## 定制调频
 
-定制调频可自定义独家频段或音擎频段中非概率提升的 S 级，以及概率提升的 A 级。2026-12-02 开放的频段可选的非概率提升 S 级如下：
+定制调频可自定义独家频段或音擎频段中非概率提升的 S 级，以及概率提升的 A 级。2026-12-02 与 2027-01-01 开放的频段可选的非概率提升 S 级如下：
 
 | 频段 | 可选的非概率提升 S 级 |
 | --- | --- |
