@@ -14959,7 +14959,7 @@
     "en": "{agent:莱特} is a limited Fire Stun agent of the Sons of Calydon: its strength is excellent short-window Stun, its weakness that it has no strong teammates in version 1.3, and its teams are tied to Ice and Fire damage dealers; overall the creator rates its strength as third place (季军).",
     "zh-tw": "{agent:莱特}是卡呂冬之子陣營的限定火屬性擊破角色：優點在於優秀的短軸擊破能力，缺點是 1.3 版沒有強力隊友，配隊綁死冰和火屬性輸出；綜合來看，創作者評它的強度屬於季軍。",
     "ja": "{agent:莱特}はカリュドーンの子の限定・炎属性の撃破キャラ。長所は優れた短時間のブレイク力、短所はVer.1.3では強力な仲間がいないことで、編成は氷・炎属性のアタッカーに縛られる。総合して投稿者は強さを季軍（3位）と評価する。",
-    "ko": "{agent:莱特}는 칼리돈의 아들 소속 한정 불 속성 격파 캐릭터다. 장점은 뛰어난 짧은 시간 그로기 능력, 단점은 1.3 버전에 강력한 동료가 없다는 것이며 파티는 얼음·불 속성 딜러에 묶인다. 종합하면 제작자는 성능을 3위(계군)로 평가한다."
+    "ko": "{agent:莱特}는 칼리돈의 자손 소속 한정 불 속성 격파 캐릭터다. 장점은 뛰어난 짧은 시간 그로기 능력, 단점은 1.3 버전에 강력한 동료가 없다는 것이며 파티는 얼음·불 속성 딜러에 묶인다. 종합하면 제작자는 성능을 3위(계군)로 평가한다."
    }
   },
   {
@@ -15356,7 +15356,7 @@
     "en": "The creator's reason its use is narrow: the buff {agent:莱特} gives is somewhat higher than that of {agent:青衣}, {agent:凯撒} or {agent:莱卡恩} in Ice teams, but at the price of being tied to Fire and Ice; the DMG Bonus of its additional ability needs an Attack agent or a Sons of Calydon agent in the team; and {agent:莱特} is not strong on the field yet needs a damage dealer able to stay on the field, so teammates that fit it are very few in version 1.3.",
     "zh-tw": "創作者的理由：綜合來看，{agent:莱特}提供的增益還是會比{agent:青衣}、{agent:凯撒}和冰隊{agent:莱卡恩}更高一些的，不過代價就是綁死了火和冰屬性，這也導致{agent:莱特}的就業面比較窄；再加上額外能力的增傷需要隊伍中有強攻或是卡呂冬之子陣營的角色才能觸發；而{agent:莱特}自身站場能力不強，又需要有一定站場能力的 C 位，這便得 1.3 版與{agent:莱特}相契合的隊友寥寥無幾。",
     "ja": "投稿者の理由：{agent:莱特}のバフは{agent:青衣}・{agent:凯撒}・氷編成の{agent:莱卡恩}よりやや高いが、代わりに炎・氷属性に縛られ、出番が狭い。追加能力の与ダメージアップには編成に強攻かカリュドーンの子のキャラが要る。{agent:莱特}自身は居座りが得意でないのに、ある程度居座れるアタッカーを必要とするため、Ver.1.3で噛み合う仲間はごくわずか。",
-    "ko": "제작자의 이유: {agent:莱特}의 버프는 {agent:青衣}, {agent:凯撒}, 얼음 파티의 {agent:莱卡恩}보다 조금 높지만, 대가로 불·얼음 속성에 묶여 쓰임새가 좁다. 추가 능력의 피해 증가는 파티에 강공이나 칼리돈의 아들 캐릭터가 있어야 발동한다. {agent:莱特} 자신은 필드 능력이 강하지 않은데 어느 정도 필드를 지킬 딜러가 필요해, 1.3 버전에서 잘 맞는 동료는 거의 없다."
+    "ko": "제작자의 이유: {agent:莱特}의 버프는 {agent:青衣}, {agent:凯撒}, 얼음 파티의 {agent:莱卡恩}보다 조금 높지만, 대가로 불·얼음 속성에 묶여 쓰임새가 좁다. 추가 능력의 피해 증가는 파티에 강공이나 칼리돈의 자손 캐릭터가 있어야 발동한다. {agent:莱特} 자신은 필드 능력이 강하지 않은데 어느 정도 필드를 지킬 딜러가 필요해, 1.3 버전에서 잘 맞는 동료는 거의 없다."
    }
   },
   {
@@ -30172,6 +30172,209 @@
     "zh-tw": "61 到 65 是養服大哥的選擇；創作者特別指出{agent:知更鸟}的{ms:3}、{ms:5}和{ms:6}都有提升，而且算很大，這很難得：以前很多輔助的{ms:6}沒有提升，很多異常角色從{ms:3}到{ms:6}的提升也都很小。",
     "ja": "6+1〜6+5は最上位の重課金者向け。投稿者は、{agent:知更鸟}の{ms:3}・{ms:5}・{ms:6}にはいずれも伸びがあり、その幅も大きい方だと強調する。これまでのサポートの多くは{ms:6}で伸びず、異常エージェントの多くも{ms:3}から{ms:6}までの伸びが小さいので、珍しいという。",
     "ko": "6+1~6+5는 최상위 고과금 유저용이다. 제작자는 {agent:知更鸟}의 {ms:3}, {ms:5}, {ms:6}에 모두 상승이 있고 그 폭도 큰 편이라고 강조한다. 이전의 많은 서포터는 {ms:6}에 상승이 없었고, 많은 이상 에이전트도 {ms:3}부터 {ms:6}까지의 상승이 작아 드문 일이라고 한다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "team",
+   "reply": 328156959488,
+   "key": "挽昼莱特凯撒",
+   "members": [
+    [
+     "挽昼"
+    ],
+    [
+     "莱特"
+    ],
+    [
+     "凯撒"
+    ]
+   ],
+   "note": {
+    "en": "the creator calls it at heart a lineup for fun, put together to get some use out of {agent:莱特}",
+    "zh-tw": "創作者自評：本質上是為了讓{agent:莱特}上場而湊出來的整活陣容",
+    "ja": "投稿者自身の評：本質は{agent:莱特}を使いたくて組んだネタ編成",
+    "ko": "제작자의 자평: 본질은 {agent:莱特}를 써 보려고 맞춘 재미용 파티"
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "reason",
+   "at": 21,
+   "topic": "team:挽昼莱特凯撒",
+   "text": {
+    "en": "The creator's reason for {agent:莱特}: the core skill and signature W-Engine give large Ice and Fire buffs, and {agent:挽昼} is a Fire agent; but the large DMG Bonus depends on the Additional Ability, which needs an Attack agent or one of the same faction. An Attack agent does not fit here, so {agent:凯撒}, also of the Sons of Calydon, joins, and all three trigger their Additional Abilities.",
+    "zh-tw": "創作者的理由：{agent:莱特}的核心技和專武都給很多冰、火增益，而{agent:挽昼}屬於火屬性；但{agent:莱特}鉅額增傷的前提是額外能力，隊裡要有強攻或同陣營角色才能觸發。強攻在這隊行不通，所以帶上同為卡呂冬之子的{agent:凯撒}，三人都能觸發各自的額外能力。",
+    "ja": "投稿者の理由：{agent:莱特}はコアスキルとモチーフ音動機で氷・炎のバフが大きく、{agent:挽昼}は炎属性。ただし大きな与ダメージアップの前提は追加能力で、強攻か同じ陣営のキャラが必要。この編成に強攻は合わないため、同じカリュドーンの子の{agent:凯撒}を入れる。これで3人とも追加能力が発動する。",
+    "ko": "제작자의 이유: {agent:莱特}는 핵심 스킬과 전용 W-엔진으로 얼음·불 버프를 크게 주고 {agent:挽昼}는 불 속성이다. 다만 큰 피해 증가의 전제는 추가 능력이며, 강공이나 같은 진영 캐릭터가 있어야 발동한다. 이 파티에 강공은 맞지 않으므로 같은 칼리돈의 자손인 {agent:凯撒}를 넣는다. 이러면 세 명 모두 추가 능력이 발동한다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "reason",
+   "at": 47,
+   "topic": "team:挽昼莱特凯撒",
+   "text": {
+    "en": "The creator's reasons for {agent:凯撒}: first, a copy at {ms:1} that had just come from a lost limited-channel pull; second, the shield's buff reaches only the agent being controlled. {agent:雅}, whose three-stage charge is overlapped with a teammate's turn, misses it, while {agent:挽昼} can hardly swap out while attacking, which, the creator jokes, makes it easier to get the buff in full.",
+    "zh-tw": "創作者選{agent:凯撒}的理由：一是最近在限定頻道剛歪到{ms:1}的{agent:凯撒}；二是護盾增益只有前台操作的角色吃得到，{agent:雅}這種需要三蓄合軸的角色吃不到，而{agent:挽昼}輸出時基本上合軸不了，創作者開玩笑說這樣反而更容易吃滿。",
+    "ja": "投稿者が{agent:凯撒}を選ぶ理由：1つは、限定チャンネルのすり抜けで{ms:1}の{agent:凯撒}が出たばかりだったこと。もう1つは、シールドのバフが操作中のキャラにしか乗らないこと。3段溜めの間に合軸する{agent:雅}には乗らないが、{agent:挽昼}は攻撃中ほとんど合軸できないので、かえって活かしきりやすいと投稿者は冗談めかして言う。",
+    "ko": "제작자가 {agent:凯撒}를 고른 이유: 하나는 한정 채널에서 픽업이 빗나가 {ms:1} {agent:凯撒}가 막 나왔기 때문이다. 또 하나는 실드 버프를 조작 중인 캐릭터만 받기 때문이다. 3단 차지로 합축하는 {agent:雅}는 받지 못하지만, {agent:挽昼}는 딜하는 동안 합축이 거의 안 되니 오히려 온전히 받기 쉽다고 제작자는 농담처럼 말한다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "tip",
+   "reply": 328167419136,
+   "topic": "team:挽昼莱特凯撒",
+   "text": {
+    "en": "{agent:凯撒}'s limits as a support, in the creator's view: overlapping a swap with the attacker's moves is ruled out, and the buff is not large next to other supports'.",
+    "zh-tw": "創作者認為{agent:凯撒}當輔助的限制：強制不能合軸，而且給的增益跟其他輔助比起來不算多。",
+    "ja": "投稿者から見た{agent:凯撒}のサポートとしての難点：合軸できない縛りがあり、バフ量も他のサポートに比べて多くない。",
+    "ko": "제작자가 본 서포터 {agent:凯撒}의 한계: 합축을 못 하도록 강제되고, 버프도 다른 서포터에 비해 많은 편이 아니다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "tip",
+   "reply": 328262479808,
+   "topic": "team:挽昼莱特凯撒",
+   "text": {
+    "en": "In version 3.4, the creator says, {agent:莱特} is the only Stun agent with whom {agent:挽昼} fits both spear throws and the release of the stored damage inside the Stun; the creator congratulates above all players who have {agent:莱特}'s Mindscapes.",
+    "zh-tw": "創作者認為，3.4 版裡{agent:莱特}是唯一能讓{agent:挽昼}把雙投槍和燼滅全部打在失衡期內的擊破角色，並特別恭喜有{agent:莱特}意象影畫的玩家。",
+    "ja": "投稿者の見方：Ver.3.4で{agent:挽昼}が槍投げ2回と蓄積ダメージの解放をすべてブレイク中に収められる撃破役は{agent:莱特}だけ。特に{agent:莱特}の心象映画を持つプレイヤーを祝っている。",
+    "ko": "제작자의 견해: 3.4 버전에서 {agent:挽昼}가 창 던지기 두 번과 축적 피해의 해방을 모두 그로기 안에 넣을 수 있는 격파 요원은 {agent:莱特}뿐이다. 특히 {agent:莱特}의 형상 시네마가 있는 플레이어를 축하한다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "tip",
+   "reply": 328492470880,
+   "topic": "team:挽昼莱特凯撒",
+   "text": {
+    "en": "{agent:露西} in slot 3: the creator tried it and came out 6,000 lower per Stun window.",
+    "zh-tw": "3 號位換{agent:露西}：創作者試過，一波失衡少 6000。",
+    "ja": "3枠目を{agent:露西}にすると、投稿者が試したところブレイク1回あたり6000低かった。",
+    "ko": "3번 자리에 {agent:露西}를 쓰면, 제작자가 시험해 보니 그로기 한 번당 6000이 줄었다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "rotation",
+   "at": 73,
+   "team": "挽昼莱特凯撒",
+   "text": {
+    "en": "Open with one EX Special Attack each from {agent:莱特} and {agent:凯撒} for their Drive Disc buffs: {disc:赤翼夜曲} on {agent:莱特}, {disc:雪兔梦游仙境} on {agent:凯撒}. Teammates' EX Special Attacks also restore {agent:莱特}'s Morale.",
+    "zh-tw": "開局{agent:莱特}和{agent:凯撒}各放一次強化特殊技上驅動光碟的增益：{agent:莱特}帶{disc:赤翼夜曲}，{agent:凯撒}帶{disc:雪兔梦游仙境}。隊友放強化特殊技也能為{agent:莱特}回復士氣。",
+    "ja": "開幕に{agent:莱特}と{agent:凯撒}が強化特殊スキルを1回ずつ使い、ディスクのバフをかける（{agent:莱特}は{disc:赤翼夜曲}、{agent:凯撒}は{disc:雪兔梦游仙境}）。味方の強化特殊スキルでも{agent:莱特}の士気が回復する。",
+    "ko": "개막에 {agent:莱特}와 {agent:凯撒}가 강화 특수 스킬을 한 번씩 써서 디스크 버프를 건다({agent:莱特}는 {disc:赤翼夜曲}, {agent:凯撒}는 {disc:雪兔梦游仙境}). 동료가 강화 특수 스킬을 써도 {agent:莱特}의 사기가 회복된다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "rotation",
+   "at": 91,
+   "team": "挽昼莱特凯撒",
+   "text": {
+    "en": "After taking the boss's control skill, switch to {agent:莱特} to apply the damage buffs, then use {agent:莱特}'s EX Special Attack to renew {disc:赤翼夜曲}.",
+    "zh-tw": "接完 boss 的控制技後切{agent:莱特}出來掛增傷，再用{agent:莱特}的強化特殊技續上{disc:赤翼夜曲}。",
+    "ja": "ボスの拘束技を受けた後は{agent:莱特}に替えてダメージバフを付け、{agent:莱特}の強化特殊スキルで{disc:赤翼夜曲}を更新する。",
+    "ko": "보스의 제압기를 받아 낸 뒤 {agent:莱特}로 바꿔 피해 증가를 걸고, {agent:莱特}의 강화 특수 스킬로 {disc:赤翼夜曲}를 갱신한다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "rotation",
+   "at": 99,
+   "team": "挽昼莱特凯撒",
+   "text": {
+    "en": "The last parry must be {agent:凯撒}'s, followed by {agent:凯撒}'s EX Special Attack to renew {disc:雪兔梦游仙境}.",
+    "zh-tw": "最後一下一定要由{agent:凯撒}彈刀，然後用強化特殊技續上{disc:雪兔梦游仙境}。",
+    "ja": "最後の一撃は必ず{agent:凯撒}でパリィし、続けて強化特殊スキルで{disc:雪兔梦游仙境}を更新する。",
+    "ko": "마지막 한 번은 반드시 {agent:凯撒}로 패링하고, 이어서 강화 특수 스킬로 {disc:雪兔梦游仙境}를 갱신한다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "rotation",
+   "at": 117,
+   "team": "挽昼莱特凯撒",
+   "text": {
+    "en": "In the first Stun both spear throws fit, because {agent:莱特}'s {ms:1} extends the Stun by 5 seconds.",
+    "zh-tw": "第一波失衡可以打滿雙投槍，因為{agent:莱特}的{ms:1}能延長失衡 5 秒。",
+    "ja": "1回目のブレイクでは槍を2回投げられる。{agent:莱特}の{ms:1}でブレイクが5秒延びるため。",
+    "ko": "첫 번째 그로기에서는 창을 두 번 다 던질 수 있다. {agent:莱特}의 {ms:1}이 그로기를 5초 늘려 주기 때문이다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "rotation",
+   "at": 137,
+   "team": "挽昼莱特凯撒",
+   "text": {
+    "en": "With {weng:焰心桂冠}, {agent:莱特} has higher Impact when brought in by a Quick Assist or a parry.",
+    "zh-tw": "{agent:莱特}帶{weng:焰心桂冠}時，由快速支援或彈刀上場，衝擊力會更高。",
+    "ja": "{weng:焰心桂冠}を持つ{agent:莱特}は、クイック支援かパリィで登場させると衝撃力が高くなる。",
+    "ko": "{weng:焰心桂冠}를 낀 {agent:莱特}는 빠른 지원이나 패링으로 등장하면 충격력이 더 높다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "rotation",
+   "at": 146,
+   "team": "挽昼莱特凯撒",
+   "text": {
+    "en": "After the first Stun, alternate parries to restore {agent:莱特}'s Decibels for the next one.",
+    "zh-tw": "第一波失衡後用交替彈刀回復{agent:莱特}的喧響值，為下一波失衡鋪墊。",
+    "ja": "1回目のブレイク後は交互にパリィして{agent:莱特}のデシベル値を回復し、次のブレイクに備える。",
+    "ko": "첫 번째 그로기 뒤에는 번갈아 패링해 {agent:莱特}의 데시벨을 회복하며 다음 그로기를 준비한다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "rotation",
+   "at": 170,
+   "team": "挽昼莱特凯撒",
+   "text": {
+    "en": "In the second Stun throw only one spear, or there are not enough tokens for the next.",
+    "zh-tw": "第二波失衡只打單投槍，不然下一波豆子不夠。",
+    "ja": "2回目のブレイクでは槍は1回だけ。そうしないと次のトークンが足りない。",
+    "ko": "두 번째 그로기에서는 창을 한 번만 던진다. 그러지 않으면 다음번에 토큰이 모자란다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "rotation",
+   "at": 224,
+   "team": "挽昼莱特凯撒",
+   "text": {
+    "en": "The third Stun is again two spears, like the first.",
+    "zh-tw": "第三波失衡和第一波一樣，都是雙投槍。",
+    "ja": "3回目のブレイクは1回目と同じく槍2回。",
+    "ko": "세 번째 그로기는 첫 번째와 같이 창 두 번이다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "rotation",
+   "at": 258,
+   "team": "挽昼莱特凯撒",
+   "text": {
+    "en": "After that, go all out for another Stun, and have at least one spear throw saved up.",
+    "zh-tw": "之後全力追下一次失衡，並且至少要攢出一個投槍。",
+    "ja": "その後は次のブレイクを全力で狙い、少なくとも槍1回分は溜めておく。",
+    "ko": "그 뒤에는 다음 그로기를 전력으로 노리고, 적어도 창 한 번 분량은 모아 둔다."
+   }
+  },
+  {
+   "source": "nanwan-sunbringer",
+   "kind": "tip",
+   "at": 309,
+   "topic": "team:挽昼莱特凯撒",
+   "text": {
+    "en": "Gear the creator shows: {agent:挽昼} at 2+1 with {weng:蜃炎梦火}, 4-piece {disc:星之碑} and 2-piece {disc:炎狱重金属}; {agent:莱特} at 2+1 with {weng:焰心桂冠}, 4-piece {disc:赤翼夜曲} and 2-piece {disc:山大王}; {agent:凯撒} at {ms:1} with {weng:星韵流彩}, 4-piece {disc:雪兔梦游仙境} and 2-piece {disc:震星迪斯科}.",
+    "zh-tw": "創作者展示的裝備：2+1 {agent:挽昼}帶{weng:蜃炎梦火}、4 件{disc:星之碑}＋2 件{disc:炎狱重金属}；2+1 {agent:莱特}帶{weng:焰心桂冠}、4 件{disc:赤翼夜曲}＋2 件{disc:山大王}；{ms:1}{agent:凯撒}帶{weng:星韵流彩}、4 件{disc:雪兔梦游仙境}＋2 件{disc:震星迪斯科}。",
+    "ja": "投稿者が見せた装備：2+1の{agent:挽昼}は{weng:蜃炎梦火}、4セット{disc:星之碑}＋2セット{disc:炎狱重金属}。2+1の{agent:莱特}は{weng:焰心桂冠}、4セット{disc:赤翼夜曲}＋2セット{disc:山大王}。{ms:1}の{agent:凯撒}は{weng:星韵流彩}、4セット{disc:雪兔梦游仙境}＋2セット{disc:震星迪斯科}。",
+    "ko": "제작자가 보여 준 장비: 2+1 {agent:挽昼}는 {weng:蜃炎梦火}, 4세트 {disc:星之碑} + 2세트 {disc:炎狱重金属}. 2+1 {agent:莱特}는 {weng:焰心桂冠}, 4세트 {disc:赤翼夜曲} + 2세트 {disc:山大王}. {ms:1} {agent:凯撒}는 {weng:星韵流彩}, 4세트 {disc:雪兔梦游仙境} + 2세트 {disc:震星迪斯科}."
    }
   }
  ]

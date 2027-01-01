@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Zenless Zone Zero player guides: a tier list and advice on 64 agents from 72 guides on Bilibili."
+description: "Zenless Zone Zero player guides: a tier list and advice on 64 agents from 73 guides on Bilibili."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "ZZZ guides"
   - "絕區零攻略"
   - "绝区零攻略"
-appliesTo: "Version 1.0–3.4, CN server; 72 guides by 灵泉laiy, 晓杰425, 毕加丶, 请叫我952七, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组, 景风枫, 京京不是好吃嘴, 吾名润泽, 绝不是dd (Bilibili, published 2024-07-05 to 2026-12-19; read 2026-12-08, 2026-12-09, 2026-12-16, 2026-12-17, 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Version 1.0–3.4, CN server; 73 guides by 灵泉laiy, 晓杰425, 毕加丶, 请叫我952七, 粥粥的终极理解, 梦轩dada, 打游戏的老二, 猫冬MT, 老袜不是老袜, 龙四爷攻略组, 景风枫, 京京不是好吃嘴, 吾名润泽, 南湾___, 绝不是dd (Bilibili, published 2024-07-05 to 2026-12-26; read 2026-12-08, 2026-12-09, 2026-12-16, 2026-12-17, 2026-12-22, 2027-01-02)"
+lastVerified: 2027-01-02
 caveat: "Every rating and recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【绝区零/完全解析】平民物理新神 猫又超详细攻略指南 (Bilibili, 灵泉laiy, 2026-11-20)"
@@ -146,6 +146,8 @@ sources:
     url: https://www.bilibili.com/video/BV13xkCzYEDM/
   - title: "【绝区零】你的挽昼没伤害？我猜你一定是没抽知更鸟专武吧！ (Bilibili, 请叫我952七, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1jjC7zqEM2/
+  - title: "发明项目：外环流挽昼 (Bilibili, 南湾___, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1tpSjzKExr/
   - title: "【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池 (Bilibili, 梦轩dada, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1xZ16zREh1/
   - title: "【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！ (Bilibili, 粥粥的终极理解, 2026-12-02)"
@@ -300,6 +302,7 @@ sources:
 | 京京不是好吃嘴 | [【挽昼01-65测评-正式服】正式服挽昼01-65测评！命座武器提升！毕业面板！技能加点！武器推荐！副词条提升！驱动2件套和5号位推荐！](https://www.bilibili.com/video/BV1H41kz9Ep2/) | 2026-12-02 | CN server | Version 3.4 | [Sunbringer](/agents/sunbringer/) |
 | 吾名润泽 | [优先一命！挽昼加金优先级 武器队友选择 锋御机制全解！](https://www.bilibili.com/video/BV13xkCzYEDM/) | 2026-12-03 | CN server | Version 3.4 | [Sunbringer](/agents/sunbringer/) |
 | 请叫我952七 | [【绝区零】你的挽昼没伤害？我猜你一定是没抽知更鸟专武吧！](https://www.bilibili.com/video/BV1jjC7zqEM2/) | 2026-12-10 | CN server | Version 3.4 | [Sunbringer](/agents/sunbringer/) |
+| 南湾___ | [发明项目：外环流挽昼](https://www.bilibili.com/video/BV1tpSjzKExr/) | 2026-12-26 | CN server | Version 3.4 | [Sunbringer](/agents/sunbringer/) |
 | 梦轩dada | [【绝区零】首个锋御专拐？知更鸟值不值得抽？怎么补金提升最大？配队&养成全面分析角色教学!配装驱动盘音擎武器养成材料 知更鸟保姆级攻略 绝区零3.4卡池](https://www.bilibili.com/video/BV1xZ16zREh1/) | 2026-12-02 | CN server | Version 3.4 | [Robin](/agents/robin/) |
 | 粥粥的终极理解 | [【绝区零】知更鸟喂饭级攻略！挽昼最佳队友！](https://www.bilibili.com/video/BV1tZ1YzrEZE/) | 2026-12-02 | CN server | Version 3.4 | [Robin](/agents/robin/) |
 | 京京不是好吃嘴 | [【知更鸟怎么抽？】知更鸟该如何抽取？00-01-11-21-61-65！超详细知更鸟五类抽取分析！](https://www.bilibili.com/video/BV1WBUqzQEfu/) | 2026-12-19 | CN server | Version 3.4 | [Robin](/agents/robin/) |

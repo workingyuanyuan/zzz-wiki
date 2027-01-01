@@ -210,3 +210,10 @@ Who wrote what, who checked it, and how much was checked.
 - Unattended upstream run (Claude Opus 5.6), by the pipeline, no text written by hand: Roxy's birthday (December 29, post 168515) and the third birthday post of Lighter (168490, the same day as the earlier two) in `records/agents.json` and the two agent pages, five languages. No other generated page changed.
 - Checked by a script apart from the pipeline: both posts read again from the content API in five editions, title and date against the record, the post's address and the birthday row on each page: 10 of 10 agree. No second model read the change.
 - Prose reader: 0 new units.
+
+## 2027-01-02: community watch, a 挽昼 team with 莱特 and 凯撒
+
+- Written by Claude Opus 5.6 (unattended run, main session): `nanwan-sunbringer` (南湾___, 16 claims, 4 of them from the pinned comment and the creator's replies), from the burned-in captions and the gear screens read on frames. 南湾___ added to `watch.json`. Declined: 4 (`seen.json`), among them 粥粥的终极理解's 卡芙卡 guide, recorded on the test server.
+- Checked by agy (Gemini), a second model: all 16 claims against one-minute clips or the comments. 11 supported, 5 partly (a W-Engine condition on 莱特's Impact left out, a dropped qualifier on the Mindscapes, the joking tone of the reason for 凯撒, two wordings); those 5 and 2 more were rewritten and checked again: 6 supported, 1 partly (「目前」 is given as version 3.4, the version live at the comment; kept). After that check one English sentence was brought in line with the other languages.
+- Prose reader (Claude Sonnet via `claude -p`): 68 new units, 0 flagged. Two citation phrases that `check_prose.py` flagged (Japanese, Korean) were reworded. `pnpm verify` passes (865 pages); its unreleased-name, introduction and birthday checks ran against the records only, as the run's clone has no Enka or official-site cache.
+- The Korean name of 卡吕冬之子 is 칼리돈의 자손 (`records/agents.json`); two older claims of `mengxuan-lighter` wrote 칼리돈의 아들 and are corrected.

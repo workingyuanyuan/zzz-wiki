@@ -1001,6 +1001,19 @@
    "version": "3.4",
    "server": "cn",
    "subject": "robin"
+  },
+  {
+   "id": "nanwan-sunbringer",
+   "creator": "南湾___",
+   "platform": "Bilibili",
+   "title": "发明项目：外环流挽昼",
+   "url": "https://www.bilibili.com/video/BV1tpSjzKExr/",
+   "published": "2026-12-26",
+   "read": "2027-01-02",
+   "seconds": 337,
+   "version": "3.4",
+   "server": "cn",
+   "subject": "sunbringer"
   }
  ]
 }

@@ -6,10 +6,12 @@ aliases:
   - "サンブリンガー攻略"
   - "태양을 가져온 자 공략"
   - "挽昼攻略"
-appliesTo: "Version 3.4, CN server; 5 guides by 请叫我952七, 吾名润泽, 梦轩dada, 景风枫, 京京不是好吃嘴 (Bilibili, published 2026-12-02 to 2026-12-10; read 2026-12-08, 2026-12-09, 2026-12-16, 2026-12-17)"
-lastVerified: 2026-12-17
+appliesTo: "Version 3.4, CN server; 6 guides by 南湾___, 请叫我952七, 吾名润泽, 梦轩dada, 景风枫, 京京不是好吃嘴 (Bilibili, published 2026-12-02 to 2026-12-26; read 2026-12-08, 2026-12-09, 2026-12-16, 2026-12-17, 2027-01-02)"
+lastVerified: 2027-01-02
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "发明项目：外环流挽昼 (Bilibili, 南湾___, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1tpSjzKExr/
   - title: "【绝区零】你的挽昼没伤害？我猜你一定是没抽知更鸟专武吧！ (Bilibili, 请叫我952七, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1jjC7zqEM2/
   - title: "优先一命！挽昼加金优先级 武器队友选择 锋御机制全解！ (Bilibili, 吾名润泽, 2026-12-03)"
@@ -224,6 +226,28 @@ sources:
 | Tip | Sub-stats: at 6+5, three more DEF% rolls raised single-hit damage from 6,165,857 to 6,393,892, about 1.23% per roll; around 32 useful rolls, one DEF% roll is worth about 1%. |
 
 ## Teams and rotations
+
+### Sunbringer, Lighter, Caesar
+
+|  | [南湾___](https://www.bilibili.com/video/BV1tpSjzKExr/) |
+| --- | --- |
+| Members | [Sunbringer](/agents/sunbringer/) + [Lighter](/agents/lighter/) + [Caesar](/agents/caesar/) |
+| Note | the creator calls it at heart a lineup for fun, put together to get some use out of Lighter |
+| Rotation | Open with one EX Special Attack each from Lighter and Caesar for their Drive Disc buffs: Bloodwing Nocturne on Lighter, Bunny in Wonderland on Caesar. Teammates' EX Special Attacks also restore Lighter's Morale. |
+| Rotation | After taking the boss's control skill, switch to Lighter to apply the damage buffs, then use Lighter's EX Special Attack to renew Bloodwing Nocturne. |
+| Rotation | The last parry must be Caesar's, followed by Caesar's EX Special Attack to renew Bunny in Wonderland. |
+| Rotation | In the first Stun both spear throws fit, because Lighter's Mindscape Cinema 1 extends the Stun by 5 seconds. |
+| Rotation | With Blazing Laurel, Lighter has higher Impact when brought in by a Quick Assist or a parry. |
+| Rotation | After the first Stun, alternate parries to restore Lighter's Decibels for the next one. |
+| Rotation | In the second Stun throw only one spear, or there are not enough tokens for the next. |
+| Rotation | The third Stun is again two spears, like the first. |
+| Rotation | After that, go all out for another Stun, and have at least one spear throw saved up. |
+| Reason | The creator's reason for Lighter: the core skill and signature W-Engine give large Ice and Fire buffs, and Sunbringer is a Fire agent; but the large DMG Bonus depends on the Additional Ability, which needs an Attack agent or one of the same faction. An Attack agent does not fit here, so Caesar, also of the Sons of Calydon, joins, and all three trigger their Additional Abilities. |
+| Reason | The creator's reasons for Caesar: first, a copy at Mindscape Cinema 1 that had just come from a lost limited-channel pull; second, the shield's buff reaches only the agent being controlled. Miyabi, whose three-stage charge is overlapped with a teammate's turn, misses it, while Sunbringer can hardly swap out while attacking, which, the creator jokes, makes it easier to get the buff in full. |
+| Tip | Gear the creator shows: Sunbringer at 2+1 with Dragonfire Mirage, 4-piece Monument of the Star and 2-piece Inferno Metal; Lighter at 2+1 with Blazing Laurel, 4-piece Bloodwing Nocturne and 2-piece King of the Summit; Caesar at Mindscape Cinema 1 with Iridescent Starsong, 4-piece Bunny in Wonderland and 2-piece Shockstar Disco. |
+| Tip | Caesar's limits as a support, in the creator's view: overlapping a swap with the attacker's moves is ruled out, and the buff is not large next to other supports'. |
+| Tip | In version 3.4, the creator says, Lighter is the only Stun agent with whom Sunbringer fits both spear throws and the release of the stored damage inside the Stun; the creator congratulates above all players who have Lighter's Mindscapes. |
+| Tip | Lucy in slot 3: the creator tried it and came out 6,000 lower per Stun window. |
 
 |  | [请叫我952七](https://www.bilibili.com/video/BV1jjC7zqEM2/) |
 | --- | --- |

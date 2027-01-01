@@ -386,6 +386,14 @@
    "reason": "published before version 3.4 was released (2026-12-02 06:00 UTC+8): played before release"
   },
   {
+   "id": "BV1FhyszNEh4",
+   "published": "2026-11-20",
+   "decided": "2026-12-31 09:34",
+   "creator": "怕辣芭菲",
+   "title": "【绝区零入坑攻略】第3章-养成与驱动盘",
+   "reason": "a general progression guide for new players (levelling order, skill priority by role, how to farm Drive Discs), chapter 3 of a beginner series of version 3.3, not a guide on one agent; a kind of guide the section has no page for. 佩洛伊斯, 赛维里安, 安比 and 露西 serve only as examples, with transitional sets"
+  },
+  {
    "id": "BV1HgyxzqEet",
    "published": "2026-11-20",
    "decided": "2026-12-09 08:38",
@@ -1398,6 +1406,110 @@
    "creator": "小黄鸭星穹铁道",
    "title": "盘点星铁4.8全输出角色强度乐子榜。各主c使用率，哪些角色逆袭，哪些主c依旧能打",
    "reason": "a ranking of damage dealers of another game (Honkai: Star Rail 4.8, its crossover with Zenless Zone Zero), not of Zenless Zone Zero"
+  },
+  {
+   "id": "BV13N22zJETh",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 09:27",
+   "creator": "毕加丶",
+   "title": "还想玩瞬光要注意了！塞西莉亚大补强必抽？【3.5前瞻解析】",
+   "reason": "a guide on an agent of version 3.5 made from the preview stream before her release: the creator estimates her buff values and leaves the W-Engine questions to a test after release"
+  },
+  {
+   "id": "BV16121zwEnd",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 09:27",
+   "creator": "京京不是好吃嘴",
+   "title": "【3.4-3.5卡池预警】抽卡一定要慎重！不要急着抽卡！绝区零3.5版本-过年版本抽卡规划！7结始+2大ai组成新九宫格！萌新老登抽卡规划！",
+   "reason": "pull planning across banners, not a guide on one agent; made before version 3.5 was released, and names agents of coming versions"
+  },
+  {
+   "id": "BV1C621zvEuk",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 09:27",
+   "creator": "梦轩dada",
+   "title": "【绝区零】3.5前瞻省流！春节送20抽＋免费时装？塞西莉亚是必抽辅助吗？休琪命破体系再崛起？双新角色技能解析＋复刻抽取建议！卡池 配队 兑换码",
+   "reason": "a summary of the 3.5 preview stream; its builds for the two new agents are the creator's expectations from the stream, before version 3.5 was released (the creator leaves the W-Engine choice to a test after release)"
+  },
+  {
+   "id": "BV1Sn2Cz6EiH",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 09:27",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零】3.5前瞻信息汇总！卡池/福利/卫星角色这么多？",
+   "reason": "a summary of the 3.5 preview stream (banners, gifts, a story trailer), not a guide; published before version 3.5 was released"
+  },
+  {
+   "id": "BV1TY21z3EoE",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 09:27",
+   "creator": "老袜不是老袜",
+   "title": "【绝区零】3.5版本及后续抽卡规划！全新七位新角色立绘公布+Ghost新AI！塞西莉亚/休琪/蕾米薇薇安复刻抽卡规划",
+   "reason": "pull planning across banners, not a guide on one agent; made from the 3.5 preview stream before version 3.5 was released, and names agents of coming versions"
+  },
+  {
+   "id": "BV1bM22zjEEB",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 09:27",
+   "creator": "京京不是好吃嘴",
+   "title": "【绝区零新角色】3.6-4.版本新角色汇总！官方新角色来了！8个新角色分布到下一个虚狩左右！",
+   "reason": "news and guesses about agents of coming versions, not a guide"
+  },
+  {
+   "id": "BV1gJ2CzGEmX",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 09:27",
+   "creator": "京京不是好吃嘴",
+   "title": "【绝区零3.5前瞻】3.5前瞻汇总+3.4-3.5版本抽卡规划！3.4前瞻兑换码-卡池：塞西利亚-薇薇安-休琪-蕾米埃尔！萌新老登3.4版本-3,5版本抽卡规划",
+   "reason": "a summary of the 3.5 preview stream with pull planning across banners, not a guide on one agent; published before version 3.5 was released"
+  },
+  {
+   "id": "BV1kk21zPEgQ",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 09:27",
+   "creator": "毕加丶",
+   "title": "【3.5卡池警告】这次不急着抽！虚狩大补强时代要来了！七位新角色该提前规划！塞西莉亚/休琪/蕾米埃尔/薇薇安/故事讲述者/卡芙卡",
+   "reason": "pull planning across banners, not a guide on one agent; made from the 3.5 preview stream before version 3.5 was released, and names agents of coming versions"
+  },
+  {
+   "id": "BV1tu22z1E4w",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 09:27",
+   "creator": "京京不是好吃嘴",
+   "title": "【绝区零买号入坑】3.4-3.5过年版本买号入坑-市场行情-具体买号攻略价格区间！2027新年快乐！绝区零萌新老登买号入坑帮挑帮蹲！",
+   "reason": "advice on buying an account (prices by budget), not a guide"
+  },
+  {
+   "id": "BV1J524zrEYK",
+   "published": "2026-12-31",
+   "decided": "2027-01-02 07:47",
+   "creator": "喵喵菌儿",
+   "title": "【绝区零】拒绝尬吹!平民如何规划塞西/蕾米/休琪?+卡芙卡非凹分危局实战",
+   "reason": "pull planning across the 3.4 and 3.5 banners, not a guide on one agent; judges two agents of version 3.5 before its release, and its second part is a run with 卡芙卡 published before her channel opened (2027-01-01)"
+  },
+  {
+   "id": "BV1eF2Uz8Ekt",
+   "published": "2026-12-31",
+   "decided": "2027-01-02 07:47",
+   "creator": "请叫我952七",
+   "title": "【绝区零】虚狩已成过去式，盘点新世界观PV卫星角色，至少2年以上才能全部自机！",
+   "reason": "guesses about characters of a story trailer and about coming agents, not a guide"
+  },
+  {
+   "id": "BV1g52tz8Ejx",
+   "published": "2026-12-31",
+   "decided": "2027-01-02 07:47",
+   "creator": "吾名润泽",
+   "title": "绝区零3.5全局抽取建议 塞西利亚拐力最全面的支援！命破还有出路吗 丹要怎么补？",
+   "reason": "pull planning across the 3.5 banners, not a guide on one agent; describes two agents of version 3.5 before its release"
+  },
+  {
+   "id": "BV1uP2yzGEoy",
+   "published": "2026-12-31",
+   "decided": "2027-01-02 07:47",
+   "creator": "粥粥的终极理解",
+   "title": "【绝区零联动】卡芙卡喂饭级攻略！哪些玩家值得抽？手法/配队/音擎/影画全讲透！",
+   "reason": "a guide on 卡芙卡 recorded on the test server (the creator says so at 00:20: 本片视频录制于创作体验服) and published before her channel opened (2027-01-01); she is not in records/released.json"
   }
  ]
 }
